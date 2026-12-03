@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">Območje srčnega utripa</string>
 	<string id="showSpeedInsteadOfPace">Uporabite hitrost</string>
 	<string id="darkMode">Uporabi črno ozadje</string>
+	<string id="unitsModeTitle">Enote</string>
+	<string id="unitsAuto">Nastavitev ure</string>
+	<string id="unitsMetric">Kilometri (km)</string>
+	<string id="unitsStatute">Milje (mi)</string>
 	<string id="modeInstant">Takojšnji</string>
 	<string id="mode5Seconds">5s povprečje</string>
 	<string id="mode10Seconds">10s povprečje</string>

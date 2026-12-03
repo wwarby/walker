@@ -41,6 +41,7 @@ A free Garmin data field designed specifically for casual walking—packing step
 - Step goal progress bar (when a daily step goal is set)
 - Battery level with colour-changing icon
 - Black or white background (follows watch settings, or force dark mode in app settings)
+- Distance & pace units (follows watch settings, or override to km / miles in app settings)
 
 Walker also records total steps, lap steps, and average steps per km/mile/hour into your activity summary in Garmin Connect, and automatically respects your watch's units, clock format, and background colour settings.
 
@@ -148,7 +149,8 @@ Jump to the method for your watch model:
 - **I installed Walker, but I can't find it on my watch. Where is it?**
   - Walker is a **Data Field**, not a standalone app or watch face—it only appears once you add it to a 1-field data screen inside an activity such as **Walk**. See the [Installation guide](#installation) above.
 - **My watch is set to km, but Walker shows miles (or vice versa).**
-  - Many Garmin watches have separate settings for **Distance Units** and **Pace/Speed Units** (found on the watch under **Settings → System → Units**), which override the general Metric/Statute setting in Garmin Connect. Make sure both are set to km or both to miles.
+  - The easiest fix is to open Walker's settings in the **Connect IQ Store** app on your phone and set **Units** to **Kilometres (km)** or **Miles (mi)** directly.
+  - When **Units** is set to **Watch setting** (the default), Walker uses your watch's separate **Distance Units** and **Pace/Speed Units** settings (found on the watch under **Settings → System → Units**), which override the general Metric/Statute setting in Garmin Connect. Make sure both are set to km or both to miles.
 - **How do I enable the black background?**
   - Open Walker's settings in the **Connect IQ Store** app on your phone and turn on **Black Background** (to always use dark mode), or leave it off to follow your watch's per-activity **Background Color** setting.
 - **Why isn't the latest update showing up yet?**
@@ -211,6 +213,7 @@ Code and ideas inspired by [RunnersField by kpaumann](https://github.com/kopa/Ru
 ## Changelog
 - 1.9.0
     - Added support for 30 new Garmin watch models including fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570, and 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 and S72, and Descent Mk3 and G2
+    - Added a Units setting to choose Watch setting, Kilometres (km), or Miles (mi) directly in app settings
     - Fixed a crash affecting watches set to Thai and improved Thai translations
     - Fixed a crash that could occur when recording a lap
     - Improved text sizing and screen margins on Forerunner 165 and during walks over 1 hour on high-resolution watches

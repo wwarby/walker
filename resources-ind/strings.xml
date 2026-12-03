@@ -10,6 +10,10 @@
 	<string id="showHeartRateZoneTitle">Tampilkan zona detak jantung</string>
 	<string id="showSpeedInsteadOfPace">Gunakan kecepatan</string>
 	<string id="darkMode">Gunakan latar belakang hitam</string>
+	<string id="unitsModeTitle">Satuan</string>
+	<string id="unitsAuto">Pengaturan jam</string>
+	<string id="unitsMetric">Kilometer (km)</string>
+	<string id="unitsStatute">Mil (mi)</string>
 	<string id="modeInstant">Instan</string>
 	<string id="mode5Seconds">Rata-rata 5 detik</string>
 	<string id="mode10Seconds">Rata-rata 10 detik</string>

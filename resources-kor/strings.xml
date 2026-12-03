@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">심박수 구간 표시</string>
 	<string id="showSpeedInsteadOfPace">페이스 대신 속도 표시</string>
 	<string id="darkMode">검은색 배경 사용</string>
+	<string id="unitsModeTitle">단위</string>
+	<string id="unitsAuto">워치 설정</string>
+	<string id="unitsMetric">킬로미터 (km)</string>
+	<string id="unitsStatute">마일 (mi)</string>
 	<string id="modeInstant">실시간</string>
 	<string id="mode5Seconds">평균 5 초</string>
 	<string id="mode10Seconds">평균 10 초</string>

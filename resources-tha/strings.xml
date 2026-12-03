@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">โซนอัตราการเต้นของหัวใจ</string>
 	<string id="showSpeedInsteadOfPace">ใช้ความเร็ว</string>
 	<string id="darkMode">ใช้พื้นหลังสีดำ</string>
+	<string id="unitsModeTitle">หน่วยวัด</string>
+	<string id="unitsAuto">ตามการตั้งค่านาฬิกา</string>
+	<string id="unitsMetric">กิโลเมตร (km)</string>
+	<string id="unitsStatute">ไมล์ (mi)</string>
 	<string id="modeInstant">ทันที</string>
 	<string id="mode5Seconds">เฉลี่ย 5 วินาที</string>
 	<string id="mode10Seconds">เฉลี่ย 10 วินาที</string>

@@ -27,5 +27,12 @@
 		<setting propertyKey="@Properties.d" title="@Strings.darkMode">
 			<settingConfig type="boolean" />
 		</setting>
+		<setting propertyKey="@Properties.u" title="@Strings.unitsModeTitle">
+			<settingConfig type="list">
+	            <listEntry value="0">@Strings.unitsAuto</listEntry>
+	            <listEntry value="1">@Strings.unitsMetric</listEntry>
+	            <listEntry value="2">@Strings.unitsStatute</listEntry>
+	        </settingConfig>
+		</setting>
 	</settings>
 </resources>

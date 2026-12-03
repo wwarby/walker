@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">Zona otkucaja srca</string>
 	<string id="showSpeedInsteadOfPace">Koristite brzinu</string>
 	<string id="darkMode">Koristi crnu pozadinu</string>
+	<string id="unitsModeTitle">Jedinice</string>
+	<string id="unitsAuto">Postavka sata</string>
+	<string id="unitsMetric">Kilometri (km)</string>
+	<string id="unitsStatute">Milje (mi)</string>
 	<string id="modeInstant">Sadašnji</string>
 	<string id="mode5Seconds">Prosjek 5s</string>
 	<string id="mode10Seconds">Prosjek 10s</string>

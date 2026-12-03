@@ -116,10 +116,12 @@ class WalkerView extends Ui.DataField {
 
 		// Create the rest of the FIT fields
 		var deviceSettings = System.getDeviceSettings();
+		var unitsMode = getPropertySafe("u");
+		var useMetricDistance = unitsMode == 1 ? true : (unitsMode == 2 ? false : deviceSettings.distanceUnits == System.UNIT_METRIC);
 		try {
 			stepsPerKmOrMileField = createField(
-				deviceSettings.distanceUnits == System.UNIT_METRIC ? "stepsPerKm" : "stepsPerMile",
-				deviceSettings.distanceUnits == System.UNIT_METRIC ? 2 : 3,	Fit.DATA_TYPE_FLOAT, { :mesgType => Fit.MESG_TYPE_RECORD, :units => stepsUnits });
+				useMetricDistance ? "stepsPerKm" : "stepsPerMile",
+				useMetricDistance ? 2 : 3,	Fit.DATA_TYPE_FLOAT, { :mesgType => Fit.MESG_TYPE_RECORD, :units => stepsUnits });
 		} catch (e) {
 			stepsPerKmOrMileField = null;
 		}
@@ -130,8 +132,8 @@ class WalkerView extends Ui.DataField {
 		}
 		try {
 			averageStepsPerKmOrMileField = createField(
-				deviceSettings.distanceUnits == System.UNIT_METRIC ? "avgStepsPerKm" : "avgStepsPerMile",
-				deviceSettings.distanceUnits == System.UNIT_METRIC ? 5 : 6, Fit.DATA_TYPE_FLOAT, { :mesgType => Fit.MESG_TYPE_SESSION, :units => stepsUnits });
+				useMetricDistance ? "avgStepsPerKm" : "avgStepsPerMile",
+				useMetricDistance ? 5 : 6, Fit.DATA_TYPE_FLOAT, { :mesgType => Fit.MESG_TYPE_SESSION, :units => stepsUnits });
 		} catch (e) {
 			averageStepsPerKmOrMileField = null;
 		}
@@ -178,10 +180,13 @@ class WalkerView extends Ui.DataField {
 		showHeartRateZone = getPropertySafe("z") == true;
 		showSpeedInsteadOfPace = getPropertySafe("s") == true;
 		
-		kmOrMileInMetersDistance = deviceSettings.distanceUnits == System.UNIT_METRIC ? 1000.0f : 1609.34f;
-		kmOrMileInKmPace = deviceSettings.paceUnits == System.UNIT_METRIC ? 1.0f : 1.60934f;
-		distanceUnitsLabel = Ui.loadResource(deviceSettings.distanceUnits == System.UNIT_METRIC ? Rez.Strings.km : Rez.Strings.mi);
-		averagePaceOrSpeedUnitsLabel = "/" + Ui.loadResource(showSpeedInsteadOfPace ? Rez.Strings.h : deviceSettings.paceUnits == System.UNIT_METRIC ? Rez.Strings.km : Rez.Strings.mi);
+		var unitsMode = getPropertySafe("u");
+		var useMetricDistance = unitsMode == 1 ? true : (unitsMode == 2 ? false : deviceSettings.distanceUnits == System.UNIT_METRIC);
+		var useMetricPace = unitsMode == 1 ? true : (unitsMode == 2 ? false : deviceSettings.paceUnits == System.UNIT_METRIC);
+		kmOrMileInMetersDistance = useMetricDistance ? 1000.0f : 1609.34f;
+		kmOrMileInKmPace = useMetricPace ? 1.0f : 1.60934f;
+		distanceUnitsLabel = Ui.loadResource(useMetricDistance ? Rez.Strings.km : Rez.Strings.mi);
+		averagePaceOrSpeedUnitsLabel = "/" + Ui.loadResource(showSpeedInsteadOfPace ? Rez.Strings.h : useMetricPace ? Rez.Strings.km : Rez.Strings.mi);
 	}
 	
 	// Handle activity timer events

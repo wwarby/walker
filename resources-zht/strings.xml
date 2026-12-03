@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">顯示心率區</string>
 	<string id="showSpeedInsteadOfPace">顯示速度而不是速度</string>
 	<string id="darkMode">使用黑色背景</string>
+	<string id="unitsModeTitle">單位</string>
+	<string id="unitsAuto">手錶設定</string>
+	<string id="unitsMetric">公里 (km)</string>
+	<string id="unitsStatute">英里 (mi)</string>
 	<string id="modeInstant">現</string>
 	<string id="mode5Seconds">平均5秒</string>
 	<string id="mode10Seconds">平均10秒</string>

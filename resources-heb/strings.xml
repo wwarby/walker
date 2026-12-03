@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">אזור דופק</string>
 	<string id="showSpeedInsteadOfPace">תצוגת מהירות במקום קצב</string>
 	<string id="darkMode">שימוש ברקע שחור</string>
+	<string id="unitsModeTitle">יחידות מידה</string>
+	<string id="unitsAuto">הגדרת השעון</string>
+	<string id="unitsMetric">קילומטרים (km)</string>
+	<string id="unitsStatute">מיילים (mi)</string>
 	<string id="modeInstant">מיידי</string>
 	<string id="mode5Seconds">ממוצע 5 שניות</string>
 	<string id="mode10Seconds">ממוצע 10 שניות</string>

@@ -10,6 +10,10 @@
 	<string id="showHeartRateZoneTitle">Зона на сърдечната честота</string>
 	<string id="showSpeedInsteadOfPace">Използвайте скорост вместо темпо</string>
 	<string id="darkMode">Използвайте тъмен фон</string>
+	<string id="unitsModeTitle">Мерни единици</string>
+	<string id="unitsAuto">Настройка на часовника</string>
+	<string id="unitsMetric">Километри (km)</string>
+	<string id="unitsStatute">Мили (mi)</string>
 	<string id="modeInstant">моментен</string>
 	<string id="mode5Seconds">5 сек средно</string>
 	<string id="mode10Seconds">10 сек средно</string>

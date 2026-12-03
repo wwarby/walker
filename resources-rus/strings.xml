@@ -11,6 +11,10 @@
   <string id="showHeartRateZoneTitle">Показать зону пульса</string>
 	<string id="showSpeedInsteadOfPace">Использовать скорость вместо темпа</string>
 	<string id="darkMode">Использовать черный фон</string>
+	<string id="unitsModeTitle">Единицы измерения</string>
+	<string id="unitsAuto">Настройка часов</string>
+	<string id="unitsMetric">Километры (km)</string>
+	<string id="unitsStatute">Мили (mi)</string>
 	<string id="modeInstant">Мгновенный</string>
 	<string id="mode5Seconds">средний за 5 секунд</string>
 	<string id="mode10Seconds">средний за 10 секунд</string>

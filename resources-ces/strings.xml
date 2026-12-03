@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">Zóna srdeční frekvence</string>
 	<string id="showSpeedInsteadOfPace">Použít rychlost místo tempa</string>
 	<string id="darkMode">Použít černé pozadí</string>
+	<string id="unitsModeTitle">Jednotky</string>
+	<string id="unitsAuto">Nastavení hodinek</string>
+	<string id="unitsMetric">Kilometry (km)</string>
+	<string id="unitsStatute">Míle (mi)</string>
 	<string id="modeInstant">Okamžitý</string>
 	<string id="mode5Seconds">Prům 5s</string>
 	<string id="mode10Seconds">Prům 10s</string>

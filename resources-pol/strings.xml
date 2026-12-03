@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">Strefa tętna</string>
 	<string id="showSpeedInsteadOfPace">Używaj prędkości zamiast tempa</string>
 	<string id="darkMode">Użyj czarnego tła</string>
+	<string id="unitsModeTitle">Jednostki</string>
+	<string id="unitsAuto">Ustawienie zegarka</string>
+	<string id="unitsMetric">Kilometry (km)</string>
+	<string id="unitsStatute">Mile (mi)</string>
 	<string id="modeInstant">Aktualny</string>
 	<string id="mode5Seconds">5s średnia</string>
 	<string id="mode10Seconds">10s średnia</string>

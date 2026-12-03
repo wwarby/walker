@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">Pulzusszám zóna</string>
 	<string id="showSpeedInsteadOfPace">Sebesség használata tempó helyett</string>
 	<string id="darkMode">Fekete háttér használata</string>
+	<string id="unitsModeTitle">Mértékegységek</string>
+	<string id="unitsAuto">Óra beállítása</string>
+	<string id="unitsMetric">Kilométer (km)</string>
+	<string id="unitsStatute">Mérföld (mi)</string>
 	<string id="modeInstant">Azonnali</string>
 	<string id="mode5Seconds">5s átlag</string>
 	<string id="mode10Seconds">10s átlag</string>

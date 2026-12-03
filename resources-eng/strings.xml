@@ -10,6 +10,10 @@
 	<string id="showHeartRateZoneTitle">Show heart rate zone</string>
 	<string id="showSpeedInsteadOfPace">Use speed instead of pace</string>
 	<string id="darkMode">Use black background</string>
+	<string id="unitsModeTitle">Units</string>
+	<string id="unitsAuto">Watch setting</string>
+	<string id="unitsMetric">Kilometres (km)</string>
+	<string id="unitsStatute">Miles (mi)</string>
 	<string id="modeInstant">Instant</string>
 	<string id="mode5Seconds">5 second average</string>
 	<string id="mode10Seconds">10 second average</string>

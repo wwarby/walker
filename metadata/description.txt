@@ -13,8 +13,9 @@ Displays:
 - Step goal progress bar (when a daily step goal is set)
 - Battery charge level with colour-changing icon
 - Black or white background (follows watch settings, or force dark mode in app settings)
+- Distance & pace units (follows watch settings, or override to km / miles in app settings)
 
-Walker also records total steps, lap steps, and average steps per km/mile/hour in your Garmin Connect activity summary, and automatically follows your watch's distance/pace units, clock mode, and background settings.
+Walker also records total steps, lap steps, and average steps per km/mile/hour in your Garmin Connect activity summary, and automatically follows your watch's units, clock mode, and background settings.
 
 Donations to https://paypal.me/wwarby are welcome and appreciated, but never required.
 

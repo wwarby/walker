@@ -10,6 +10,10 @@
 	<string id="showHeartRateZoneTitle">Zon kadar jantung</string>
 	<string id="showSpeedInsteadOfPace">Gunakan kepantasan</string>
 	<string id="darkMode">Hitam</string>
+	<string id="unitsModeTitle">Unit</string>
+	<string id="unitsAuto">Tetapan jam</string>
+	<string id="unitsMetric">Kilometer (km)</string>
+	<string id="unitsStatute">Batu (mi)</string>
 	<string id="modeInstant">Sekejap</string>
 	<string id="mode5Seconds">Purata 5 saat</string>
 	<string id="mode10Seconds">Purata 10 saat</string>

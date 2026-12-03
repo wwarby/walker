@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">Vùng nhịp tim</string>
 	<string id="showSpeedInsteadOfPace">Sử dụng tốc độ</string>
 	<string id="darkMode">Sử dụng nền đen</string>
+	<string id="unitsModeTitle">Đơn vị</string>
+	<string id="unitsAuto">Cài đặt đồng hồ</string>
+	<string id="unitsMetric">Kilômét (km)</string>
+	<string id="unitsStatute">Dặm (mi)</string>
 	<string id="modeInstant">Hiện hành</string>
 	<string id="mode5Seconds">Trung bình 5 giây</string>
 	<string id="mode10Seconds">Trung bình 10 giây</string>

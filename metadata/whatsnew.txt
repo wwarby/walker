@@ -2,6 +2,7 @@ Need help setting up Walker on your watch? See https://walker.wwarby.com/#instal
 
 1.9.0
     - Added support for 30 new Garmin watch models including fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570, and 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 and S72, and Descent Mk3 and G2
+    - Added a Units setting to choose Watch setting, Kilometres (km), or Miles (mi) directly in app settings
     - Fixed a crash affecting watches set to Thai and improved Thai translations
     - Fixed a crash that could occur when recording a lap
     - Improved text sizing and screen margins on Forerunner 165 and during walks over 1 hour on high-resolution watches
