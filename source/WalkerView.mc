@@ -50,8 +50,8 @@ class WalkerView extends Ui.DataField {
 	var distanceUnitsLabel;
 	
 	// Calculated values that change on every call to compute()
-	var steps;
-	var lapSteps;
+	var steps = 0;
+	var lapSteps = 0;
 	var averagePaceOrSpeed;
 	var distance;
 	var heartRate;
@@ -160,6 +160,7 @@ class WalkerView extends Ui.DataField {
 		
 		// Speed / pace mode 
 		paceOrSpeedMode = getPropertySafe("pm");
+		if (paceOrSpeedMode == null) { paceOrSpeedMode = 0; }
 		if (paceOrSpeedMode > 0) {
 			paceOrSpeedData = new DataQueue(paceOrSpeedMode, true);
 		} else {
@@ -167,14 +168,15 @@ class WalkerView extends Ui.DataField {
 		}
 		
 		heartRateMode = getPropertySafe("hm");
+		if (heartRateMode == null) { heartRateMode = 0; }
 		if (heartRateMode > 0) {
 			heartRateData = new DataQueue(heartRateMode, true);
 		} else {
 			heartRateData = null;
 		}
 		
-		showHeartRateZone = getPropertySafe("z");
-		showSpeedInsteadOfPace = getPropertySafe("s");
+		showHeartRateZone = getPropertySafe("z") == true;
+		showSpeedInsteadOfPace = getPropertySafe("s") == true;
 		
 		kmOrMileInMetersDistance = deviceSettings.distanceUnits == System.UNIT_METRIC ? 1000.0f : 1609.34f;
 		kmOrMileInKmPace = deviceSettings.paceUnits == System.UNIT_METRIC ? 1.0f : 1.60934f;
@@ -187,7 +189,17 @@ class WalkerView extends Ui.DataField {
 	function onTimerResume() { timerStart(); }
 	function onTimerStop() { timerStop(); }
 	function onTimerPause() { timerStop(); }
-	function onTimerLap() { activityStepsAtPreviousLap = steps; }
+	function onTimerLap() {
+		activityStepsAtPreviousLap = steps != null ? steps : 0;
+		lapSteps = 0;
+		try {
+			if (stepsLapField != null) {
+				stepsLapField.setData(0);
+			}
+		} catch (e) {
+			// ignore
+		}
+	}
 	
 	function onTimerReset() {
 		consolidatedSteps = 0;
@@ -289,7 +301,10 @@ class WalkerView extends Ui.DataField {
 		// Steps
 		if (timerActive) {
 			steps = consolidatedSteps + daySteps - stepsWhenTimerBecameActive;
+			if (steps < 0) { steps = 0; }
+			if (activityStepsAtPreviousLap == null) { activityStepsAtPreviousLap = 0; }
 			lapSteps = steps - activityStepsAtPreviousLap;
+			if (lapSteps < 0) { lapSteps = 0; }
 			
 			// Update step FIT contributions
 			try {
