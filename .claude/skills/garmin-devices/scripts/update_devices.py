@@ -157,6 +157,10 @@ def main():
             
         merged_devices.append(details)
 
+    missing = len(id_to_name) - len(merged_devices)
+    if not merged_devices or missing:
+        raise SystemExit(f"Incomplete refresh ({missing} devices missing); devices.json left unchanged.")
+
     output_data = {
         "last_updated": datetime.utcnow().isoformat() + "Z",
         "devices": merged_devices
