@@ -1,0 +1,38 @@
+Walker to darmowe pole danych open source dla zegarków Garmin, zaprojektowane specjalnie z myślą o codziennych spacerach — łączy liczbę kroków, dystans, tempo, tętno i spalone kalorie na jednym przejrzystym, łatwym do odczytania ekranie.
+
+Wyświetla:
+- Aktualną godzinę (format 12- lub 24-godzinny)
+- Średnie tempo lub prędkość dla bieżącej aktywności
+- Łączny dystans dla bieżącej aktywności (km lub mile)
+- Bieżące tempo lub prędkość (chwilowe lub krocząca średnia z 5 / 10 / 30 / 60 sekund)
+- Całkowity czas trwania aktywności (stoper)
+- Tętno (chwilowe lub krocząca średnia z 5 / 10 / 30 / 60 sekund)
+- Opcjonalny kolorowy wskaźnik strefy tętna (do włączenia w ustawieniach)
+- Liczbę kroków w bieżącej aktywności oraz łącznie w ciągu dnia
+- Spalone kalorie w bieżącej aktywności oraz łącznie w ciągu dnia
+- Pasek postępu dziennego celu kroków (jeśli cel jest ustawiony)
+- Poziom naładowania baterii z ikoną zmieniającą kolor
+- Czarne lub białe tło (zgodnie z ustawieniami zegarka lub wymuszony tryb ciemny w ustawieniach aplikacji)
+- Jednostki dystansu i tempa (zgodnie z ustawieniami zegarka lub ręczny wybór km / mil w ustawieniach aplikacji)
+
+Walker zapisuje również łączną liczbę kroków, kroki na okrążenie oraz średnią liczbę kroków na km/milę/godzinę w podsumowaniu aktywności w serwisie Garmin Connect i automatycznie dostosowuje się do ustawień jednostek, formatu zegara i koloru tła w zegarku.
+
+Darowizny na stronie https://paypal.me/wwarby są mile widziane i bardzo doceniane, ale nigdy nie są wymagane.
+
+Instrukcja instalacji i konfiguracji (z krokami dla poszczególnych modeli):
+https://walker.wwarby.com/#installation
+
+Najczęściej zadawane pytania (FAQ):
+https://walker.wwarby.com/#faq
+
+Opinie, pomysły na funkcje i poprawki tłumaczeń są zawsze mile widziane!
+
+Wyróżnione w Best Garmin Apps:
+https://bestgarminapps.com/apps/walker/
+
+Kod źródłowy (licencja MIT):
+https://github.com/wwarby/walker
+
+Podziękowania:
+- Zainspirowane przez RunnersField autorstwa kpaumann oraz steps2fit autorstwa rgergely.
+- Ikony: Freepik (https://www.flaticon.com/authors/freepik) i Those Icons (https://www.flaticon.com/authors/those-icons).

@@ -1,0 +1,38 @@
+Walker ir bezmaksas atvērtā pirmkoda datu lauks Garmin pulksteņiem, kas radīts īpaši ikdienas pastaigām — tas apvieno soļu skaitu, attālumu, tempu, sirdsdarbības ātrumu un kalorijas vienā tīrā, viegli salasāmā ekrānā.
+
+Attēlo:
+- Pulksteņa laiku (12 vai 24 stundu formātā)
+- Pašreizējās aktivitātes vidējo tempu vai ātrumu
+- Pašreizējās aktivitātes kopējo attālumu (km vai jūdzēs)
+- Pašreizējo tempu vai ātrumu (tūlītēju vai 5 / 10 / 30 / 60 sekunžu slīdošo vidējo)
+- Kopējo aktivitātes taimeri
+- Sirdsdarbības ātrumu (tūlītēju vai 5 / 10 / 30 / 60 sekunžu slīdošo vidējo)
+- Izvēles krāsainu sirdsdarbības zonas indikatoru (iespējojams iestatījumos)
+- Soļus pašreizējā aktivitātē un visā dienā
+- Kalorijas pašreizējā aktivitātē un visā dienā
+- Dienas soļu mērķa progresa joslu (ja ir iestatīts dienas soļu mērķis)
+- Akumulatora uzlādes līmeni ar krāsu mainošu ikonu
+- Melnu vai baltu fonu (seko pulksteņa iestatījumiem vai ieslēdz tumšo režīmu lietotnes iestatījumos)
+- Attāluma un tempa mērvienības (seko pulksteņa iestatījumiem vai ļauj izvēlēties km / jūdzes lietotnes iestatījumos)
+
+Walker arī saglabā kopējo soļu skaitu, apļa soļus un vidējo soļu skaitu uz km/jūdzi/stundu jūsu Garmin Connect aktivitātes kopsavilkumā un automātiski seko pulksteņa mērvienību, laika formāta un fona iestatījumiem.
+
+Ziedojumi vietnē https://paypal.me/wwarby vienmēr ir laipni gaidīti un novērtēti, bet nekad nav obligāti.
+
+Uzstādīšanas un iestatīšanas ceļvedis (ar norādēm katram modelim):
+https://walker.wwarby.com/#installation
+
+Biežāk uzdotie jautājumi (FAQ):
+https://walker.wwarby.com/#faq
+
+Atsauksmes, funkciju idejas un tulkojuma uzlabojumi vienmēr ir laipni gaidīti!
+
+Iekļauts Best Garmin Apps:
+https://bestgarminapps.com/apps/walker/
+
+Pirmkods (MIT licence):
+https://github.com/wwarby/walker
+
+Pateicības:
+- Iedvesmots no kpaumann RunnersField un rgergely steps2fit.
+- Ikonas: Freepik (https://www.flaticon.com/authors/freepik) un Those Icons (https://www.flaticon.com/authors/those-icons).

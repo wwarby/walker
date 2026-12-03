@@ -1,0 +1,38 @@
+Walker est un champ de données gratuit et open source pour montres Garmin, spécialement conçu pour la marche quotidienne : il regroupe le nombre de pas, la distance, l'allure, la fréquence cardiaque et les calories sur un seul écran clair et facile à lire.
+
+Données affichées :
+- Heure (format 12 h ou 24 h)
+- Allure ou vitesse moyenne de l'activité en cours
+- Distance totale de l'activité en cours (km ou miles)
+- Allure ou vitesse instantanée (ou moyenne glissante sur 5 / 10 / 30 / 60 secondes)
+- Chronomètre total de l'activité
+- Fréquence cardiaque (instantanée ou moyenne glissante sur 5 / 10 / 30 / 60 secondes)
+- Indicateur de zone de fréquence cardiaque avec code couleur en option (à activer dans les paramètres)
+- Nombre de pas de l'activité en cours et de la journée
+- Calories de l'activité en cours et de la journée
+- Barre de progression vers l'objectif quotidien de pas (si un objectif est défini)
+- Niveau de batterie avec icône à couleur dynamique
+- Fond noir ou blanc (suit les réglages de la montre ou force le mode sombre dans les paramètres de l'application)
+- Unités de distance et d'allure (suit les réglages de la montre ou peut être forcé en km / miles dans les paramètres)
+
+Walker enregistre également le total des pas, les pas par circuit et la moyenne de pas par km/mile/heure dans votre résumé d'activité Garmin Connect, tout en respectant automatiquement les unités, le format d'heure et la couleur de fond de votre montre.
+
+Les dons sur https://paypal.me/wwarby sont toujours appréciés, mais jamais obligatoires.
+
+Guide d'installation et de configuration (avec instructions par modèle) :
+https://walker.wwarby.com/#installation
+
+FAQ :
+https://walker.wwarby.com/#faq
+
+Vos retours, idées de fonctionnalités et améliorations de traduction sont toujours les bienvenus !
+
+Mis en avant sur Best Garmin Apps :
+https://bestgarminapps.com/apps/walker/
+
+Code source (licence MIT) :
+https://github.com/wwarby/walker
+
+Crédits :
+- Inspiré de RunnersField par kpaumann et steps2fit par rgergely.
+- Icônes par Freepik (https://www.flaticon.com/authors/freepik) et Those Icons (https://www.flaticon.com/authors/those-icons).

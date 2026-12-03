@@ -1,0 +1,38 @@
+Walker on tasuta avatud lähtekoodiga andmeväli Garmin kelladele, mis on loodud spetsiaalselt igapäevaseks kõndimiseks — see koondab sammude arvu, vahemaa, tempo, pulsi ja kalorid ühele selgele ja hõlpsasti loetavale ekraanile.
+
+Kuvab:
+- Kellaaeg (12 h või 24 h vormingus)
+- Praeguse tegevuse keskmine tempo või kiirus
+- Praeguse tegevuse kogudistants (km või miilid)
+- Praegune tempo või kiirus (hetkeline või 5 / 10 / 30 / 60 sekundi libisev keskmine)
+- Tegevuse kogukestus (taimer)
+- Pulss (hetkeline või 5 / 10 / 30 / 60 sekundi libisev keskmine)
+- Valikuline värvikoodiga pulsitsooni näidik (lubatav seadetes)
+- Praeguse tegevuse ja tänase päeva sammud
+- Praeguse tegevuse ja tänase päeva kalorid
+- Päevase sammueesmärgi edenemisriba (kui sammueesmärk on määratud)
+- Aku laetuse tase värvi muutva ikooniga
+- Must või valge taust (järgib kella seadeid või sunnib rakenduse seadetes tumeda režiimi)
+- Vahemaa- ja tempoühikud (järgib kella seadeid või võimaldab rakenduse seadetes valida km / miilid)
+
+Walker salvestab Garmin Connecti tegevuse kokkuvõttesse ka sammude koguarvu, ringisammud ja keskmise sammude arvu km/miili/tunni kohta ning järgib automaatselt kella ühikute, kellaaja ja tausta seadeid.
+
+Annetused aadressil https://paypal.me/wwarby on alati teretulnud ja hinnatud, kuid mitte kunagi kohustuslikud.
+
+Paigaldus- ja seadistusjuhend (mudelipõhiste sammudega):
+https://walker.wwarby.com/#installation
+
+Korduma kippuvad küsimused (FAQ):
+https://walker.wwarby.com/#faq
+
+Tagasiside, funktsiooniideed ja tõlkeparandused on alati oodatud!
+
+Esile tõstetud lehel Best Garmin Apps:
+https://bestgarminapps.com/apps/walker/
+
+Lähtekood (MIT litsents):
+https://github.com/wwarby/walker
+
+Tänuavaldused:
+- Inspireeritud kpaumanni RunnersFieldist ja rgergely steps2fitist.
+- Ikoonid: Freepik (https://www.flaticon.com/authors/freepik) ja Those Icons (https://www.flaticon.com/authors/those-icons).

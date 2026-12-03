@@ -1,0 +1,38 @@
+O Walker é um campo de dados gratuito e de código aberto para relógios Garmin, criado especialmente para caminhadas casuais — reunindo passos, distância, ritmo, frequência cardíaca e calorias em uma única tela limpa e fácil de ler.
+
+Exibe:
+- Hora atual (formato 12 h ou 24 h)
+- Ritmo ou velocidade média da atividade atual
+- Distância total da atividade atual (km ou milhas)
+- Ritmo ou velocidade atual (instantâneo ou média móvel de 5 / 10 / 30 / 60 segundos)
+- Cronômetro total da atividade
+- Frequência cardíaca (instantânea ou média móvel de 5 / 10 / 30 / 60 segundos)
+- Indicador opcional de zona de frequência cardíaca com código de cores (ative nas configurações)
+- Passos da atividade atual e do dia
+- Calorias da atividade atual e do dia
+- Barra de progresso da meta diária de passos (quando uma meta está definida)
+- Nível de bateria com ícone que muda de cor
+- Fundo preto ou branco (segue as configurações do relógio ou força o modo escuro nas configurações do aplicativo)
+- Unidades de distância e ritmo (segue as configurações do relógio ou permite escolher km / milhas nas configurações do aplicativo)
+
+O Walker também registra o total de passos, passos por volta e média de passos por km/milha/hora no resumo da atividade no Garmin Connect, acompanhando automaticamente as unidades, o formato do relógio e a cor de fundo do seu dispositivo.
+
+Doações em https://paypal.me/wwarby são muito bem-vindas e apreciadas, mas nunca obrigatórias.
+
+Guia de instalação e configuração (com instruções por modelo):
+https://walker.wwarby.com/#installation
+
+Perguntas frequentes (FAQ):
+https://walker.wwarby.com/#faq
+
+Sugestões, ideias de recursos e melhorias nas traduções são sempre bem-vindas!
+
+Em destaque no Best Garmin Apps:
+https://bestgarminapps.com/apps/walker/
+
+Código-fonte (Licença MIT):
+https://github.com/wwarby/walker
+
+Créditos:
+- Inspirado em RunnersField por kpaumann e steps2fit por rgergely.
+- Ícones por Freepik (https://www.flaticon.com/authors/freepik) e Those Icons (https://www.flaticon.com/authors/those-icons).

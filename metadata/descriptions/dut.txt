@@ -1,0 +1,38 @@
+Walker is een gratis, open-source gegevensveld voor Garmin-horloges, speciaal ontworpen voor recreatief wandelen: stappentelling, afstand, tempo, hartslag en calorieën overzichtelijk samengebracht op één helder, goed leesbaar scherm.
+
+Weergave:
+- Kloktijd (12- of 24-uursweergave)
+- Gemiddeld tempo of gemiddelde snelheid van de huidige activiteit
+- Totale afstand van de huidige activiteit (km of mijlen)
+- Huidig tempo of huidige snelheid (direct of voortschrijdend gemiddelde over 5 / 10 / 30 / 60 seconden)
+- Totale activiteitstimer
+- Hartslag (direct of voortschrijdend gemiddelde over 5 / 10 / 30 / 60 seconden)
+- Optionele kleurgecodeerde hartslagzone-indicator (in te schakelen in de instellingen)
+- Stappen voor de huidige activiteit en voor vandaag
+- Calorieën voor de huidige activiteit en voor vandaag
+- Voortgangsbalk voor het dagelijkse stappendoel (indien ingesteld)
+- Batterijniveau met van kleur veranderend batterijpictogram
+- Zwarte of witte achtergrond (volgt de horloge-instellingen of forceert donkere modus in de app-instellingen)
+- Afstands- en tempo-eenheden (volgt de horloge-instellingen of stel handmatig km / mijlen in via de app-instellingen)
+
+Walker slaat ook het totale aantal stappen, de stappen per ronde en het gemiddelde aantal stappen per km/mijl/uur op in je activiteitsoverzicht in Garmin Connect en volgt automatisch de eenheden, tijdnotatie en achtergrondinstellingen van je horloge.
+
+Donaties via https://paypal.me/wwarby zijn welkom en worden zeer gewaardeerd, maar zijn nooit verplicht.
+
+Installatie- en configuratiehandleiding (met stappen per model):
+https://walker.wwarby.com/#installation
+
+Veelgestelde vragen (FAQ):
+https://walker.wwarby.com/#faq
+
+Feedback, functie-ideeën en vertaalverbeteringen zijn altijd welkom!
+
+Uitgelicht op Best Garmin Apps:
+https://bestgarminapps.com/apps/walker/
+
+Broncode (MIT-licentie):
+https://github.com/wwarby/walker
+
+Credits:
+- Geïnspireerd door RunnersField van kpaumann en steps2fit van rgergely.
+- Pictogrammen door Freepik (https://www.flaticon.com/authors/freepik) en Those Icons (https://www.flaticon.com/authors/those-icons).

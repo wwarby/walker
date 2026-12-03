@@ -1,0 +1,38 @@
+„Walker“ yra nemokamas atvirojo kodo duomenų laukas „Garmin“ laikrodžiams, sukurtas specialiai kasdieniams pasivaikščiojimams — jis sujungia žingsnių skaičių, atstumą, tempą, širdies ritmą ir kalorijas viename aiškiame, lengvai skaitomame ekrane.
+
+Rodo:
+- Laikrodžio laiką (12 val. arba 24 val. formatu)
+- Vidutinį dabartinės veiklos tempą arba greitį
+- Bendrą dabartinės veiklos atstumą (km arba myliomis)
+- Dabartinį tempą arba greitį (momentinį arba 5 / 10 / 30 / 60 sekundžių slankųjį vidurkį)
+- Bendrą veiklos laikmatį
+- Širdies ritmą (momentinį arba 5 / 10 / 30 / 60 sekundžių slankųjį vidurkį)
+- Pasirenkamą spalvomis koduotą širdies ritmo zonos indikatorių (įjungiama nustatymuose)
+- Dabartinės veiklos ir visos dienos žingsnius
+- Dabartinės veiklos ir visos dienos kalorijas
+- Dienos žingsnių tikslo eigos juostą (kai nustatytas dienos žingsnių tikslas)
+- Baterijos įkrovos lygį su spalvą keičiančia piktograma
+- Juodą arba baltą foną (atitinka laikrodžio nustatymus arba priverstinai įjungia tamsųjį režimą programėlės nustatymuose)
+- Atstumo ir tempo vienetus (atitinka laikrodžio nustatymus arba leidžia pasirinkti km / mylias programėlės nustatymuose)
+
+„Walker“ taip pat įrašo bendrą žingsnių skaičių, rato žingsnius ir vidutinį žingsnių skaičių per km/mylią/valandą į jūsų „Garmin Connect“ veiklos suvestinę ir automatiškai prisitaiko prie laikrodžio vienetų, laiko formato bei fono nustatymų.
+
+Aukos svetainėje https://paypal.me/wwarby yra visada laukiamos ir vertinamos, tačiau niekada neprivalomos.
+
+Diegimo ir nustatymo vadovas (su instrukcijomis pagal modelį):
+https://walker.wwarby.com/#installation
+
+Dažniausiai užduodami klausimai (FAQ):
+https://walker.wwarby.com/#faq
+
+Atsiliepimai, funkcijų pasiūlymai ir vertimų patobulinimai visada laukiami!
+
+Rekomenduojama „Best Garmin Apps“:
+https://bestgarminapps.com/apps/walker/
+
+Pirminis kodas (MIT licencija):
+https://github.com/wwarby/walker
+
+Padėkos:
+- Įkvėpta kpaumann „RunnersField“ ir rgergely „steps2fit“.
+- Piktogramos: Freepik (https://www.flaticon.com/authors/freepik) ir Those Icons (https://www.flaticon.com/authors/those-icons).

@@ -1,0 +1,38 @@
+Walker on ilmainen, avoimen lähdekoodin tietokenttä Garmin-kelloille, joka on suunniteltu erityisesti arkikävelyyn – se kokoaa askelmäärän, matkan, tahdin, sykkeen ja kalorit yhdelle selkeälle ja helppolukuiselle näytölle.
+
+Näyttää:
+- Kellonaika (12 h tai 24 h)
+- Nykyisen suorituksen keskimääräinen tahti tai nopeus
+- Nykyisen suorituksen kokonaismatka (km tai mailit)
+- Nykyinen tahti tai nopeus (hetkellinen tai 5 / 10 / 30 / 60 sekunnin liukuva keskiarvo)
+- Suorituksen kokonaisaika (ajastin)
+- Syke (hetkellinen tai 5 / 10 / 30 / 60 sekunnin liukuva keskiarvo)
+- Valinnainen värikoodattu sykealueen ilmaisin (otetaan käyttöön asetuksissa)
+- Nykyisen suorituksen ja koko päivän askeleet
+- Nykyisen suorituksen ja koko päivän kalorit
+- Päivittäisen askeltavoitteen edistymispalkki (kun askeltavoite on asetettu)
+- Akun varaustaso väriä vaihtavalla kuvakkeella
+- Musta tai valkoinen tausta (noudattaa kellon asetuksia tai pakottaa tumman tilan sovellusasetuksista)
+- Matka- ja tahtiyksiköt (noudattaa kellon asetuksia tai valittavissa km / mailit sovellusasetuksista)
+
+Walker tallentaa lisäksi kokonaisaskeleet, kierrosaskeleet ja keskimääräiset askeleet per km/maili/tunti Garmin Connect -suoritusyhteenvetoosi ja noudattaa automaattisesti kellosi yksikkö-, kellomuoto- ja tausta-asetuksia.
+
+Lahjoitukset osoitteessa https://paypal.me/wwarby ovat tervetulleita ja arvostettuja, mutta eivät koskaan pakollisia.
+
+Asennus- ja käyttöönotto-opas (mallikohtaiset ohjeet):
+https://walker.wwarby.com/#installation
+
+Usein kysytyt kysymykset (FAQ):
+https://walker.wwarby.com/#faq
+
+Palaute, ominaisuusideat ja käännösparannukset ovat aina tervetulleita!
+
+Esillä Best Garmin Apps -sivustolla:
+https://bestgarminapps.com/apps/walker/
+
+Lähdekoodi (MIT-lisenssi):
+https://github.com/wwarby/walker
+
+Kiitokset:
+- Inspiroitunut kpaumannin RunnersField- ja rgergelyn steps2fit-projekteista.
+- Kuvakkeet: Freepik (https://www.flaticon.com/authors/freepik) ja Those Icons (https://www.flaticon.com/authors/those-icons).

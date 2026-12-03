@@ -1,0 +1,38 @@
+Walker ist ein kostenloses Open-Source-Datenfeld für Garmin-Uhren, das speziell für entspanntes Gehen und Spaziergänge entwickelt wurde – es vereint Schrittzahl, Distanz, Pace, Herzfrequenz und Kalorien übersichtlich auf einem einzigen, leicht ablesbaren Bildschirm.
+
+Angezeigte Werte:
+- Uhrzeit (12- oder 24-Stunden-Format)
+- Durchschnittliche Pace oder Geschwindigkeit der aktuellen Aktivität
+- Gesamtdistanz der aktuellen Aktivität (km oder Meilen)
+- Aktuelle Pace oder Geschwindigkeit (Echtzeit oder gleitender 5-/10-/30-/60-Sekunden-Durchschnitt)
+- Gesamtdauer der Aktivität (Timer)
+- Herzfrequenz (Echtzeit oder gleitender 5-/10-/30-/60-Sekunden-Durchschnitt)
+- Optionale farbcodierte Herzfrequenzzonen-Anzeige (in den Einstellungen aktivierbar)
+- Schritte für die aktuelle Aktivität und für den gesamten Tag
+- Kalorien für die aktuelle Aktivität und für den gesamten Tag
+- Fortschrittsbalken für das tägliche Schrittziel (sofern ein Tagesziel festgelegt ist)
+- Akkustand mit farbwechselndem Batteriesymbol
+- Schwarzer oder weißer Hintergrund (folgt den Uhreinstellungen oder erzwingt den Dunkelmodus in den App-Einstellungen)
+- Distanz- und Pace-Einheiten (folgt den Uhreinstellungen oder direkt in den App-Einstellungen auf km / Meilen umstellbar)
+
+Walker speichert außerdem die Gesamtschritte, Rundenschritte und durchschnittlichen Schritte pro km/Meile/Stunde in Ihrer Aktivitätszusammenfassung in Garmin Connect und übernimmt automatisch die Einheiten-, Zeitformat- und Hintergrundeinstellungen Ihrer Uhr.
+
+Spenden unter https://paypal.me/wwarby sind jederzeit willkommen und geschätzt, aber niemals erforderlich.
+
+Installations- und Einrichtungsanleitung (mit modellspezifischen Schritten):
+https://walker.wwarby.com/#installation
+
+Häufige Fragen (FAQ):
+https://walker.wwarby.com/#faq
+
+Feedback, Funktionsvorschläge und Verbesserungsvorschläge für Übersetzungen sind jederzeit willkommen!
+
+Ausgezeichnet auf Best Garmin Apps:
+https://bestgarminapps.com/apps/walker/
+
+Quellcode (MIT-Lizenz):
+https://github.com/wwarby/walker
+
+Danksagungen:
+- Inspiriert von RunnersField von kpaumann und steps2fit von rgergely.
+- Symbole von Freepik (https://www.flaticon.com/authors/freepik) und Those Icons (https://www.flaticon.com/authors/those-icons).

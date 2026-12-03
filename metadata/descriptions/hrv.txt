@@ -1,0 +1,38 @@
+Walker je besplatno podatkovno polje otvorenog koda za Garmin satove, posebno osmišljeno za svakodnevno hodanje i šetnje — objedinjuje broj koraka, udaljenost, tempo, puls i kalorije na jednom preglednom i lako čitljivom zaslonu.
+
+Prikazuje:
+- Trenutno vrijeme (12-satni ili 24-satni prikaz)
+- Prosječni tempo ili brzinu trenutne aktivnosti
+- Ukupnu udaljenost trenutne aktivnosti (km ili milje)
+- Trenutni tempo ili brzinu (trenutno ili klizni prosjek od 5 / 10 / 30 / 60 sekundi)
+- Ukupno trajanje aktivnosti (mjerač vremena)
+- Puls (trenutni ili klizni prosjek od 5 / 10 / 30 / 60 sekundi)
+- Opcionalni indikator zone pulsa označen bojama (uključuje se u postavkama)
+- Korake za trenutnu aktivnost i za cijeli dan
+- Kalorije za trenutnu aktivnost i za cijeli dan
+- Traku napretka prema dnevnom cilju koraka (ako je cilj postavljen)
+- Razinu baterije s ikonom koja mijenja boju
+- Crnu ili bijelu pozadinu (prati postavke sata ili uključuje tamni način u postavkama aplikacije)
+- Jedinice udaljenosti i tempa (prati postavke sata ili omogućuje odabir km / milja u postavkama aplikacije)
+
+Walker također bilježi ukupan broj koraka, korake po krugu i prosječan broj koraka po km/milji/satu u sažetku aktivnosti u Garmin Connectu te automatski prati jedinice, format sata i boju pozadine vašeg sata.
+
+Donacije na https://paypal.me/wwarby su dobrodošle i cijenjene, ali nikada nisu obavezne.
+
+Vodič za instalaciju i postavljanje (s koracima po modelu):
+https://walker.wwarby.com/#installation
+
+Česta pitanja (FAQ):
+https://walker.wwarby.com/#faq
+
+Povratne informacije, prijedlozi značajki i poboljšanja prijevoda uvijek su dobrodošli!
+
+Istaknuto na Best Garmin Apps:
+https://bestgarminapps.com/apps/walker/
+
+Izvorni kod (MIT licenca):
+https://github.com/wwarby/walker
+
+Zasluge:
+- Inspirirano projektima RunnersField (kpaumann) i steps2fit (rgergely).
+- Ikone: Freepik (https://www.flaticon.com/authors/freepik) i Those Icons (https://www.flaticon.com/authors/those-icons).

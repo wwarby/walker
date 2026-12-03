@@ -1,0 +1,38 @@
+Walker 是一款專為日常健走與散步設計的免費開源 Garmin 手錶資料欄位，將步數、距離、配速、心率與卡路里整合在單一清爽易讀的畫面中。
+
+顯示項目：
+- 目前時間（12 小時或 24 小時制）
+- 目前活動的平均配速或平均速度
+- 目前活動的總距離（公里或英里）
+- 目前配速或速度（即時數值，或 5 / 10 / 30 / 60 秒移動平均）
+- 活動總計時器
+- 心率（即時數值，或 5 / 10 / 30 / 60 秒移動平均）
+- 可選的彩色心率區間指示器（可在設定中啟用）
+- 目前活動步數與今日總步數
+- 目前活動消耗卡路里與今日總卡路里
+- 每日步數目標進度條（設定每日步數目標後顯示）
+- 隨電量變色的電池圖示與電量百分比
+- 黑色或白色背景（跟隨手錶設定，或在應用程式設定中強制深色模式）
+- 距離與配速單位（跟隨手錶設定，或在應用程式設定中直接選擇公里 / 英里）
+
+Walker 也會將總步數、計圈步數以及每公里/每英里/每小時平均步數記錄至 Garmin Connect 活動摘要中，並自動套用手錶的單位、時間格式與背景設定。
+
+歡迎透過 https://paypal.me/wwarby 贊助支持，非常感謝，但絕非必需。
+
+安裝與設定指南（含各型號步驟）：
+https://walker.wwarby.com/#installation
+
+常見問題（FAQ）：
+https://walker.wwarby.com/#faq
+
+隨時歡迎提供意見回饋、功能建議與翻譯改進！
+
+獲選收錄於 Best Garmin Apps：
+https://bestgarminapps.com/apps/walker/
+
+原始碼（MIT 授權條款）：
+https://github.com/wwarby/walker
+
+致謝：
+- 靈感來自 kpaumann 的 RunnersField 與 rgergely 的 steps2fit。
+- 圖示來源：Freepik (https://www.flaticon.com/authors/freepik) 與 Those Icons (https://www.flaticon.com/authors/those-icons)。
