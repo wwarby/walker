@@ -731,9 +731,10 @@ function testTimerLifecycleLapCrashRegressionAndFitStepRates(logger as Test.Logg
 	// 2 steps/sec, 1.4 m/sec => ~1428.6 steps/km, 7200 steps/hour
 	var rateView = new TestableWalkerView();
 	rateView.onTimerStart();
+	var rateBaseline = rateView.stepsWhenTimerBecameActive;
 	var rateInfo = new MockActivityInfo();
 	for (var i = 1; i <= 35; i++) {
-		rateView.stepsWhenTimerBecameActive = -(i * 2);
+		rateView.stepsWhenTimerBecameActive = rateBaseline - (i * 2);
 		rateInfo.timerTime = i * 1000;
 		rateInfo.elapsedDistance = i * 1.4f;
 		TestHelpers.callCompute(rateView, rateInfo);

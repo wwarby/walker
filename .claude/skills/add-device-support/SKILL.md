@@ -13,7 +13,7 @@ Follow this workflow whenever Garmin releases new watch models so every device g
 
 1. **Refresh the Garmin devices catalog**:
    ```bash
-   python3 /Users/wwarby/.gemini/config/skills/garmin-devices/scripts/update_devices.py
+   python3 .claude/skills/garmin-devices/scripts/update_devices.py
    ```
 2. **Check the latest Connect IQ SDK version**:
    ```bash
@@ -35,7 +35,7 @@ Follow this workflow whenever Garmin releases new watch models so every device g
 
 ## 2. Identify and Filter New Candidate Devices
 
-Compare `manifest.xml` `<iq:product>` IDs against `/Users/wwarby/.gemini/config/skills/garmin-devices/resources/devices.json`.
+Compare `manifest.xml` `<iq:product>` IDs against `.claude/skills/garmin-devices/resources/devices.json`.
 
 **Exclude**:
 - Non-watch hardware: `edge*`, `gpsmap*`, `etrex*`, `montana*`, `oregon*`, `rino*`
