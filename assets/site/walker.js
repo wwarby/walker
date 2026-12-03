@@ -119,7 +119,7 @@
     var stopAuto = function () { userTook = true; if (timer) { clearInterval(timer); timer = null; } };
 
     buttons.forEach(function (b, i) {
-      b.addEventListener("click", function () { stopAuto(); setRegion(current === i ? -1 : i); });
+      b.addEventListener("click", function () { stopAuto(); setRegion(i); });
       b.addEventListener("mouseenter", function () { if (window.matchMedia("(hover: hover)").matches) { stopAuto(); setRegion(i); } });
       b.addEventListener("focus", function () { stopAuto(); setRegion(i); });
     });
@@ -174,6 +174,7 @@
         var t = document.createElement("button");
         t.type = "button";
         t.className = "guide-tab";
+        t.id = "guide-tab-" + i;
         t.setAttribute("role", "tab");
         t.setAttribute("aria-controls", "guide-panel");
         var label = g.title.replace(/^Option [A-Z]:\s*/i, "").replace(/^Using the\s+/i, "");
@@ -203,6 +204,7 @@
           t.setAttribute("aria-selected", String(j === i));
           t.tabIndex = j === i ? 0 : -1;
         });
+        panel.setAttribute("aria-labelledby", tabEls[i].id);
         panel.innerHTML = "";
         groups[i].nodes.forEach(function (n) { panel.appendChild(n.cloneNode(true)); });
         if (tip) { var tc = tip.cloneNode(true); tc.classList.add("guide-tip"); panel.appendChild(tc); }
@@ -229,6 +231,17 @@
       if (!fromHash()) { select(0, false); }
       window.addEventListener("hashchange", fromHash);
     }
+  }
+
+  /* ───────── Languages marquee pause ───────── */
+  var langsPause = $("[data-langs-pause]");
+  if (langsPause) {
+    langsPause.addEventListener("click", function () {
+      var paused = langsPause.getAttribute("aria-pressed") !== "true";
+      langsPause.setAttribute("aria-pressed", String(paused));
+      langsPause.textContent = paused ? "Play" : "Pause";
+      langsPause.closest(".langs").classList.toggle("is-paused", paused);
+    });
   }
 
   /* ───────── Supported devices search ───────── */

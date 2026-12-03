@@ -84,7 +84,7 @@ layout: null
           <a class="pill" href="#changelog"><span class="pill-dot"></span>v{{ latest_version }} is out · see what's new</a>
           <h1 class="hero-title">Every step.<br><span class="hl">One glance.</span></h1>
           <p class="hero-lede">Walker is a free Garmin data field made for casual walking. Steps, distance, pace, heart rate and calories on one clean, easy-to-read screen.</p>
-          <div class="hero-cta">
+          <div class="hero-cta" id="download">
             <a class="store-badge" href="{{ store_url }}" target="_blank" rel="noopener"><img src="supporting-files/available-connect-iq-badge.svg" alt="Available on Garmin Connect IQ" height="56"></a>
             <a class="btn btn--ghost" href="#installation">How to set it up <span aria-hidden="true">→</span></a>
           </div>
@@ -288,6 +288,7 @@ layout: null
 
     <!-- ───────────── LANGUAGES ───────────── -->
     <section class="langs" id="languages" aria-label="Supported languages">
+      <button type="button" class="langs-pause" aria-pressed="false" data-langs-pause>Pause</button>
       <div class="langs-track">
         <div class="langs-row">{% for l in languages %}<span>{{ l | strip }}</span>{% endfor %}</div>
         <div class="langs-row" aria-hidden="true">{% for l in languages %}<span>{{ l | strip }}</span>{% endfor %}</div>
