@@ -1,6 +1,6 @@
 project.manifest = manifest.xml
 
-base.sourcePath = source
+base.sourcePath = source;test
 base.excludeAnnotations = base
 
 # Configure source paths for all supported devices

@@ -45,6 +45,7 @@ class WalkerView extends Ui.DataField {
 	var timerActive = false;
 	
 	var kmOrMileInMetersDistance;
+	var fitKmOrMileInMetersDistance = 1000.0f;
 	var kmOrMileInKmPace;
 	var averagePaceOrSpeedUnitsLabel;
 	var distanceUnitsLabel;
@@ -118,6 +119,7 @@ class WalkerView extends Ui.DataField {
 		var deviceSettings = System.getDeviceSettings();
 		var unitsMode = getPropertySafe("u");
 		var useMetricDistance = unitsMode == 1 ? true : (unitsMode == 2 ? false : deviceSettings.distanceUnits == System.UNIT_METRIC);
+		fitKmOrMileInMetersDistance = useMetricDistance ? 1000.0f : 1609.34f;
 		try {
 			stepsPerKmOrMileField = createField(
 				useMetricDistance ? "stepsPerKm" : "stepsPerMile",
@@ -356,7 +358,7 @@ class WalkerView extends Ui.DataField {
 			var steps = newestStepData[2] - oldestStepData[2];
 			if (milliseconds > 0 && distance > 0 && steps > 0) {
 				if (stepsPerKmOrMileField != null) {
-					stepsPerKmOrMileField.setData((steps / distance) * (kmOrMileInMetersDistance / 1000.0) * 1000.0);
+					stepsPerKmOrMileField.setData((steps / distance) * (fitKmOrMileInMetersDistance / 1000.0) * 1000.0);
 				}
 				if (stepsPerHourField != null) {
 					stepsPerHourField.setData((steps / (milliseconds.toFloat())) * 3600000.0);
@@ -368,7 +370,7 @@ class WalkerView extends Ui.DataField {
 		if (steps != null && steps > 0) {
 			if (info.elapsedDistance != null && info.elapsedDistance > 0) {
 				if (averageStepsPerKmOrMileField != null) {
-					averageStepsPerKmOrMileField.setData((steps / info.elapsedDistance) * (kmOrMileInMetersDistance / 1000.0) * 1000.0);
+					averageStepsPerKmOrMileField.setData((steps / info.elapsedDistance) * (fitKmOrMileInMetersDistance / 1000.0) * 1000.0);
 				}
 			}
 			if (time != null && time > 0) {

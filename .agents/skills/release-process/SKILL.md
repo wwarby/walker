@@ -21,27 +21,25 @@ Perform this part to check constraints, test compatibility, and prepare the loca
   - Check the app name in [resources/strings.xml](file:///Users/wwarby/GIT/walker/resources/strings.xml) and all localized strings in [resources-*/strings.xml](file:///Users/wwarby/GIT/walker/).
   - Ensure that the value for `<string id="appName">` does not contain the word `BETA` (e.g., it must be exactly `Walker` or its translated name).
 
-### 2. Localization & Translation Audit
-- Check if all localized string files are up to date with the default English resource keys:
+### 2. Automated Unit Tests & Localization / Integrity Checks
+- Run the full tracked test suite (Python project integrity + Monkey C Run No Evil unit tests on AMOLED and low-memory targets):
   ```bash
-  python3 scratch/audit_translations.py
+  ./test/run_tests.sh
   ```
-- If keys are missing, ask the LLM (Antigravity) to translate the missing keys to the target locales, add them to `scratch/apply_translation_fixes.py`, and run the script:
-  ```bash
-  python3 scratch/apply_translation_fixes.py
-  ```
+- This verifies:
+  - `manifest.xml` ↔ `monkey.jungle` parity and all `Layout.mc` files
+  - 100% translation key parity across all 36 `resources-*/strings.xml` files, no `BETA` in `appName`, and FIT `:units` ≤ 15 UTF-8 bytes
+  - All 36 localized Connect IQ Store descriptions (`metadata/description.txt` + `metadata/descriptions/*.txt`) and `metadata/whatsnew.txt` under 4,000 chars
+  - No uncommented debug/screenshot overrides in `WalkerView.mc`
+  - All Monkey C unit tests (`test/WalkerTests.mc`)
 
 ### 3. Check Remote Error Logs (Garmin ERA)
-Verify that no severe crash logs exist for the current version:
+Verify that no severe crash logs exist for the current version using Garmin's official ERA CLI bundled with the SDK (or local `era.jar` tooling):
 ```bash
-# Compile the log downloader
 SDK_BIN="$(cat "$HOME/Library/Application Support/Garmin/ConnectIQ/current-sdk.cfg")bin"
-PATH="/opt/homebrew/opt/openjdk@17/bin:$PATH" javac -cp "$SDK_BIN/era.jar" scratch/GetCrashLogs.java
-
-# Download crash logs to JSON
-PATH="/opt/homebrew/opt/openjdk@17/bin:$PATH" java -cp "$SDK_BIN/era.jar:scratch" GetCrashLogs
+"$SDK_BIN/era" --help
 ```
-Review `walker_crashes.json` and ensure all issues are resolved.
+Review any reported crashes for App ID `6cfd1ea6-e841-4c6a-98d2-b87a0b68ee74` and resolve them before releasing.
 
 ### 4. Bumping Version & Release History
 - **manifest.xml**: Open [manifest.xml](file:///Users/wwarby/GIT/walker/manifest.xml) and bump the `version` attribute in the `<iq:application>` tag (e.g. `version="1.9.0"`).
