@@ -35,54 +35,40 @@ Perform this part to check constraints, test compatibility, and prepare the loca
 Verify that no severe crash logs exist for the current version:
 ```bash
 # Compile the log downloader
-PATH="/opt/homebrew/opt/openjdk@17/bin:$PATH" javac -cp "/Users/wwarby/Library/Application Support/Garmin/ConnectIQ/Sdks/connectiq-sdk-mac-9.2.0-2026-06-09-92a1605b2/bin/era.jar" scratch/GetCrashLogs.java
+SDK_BIN="$(cat "$HOME/Library/Application Support/Garmin/ConnectIQ/current-sdk.cfg")bin"
+PATH="/opt/homebrew/opt/openjdk@17/bin:$PATH" javac -cp "$SDK_BIN/era.jar" scratch/GetCrashLogs.java
 
 # Download crash logs to JSON
-PATH="/opt/homebrew/opt/openjdk@17/bin:$PATH" java -cp "/Users/wwarby/Library/Application Support/Garmin/ConnectIQ/Sdks/connectiq-sdk-mac-9.2.0-2026-06-09-92a1605b2/bin/era.jar:." GetCrashLogs
+PATH="/opt/homebrew/opt/openjdk@17/bin:$PATH" java -cp "$SDK_BIN/era.jar:scratch" GetCrashLogs
 ```
 Review `walker_crashes.json` and ensure all issues are resolved.
 
 ### 4. Bumping Version & Release History
-- **manifest.xml**: Open [manifest.xml](file:///Users/wwarby/GIT/walker/manifest.xml) and bump the `version` attribute in the `<iq:application>` tag (e.g. `version="1.7.2"`).
+- **manifest.xml**: Open [manifest.xml](file:///Users/wwarby/GIT/walker/manifest.xml) and bump the `version` attribute in the `<iq:application>` tag (e.g. `version="1.9.0"`).
 - **README.md**: Check the git logs since the last release tag:
   ```bash
   git log $(git describe --tags --abbrev=0)..HEAD --oneline
   ```
-  Open [README.md](file:///Users/wwarby/GIT/walker/README.md) and update the **Release History** section with version details.
+  Open [README.md](file:///Users/wwarby/GIT/walker/README.md) and update the **Changelog** section with non-technical, user-facing version details.
 
 ### 5. Multi-Device Compatibility Testing
-Run the functionality test suite in the simulator on 10 representative watch models of various screen resolutions and age:
-1. **fenix5x**: 240x240 round, older generation, 32KB memory limit.
-2. **epix2**: 416x416 AMOLED round, modern generation.
-3. **fr245**: 240x240 round, popular older running watch.
-4. **fr965**: 454x454 AMOLED round, modern high-end running watch.
-5. **venu3**: 454x454 AMOLED round, modern active watch.
-6. **venusq**: 240x240 rectangle, older square watch.
-7. **venusq2**: 320x360 AMOLED rectangle, modern square watch.
-8. **vivoactive4**: 260x260 round, older active watch.
-9. **vivoactive5**: 390x390 AMOLED round, modern active watch.
-10. **fenix847mm**: 454x454 AMOLED round, latest generation flagship.
+Run the functionality test suite in the simulator on representative watch models of various screen resolutions and age (and run the `add-device-support` visual verification harness for any newly added devices).
 
-### 6. Local Store Metadata Extraction
-Prepare the store metadata locally:
-- Save the current app edit page from your browser as `scratch/edit_page.html`:
-  - URL: `https://apps.garmin.com/developer/965352cf-b6f0-4c7b-948a-89e949ed1d8f/apps/6cfd1ea6-e841-4c6a-98d2-b87a0b68ee74/edit`
-- Parse the HTML and extract the metadata:
-  ```bash
-  python3 scratch/parse_metadata.py
-  ```
-- Open `garmin_app_metadata.json` in the project root and update the description or `whatsNew` fields locally to reflect changes for this release.
+### 6. Local Store Metadata Updates
+Update the permanent store metadata text files in `metadata/`:
+- [metadata/description.txt](file:///Users/wwarby/GIT/walker/metadata/description.txt)
+- [metadata/whatsnew.txt](file:///Users/wwarby/GIT/walker/metadata/whatsnew.txt) (user-facing, non-technical release notes)
 
 ---
 
 ## PART 2: RELEASE EXECUTION & PUBLICATION
 
-Perform this part to compile, commit, push, create a GitHub release, and upload/publish updates to the Connect Store.
+Perform this part to compile, commit, push, create a GitHub release, and upload/publish updates to the Connect IQ Store.
 
 ### 1. Commit and Merge Changes
 - Commit your local preparation changes to a feature branch (e.g. `release/vX.Y.Z`):
   ```bash
-  git add manifest.xml README.md resources/strings.xml garmin_app_metadata.json
+  git add manifest.xml README.md metadata/description.txt metadata/whatsnew.txt
   git commit -m "chore: prepare release vX.Y.Z"
   ```
 - Push and raise a pull request:
@@ -90,7 +76,7 @@ Perform this part to compile, commit, push, create a GitHub release, and upload/
   git push origin release/vX.Y.Z
   gh pr create --title "Release vX.Y.Z" --body "Release checks completed."
   ```
-- Merge the PR to `main` and delete the branch:
+- Merge the PR to `master` and delete the branch:
   ```bash
   gh pr merge <pr_number> --merge --delete-branch
   ```
@@ -98,7 +84,8 @@ Perform this part to compile, commit, push, create a GitHub release, and upload/
 ### 2. Compile Release App Bundle (.iq)
 Build the final production `.iq` bundle:
 ```bash
-PATH="/Users/wwarby/Library/Application Support/Garmin/ConnectIQ/Sdks/connectiq-sdk-mac-9.2.0-2026-06-09-92a1605b2/bin:/opt/homebrew/opt/openjdk@17/bin:$PATH" monkeyc -f monkey.jungle -y /Users/wwarby/ConnectIQ/developer_key.der -o bin/walker.iq -e -r
+SDK_BIN="$(cat "$HOME/Library/Application Support/Garmin/ConnectIQ/current-sdk.cfg")bin"
+PATH="$SDK_BIN:/opt/homebrew/opt/openjdk@17/bin:$PATH" monkeyc -f monkey.jungle -y /Users/wwarby/ConnectIQ/developer_key.der -o bin/walker.iq -e -r
 ```
 
 ### 3. Create GitHub Release
@@ -108,9 +95,4 @@ gh release create vX.Y.Z bin/walker.iq --title "vX.Y.Z" --notes "Release notes f
 ```
 
 ### 4. Upload & Publish to Garmin Connect IQ Store
-Automatically publish your new version and metadata updates:
-- Run the publication script:
-  ```bash
-  python3 scratch/publish_app.py
-  ```
-- When prompted, paste the `Cookie` header value copied from your logged-in browser session to authenticate the API request. The script will automatically upload `bin/walker.iq` and push the updated metadata from `garmin_app_metadata.json` to the store!
+Open `https://apps.garmin.com/developer/965352cf-b6f0-4c7b-948a-89e949ed1d8f/apps/6cfd1ea6-e841-4c6a-98d2-b87a0b68ee74/edit`, upload `bin/walker.iq`, and update Description and What's New from `metadata/description.txt` and `metadata/whatsnew.txt`.
