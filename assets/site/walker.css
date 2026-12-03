@@ -51,6 +51,8 @@ strong { font-weight: 650; }
 .skip { position: absolute; left: 12px; top: -60px; z-index: 100; background: var(--lime); color: var(--ink); padding: 10px 16px; border-radius: 10px; font-weight: 700; }
 .skip:focus { top: 12px; }
 :focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; border-radius: 6px; }
+.section--light :focus-visible, .section--sand :focus-visible { outline-color: var(--lime-deep); }
+.section--light .guide :focus-visible, .section--light .release--latest :focus-visible { outline-color: var(--lime); }
 
 /* ───────── Buttons ───────── */
 .btn {
