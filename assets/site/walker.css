@@ -490,6 +490,7 @@ strong { font-weight: 650; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .ripples { display: none; }
   .langs-track { width: auto; flex-wrap: wrap; }
+  .langs-row { flex: 1 1 100%; }
   .langs-row { flex-wrap: wrap; justify-content: center; }
   .langs-row[aria-hidden] { display: none; }
   .langs-pause { display: none; }

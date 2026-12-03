@@ -80,9 +80,15 @@
     render();
   }
 
+  var simTimer = null;
   if (watches.length) {
     render();
-    setInterval(tick, 1000);
+    // Runs live unless the visitor prefers reduced motion; the Demo toggle pauses/resumes it.
+    if (!reduceMotion) { simTimer = setInterval(tick, 1000); }
+    else {
+      var simBtn = $("[data-sim-toggle]");
+      if (simBtn) { simBtn.setAttribute("aria-pressed", "true"); $(".toggle-v", simBtn).textContent = "Paused"; }
+    }
   }
 
   /* ───────── Settings toggles ───────── */
@@ -94,6 +100,10 @@
       var v = $(".toggle-v", btn);
       v.textContent = v.getAttribute(on ? "data-on" : "data-off");
       if (key === "miles") { state.miles = on; render(); }
+      else if (key === "paused") {
+        if (on && simTimer) { clearInterval(simTimer); simTimer = null; }
+        if (!on && !simTimer) { simTimer = setInterval(tick, 1000); }
+      }
       else {
         var cls = key === "light" ? "is-light" : "is-zone";
         watches.forEach(function (w) { w.classList.toggle(cls, on); });
@@ -218,7 +228,8 @@
       guideSource.appendChild(ui);
 
       var fromHash = function () {
-        var h = decodeURIComponent(location.hash.slice(1));
+        var h = location.hash.slice(1);
+        try { h = decodeURIComponent(h); } catch (e) { /* leave malformed fragments as-is */ }
         for (var i = 0; i < groups.length; i++) {
           if (groups[i].anchors.indexOf(h) !== -1) {
             select(i, false);
