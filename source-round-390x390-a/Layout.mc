@@ -3,13 +3,14 @@ import Toybox.Lang;
 /* 
  * 390 x 390 FONT GROUP A
  * DEVICES:
- * - Venu
- * - Venu Mercedes
- * - Approach S70 42mm
+ * - Approach S50 / S70 42mm
+ * - D2 Air
+ * - Descent G2 / Mk3 43mm
  * - epix 2 Pro 42mm
- * - MARQ 2
- * - MARQ Aviator
- * - Venu 3S
+ * - Instinct 3 AMOLED 45mm
+ * - MARQ 2 / MARQ 2 Aviator
+ * - Venu / Venu Mercedes / Venu 3S
+ * - vivoactive 5
  */
 
 function getLayout() as Array {

@@ -4,6 +4,7 @@ import Toybox.Lang;
  * 454 x 454 FONT GROUP A
  * DEVICES:
  * - Approach S70 47mm
+ * - Descent Mk3 51mm
  * - epix 2 Pro 51mm
  */
 

@@ -4,10 +4,11 @@ import Toybox.Lang;
  * 280 x 280 FONT GROUP A
  * DEVICES:
  * - fenix 6X Pro
- * - fenix 7X
- * - fenix 7X Pro
+ * - fenix 7X / 7X Pro
+ * - fenix 8 Solar 51mm
+ * - fenix 9 Pro Solar 51mm
  * - Descent MK2
- * - Enduro
+ * - Enduro / Enduro 3 / Enduro 4
  */
 
 function getLayout() as Array {

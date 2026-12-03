@@ -3,10 +3,10 @@ import Toybox.Lang;
 /* 
  * 416 x 416 FONT GROUP A
  * DEVICES:
- * - Venu 2
- * - D2 Air X10
- * - epix 2
- * - epix 2 Pro 47mm
+ * - D2 Air X10 / D2 Mach 1
+ * - epix 2 / epix 2 Pro 47mm
+ * - Instinct 3 AMOLED 50mm
+ * - Venu 2 / Venu 2 Plus
  */
 
 function getLayout() as Array {

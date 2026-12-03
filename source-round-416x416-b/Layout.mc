@@ -3,6 +3,9 @@ import Toybox.Lang;
 /* 
  * 416 x 416 FONT GROUP B
  * DEVICES:
+ * - Approach S72 43mm
+ * - fenix 8 43mm / fenix E
+ * - fenix 9 43mm / fenix 9 Pro 43mm
  * - Forerunner 265
  */
 
