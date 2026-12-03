@@ -33,13 +33,14 @@ Walker's donate link is https://paypal.me/wwarby, a personal PayPal account, so 
 
 **Is it a Walker donation?** Yes if the note mentions Walker, the data field, a Garmin watch or Connect IQ, or the sender has written to William about Walker (search Gmail for their full name). A small payment from an unknown person with no note also counts, because that is what most Walker donations look like. Not a donation: payments from companies (refunds, Packlink and the like), people William otherwise corresponds with about non-Walker matters, and anything under £0.50 (usually account testing). A note naming GRun is a GRun donation: thank them the same way for GRun. When unsure, do not thank; list it in the report.
 
-**Already thanked?** Skip a notification that has the Gmail label `Walker donation thanked`. Also skip it if Sent already has a thank-you to that person since the payment date.
+**Already thanked?** The label `Walker donation thanked` on a PayPal notification is the record: skip any notification that has it. Group all unlabelled payments from the same donor into one thank-you that names each amount, and label every one of them. A thank-you in Sent only counts for a notification without the label if it names that payment's amount, so a second payment is never hidden by a thank-you for the first.
 
 **Finding the donor's address.** PayPal's email never contains the donor's email address, and PayPal's own address must never be replied to. Search Gmail for the donor's full name outside PayPal mail, for example `-from:paypal "<Full Name>"`. Use an address only when that person wrote it themselves: the sender of a message whose display name matches the donor, or the address inside a Garmin "User Feedback for Walker" notification from them. Copy it from `get_thread`, never from search previews, which can drop dots from addresses. If a first name alone or a common name matches several people, treat it as not found.
 
 **Thank them.**
-- Address found: send the email from William's Gmail as him. If they have an earlier Walker thread, reply in it; otherwise send a new email with the subject "Thank you for supporting Walker".
-- No address: create a Gmail draft with no recipient, subject "Thank you for supporting Walker", and the same text. William can copy the address from the PayPal transaction page and send it.
+- Use the app the payment was for (Walker, or GRun) in the subject and text: "Thank you for supporting Walker" or "Thank you for supporting GRun".
+- Address found: send the email from William's Gmail as him. If they have an earlier thread about that app, reply in it; otherwise send a new email with that subject.
+- No address: create a Gmail draft with no recipient, that subject and the same text. William can copy the address from the PayPal transaction page and send it.
 - Either way, add the label `Walker donation thanked` to the PayPal notification (create the label if missing).
 
 Write as William: warm, short, plain, first person, signed "William". Name the amount as PayPal shows it and say how much it means to him. Mention something real when there is something to mention: their note, their watch, or an earlier exchange. Never promise features or dates, and do not add the AI disclaimer. Write in the donor's language only if their note is in it. Example:
