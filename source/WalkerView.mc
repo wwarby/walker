@@ -45,13 +45,14 @@ class WalkerView extends Ui.DataField {
 	var timerActive = false;
 	
 	var kmOrMileInMetersDistance;
+	var fitKmOrMileInMetersDistance = 1000.0f;
 	var kmOrMileInKmPace;
 	var averagePaceOrSpeedUnitsLabel;
 	var distanceUnitsLabel;
 	
 	// Calculated values that change on every call to compute()
-	var steps;
-	var lapSteps;
+	var steps = 0;
+	var lapSteps = 0;
 	var averagePaceOrSpeed;
 	var distance;
 	var heartRate;
@@ -116,10 +117,13 @@ class WalkerView extends Ui.DataField {
 
 		// Create the rest of the FIT fields
 		var deviceSettings = System.getDeviceSettings();
+		var unitsMode = getPropertySafe("u");
+		var useMetricDistance = unitsMode == 1 ? true : (unitsMode == 2 ? false : deviceSettings.distanceUnits == System.UNIT_METRIC);
+		fitKmOrMileInMetersDistance = useMetricDistance ? 1000.0f : 1609.34f;
 		try {
 			stepsPerKmOrMileField = createField(
-				deviceSettings.distanceUnits == System.UNIT_METRIC ? "stepsPerKm" : "stepsPerMile",
-				deviceSettings.distanceUnits == System.UNIT_METRIC ? 2 : 3,	Fit.DATA_TYPE_FLOAT, { :mesgType => Fit.MESG_TYPE_RECORD, :units => stepsUnits });
+				useMetricDistance ? "stepsPerKm" : "stepsPerMile",
+				useMetricDistance ? 2 : 3,	Fit.DATA_TYPE_FLOAT, { :mesgType => Fit.MESG_TYPE_RECORD, :units => stepsUnits });
 		} catch (e) {
 			stepsPerKmOrMileField = null;
 		}
@@ -130,8 +134,8 @@ class WalkerView extends Ui.DataField {
 		}
 		try {
 			averageStepsPerKmOrMileField = createField(
-				deviceSettings.distanceUnits == System.UNIT_METRIC ? "avgStepsPerKm" : "avgStepsPerMile",
-				deviceSettings.distanceUnits == System.UNIT_METRIC ? 5 : 6, Fit.DATA_TYPE_FLOAT, { :mesgType => Fit.MESG_TYPE_SESSION, :units => stepsUnits });
+				useMetricDistance ? "avgStepsPerKm" : "avgStepsPerMile",
+				useMetricDistance ? 5 : 6, Fit.DATA_TYPE_FLOAT, { :mesgType => Fit.MESG_TYPE_SESSION, :units => stepsUnits });
 		} catch (e) {
 			averageStepsPerKmOrMileField = null;
 		}
@@ -160,6 +164,7 @@ class WalkerView extends Ui.DataField {
 		
 		// Speed / pace mode 
 		paceOrSpeedMode = getPropertySafe("pm");
+		if (paceOrSpeedMode == null) { paceOrSpeedMode = 0; }
 		if (paceOrSpeedMode > 0) {
 			paceOrSpeedData = new DataQueue(paceOrSpeedMode, true);
 		} else {
@@ -167,19 +172,23 @@ class WalkerView extends Ui.DataField {
 		}
 		
 		heartRateMode = getPropertySafe("hm");
+		if (heartRateMode == null) { heartRateMode = 0; }
 		if (heartRateMode > 0) {
 			heartRateData = new DataQueue(heartRateMode, true);
 		} else {
 			heartRateData = null;
 		}
 		
-		showHeartRateZone = getPropertySafe("z");
-		showSpeedInsteadOfPace = getPropertySafe("s");
+		showHeartRateZone = getPropertySafe("z") == true;
+		showSpeedInsteadOfPace = getPropertySafe("s") == true;
 		
-		kmOrMileInMetersDistance = deviceSettings.distanceUnits == System.UNIT_METRIC ? 1000.0f : 1609.34f;
-		kmOrMileInKmPace = deviceSettings.paceUnits == System.UNIT_METRIC ? 1.0f : 1.60934f;
-		distanceUnitsLabel = Ui.loadResource(deviceSettings.distanceUnits == System.UNIT_METRIC ? Rez.Strings.km : Rez.Strings.mi);
-		averagePaceOrSpeedUnitsLabel = "/" + Ui.loadResource(showSpeedInsteadOfPace ? Rez.Strings.h : deviceSettings.paceUnits == System.UNIT_METRIC ? Rez.Strings.km : Rez.Strings.mi);
+		var unitsMode = getPropertySafe("u");
+		var useMetricDistance = unitsMode == 1 ? true : (unitsMode == 2 ? false : deviceSettings.distanceUnits == System.UNIT_METRIC);
+		var useMetricPace = unitsMode == 1 ? true : (unitsMode == 2 ? false : deviceSettings.paceUnits == System.UNIT_METRIC);
+		kmOrMileInMetersDistance = useMetricDistance ? 1000.0f : 1609.34f;
+		kmOrMileInKmPace = useMetricPace ? 1.0f : 1.60934f;
+		distanceUnitsLabel = Ui.loadResource(useMetricDistance ? Rez.Strings.km : Rez.Strings.mi);
+		averagePaceOrSpeedUnitsLabel = "/" + Ui.loadResource(showSpeedInsteadOfPace ? Rez.Strings.h : useMetricPace ? Rez.Strings.km : Rez.Strings.mi);
 	}
 	
 	// Handle activity timer events
@@ -187,7 +196,17 @@ class WalkerView extends Ui.DataField {
 	function onTimerResume() { timerStart(); }
 	function onTimerStop() { timerStop(); }
 	function onTimerPause() { timerStop(); }
-	function onTimerLap() { activityStepsAtPreviousLap = steps; }
+	function onTimerLap() {
+		activityStepsAtPreviousLap = steps != null ? steps : 0;
+		lapSteps = 0;
+		try {
+			if (stepsLapField != null) {
+				stepsLapField.setData(0);
+			}
+		} catch (e) {
+			// ignore
+		}
+	}
 	
 	function onTimerReset() {
 		consolidatedSteps = 0;
@@ -289,7 +308,10 @@ class WalkerView extends Ui.DataField {
 		// Steps
 		if (timerActive) {
 			steps = consolidatedSteps + daySteps - stepsWhenTimerBecameActive;
+			if (steps < 0) { steps = 0; }
+			if (activityStepsAtPreviousLap == null) { activityStepsAtPreviousLap = 0; }
 			lapSteps = steps - activityStepsAtPreviousLap;
+			if (lapSteps < 0) { lapSteps = 0; }
 			
 			// Update step FIT contributions
 			try {
@@ -336,7 +358,7 @@ class WalkerView extends Ui.DataField {
 			var steps = newestStepData[2] - oldestStepData[2];
 			if (milliseconds > 0 && distance > 0 && steps > 0) {
 				if (stepsPerKmOrMileField != null) {
-					stepsPerKmOrMileField.setData((steps / distance) * (kmOrMileInMetersDistance / 1000.0) * 1000.0);
+					stepsPerKmOrMileField.setData((steps / distance) * (fitKmOrMileInMetersDistance / 1000.0) * 1000.0);
 				}
 				if (stepsPerHourField != null) {
 					stepsPerHourField.setData((steps / (milliseconds.toFloat())) * 3600000.0);
@@ -348,7 +370,7 @@ class WalkerView extends Ui.DataField {
 		if (steps != null && steps > 0) {
 			if (info.elapsedDistance != null && info.elapsedDistance > 0) {
 				if (averageStepsPerKmOrMileField != null) {
-					averageStepsPerKmOrMileField.setData((steps / info.elapsedDistance) * (kmOrMileInMetersDistance / 1000.0) * 1000.0);
+					averageStepsPerKmOrMileField.setData((steps / info.elapsedDistance) * (fitKmOrMileInMetersDistance / 1000.0) * 1000.0);
 				}
 			}
 			if (time != null && time > 0) {

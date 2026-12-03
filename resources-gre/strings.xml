@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">Ζώνη καρδιακού ρυθμού</string>
 	<string id="showSpeedInsteadOfPace">Χρησιμοποιήστε ταχύτητα</string>
 	<string id="darkMode">Μαύρος</string>
+	<string id="unitsModeTitle">Μονάδες</string>
+	<string id="unitsAuto">Ρύθμιση ρολογιού</string>
+	<string id="unitsMetric">Χιλιόμετρα (km)</string>
+	<string id="unitsStatute">Μίλια (mi)</string>
 	<string id="modeInstant">Αμεσος</string>
 	<string id="mode5Seconds">Μέσος όρος 5 δευτ</string>
 	<string id="mode10Seconds">Μέσος όρος 10 δευτ</string>

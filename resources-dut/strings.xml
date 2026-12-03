@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">Hartslagzone</string>
 	<string id="showSpeedInsteadOfPace">Gebruik snelheid in plaats van tempo</string>
 	<string id="darkMode">Gebruik zwarte achtergrund</string>
+	<string id="unitsModeTitle">Eenheden</string>
+	<string id="unitsAuto">Horloge-instelling</string>
+	<string id="unitsMetric">Kilometers (km)</string>
+	<string id="unitsStatute">Mijlen (mi)</string>
 	<string id="modeInstant">Direct</string>
 	<string id="mode5Seconds">5s gemiddeld</string>
 	<string id="mode10Seconds">10s gemiddeld</string>

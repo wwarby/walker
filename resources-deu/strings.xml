@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">Herzfrequenzzone</string>
 	<string id="showSpeedInsteadOfPace">Geschwindigkeit statt Tempo verwenden</string>
 	<string id="darkMode">Schwarzen Hintergrund verwenden</string>
+	<string id="unitsModeTitle">Einheiten</string>
+	<string id="unitsAuto">Uhreinstellung</string>
+	<string id="unitsMetric">Kilometer (km)</string>
+	<string id="unitsStatute">Meilen (mi)</string>
 	<string id="modeInstant">Sofort</string>
 	<string id="mode5Seconds">5s durchschn</string>
 	<string id="mode10Seconds">10s durchschn</string>

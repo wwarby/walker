@@ -1,0 +1,38 @@
+Walker je bezplatné open-source datové pole pro hodinky Garmin, navržené speciálně pro každodenní chůzi a procházky — přehledně zobrazuje počet kroků, vzdálenost, tempo, srdeční tep a kalorie na jedné čisté a snadno čitelné obrazovce.
+
+Zobrazuje:
+- Aktuální čas (12h nebo 24h formát)
+- Průměrné tempo nebo rychlost aktuální aktivity
+- Celkovou vzdálenost aktuální aktivity (km nebo míle)
+- Aktuální tempo nebo rychlost (okamžité nebo klouzavý průměr za 5 / 10 / 30 / 60 sekund)
+- Celkový čas aktivity (stopky)
+- Srdeční tep (okamžitý nebo klouzavý průměr za 5 / 10 / 30 / 60 sekund)
+- Volitelný barevný indikátor zóny srdečního tepu (lze zapnout v nastavení)
+- Počet kroků za aktuální aktivitu i za celý den
+- Kalorie za aktuální aktivitu i za celý den
+- Ukazatel plnění denního cíle kroků (pokud je denní cíl nastaven)
+- Stav baterie s barevně se měnící ikonou
+- Černé nebo bílé pozadí (podle nastavení hodinek, nebo vynucený tmavý režim v nastavení aplikace)
+- Jednotky vzdálenosti a tempa (podle nastavení hodinek, nebo přepnutí na km / míle přímo v nastavení aplikace)
+
+Walker také ukládá celkový počet kroků, kroky na okruh a průměrný počet kroků na km/míli/hodinu do přehledu aktivity v aplikaci Garmin Connect a automaticky respektuje nastavení jednotek, formátu času a barvy pozadí hodinek.
+
+Příspěvky na https://paypal.me/wwarby jsou vítány a velmi oceňovány, ale nikdy nejsou povinné.
+
+Průvodce instalací a nastavením (s postupem podle modelu hodinek):
+https://walker.wwarby.com/#installation
+
+Časté dotazy (FAQ):
+https://walker.wwarby.com/#faq
+
+Zpětná vazba, návrhy funkcí a vylepšení překladů jsou vždy vítány!
+
+Doporučeno na Best Garmin Apps:
+https://bestgarminapps.com/apps/walker/
+
+Zdrojový kód (licence MIT):
+https://github.com/wwarby/walker
+
+Poděkování:
+- Inspirováno projekty RunnersField od kpaumann a steps2fit od rgergely.
+- Ikony od Freepik (https://www.flaticon.com/authors/freepik) a Those Icons (https://www.flaticon.com/authors/those-icons).

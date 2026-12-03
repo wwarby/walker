@@ -1,0 +1,38 @@
+Walker è un campo dati gratuito e open source per orologi Garmin, progettato appositamente per le camminate di tutti i giorni: racchiude passi, distanza, passo, frequenza cardiaca e calorie in un'unica schermata pulita e facile da leggere.
+
+Visualizza:
+- Ora corrente (formato 12 h o 24 h)
+- Passo o velocità media dell'attività corrente
+- Distanza totale dell'attività corrente (km o miglia)
+- Passo o velocità attuale (istantaneo o media mobile di 5 / 10 / 30 / 60 secondi)
+- Timer totale dell'attività
+- Frequenza cardiaca (istantanea o media mobile di 5 / 10 / 30 / 60 secondi)
+- Indicatore opzionale della zona di frequenza cardiaca con codice colore (attivabile nelle impostazioni)
+- Passi dell'attività corrente e della giornata
+- Calorie dell'attività corrente e della giornata
+- Barra di avanzamento verso l'obiettivo giornaliero di passi (se impostato)
+- Livello della batteria con icona a colore dinamico
+- Sfondo nero o bianco (segue le impostazioni dell'orologio oppure forza la modalità scura nelle impostazioni dell'app)
+- Unità di distanza e passo (segue le impostazioni dell'orologio oppure può essere impostato su km / miglia nelle impostazioni dell'app)
+
+Walker registra inoltre i passi totali, i passi per giro e la media dei passi per km/miglio/ora nel riepilogo attività di Garmin Connect e segue automaticamente le unità, il formato orario e il colore di sfondo dell'orologio.
+
+Le donazioni su https://paypal.me/wwarby sono sempre gradite e apprezzate, ma mai obbligatorie.
+
+Guida all'installazione e configurazione (con istruzioni per modello):
+https://walker.wwarby.com/#installation
+
+FAQ:
+https://walker.wwarby.com/#faq
+
+Feedback, idee per nuove funzioni e miglioramenti delle traduzioni sono sempre i benvenuti!
+
+In evidenza su Best Garmin Apps:
+https://bestgarminapps.com/apps/walker/
+
+Codice sorgente (Licenza MIT):
+https://github.com/wwarby/walker
+
+Crediti:
+- Ispirato a RunnersField di kpaumann e steps2fit di rgergely.
+- Icone di Freepik (https://www.flaticon.com/authors/freepik) e Those Icons (https://www.flaticon.com/authors/those-icons).

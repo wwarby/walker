@@ -1,0 +1,38 @@
+Walker, Garmin saatler için özellikle günlük yürüyüşler düşünülerek tasarlanmış ücretsiz ve açık kaynaklı bir veri alanıdır — adım sayısı, mesafe, tempo, kalp atış hızı ve kalorileri tek bir sade ve okunaklı ekranda toplar.
+
+Görüntülenen veriler:
+- Saat (12 veya 24 saat formatı)
+- Mevcut aktivite için ortalama tempo veya hız
+- Mevcut aktivite için toplam mesafe (km veya mil)
+- Anlık tempo veya hız (anlık ya da 5 / 10 / 30 / 60 saniyelik hareketli ortalama)
+- Toplam aktivite zamanlayıcısı
+- Kalp atış hızı (anlık ya da 5 / 10 / 30 / 60 saniyelik hareketli ortalama)
+- İsteğe bağlı renk kodlu kalp atış hızı bölgesi göstergesi (ayarlardan etkinleştirilebilir)
+- Mevcut aktivite ve gün içi toplam adım sayısı
+- Mevcut aktivite ve gün içi toplam kalori
+- Günlük adım hedefi ilerleme çubuğu (günlük adım hedefi belirlendiyse)
+- Renk değiştiren pil simgesiyle pil seviyesi
+- Siyah veya beyaz arka plan (saat ayarlarını izler veya uygulama ayarlarından koyu modu zorlar)
+- Mesafe ve tempo birimleri (saat ayarlarını izler veya uygulama ayarlarından km / mil olarak seçilebilir)
+
+Walker ayrıca toplam adımları, tur adımlarını ve km/mil/saat başına ortalama adımları Garmin Connect aktivite özetinize kaydeder; saatinizin birim, saat biçimi ve arka plan ayarlarını otomatik olarak takip eder.
+
+https://paypal.me/wwarby üzerinden yapılan bağışlar her zaman memnuniyetle karşılanır ve takdir edilir, ancak hiçbir zaman zorunlu değildir.
+
+Kurulum ve Ayar Kılavuzu (modele özel adımlarla):
+https://walker.wwarby.com/#installation
+
+Sık Sorulan Sorular (SSS / FAQ):
+https://walker.wwarby.com/#faq
+
+Geri bildirimler, özellik önerileri ve çeviri iyileştirmeleri her zaman memnuniyetle karşılanır!
+
+Best Garmin Apps'te öne çıkarıldı:
+https://bestgarminapps.com/apps/walker/
+
+Kaynak Kodu (MIT Lisansı):
+https://github.com/wwarby/walker
+
+Teşekkürler:
+- kpaumann'ın RunnersField ve rgergely'nin steps2fit projelerinden esinlenilmiştir.
+- Simgeler: Freepik (https://www.flaticon.com/authors/freepik) ve Those Icons (https://www.flaticon.com/authors/those-icons).

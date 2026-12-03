@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">Sykevyöhyke</string>
 	<string id="showSpeedInsteadOfPace">Käytä nopeutta vauhdin sijasta</string>
 	<string id="darkMode">Käytä mustaa taustaa</string>
+	<string id="unitsModeTitle">Yksiköt</string>
+	<string id="unitsAuto">Kellon asetus</string>
+	<string id="unitsMetric">Kilometrit (km)</string>
+	<string id="unitsStatute">Mailit (mi)</string>
 	<string id="modeInstant">Välitön</string>
 	<string id="mode5Seconds">5s keskim</string>
 	<string id="mode10Seconds">10s keskim</string>

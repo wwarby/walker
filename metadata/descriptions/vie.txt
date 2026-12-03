@@ -1,0 +1,38 @@
+Walker là trường dữ liệu miễn phí và mã nguồn mở dành cho đồng hồ Garmin, được thiết kế riêng cho việc đi bộ hằng ngày — hiển thị gọn gàng số bước chân, quãng đường, nhịp độ (pace), nhịp tim và lượng calo trên một màn hình rõ nét, dễ đọc.
+
+Các thông số hiển thị:
+- Giờ hiện tại (định dạng 12 giờ hoặc 24 giờ)
+- Nhịp độ hoặc tốc độ trung bình của hoạt động hiện tại
+- Tổng quãng đường của hoạt động hiện tại (km hoặc dặm)
+- Nhịp độ hoặc tốc độ hiện tại (tức thời hoặc trung bình trượt 5 / 10 / 30 / 60 giây)
+- Tổng thời gian hoạt động
+- Nhịp tim (tức thời hoặc trung bình trượt 5 / 10 / 30 / 60 giây)
+- Tùy chọn hiển thị vùng nhịp tim theo màu sắc (bật trong phần cài đặt)
+- Số bước chân của hoạt động hiện tại và tổng số bước trong ngày
+- Lượng calo của hoạt động hiện tại và tổng lượng calo trong ngày
+- Thanh tiến độ mục tiêu bước chân hằng ngày (khi đã đặt mục tiêu)
+- Mức pin với biểu tượng đổi màu theo dung lượng
+- Nền đen hoặc trắng (theo cài đặt đồng hồ hoặc bật chế độ tối trong cài đặt ứng dụng)
+- Đơn vị quãng đường và nhịp độ (theo cài đặt đồng hồ hoặc chọn trực tiếp km / dặm trong cài đặt ứng dụng)
+
+Walker cũng ghi lại tổng số bước, số bước theo vòng (lap) và số bước trung bình mỗi km/dặm/giờ vào phần tóm tắt hoạt động trên Garmin Connect, đồng thời tự động đồng bộ theo đơn vị, chế độ giờ và màu nền của đồng hồ.
+
+Mọi khoản ủng hộ qua https://paypal.me/wwarby luôn được trân trọng và biết ơn, nhưng hoàn toàn không bắt buộc.
+
+Hướng dẫn cài đặt và thiết lập (kèm các bước theo từng dòng đồng hồ):
+https://walker.wwarby.com/#installation
+
+Câu hỏi thường gặp (FAQ):
+https://walker.wwarby.com/#faq
+
+Mọi góp ý, đề xuất tính năng và cải thiện bản dịch đều luôn được hoan nghênh!
+
+Được giới thiệu trên Best Garmin Apps:
+https://bestgarminapps.com/apps/walker/
+
+Mã nguồn (Giấy phép MIT):
+https://github.com/wwarby/walker
+
+Ghi nhận:
+- Lấy cảm hứng từ RunnersField của kpaumann và steps2fit của rgergely.
+- Biểu tượng của Freepik (https://www.flaticon.com/authors/freepik) và Those Icons (https://www.flaticon.com/authors/those-icons).

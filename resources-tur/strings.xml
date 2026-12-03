@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">Kalp atış hızı bölgesi</string>
 	<string id="showSpeedInsteadOfPace">Tempo yerine hız kullan</string>
 	<string id="darkMode">Siyah arka plan kullan</string>
+	<string id="unitsModeTitle">Birimler</string>
+	<string id="unitsAuto">Saat ayarı</string>
+	<string id="unitsMetric">Kilometre (km)</string>
+	<string id="unitsStatute">Mil (mi)</string>
 	<string id="modeInstant">Anlık</string>
 	<string id="mode5Seconds">5 sn ort.</string>
 	<string id="mode10Seconds">10 sn ort.</string>

@@ -1,0 +1,38 @@
+Walker adalah bidang data (data field) gratis dan sumber terbuka untuk jam tangan Garmin yang dirancang khusus untuk jalan santai — merangkum jumlah langkah, jarak, pace, detak jantung, dan kalori dalam satu layar yang rapi dan mudah dibaca.
+
+Menampilkan:
+- Waktu jam (format 12 jam atau 24 jam)
+- Rata-rata pace atau kecepatan untuk aktivitas saat ini
+- Total jarak untuk aktivitas saat ini (km atau mil)
+- Pace atau kecepatan saat ini (instan atau rata-rata bergerak 5 / 10 / 30 / 60 detik)
+- Total timer aktivitas
+- Detak jantung (instan atau rata-rata bergerak 5 / 10 / 30 / 60 detik)
+- Indikator zona detak jantung berkode warna opsional (aktifkan di pengaturan)
+- Langkah untuk aktivitas saat ini dan total hari ini
+- Kalori untuk aktivitas saat ini dan total hari ini
+- Bilah progres target langkah harian (jika target langkah ditetapkan)
+- Level baterai dengan ikon yang berubah warna
+- Latar belakang hitam atau putih (mengikuti pengaturan jam, atau aktifkan mode gelap di pengaturan aplikasi)
+- Satuan jarak & pace (mengikuti pengaturan jam, atau pilih langsung km / mil di pengaturan aplikasi)
+
+Walker juga mencatat total langkah, langkah per putaran (lap), dan rata-rata langkah per km/mil/jam pada ringkasan aktivitas di Garmin Connect, serta otomatis mengikuti pengaturan satuan, format waktu, dan latar belakang jam tangan Anda.
+
+Donasi ke https://paypal.me/wwarby sangat dihargai dan diterima dengan senang hati, tetapi tidak pernah diwajibkan.
+
+Panduan Instalasi & Pengaturan (lengkap dengan langkah per model jam):
+https://walker.wwarby.com/#installation
+
+Pertanyaan Umum (FAQ):
+https://walker.wwarby.com/#faq
+
+Masukan, ide fitur, dan perbaikan terjemahan selalu kami sambut baik!
+
+Unggulan di Best Garmin Apps:
+https://bestgarminapps.com/apps/walker/
+
+Kode Sumber (Lisensi MIT):
+https://github.com/wwarby/walker
+
+Kredit:
+- Terinspirasi dari RunnersField oleh kpaumann dan steps2fit oleh rgergely.
+- Ikon oleh Freepik (https://www.flaticon.com/authors/freepik) dan Those Icons (https://www.flaticon.com/authors/those-icons).

@@ -3,8 +3,13 @@ import Toybox.Lang;
 /* 
  * 454 x 454 FONT GROUP B
  * DEVICES:
- * - Forerunner 965
- * - Venu 3
+ * - Approach S72 47mm
+ * - D2 Mach 2 / D2 Mach 2 Pro
+ * - fenix 8 47mm / 51mm / fenix 8 Pro 47mm / 51mm
+ * - fenix 9 47mm / 51mm / fenix 9 Pro 47mm
+ * - Forerunner 570 47mm / 965 / 970
+ * - MARQ (Gen 3)
+ * - Venu 3 / Venu 4 45mm
  */
 
 function getLayout() as Array {
@@ -37,7 +42,7 @@ function getLayout() as Array {
 		1,                 // [28]  topRowFont               Gfx.FONT_TINY
 		1,                 // [29]  heartRateFont            Gfx.FONT_TINY
 		0,                 // [30]  middleRowLabelFont       Gfx.FONT_XTINY
-		3,                 // [31]  middleRowValueFontShrunk Gfx.FONT_MEDIUM
+		2,                 // [31]  middleRowValueFontShrunk Gfx.FONT_SMALL
 		3,                 // [32]  middleRowValueFont       Gfx.FONT_MEDIUM
 		3,                 // [33]  bottomRowFont            Gfx.FONT_MEDIUM
 		0,                 // [34]  batteryFont              Gfx.FONT_XTINY

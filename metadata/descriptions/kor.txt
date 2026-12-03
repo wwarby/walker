@@ -1,0 +1,38 @@
+Walker는 일상적인 걷기 운동에 맞춰 설계된 Garmin 워치용 무료 오픈소스 데이터 필드입니다. 걸음 수, 거리, 페이스, 심박수, 소모 칼로리를 한눈에 보기 쉬운 깔끔한 단일 화면에 담아 제공합니다.
+
+표시 항목:
+- 현재 시각 (12시간 또는 24시간 형식)
+- 현재 활동의 평균 페이스 또는 평균 속도
+- 현재 활동의 총 거리 (km 또는 마일)
+- 현재 페이스 또는 속도 (실시간 또는 5 / 10 / 30 / 60초 이동 평균)
+- 총 활동 타이머
+- 심박수 (실시간 또는 5 / 10 / 30 / 60초 이동 평균)
+- 색상별 심박수 존 표시기 (설정에서 활성화 가능)
+- 현재 활동 걸음 수 및 오늘의 총 걸음 수
+- 현재 활동 칼로리 및 오늘의 총 칼로리
+- 일일 걸음 목표 진행률 막대 (일일 목표 설정 시)
+- 잔량에 따라 색상이 변하는 배터리 잔량 아이콘
+- 검은색 또는 흰색 배경 (워치 설정 따름 또는 앱 설정에서 다크 모드 고정)
+- 거리 및 페이스 단위 (워치 설정 따름 또는 앱 설정에서 km / 마일 직접 선택 가능)
+
+Walker는 또한 총 걸음 수, 랩별 걸음 수, km/마일/시간당 평균 걸음 수를 Garmin Connect 활동 요약에 기록하며, 워치의 단위, 시간 형식, 배경 설정을 자동으로 반영합니다.
+
+https://paypal.me/wwarby 를 통한 후원은 언제나 감사히 받지만, 절대 필수는 아닙니다.
+
+설치 및 설정 가이드 (모델별 안내 포함):
+https://walker.wwarby.com/#installation
+
+자주 묻는 질문 (FAQ):
+https://walker.wwarby.com/#faq
+
+피드백, 기능 제안, 번역 개선 의견은 언제나 환영합니다!
+
+Best Garmin Apps 추천 페이지:
+https://bestgarminapps.com/apps/walker/
+
+소스 코드 (MIT 라이선스):
+https://github.com/wwarby/walker
+
+크레딧:
+- kpaumann의 RunnersField와 rgergely의 steps2fit에서 영감을 받았습니다.
+- 아이콘 제작: Freepik (https://www.flaticon.com/authors/freepik) 및 Those Icons (https://www.flaticon.com/authors/those-icons).

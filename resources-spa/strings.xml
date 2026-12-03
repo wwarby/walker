@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">Zona de frecuencia cardíaca</string>
 	<string id="showSpeedInsteadOfPace">Usar velocidad en lugar de ritmo</string>
 	<string id="darkMode">Usar fondo negro</string>
+	<string id="unitsModeTitle">Unidades</string>
+	<string id="unitsAuto">Ajuste del reloj</string>
+	<string id="unitsMetric">Kilómetros (km)</string>
+	<string id="unitsStatute">Millas (mi)</string>
 	<string id="modeInstant">Instantáneo</string>
 	<string id="mode5Seconds">5s de media</string>
 	<string id="mode10Seconds">10s de media</string>

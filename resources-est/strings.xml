@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">Herzfrequenzzone</string>
 	<string id="showSpeedInsteadOfPace">Kasuta kiirust</string>
 	<string id="darkMode">Kasuta musta tausta</string>
+	<string id="unitsModeTitle">Ühikud</string>
+	<string id="unitsAuto">Kella seadistus</string>
+	<string id="unitsMetric">Kilomeetrid (km)</string>
+	<string id="unitsStatute">Miilid (mi)</string>
 	<string id="modeInstant">Praegune</string>
 	<string id="mode5Seconds">5s keskmine</string>
 	<string id="mode10Seconds">10s keskmine</string>

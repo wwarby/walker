@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">Pulszon</string>
 	<string id="showSpeedInsteadOfPace">Använd hastighet i stället för tempo</string>
 	<string id="darkMode">Använd svart bakgrund</string>
+	<string id="unitsModeTitle">Enheter</string>
+	<string id="unitsAuto">Klockinställning</string>
+	<string id="unitsMetric">Kilometer (km)</string>
+	<string id="unitsStatute">Miles (mi)</string>
 	<string id="modeInstant">Momentan</string>
 	<string id="mode5Seconds">5s gennemsnit</string>
 	<string id="mode10Seconds">10s gennemsnit</string>

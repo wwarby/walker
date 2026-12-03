@@ -1,0 +1,38 @@
+Walker ialah medan data (data field) percuma dan sumber terbuka untuk jam tangan Garmin yang direka khas untuk aktiviti berjalan santai — menghimpunkan bilangan langkah, jarak, rentak (pace), kadar denyutan jantung dan kalori pada satu skrin yang kemas dan mudah dibaca.
+
+Memaparkan:
+- Masa jam (format 12 jam atau 24 jam)
+- Purata rentak atau kelajuan bagi aktiviti semasa
+- Jumlah jarak bagi aktiviti semasa (km atau batu)
+- Rentak atau kelajuan semasa (serta-merta atau purata bergerak 5 / 10 / 30 / 60 saat)
+- Jumlah pemasa aktiviti
+- Kadar denyutan jantung (serta-merta atau purata bergerak 5 / 10 / 30 / 60 saat)
+- Penunjuk zon kadar denyutan jantung berkod warna pilihan (dayakan dalam tetapan)
+- Langkah bagi aktiviti semasa dan jumlah hari ini
+- Kalori bagi aktiviti semasa dan jumlah hari ini
+- Bar kemajuan sasaran langkah harian (apabila sasaran harian ditetapkan)
+- Paras bateri dengan ikon yang berubah warna
+- Latar belakang hitam atau putih (mengikut tetapan jam, atau paksa mod gelap dalam tetapan aplikasi)
+- Unit jarak & rentak (mengikut tetapan jam, atau tetapkan terus kepada km / batu dalam tetapan aplikasi)
+
+Walker turut merekodkan jumlah langkah, langkah pusingan (lap) dan purata langkah setiap km/batu/jam ke dalam ringkasan aktiviti Garmin Connect anda, serta mengikut tetapan unit, format jam dan latar belakang jam anda secara automatik.
+
+Derma ke https://paypal.me/wwarby amat dialu-alukan dan dihargai, namun tidak pernah diwajibkan.
+
+Panduan Pemasangan & Tetapan (dengan langkah mengikut model jam):
+https://walker.wwarby.com/#installation
+
+Soalan Lazim (FAQ):
+https://walker.wwarby.com/#faq
+
+Maklum balas, cadangan ciri baharu dan penambahbaikan terjemahan sentiasa dialu-alukan!
+
+Ditampilkan di Best Garmin Apps:
+https://bestgarminapps.com/apps/walker/
+
+Kod Sumber (Lesen MIT):
+https://github.com/wwarby/walker
+
+Kredit:
+- Diilhamkan oleh RunnersField oleh kpaumann dan steps2fit oleh rgergely.
+- Ikon oleh Freepik (https://www.flaticon.com/authors/freepik) dan Those Icons (https://www.flaticon.com/authors/those-icons).

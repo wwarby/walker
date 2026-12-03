@@ -1,0 +1,38 @@
+Walker je brezplačno odprtokodno podatkovno polje za ure Garmin, zasnovano posebej za vsakodnevno hojo in sprehode — združuje število korakov, razdaljo, tempo, srčni utrip in kalorije na enem preglednem in berljivem zaslonu.
+
+Prikazuje:
+- Trenutni čas (12- ali 24-urni prikaz)
+- Povprečni tempo ali hitrost trenutne dejavnosti
+- Skupno razdaljo trenutne dejavnosti (km ali milje)
+- Trenutni tempo ali hitrost (trenutno ali drseče povprečje 5 / 10 / 30 / 60 sekund)
+- Skupni čas dejavnosti (časovnik)
+- Srčni utrip (trenutni ali drseče povprečje 5 / 10 / 30 / 60 sekund)
+- Izbirni barvni prikaz območja srčnega utripa (vklopite v nastavitvah)
+- Korake za trenutno dejavnost in za celoten dan
+- Kalorije za trenutno dejavnost in za celoten dan
+- Vrstico napredka dnevnega cilja korakov (če je dnevni cilj nastavljen)
+- Napolnjenost baterije z ikono, ki spreminja barvo
+- Črno ali belo ozadje (sledi nastavitvam ure ali vsili temni način v nastavitvah aplikacije)
+- Enote razdalje in tempa (sledi nastavitvam ure ali omogoča izbiro km / milj v nastavitvah aplikacije)
+
+Walker v povzetku dejavnosti v aplikaciji Garmin Connect beleži tudi skupno število korakov, korake na krog in povprečno število korakov na km/miljo/uro ter samodejno upošteva enote, obliko ure in barvo ozadja vaše ure.
+
+Donacije na https://paypal.me/wwarby so dobrodošle in cenjene, vendar nikoli obvezne.
+
+Navodila za namestitev in nastavitev (s koraki po modelih):
+https://walker.wwarby.com/#installation
+
+Pogosta vprašanja (FAQ):
+https://walker.wwarby.com/#faq
+
+Povratne informacije, predlogi funkcij in izboljšave prevodov so vedno dobrodošli!
+
+Izpostavljeno na Best Garmin Apps:
+https://bestgarminapps.com/apps/walker/
+
+Izvorna koda (licenca MIT):
+https://github.com/wwarby/walker
+
+Zasluge:
+- Navdihnjeno s projektoma RunnersField (kpaumann) in steps2fit (rgergely).
+- Ikone: Freepik (https://www.flaticon.com/authors/freepik) in Those Icons (https://www.flaticon.com/authors/those-icons).

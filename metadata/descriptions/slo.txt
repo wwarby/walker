@@ -1,0 +1,38 @@
+Walker je bezplatné open-source dátové pole pre hodinky Garmin, navrhnuté špeciálne na každodennú chôdzu a prechádzky — prehľadne spája počet krokov, vzdialenosť, tempo, srdcový tep a kalórie na jednej čistej a dobre čitateľnej obrazovke.
+
+Zobrazuje:
+- Aktuálny čas (12- alebo 24-hodinový formát)
+- Priemerné tempo alebo rýchlosť aktuálnej aktivity
+- Celkovú vzdialenosť aktuálnej aktivity (km alebo míle)
+- Aktuálne tempo alebo rýchlosť (okamžité alebo kĺzavý priemer za 5 / 10 / 30 / 60 sekúnd)
+- Celkový čas aktivity (stopky)
+- Srdcový tep (okamžitý alebo kĺzavý priemer za 5 / 10 / 30 / 60 sekúnd)
+- Voliteľný farebný indikátor zóny srdcového tepu (možno zapnúť v nastaveniach)
+- Počet krokov za aktuálnu aktivitu a za celý deň
+- Kalórie za aktuálnu aktivitu a za celý deň
+- Indikátor plnenia denného cieľa krokov (ak je denný cieľ nastavený)
+- Úroveň nabitia batérie s farebne sa meniacou ikonou
+- Čierne alebo biele pozadie (podľa nastavení hodiniek alebo vynútený tmavý režim v nastaveniach aplikácie)
+- Jednotky vzdialenosti a tempa (podľa nastavení hodiniek alebo výber km / míľ priamo v nastaveniach aplikácie)
+
+Walker tiež zaznamenáva celkový počet krokov, kroky na okruh a priemerný počet krokov na km/míľu/hodinu do súhrnu aktivity v Garmin Connect a automaticky rešpektuje nastavenia jednotiek, formátu času a farby pozadia vašich hodiniek.
+
+Príspevky na https://paypal.me/wwarby sú vítané a veľmi cenené, ale nikdy nie sú povinné.
+
+Návod na inštaláciu a nastavenie (s postupom podľa modelu hodiniek):
+https://walker.wwarby.com/#installation
+
+Často kladené otázky (FAQ):
+https://walker.wwarby.com/#faq
+
+Spätná väzba, návrhy funkcií a vylepšenia prekladov sú vždy vítané!
+
+Odporúčané na Best Garmin Apps:
+https://bestgarminapps.com/apps/walker/
+
+Zdrojový kód (licencia MIT):
+https://github.com/wwarby/walker
+
+Poďakovanie:
+- Inšpirované projektmi RunnersField od kpaumann a steps2fit od rgergely.
+- Ikony od Freepik (https://www.flaticon.com/authors/freepik) a Those Icons (https://www.flaticon.com/authors/those-icons).

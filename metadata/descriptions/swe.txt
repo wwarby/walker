@@ -1,0 +1,38 @@
+Walker är ett kostnadsfritt datafält med öppen källkod för Garmin-klockor, särskilt utformat för vardagspromenader – det samlar stegräknare, distans, tempo, puls och kalorier på en enda ren och lättläst skärm.
+
+Visar:
+- Klockslag (12- eller 24-timmarsformat)
+- Genomsnittligt tempo eller hastighet för aktuell aktivitet
+- Total distans för aktuell aktivitet (km eller miles)
+- Aktuellt tempo eller hastighet (ögonblickligt eller rullande 5 / 10 / 30 / 60 sekunders medelvärde)
+- Total aktivitetstid (timer)
+- Puls (ögonblicklig eller rullande 5 / 10 / 30 / 60 sekunders medelvärde)
+- Valfri färgkodad pulszonsindikator (aktiveras i inställningarna)
+- Steg för aktuell aktivitet och totalt idag
+- Kalorier för aktuell aktivitet och totalt idag
+- Förloppsindikator för dagligt stegmål (när ett stegmål är inställt)
+- Batterinivå med färgskiftande batteriikon
+- Svart eller vit bakgrund (följer klockans inställningar eller tvingar mörkt läge i appinställningarna)
+- Distans- och tempoenheter (följer klockans inställningar eller kan väljas som km / miles i appinställningarna)
+
+Walker registrerar även totalt antal steg, varvsteg och genomsnittligt antal steg per km/mile/timme i din aktivitetsöversikt i Garmin Connect, och följer automatiskt klockans enheter, tidsformat och bakgrundsinställningar.
+
+Donationer via https://paypal.me/wwarby är välkomna och uppskattade, men aldrig obligatoriska.
+
+Installations- och konfigurationsguide (med modellspecifika steg):
+https://walker.wwarby.com/#installation
+
+Vanliga frågor (FAQ):
+https://walker.wwarby.com/#faq
+
+Feedback, funktionsförslag och förbättringar av översättningar är alltid välkomna!
+
+Utvald på Best Garmin Apps:
+https://bestgarminapps.com/apps/walker/
+
+Källkod (MIT-licens):
+https://github.com/wwarby/walker
+
+Omnämnanden:
+- Inspirerad av RunnersField av kpaumann och steps2fit av rgergely.
+- Ikoner av Freepik (https://www.flaticon.com/authors/freepik) och Those Icons (https://www.flaticon.com/authors/those-icons).

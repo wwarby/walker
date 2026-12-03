@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">Rodyti širdies ritmo zoną</string>
 	<string id="showSpeedInsteadOfPace">Naudokite greitį</string>
 	<string id="darkMode">Naudoti juodą foną</string>
+	<string id="unitsModeTitle">Vienetai</string>
+	<string id="unitsAuto">Laikrodžio nustatymas</string>
+	<string id="unitsMetric">Kilometrai (km)</string>
+	<string id="unitsStatute">Mylios (mi)</string>
 	<string id="modeInstant">Momentinis</string>
 	<string id="mode5Seconds">5s vidurkis</string>
 	<string id="mode10Seconds">10s vidurkis</string>

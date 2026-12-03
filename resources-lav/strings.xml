@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">Sirdsdarbības zonu</string>
 	<string id="showSpeedInsteadOfPace">Izmantojiet ātrumu</string>
 	<string id="darkMode">Izmantot melnu fonu</string>
+	<string id="unitsModeTitle">Mērvienības</string>
+	<string id="unitsAuto">Pulksteņa iestatījums</string>
+	<string id="unitsMetric">Kilometri (km)</string>
+	<string id="unitsStatute">Jūdzes (mi)</string>
 	<string id="modeInstant">Tūlītējs</string>
 	<string id="mode5Seconds">5s vidējais</string>
 	<string id="mode10Seconds">10s vidējais</string>

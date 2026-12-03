@@ -1,0 +1,38 @@
+Walker este un câmp de date gratuit și open-source pentru ceasurile Garmin, conceput special pentru plimbări și mers pe jos — adună numărul de pași, distanța, ritmul, ritmul cardiac și caloriile pe un singur ecran clar și ușor de citit.
+
+Afișează:
+- Ora curentă (format 12h sau 24h)
+- Ritmul sau viteza medie pentru activitatea curentă
+- Distanța totală pentru activitatea curentă (km sau mile)
+- Ritmul sau viteza curentă (instantaneu sau medie mobilă pe 5 / 10 / 30 / 60 de secunde)
+- Cronometrul total al activității
+- Ritmul cardiac (instantaneu sau medie mobilă pe 5 / 10 / 30 / 60 de secunde)
+- Indicator opțional cu cod de culori pentru zona de ritm cardiac (se activează din setări)
+- Pașii pentru activitatea curentă și pentru întreaga zi
+- Caloriile pentru activitatea curentă și pentru întreaga zi
+- Bară de progres pentru obiectivul zilnic de pași (dacă este setat un obiectiv)
+- Nivelul bateriei cu pictogramă care își schimbă culoarea
+- Fundal negru sau alb (urmează setările ceasului sau forțează modul întunecat din setările aplicației)
+- Unități de distanță și ritm (urmează setările ceasului sau pot fi setate direct pe km / mile din setările aplicației)
+
+Walker înregistrează, de asemenea, numărul total de pași, pașii pe tur și media pașilor pe km/milă/oră în rezumatul activității din Garmin Connect și preia automat unitățile, formatul orei și culoarea de fundal ale ceasului.
+
+Donațiile la https://paypal.me/wwarby sunt binevenite și apreciate, dar nu sunt niciodată obligatorii.
+
+Ghid de instalare și configurare (cu pași pentru fiecare model):
+https://walker.wwarby.com/#installation
+
+Întrebări frecvente (FAQ):
+https://walker.wwarby.com/#faq
+
+Feedback-ul, ideile de funcții și îmbunătățirile pentru traduceri sunt întotdeauna binevenite!
+
+Recomandat pe Best Garmin Apps:
+https://bestgarminapps.com/apps/walker/
+
+Cod sursă (Licență MIT):
+https://github.com/wwarby/walker
+
+Credite:
+- Inspirat de RunnersField (kpaumann) și steps2fit (rgergely).
+- Pictograme de la Freepik (https://www.flaticon.com/authors/freepik) și Those Icons (https://www.flaticon.com/authors/those-icons).

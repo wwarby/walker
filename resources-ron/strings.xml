@@ -11,6 +11,10 @@
 	<string id="showHeartRateZoneTitle">Zona de ritm cardiac</string>
 	<string id="showSpeedInsteadOfPace">Utilizați viteza în loc de ritm</string>
 	<string id="darkMode">Utilizați fundal negru</string>
+	<string id="unitsModeTitle">Unități</string>
+	<string id="unitsAuto">Setarea ceasului</string>
+	<string id="unitsMetric">Kilometri (km)</string>
+	<string id="unitsStatute">Mile (mi)</string>
 	<string id="modeInstant">Actual</string>
 	<string id="mode5Seconds">5 a doua medie</string>
 	<string id="mode10Seconds">10 a doua medie</string>

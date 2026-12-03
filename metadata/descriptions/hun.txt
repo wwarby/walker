@@ -1,0 +1,38 @@
+A Walker egy ingyenes, nyílt forráskódú adatmező Garmin órákhoz, kifejezetten mindennapi sétákhoz tervezve — egyetlen letisztult, könnyen olvasható képernyőn jeleníti meg a lépésszámot, a távolságot, a tempót, a pulzust és a kalóriákat.
+
+Megjelenített adatok:
+- Pontos idő (12 vagy 24 órás formátumban)
+- Az aktuális tevékenység átlagos tempója vagy sebessége
+- Az aktuális tevékenység teljes távolsága (km vagy mérföld)
+- Aktuális tempó vagy sebesség (pillanatnyi vagy 5 / 10 / 30 / 60 másodperces mozgóátlag)
+- Tevékenység teljes időtartama (időzítő)
+- Pulzusszám (pillanatnyi vagy 5 / 10 / 30 / 60 másodperces mozgóátlag)
+- Opcionális színkódolt pulzuszóna-jelző (a beállításokban kapcsolható be)
+- Lépésszám az aktuális tevékenységhez és a mai naphoz
+- Kalóriák az aktuális tevékenységhez és a mai naphoz
+- Napi lépéscél folyamatjelző sáv (ha be van állítva napi lépéscél)
+- Akkumulátor töltöttségi szintje színváltós ikonnal
+- Fekete vagy fehér háttér (követi az óra beállításait, vagy sötét mód kényszeríthető az alkalmazás beállításaiban)
+- Távolság- és tempó-mértékegységek (követi az óra beállításait, vagy km / mérföld választható az alkalmazás beállításaiban)
+
+A Walker rögzíti az összes lépést, a körönkénti lépéseket és a km/mérföld/óra átlagos lépésszámot is a Garmin Connect tevékenység-összegzésében, és automatikusan követi az órád mértékegység-, óraformátum- és háttérbeállításait.
+
+A https://paypal.me/wwarby oldalon küldött adományokat hálásan köszönöm, de soha nem kötelezőek.
+
+Telepítési és beállítási útmutató (modellspecifikus lépésekkel):
+https://walker.wwarby.com/#installation
+
+Gyakori kérdések (FAQ):
+https://walker.wwarby.com/#faq
+
+Visszajelzések, funkcióötletek és fordítási javítások mindig szívesen látottak!
+
+Kiemelve a Best Garmin Apps oldalon:
+https://bestgarminapps.com/apps/walker/
+
+Forráskód (MIT licenc):
+https://github.com/wwarby/walker
+
+Köszönetnyilvánítás:
+- A kpaumann által készített RunnersField és az rgergely által készített steps2fit inspirálta.
+- Ikonok: Freepik (https://www.flaticon.com/authors/freepik) és Those Icons (https://www.flaticon.com/authors/those-icons).

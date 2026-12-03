@@ -3,10 +3,11 @@ import Toybox.Lang;
 /* 
  * 260 x 260 FONT GROUP B
  * DEVICES:
- * - fenix 6
- * - fenix 6 Pro
- * - fenix 7
- * - fenix 7 Pro
+ * - fenix 6 / 6 Pro
+ * - fenix 7 / 7 Pro
+ * - fenix 8 Solar 47mm
+ * - fenix 9 Pro Solar 47mm
+ * - Forerunner 955
  */
 
 function getLayout() as Array {
