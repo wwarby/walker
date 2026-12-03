@@ -1,0 +1,4586 @@
+{
+  "last_updated": "2026-12-03T13:17:34.745820Z",
+  "devices": [
+    {
+      "id": "approachs50",
+      "name": "Approach S50",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "56 x 56",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.1",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "approachs60",
+      "name": "Approach S60",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 33",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Watch App": 131072,
+        "Watch Face": 98304,
+        "Widget": 65536
+      },
+      "api_level": "2.4",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "approachs62",
+      "name": "Approach S62",
+      "screen_shape": "round",
+      "screen_resolution": "260 x 260",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "35 x 35",
+      "memory_limits": {
+        "Background": 65536,
+        "Data Field": 131072,
+        "Watch App": 1048576,
+        "Watch Face": 135168,
+        "Widget": 65536
+      },
+      "api_level": "3.0",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "approachs7042mm",
+      "name": "Approach S70 42mm",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.1",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "approachs7047mm",
+      "name": "Approach S70 47mm",
+      "screen_shape": "round",
+      "screen_resolution": "454 x 454",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "70 x 70",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.1",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "approachs7243mm",
+      "name": "Approach S72 43mm",
+      "screen_shape": "round",
+      "screen_resolution": "416 x 416",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "approachs7247mm",
+      "name": "Approach S72 47mm",
+      "screen_shape": "round",
+      "screen_resolution": "454 x 454",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "esc"
+      ],
+      "launcher_icon_size": "65 x 65",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "d2air",
+      "name": "D2 Air",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 32768,
+        "Watch App": 1048576,
+        "Watch Face": 524288,
+        "Widget": 524288
+      },
+      "api_level": "3.2",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "d2airx10",
+      "name": "D2 Air X10",
+      "screen_shape": "round",
+      "screen_resolution": "416 x 416",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "70 x 70",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "d2bravo",
+      "name": "D2 Bravo",
+      "screen_shape": "round",
+      "screen_resolution": "218 x 218",
+      "display_colors": "14",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Data Field": 16384,
+        "Watch App": 65536,
+        "Watch Face": 65536,
+        "Widget": 65536
+      },
+      "api_level": "1.4",
+      "screen_technology": "Memory-In-Pixel (16 colors)"
+    },
+    {
+      "id": "d2bravo-titanium",
+      "name": "D2 Bravo Titanium",
+      "screen_shape": "round",
+      "screen_resolution": "218 x 218",
+      "display_colors": "14",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Data Field": 16384,
+        "Watch App": 65536,
+        "Watch Face": 65536,
+        "Widget": 65536
+      },
+      "api_level": "1.4",
+      "screen_technology": "Memory-In-Pixel (16 colors)"
+    },
+    {
+      "id": "d2charlie",
+      "name": "D2 Charlie",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.0",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "d2delta",
+      "name": "D2 Delta",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.1",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "d2deltapx",
+      "name": "D2 Delta PX",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.1",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "d2deltas",
+      "name": "D2 Delta S",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.1",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "d2mach1",
+      "name": "D2 Mach 1",
+      "screen_shape": "round",
+      "screen_resolution": "416 x 416",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "d2mach2",
+      "name": "D2 Mach 2",
+      "screen_shape": "round",
+      "screen_resolution": "454 x 454",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "65 x 65",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "d2mach2pro",
+      "name": "D2 Mach 2 Pro",
+      "screen_shape": "round",
+      "screen_resolution": "454 x 454",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "65 x 65",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "descentg1",
+      "name": "Descent G1 / G1 Solar",
+      "screen_shape": "semi-octagon",
+      "screen_resolution": "176 x 176",
+      "display_colors": "2",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "62 x 62",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Glance": 32768,
+        "Watch App": 98304,
+        "Watch Face": 65536,
+        "Widget": 65536
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (2 colors)"
+    },
+    {
+      "id": "descentg2",
+      "name": "Descent G2",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.1",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "descentmk1",
+      "name": "Descent Mk1",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.1",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "descentmk2",
+      "name": "Descent Mk2 / Mk2i",
+      "screen_shape": "round",
+      "screen_resolution": "280 x 280",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 32768,
+        "Watch App": 1310720,
+        "Watch Face": 131072,
+        "Widget": 1048576
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "descentmk2s",
+      "name": "Descent Mk2 S",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 32768,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "descentmk343mm",
+      "name": "Descent Mk3 43mm / Mk3i 43mm",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.1",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "descentmk351mm",
+      "name": "Descent Mk3i 51mm",
+      "screen_shape": "round",
+      "screen_resolution": "454 x 454",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.1",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "edge1030",
+      "name": "Edge 1030",
+      "screen_shape": "rectangle",
+      "screen_resolution": "282 x 470",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "start",
+        "lap",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "36 x 36",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "3.3",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "edge1030bontrager",
+      "name": "Edge 1030 / Bontrager",
+      "screen_shape": "rectangle",
+      "screen_resolution": "282 x 470",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "start",
+        "lap",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "36 x 36",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "3.3",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "edge1030plus",
+      "name": "Edge 1030 Plus",
+      "screen_shape": "rectangle",
+      "screen_resolution": "282 x 470",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "start",
+        "lap",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "36 x 36",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "3.3",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "edge1040",
+      "name": "Edge 1040 / 1040 Solar",
+      "screen_shape": "rectangle",
+      "screen_resolution": "282 x 470",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "start",
+        "lap"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "6.0",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "edge1050",
+      "name": "Edge 1050",
+      "screen_shape": "rectangle",
+      "screen_resolution": "480 x 800",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "start",
+        "lap"
+      ],
+      "launcher_icon_size": "68 x 68",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "6.0",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "edge1060",
+      "name": "Edge 1060",
+      "screen_shape": "rectangle",
+      "screen_resolution": "480 x 800",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "lap",
+        "start",
+        "up",
+        "down",
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "62 x 62",
+      "memory_limits": {
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "6.0",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "edge130",
+      "name": "Edge 130",
+      "screen_shape": "rectangle",
+      "screen_resolution": "230 x 303",
+      "display_colors": "2",
+      "touch": false,
+      "buttons": [
+        "lap",
+        "start",
+        "up",
+        "menu",
+        "down"
+      ],
+      "launcher_icon_size": "35 x 35",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768
+      },
+      "api_level": "3.1",
+      "screen_technology": "Transflective Liquid-Crystal (Single Color)"
+    },
+    {
+      "id": "edge130plus",
+      "name": "Edge 130 Plus",
+      "screen_shape": "rectangle",
+      "screen_resolution": "230 x 303",
+      "display_colors": "2",
+      "touch": false,
+      "buttons": [
+        "lap",
+        "start",
+        "up",
+        "menu",
+        "down"
+      ],
+      "launcher_icon_size": "35 x 35",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768
+      },
+      "api_level": "3.2",
+      "screen_technology": "Transflective Liquid-Crystal (Single Color)"
+    },
+    {
+      "id": "edge520plus",
+      "name": "Edge 520 Plus",
+      "screen_shape": "rectangle",
+      "screen_resolution": "200 x 265",
+      "display_colors": "65536",
+      "touch": false,
+      "buttons": [
+        "lap",
+        "start",
+        "up",
+        "down",
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "35 x 35",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "3.1",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "edge530",
+      "name": "Edge 530",
+      "screen_shape": "rectangle",
+      "screen_resolution": "246 x 322",
+      "display_colors": "65536",
+      "touch": false,
+      "buttons": [
+        "lap",
+        "start",
+        "up",
+        "down",
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "35 x 35",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "3.3",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "edge540",
+      "name": "Edge 540 / 540 Solar",
+      "screen_shape": "rectangle",
+      "screen_resolution": "246 x 322",
+      "display_colors": "65536",
+      "touch": false,
+      "buttons": [
+        "lap",
+        "start",
+        "up",
+        "down",
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "35 x 35",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "6.0",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "edge550",
+      "name": "Edge 550",
+      "screen_shape": "rectangle",
+      "screen_resolution": "420 x 600",
+      "display_colors": "65536",
+      "touch": false,
+      "buttons": [
+        "lap",
+        "start",
+        "up",
+        "down",
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "56 x 56",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "6.0",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "edge820",
+      "name": "Edge 820 / Explore",
+      "screen_shape": "rectangle",
+      "screen_resolution": "200 x 265",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "lap",
+        "start",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "35 x 35",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "3.1",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "edge830",
+      "name": "Edge 830",
+      "screen_shape": "rectangle",
+      "screen_resolution": "246 x 322",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "lap",
+        "start",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "35 x 35",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "3.3",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "edge840",
+      "name": "Edge 840 / 840 Solar",
+      "screen_shape": "rectangle",
+      "screen_resolution": "246 x 322",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "lap",
+        "start",
+        "up",
+        "down",
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "35 x 35",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "6.0",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "edge850",
+      "name": "Edge 850",
+      "screen_shape": "rectangle",
+      "screen_resolution": "420 x 600",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "lap",
+        "start",
+        "up",
+        "down",
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "56 x 56",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "6.0",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "edge-1000",
+      "name": "Edge 1000 / Explore",
+      "screen_shape": "rectangle",
+      "screen_resolution": "240 x 400",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "start",
+        "lap",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "36 x 36",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "2.4",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "edge-520",
+      "name": "Edge 520",
+      "screen_shape": "rectangle",
+      "screen_resolution": "200 x 265",
+      "display_colors": "65536",
+      "touch": false,
+      "buttons": [
+        "lap",
+        "start",
+        "up",
+        "down",
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "35 x 35",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Watch App": 262144,
+        "Widget": 262144
+      },
+      "api_level": "2.4",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "edgeexplore",
+      "name": "Edge Explore",
+      "screen_shape": "rectangle",
+      "screen_resolution": "240 x 400",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "start",
+        "lap",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "36 x 36",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "3.1",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "edgeexplore2",
+      "name": "Edge Explore 2",
+      "screen_shape": "rectangle",
+      "screen_resolution": "240 x 400",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "start",
+        "lap"
+      ],
+      "launcher_icon_size": "36 x 36",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "5.1",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "edgeexplore3",
+      "name": "Edge Explore 3",
+      "screen_shape": "rectangle",
+      "screen_resolution": "360 x 640",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "lap",
+        "start"
+      ],
+      "launcher_icon_size": "39 x 39",
+      "memory_limits": {
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "6.0",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "edgeexplore3plus",
+      "name": "Edge Explore 3 Plus",
+      "screen_shape": "rectangle",
+      "screen_resolution": "360 x 640",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "lap",
+        "start"
+      ],
+      "launcher_icon_size": "39 x 39",
+      "memory_limits": {
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "6.0",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "edgemtb",
+      "name": "Edge MTB",
+      "screen_shape": "rectangle",
+      "screen_resolution": "240 x 320",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "lap",
+        "start",
+        "up",
+        "down",
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "36 x 36",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "6.0",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "enduro",
+      "name": "Enduro",
+      "screen_shape": "round",
+      "screen_resolution": "280 x 280",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Glance": 32768,
+        "Watch App": 131072,
+        "Watch Face": 114688,
+        "Widget": 65536
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "enduro3",
+      "name": "Enduro 3",
+      "screen_shape": "round",
+      "screen_resolution": "280 x 280",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "enduro4",
+      "name": "Enduro 4",
+      "screen_shape": "round",
+      "screen_resolution": "280 x 280",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "epix",
+      "name": "epix",
+      "screen_shape": "rectangle",
+      "screen_resolution": "205 x 148",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "esc",
+        "up",
+        "menu",
+        "down"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Data Field": 131072,
+        "Watch App": 1048576,
+        "Watch Face": 1048576,
+        "Widget": 1048576
+      },
+      "api_level": "1.2",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "epix2",
+      "name": "epix (Gen 2) / quatix 7 Sapphire",
+      "screen_shape": "round",
+      "screen_resolution": "416 x 416",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "epix2pro42mm",
+      "name": "epix Pro (Gen 2) 42mm",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "epix2pro47mm",
+      "name": "epix Pro (Gen 2) 47mm / quatix 7 Pro",
+      "screen_shape": "round",
+      "screen_resolution": "416 x 416",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "epix2pro51mm",
+      "name": "epix Pro (Gen 2) 51mm / D2 Mach 1 Pro / tactix 7 \u2013 AMOLED Edition",
+      "screen_shape": "round",
+      "screen_resolution": "454 x 454",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "etrextouch",
+      "name": "eTrex Touch",
+      "screen_shape": "rectangle",
+      "screen_resolution": "240 x 400",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [],
+      "launcher_icon_size": "38 x 33",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 2359296,
+        "Widget": 1048576
+      },
+      "api_level": "5.1",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "fenix3",
+      "name": "f\u0113nix 3 / tactix Bravo / quatix 3",
+      "screen_shape": "round",
+      "screen_resolution": "218 x 218",
+      "display_colors": "14",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Data Field": 16384,
+        "Watch App": 65536,
+        "Watch Face": 65536,
+        "Widget": 65536
+      },
+      "api_level": "1.4",
+      "screen_technology": "Memory-In-Pixel (16 colors)"
+    },
+    {
+      "id": "fenix3-hr",
+      "name": "f\u0113nix 3 HR",
+      "screen_shape": "round",
+      "screen_resolution": "218 x 218",
+      "display_colors": "14",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Data Field": 16384,
+        "Watch App": 65536,
+        "Watch Face": 65536,
+        "Widget": 65536
+      },
+      "api_level": "1.4",
+      "screen_technology": "Memory-In-Pixel (16 colors)"
+    },
+    {
+      "id": "fenix5",
+      "name": "f\u0113nix 5 / quatix 5",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Watch App": 131072,
+        "Watch Face": 98304,
+        "Widget": 65536
+      },
+      "api_level": "3.1",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix5plus",
+      "name": "f\u0113nix 5 Plus",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.3",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix5s",
+      "name": "f\u0113nix 5S",
+      "screen_shape": "round",
+      "screen_resolution": "218 x 218",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "36 x 36",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Watch App": 131072,
+        "Watch Face": 98304,
+        "Widget": 65536
+      },
+      "api_level": "3.1",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix5splus",
+      "name": "f\u0113nix 5S Plus",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.3",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix5x",
+      "name": "f\u0113nix 5X / tactix Charlie",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.1",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix5xplus",
+      "name": "f\u0113nix 5X Plus",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.3",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix6",
+      "name": "f\u0113nix 6 / 6 Solar / 6 Dual Power",
+      "screen_shape": "round",
+      "screen_resolution": "260 x 260",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Glance": 32768,
+        "Watch App": 131072,
+        "Watch Face": 114688,
+        "Widget": 65536
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix6pro",
+      "name": "f\u0113nix 6 Pro / 6 Sapphire / 6 Pro Solar / 6 Pro Dual Power / quatix 6",
+      "screen_shape": "round",
+      "screen_resolution": "260 x 260",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 32768,
+        "Watch App": 1310720,
+        "Watch Face": 114688,
+        "Widget": 1048576
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix6s",
+      "name": "f\u0113nix 6S / 6S Solar / 6S Dual Power",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Glance": 32768,
+        "Watch App": 131072,
+        "Watch Face": 98304,
+        "Widget": 65536
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix6spro",
+      "name": "f\u0113nix 6S Pro / 6S Sapphire / 6S Pro Solar / 6S Pro Dual Power",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 32768,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix6xpro",
+      "name": "f\u0113nix 6X Pro / 6X Sapphire / 6X Pro Solar / tactix Delta Sapphire / Delta Solar / Delta Solar - Ballistics Edition / quatix 6X / 6X Solar / 6X Dual Power",
+      "screen_shape": "round",
+      "screen_resolution": "280 x 280",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 32768,
+        "Watch App": 1310720,
+        "Watch Face": 131072,
+        "Widget": 1048576
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix7",
+      "name": "f\u0113nix 7 / quatix 7",
+      "screen_shape": "round",
+      "screen_resolution": "260 x 260",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix7pro",
+      "name": "f\u0113nix 7 Pro",
+      "screen_shape": "round",
+      "screen_resolution": "260 x 260",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix7pronowifi",
+      "name": "f\u0113nix 7 Pro - Solar Edition (no Wi-Fi)",
+      "screen_shape": "round",
+      "screen_resolution": "260 x 260",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix7s",
+      "name": "f\u0113nix 7S",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix7spro",
+      "name": "f\u0113nix 7S Pro",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix7x",
+      "name": "f\u0113nix 7X / tactix 7 / quatix 7X Solar / Enduro 2",
+      "screen_shape": "round",
+      "screen_resolution": "280 x 280",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix7xpro",
+      "name": "f\u0113nix 7X Pro",
+      "screen_shape": "round",
+      "screen_resolution": "280 x 280",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix7xpronowifi",
+      "name": "f\u0113nix 7X Pro - Solar Edition (no Wi-Fi)",
+      "screen_shape": "round",
+      "screen_resolution": "280 x 280",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix843mm",
+      "name": "f\u0113nix 8 43mm",
+      "screen_shape": "round",
+      "screen_resolution": "416 x 416",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "fenix847mm",
+      "name": "f\u0113nix 8 47mm / 51mm / tactix 8 47mm / 51mm / quatix 8 47mm / 51mm",
+      "screen_shape": "round",
+      "screen_resolution": "454 x 454",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "65 x 65",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "fenix8pro47mm",
+      "name": "f\u0113nix 8 Pro 47mm / 51mm / MicroLED / quatix 8 Pro 47mm / 51mm",
+      "screen_shape": "round",
+      "screen_resolution": "454 x 454",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "65 x 65",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "fenix8solar47mm",
+      "name": "f\u0113nix 8 Solar 47mm",
+      "screen_shape": "round",
+      "screen_resolution": "260 x 260",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix8solar51mm",
+      "name": "f\u0113nix 8 Solar 51mm / tactix 8 Solar 51mm",
+      "screen_shape": "round",
+      "screen_resolution": "280 x 280",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix943mm",
+      "name": "f\u0113nix 9 43mm",
+      "screen_shape": "round",
+      "screen_resolution": "416 x 416",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "fenix947mm",
+      "name": "f\u0113nix 9 47mm / 51mm",
+      "screen_shape": "round",
+      "screen_resolution": "454 x 454",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "65 x 65",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "fenix9pro43mm",
+      "name": "f\u0113nix 9 Pro 43mm",
+      "screen_shape": "round",
+      "screen_resolution": "416 x 416",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "fenix9pro47mm",
+      "name": "f\u0113nix 9 Pro 47mm",
+      "screen_shape": "round",
+      "screen_resolution": "454 x 454",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "65 x 65",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "fenix9pro51mm",
+      "name": "f\u0113nix 9 Pro 51mm",
+      "screen_shape": "round",
+      "screen_resolution": "466 x 466",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "65 x 65",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "fenix9prosolar47mm",
+      "name": "f\u0113nix 9 Pro Solar 47mm",
+      "screen_shape": "round",
+      "screen_resolution": "260 x 260",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenix9prosolar51mm",
+      "name": "f\u0113nix 9 Pro Solar 51mm",
+      "screen_shape": "round",
+      "screen_resolution": "280 x 280",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenixchronos",
+      "name": "f\u0113nix Chronos",
+      "screen_shape": "round",
+      "screen_resolution": "218 x 218",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "36 x 36",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Watch App": 131072,
+        "Watch Face": 98304,
+        "Widget": 65536
+      },
+      "api_level": "3.1",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fenixe",
+      "name": "f\u0113nix E",
+      "screen_shape": "round",
+      "screen_resolution": "416 x 416",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "fr165",
+      "name": "Forerunner 165",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "54 x 54",
+      "memory_limits": {
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "fr165m",
+      "name": "Forerunner 165 Music",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "54 x 54",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "fr170",
+      "name": "Forerunner 170",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "54 x 54",
+      "memory_limits": {
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "fr170m",
+      "name": "Forerunner 170 Music",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "54 x 54",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "fr230",
+      "name": "Forerunner 230",
+      "screen_shape": "semi-round",
+      "screen_resolution": "215 x 180",
+      "display_colors": "14",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "down",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Data Field": 16384,
+        "Watch App": 65536,
+        "Watch Face": 65536,
+        "Widget": 65536
+      },
+      "api_level": "1.4",
+      "screen_technology": "Memory-In-Pixel (16 colors)"
+    },
+    {
+      "id": "fr235",
+      "name": "Forerunner 235",
+      "screen_shape": "semi-round",
+      "screen_resolution": "215 x 180",
+      "display_colors": "14",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Data Field": 16384,
+        "Watch App": 65536,
+        "Watch Face": 65536,
+        "Widget": 65536
+      },
+      "api_level": "1.4",
+      "screen_technology": "Memory-In-Pixel (16 colors)"
+    },
+    {
+      "id": "fr245",
+      "name": "Forerunner 245",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Glance": 32768,
+        "Watch App": 131072,
+        "Watch Face": 98304,
+        "Widget": 65536
+      },
+      "api_level": "3.3",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fr245m",
+      "name": "Forerunner 245 Music",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 32768,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.3",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fr255",
+      "name": "Forerunner 255",
+      "screen_shape": "round",
+      "screen_resolution": "260 x 260",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 524288,
+        "Watch Face": 131072,
+        "Widget": 524288
+      },
+      "api_level": "5.2",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fr255m",
+      "name": "Forerunner 255 Music",
+      "screen_shape": "round",
+      "screen_resolution": "260 x 260",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fr255s",
+      "name": "Forerunner 255s",
+      "screen_shape": "round",
+      "screen_resolution": "218 x 218",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 524288,
+        "Watch Face": 131072,
+        "Widget": 524288
+      },
+      "api_level": "5.2",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fr255sm",
+      "name": "Forerunner 255s Music",
+      "screen_shape": "round",
+      "screen_resolution": "218 x 218",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fr265",
+      "name": "Forerunner 265",
+      "screen_shape": "round",
+      "screen_resolution": "416 x 416",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "fr265s",
+      "name": "Forerunner 265s",
+      "screen_shape": "round",
+      "screen_resolution": "360 x 360",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "fr45",
+      "name": "Forerunner 45",
+      "screen_shape": "round",
+      "screen_resolution": "208 x 208",
+      "display_colors": "8",
+      "touch": false,
+      "buttons": [],
+      "launcher_icon_size": "65 x 65",
+      "memory_limits": {
+        "Watch Face": 49152
+      },
+      "api_level": "1.4",
+      "screen_technology": "Memory-In-Pixel (8 colors)"
+    },
+    {
+      "id": "fr55",
+      "name": "Forerunner 55",
+      "screen_shape": "round",
+      "screen_resolution": "208 x 208",
+      "display_colors": "8",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "35 x 35",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Glance": 32768,
+        "Watch App": 131072,
+        "Watch Face": 98304,
+        "Widget": 65536
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (8 colors)"
+    },
+    {
+      "id": "fr57042mm",
+      "name": "Forerunner 570 42mm",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "54 x 54",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "fr57047mm",
+      "name": "Forerunner 570 47mm",
+      "screen_shape": "round",
+      "screen_resolution": "454 x 454",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "65 x 65",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "fr630",
+      "name": "Forerunner 630",
+      "screen_shape": "semi-round",
+      "screen_resolution": "215 x 180",
+      "display_colors": "14",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "lap",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Data Field": 16384,
+        "Watch App": 65536,
+        "Watch Face": 65536,
+        "Widget": 65536
+      },
+      "api_level": "1.4",
+      "screen_technology": "Memory-In-Pixel (16 colors)"
+    },
+    {
+      "id": "fr645",
+      "name": "Forerunner 645",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Watch App": 131072,
+        "Watch Face": 98304,
+        "Widget": 65536
+      },
+      "api_level": "3.1",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fr645m",
+      "name": "Forerunner 645 Music",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 65536,
+        "Watch App": 1048576,
+        "Watch Face": 98304,
+        "Widget": 524288
+      },
+      "api_level": "3.2",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fr70",
+      "name": "Forerunner 70",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "54 x 54",
+      "memory_limits": {
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "fr735xt",
+      "name": "Forerunner 735xt",
+      "screen_shape": "semi-round",
+      "screen_resolution": "215 x 180",
+      "display_colors": "14",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Watch App": 131072,
+        "Watch Face": 65536,
+        "Widget": 65536
+      },
+      "api_level": "2.4",
+      "screen_technology": "Memory-In-Pixel (16 colors)"
+    },
+    {
+      "id": "fr745",
+      "name": "Forerunner 745",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 32768,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.3",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fr920xt",
+      "name": "Forerunner 920XT",
+      "screen_shape": "rectangle",
+      "screen_resolution": "205 x 148",
+      "display_colors": "14",
+      "touch": false,
+      "buttons": [
+        "menu",
+        "enter",
+        "esc",
+        "up",
+        "down",
+        "mode"
+      ],
+      "launcher_icon_size": "65 x 65",
+      "memory_limits": {
+        "Data Field": 16384,
+        "Watch App": 65536,
+        "Watch Face": 65536,
+        "Widget": 65536
+      },
+      "api_level": "1.4",
+      "screen_technology": "Memory-In-Pixel (16 colors)"
+    },
+    {
+      "id": "fr935",
+      "name": "Forerunner 935",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Watch App": 131072,
+        "Watch Face": 98304,
+        "Widget": 65536
+      },
+      "api_level": "3.1",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fr945",
+      "name": "Forerunner 945",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 32768,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.3",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fr945lte",
+      "name": "Forerunner 945 LTE",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 32768,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fr955",
+      "name": "Forerunner 955 / Solar",
+      "screen_shape": "round",
+      "screen_resolution": "260 x 260",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "fr965",
+      "name": "Forerunner 965",
+      "screen_shape": "round",
+      "screen_resolution": "454 x 454",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "65 x 65",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "fr970",
+      "name": "Forerunner 970",
+      "screen_shape": "round",
+      "screen_resolution": "454 x 454",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "65 x 65",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "garminswim2",
+      "name": "Garmin Swim 2",
+      "screen_shape": "round",
+      "screen_resolution": "208 x 208",
+      "display_colors": "8",
+      "touch": false,
+      "buttons": [],
+      "launcher_icon_size": "65 x 65",
+      "memory_limits": {
+        "Watch Face": 49152
+      },
+      "api_level": "1.4",
+      "screen_technology": "Memory-In-Pixel (8 colors)"
+    },
+    {
+      "id": "gpsmap66",
+      "name": "GPSMAP 66s / 66i / 66sr / 66st",
+      "screen_shape": "rectangle",
+      "screen_resolution": "240 x 400",
+      "display_colors": "65536",
+      "touch": false,
+      "buttons": [
+        "upLeft",
+        "up",
+        "upRight",
+        "left",
+        "right",
+        "downLeft",
+        "down",
+        "downRight",
+        "zin",
+        "zout",
+        "find",
+        "page",
+        "menu",
+        "esc",
+        "enter"
+      ],
+      "launcher_icon_size": "38 x 33",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 2359296,
+        "Widget": 1048576
+      },
+      "api_level": "3.1",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "gpsmap67",
+      "name": "GPSMAP 67 / 67i",
+      "screen_shape": "rectangle",
+      "screen_resolution": "240 x 400",
+      "display_colors": "65536",
+      "touch": false,
+      "buttons": [
+        "upLeft",
+        "up",
+        "upRight",
+        "left",
+        "right",
+        "downLeft",
+        "down",
+        "downRight",
+        "zin",
+        "zout",
+        "find",
+        "page",
+        "menu",
+        "esc",
+        "enter"
+      ],
+      "launcher_icon_size": "38 x 33",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 2359296,
+        "Widget": 1048576
+      },
+      "api_level": "3.2",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "gpsmap86",
+      "name": "GPSMAP 86s / 86sc / 86i / 86sci",
+      "screen_shape": "rectangle",
+      "screen_resolution": "240 x 400",
+      "display_colors": "65536",
+      "touch": false,
+      "buttons": [
+        "upLeft",
+        "up",
+        "upRight",
+        "left",
+        "right",
+        "downLeft",
+        "down",
+        "downRight",
+        "zin",
+        "zout",
+        "find",
+        "page",
+        "menu",
+        "esc",
+        "enter"
+      ],
+      "launcher_icon_size": "38 x 33",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 2359296,
+        "Widget": 1048576
+      },
+      "api_level": "3.0",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "gpsmaph1",
+      "name": "GPSMAP H1 / H1i Plus",
+      "screen_shape": "rectangle",
+      "screen_resolution": "282 x 470",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "upLeft",
+        "up",
+        "upRight",
+        "left",
+        "right",
+        "downLeft",
+        "down",
+        "downRight",
+        "zin",
+        "zout",
+        "find",
+        "page",
+        "menu",
+        "esc",
+        "enter"
+      ],
+      "launcher_icon_size": "32 x 32",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 2359296,
+        "Widget": 2359296
+      },
+      "api_level": "5.0",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "instinct2",
+      "name": "Instinct 2 / Solar / Dual Power / d\u0113zl Edition",
+      "screen_shape": "semi-octagon",
+      "screen_resolution": "176 x 176",
+      "display_colors": "2",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "62 x 62",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Glance": 32768,
+        "Watch App": 98304,
+        "Watch Face": 65536,
+        "Widget": 65536
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (2 colors)"
+    },
+    {
+      "id": "instinct2s",
+      "name": "Instinct 2S / Solar / Dual Power",
+      "screen_shape": "semi-octagon",
+      "screen_resolution": "163 x 156",
+      "display_colors": "2",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "54 x 54",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Glance": 32768,
+        "Watch App": 98304,
+        "Watch Face": 65536,
+        "Widget": 65536
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (2 colors)"
+    },
+    {
+      "id": "instinct2x",
+      "name": "Instinct 2X Solar",
+      "screen_shape": "semi-octagon",
+      "screen_resolution": "176 x 176",
+      "display_colors": "2",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "62 x 62",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Glance": 32768,
+        "Watch App": 98304,
+        "Watch Face": 65536,
+        "Widget": 65536
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (2 colors)"
+    },
+    {
+      "id": "instinct3amoled45mm",
+      "name": "Instinct 3 AMOLED 45mm",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "instinct3amoled50mm",
+      "name": "Instinct 3 AMOLED 50mm",
+      "screen_shape": "round",
+      "screen_resolution": "416 x 416",
+      "display_colors": "65536",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "instinct3solar45mm",
+      "name": "Instinct 3 Solar 45mm / 50mm",
+      "screen_shape": "semi-octagon",
+      "screen_resolution": "176 x 176",
+      "display_colors": "2",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "62 x 62",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Glance": 32768,
+        "Watch App": 131072,
+        "Watch Face": 65536,
+        "Widget": 131072
+      },
+      "api_level": "6.0",
+      "screen_technology": "Memory-In-Pixel (2 colors)"
+    },
+    {
+      "id": "instinctcrossover",
+      "name": "Instinct Crossover",
+      "screen_shape": "semi-octagon",
+      "screen_resolution": "176 x 176",
+      "display_colors": "2",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "26 x 26",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Glance": 32768,
+        "Watch App": 98304,
+        "Watch Face": 65536,
+        "Widget": 65536
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (2 colors)"
+    },
+    {
+      "id": "instinctcrossoveramoled",
+      "name": "Instinct Crossover AMOLED",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "38 x 38",
+      "memory_limits": {
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "instincte40mm",
+      "name": "Instinct E 40mm",
+      "screen_shape": "semi-octagon",
+      "screen_resolution": "166 x 166",
+      "display_colors": "2",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "52 x 52",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Glance": 32768,
+        "Watch App": 131072,
+        "Watch Face": 65536,
+        "Widget": 131072
+      },
+      "api_level": "6.0",
+      "screen_technology": "Memory-In-Pixel (2 colors)"
+    },
+    {
+      "id": "instincte45mm",
+      "name": "Instinct E 45mm",
+      "screen_shape": "semi-octagon",
+      "screen_resolution": "176 x 176",
+      "display_colors": "2",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "62 x 62",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Glance": 32768,
+        "Watch App": 131072,
+        "Watch Face": 65536,
+        "Widget": 131072
+      },
+      "api_level": "6.0",
+      "screen_technology": "Memory-In-Pixel (2 colors)"
+    },
+    {
+      "id": "legacyherocaptainmarvel",
+      "name": "Captain Marvel",
+      "screen_shape": "round",
+      "screen_resolution": "218 x 218",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "30 x 30",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 32768,
+        "Watch App": 1048576,
+        "Watch Face": 524288,
+        "Widget": 524288
+      },
+      "api_level": "3.3",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "legacyherofirstavenger",
+      "name": "First Avenger",
+      "screen_shape": "round",
+      "screen_resolution": "260 x 260",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "35 x 35",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 32768,
+        "Watch App": 1048576,
+        "Watch Face": 524288,
+        "Widget": 524288
+      },
+      "api_level": "3.3",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "legacysagadarthvader",
+      "name": "Darth Vader",
+      "screen_shape": "round",
+      "screen_resolution": "260 x 260",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "35 x 35",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 32768,
+        "Watch App": 1048576,
+        "Watch Face": 524288,
+        "Widget": 524288
+      },
+      "api_level": "3.3",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "legacysagarey",
+      "name": "Rey",
+      "screen_shape": "round",
+      "screen_resolution": "218 x 218",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "30 x 30",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 32768,
+        "Watch App": 1048576,
+        "Watch Face": 524288,
+        "Widget": 524288
+      },
+      "api_level": "3.3",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "marq2",
+      "name": "MARQ (Gen 2) Athlete / Adventurer / Captain / Golfer / Carbon Edition / Commander - Carbon Edition",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "marq2aviator",
+      "name": "MARQ (Gen 2) Aviator",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "marq3",
+      "name": "MARQ (Gen 3) Athlete / Adventurer / Aviator / Commander / Golfer / Diver",
+      "screen_shape": "round",
+      "screen_resolution": "454 x 454",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "65 x 65",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 131072,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "marqadventurer",
+      "name": "MARQ Adventurer",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 32768,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "marqathlete",
+      "name": "MARQ Athlete",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 32768,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "marqaviator",
+      "name": "MARQ Aviator",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 32768,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "marqcaptain",
+      "name": "MARQ Captain / MARQ Captain: American Magic Edition",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 32768,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "marqcommander",
+      "name": "MARQ Commander",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 32768,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "marqdriver",
+      "name": "MARQ Driver",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 32768,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "marqexpedition",
+      "name": "MARQ Expedition",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 32768,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "marqgolfer",
+      "name": "MARQ Golfer",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": false,
+      "buttons": [
+        "enter",
+        "up",
+        "menu",
+        "down",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 32768,
+        "Data Field": 131072,
+        "Glance": 32768,
+        "Watch App": 1310720,
+        "Watch Face": 98304,
+        "Widget": 1048576
+      },
+      "api_level": "3.4",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "montana7xx",
+      "name": "Montana 7 Series",
+      "screen_shape": "rectangle",
+      "screen_resolution": "480 x 800",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "menu",
+        "esc",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 2359296,
+        "Widget": 1048576
+      },
+      "api_level": "3.2",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "oregon7xx",
+      "name": "Oregon 7 Series",
+      "screen_shape": "rectangle",
+      "screen_resolution": "240 x 400",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "54 x 54",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 2359296,
+        "Widget": 1048576
+      },
+      "api_level": "3.0",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "rino7xx",
+      "name": "Rino 7 Series",
+      "screen_shape": "rectangle",
+      "screen_resolution": "240 x 400",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "54 x 54",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 131072,
+        "Watch App": 2359296,
+        "Widget": 1048576
+      },
+      "api_level": "3.0",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "venu",
+      "name": "Venu",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 32768,
+        "Watch App": 1048576,
+        "Watch Face": 524288,
+        "Widget": 524288
+      },
+      "api_level": "3.3",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "venu2",
+      "name": "Venu 2",
+      "screen_shape": "round",
+      "screen_resolution": "416 x 416",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "70 x 70",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "venu2plus",
+      "name": "Venu 2 Plus",
+      "screen_shape": "round",
+      "screen_resolution": "416 x 416",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "70 x 70",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "venu2s",
+      "name": "Venu 2S",
+      "screen_shape": "round",
+      "screen_resolution": "360 x 360",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "61 x 61",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "venu3",
+      "name": "Venu 3",
+      "screen_shape": "round",
+      "screen_resolution": "454 x 454",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "70 x 70",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "venu3s",
+      "name": "Venu 3S",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "70 x 70",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "venu441mm",
+      "name": "Venu 4 41mm",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "esc"
+      ],
+      "launcher_icon_size": "54 x 54",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "venu445mm",
+      "name": "Venu 4 45mm / D2 Air X15",
+      "screen_shape": "round",
+      "screen_resolution": "454 x 454",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "esc"
+      ],
+      "launcher_icon_size": "65 x 65",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "venud",
+      "name": "Venu Mercedes-Benz Collection",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "60 x 60",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 32768,
+        "Watch App": 1048576,
+        "Watch Face": 524288,
+        "Widget": 524288
+      },
+      "api_level": "3.3",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "venusq",
+      "name": "Venu Sq",
+      "screen_shape": "rectangle",
+      "screen_resolution": "240 x 240",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "36 x 36",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Watch App": 131072,
+        "Watch Face": 98304,
+        "Widget": 65536
+      },
+      "api_level": "3.3",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "venusq2",
+      "name": "Venu Sq 2",
+      "screen_shape": "rectangle",
+      "screen_resolution": "320 x 360",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "venusq2m",
+      "name": "Venu Sq 2 Music",
+      "screen_shape": "rectangle",
+      "screen_resolution": "320 x 360",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 40",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "venusqm",
+      "name": "Venu Sq. Music Edition",
+      "screen_shape": "rectangle",
+      "screen_resolution": "240 x 240",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "36 x 36",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 32768,
+        "Watch App": 1048576,
+        "Watch Face": 524288,
+        "Widget": 524288
+      },
+      "api_level": "3.3",
+      "screen_technology": "Transflective Liquid-Crystal (High Color)"
+    },
+    {
+      "id": "venux1",
+      "name": "Venu X1",
+      "screen_shape": "rectangle",
+      "screen_resolution": "448 x 486",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "esc"
+      ],
+      "launcher_icon_size": "65 x 65",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "vivoactive",
+      "name": "v\u00edvoactive",
+      "screen_shape": "rectangle",
+      "screen_resolution": "205 x 148",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "menu",
+        "enter",
+        "esc"
+      ],
+      "launcher_icon_size": "61 x 43",
+      "memory_limits": {
+        "Data Field": 16384,
+        "Watch App": 65536,
+        "Watch Face": 65536,
+        "Widget": 65536
+      },
+      "api_level": "1.4",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "vivoactive3",
+      "name": "v\u00edvoactive 3",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter"
+      ],
+      "launcher_icon_size": "40 x 33",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Watch App": 131072,
+        "Watch Face": 98304,
+        "Widget": 65536
+      },
+      "api_level": "3.1",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "vivoactive3d",
+      "name": "v\u00edvoactive 3 Mercedes-Benz Collection",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter"
+      ],
+      "launcher_icon_size": "40 x 33",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Watch App": 131072,
+        "Watch Face": 98304,
+        "Widget": 65536
+      },
+      "api_level": "3.0",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "vivoactive3m",
+      "name": "v\u00edvoactive 3 Music",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter"
+      ],
+      "launcher_icon_size": "40 x 33",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 32768,
+        "Watch App": 1048576,
+        "Watch Face": 98304,
+        "Widget": 524288
+      },
+      "api_level": "3.2",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "vivoactive3mlte",
+      "name": "v\u00edvoactive 3 Music LTE",
+      "screen_shape": "round",
+      "screen_resolution": "240 x 240",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter"
+      ],
+      "launcher_icon_size": "40 x 33",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 32768,
+        "Watch App": 1048576,
+        "Watch Face": 98304,
+        "Widget": 524288
+      },
+      "api_level": "3.1",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "vivoactive4",
+      "name": "v\u00edvoactive 4",
+      "screen_shape": "round",
+      "screen_resolution": "260 x 260",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "35 x 35",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 32768,
+        "Watch App": 1048576,
+        "Watch Face": 524288,
+        "Widget": 524288
+      },
+      "api_level": "3.3",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "vivoactive4s",
+      "name": "v\u00edvoactive 4S",
+      "screen_shape": "round",
+      "screen_resolution": "218 x 218",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "30 x 30",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 32768,
+        "Watch App": 1048576,
+        "Watch Face": 524288,
+        "Widget": 524288
+      },
+      "api_level": "3.3",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    },
+    {
+      "id": "vivoactive5",
+      "name": "v\u00edvoactive 5",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "56 x 56",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "5.2",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "vivoactive6",
+      "name": "v\u00edvoactive 6",
+      "screen_shape": "round",
+      "screen_resolution": "390 x 390",
+      "display_colors": "65536",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "esc"
+      ],
+      "launcher_icon_size": "54 x 54",
+      "memory_limits": {
+        "Audio Content Provider": 524288,
+        "Background": 65536,
+        "Data Field": 262144,
+        "Glance": 65536,
+        "Watch App": 786432,
+        "Watch Face": 131072,
+        "Widget": 786432
+      },
+      "api_level": "6.0",
+      "screen_technology": "AMOLED"
+    },
+    {
+      "id": "vivoactive-hr",
+      "name": "v\u00edvoactive HR",
+      "screen_shape": "rectangle",
+      "screen_resolution": "148 x 205",
+      "display_colors": "64",
+      "touch": true,
+      "buttons": [
+        "enter",
+        "menu",
+        "esc"
+      ],
+      "launcher_icon_size": "40 x 33",
+      "memory_limits": {
+        "Background": 32768,
+        "Data Field": 32768,
+        "Watch App": 131072,
+        "Watch Face": 65536,
+        "Widget": 65536
+      },
+      "api_level": "2.4",
+      "screen_technology": "Memory-In-Pixel (64 colors)"
+    }
+  ]
+}
