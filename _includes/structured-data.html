@@ -1,0 +1,86 @@
+{%- comment -%}
+  JSON-LD for search engines: the site, its author, the app itself (with its
+  Connect IQ Store rating from _data/store.yml) and the FAQ. Uses variables
+  assigned at the top of index.html (store_url, latest_version, faq_items).
+{%- endcomment -%}
+{%- assign site_url = site.url | append: '/' %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "{{ site_url }}#website",
+        "url": "{{ site_url }}",
+        "name": "Walker",
+        "description": {{ page_desc | jsonify }},
+        "inLanguage": "en",
+        "publisher": { "@id": "{{ site_url }}#author" }
+      },
+      {
+        "@type": "Person",
+        "@id": "{{ site_url }}#author",
+        "name": "William Warby",
+        "url": "https://wwarby.com",
+        "sameAs": ["https://github.com/wwarby"]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "{{ site_url }}#app",
+        "name": "Walker",
+        "alternateName": "Walker data field for Garmin",
+        "description": {{ page_desc | jsonify }},
+        "url": "{{ site_url }}",
+        "mainEntityOfPage": { "@id": "{{ site_url }}#website" },
+        "image": "{{ site.url }}/assets/site/img/og.jpg",
+        "screenshot": [
+          {%- for i in (1..5) %}
+          "{{ site.url }}/assets/site/img/watch-{{ i }}.webp"{% unless forloop.last %},{% endunless %}
+          {%- endfor %}
+        ],
+        "applicationCategory": "HealthApplication",
+        "applicationSubCategory": "Garmin Connect IQ data field",
+        "operatingSystem": "Garmin Connect IQ",
+        "softwareVersion": {{ latest_version | jsonify }},
+        "releaseNotes": "{{ site_url }}#changelog",
+        "downloadUrl": "{{ store_url }}",
+        "installUrl": "{{ store_url }}",
+        "isAccessibleForFree": true,
+        "license": "https://opensource.org/licenses/MIT",
+        "author": { "@id": "{{ site_url }}#author" },
+        "sameAs": ["{{ store_url }}", "https://github.com/wwarby/walker"],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "{{ store_url }}"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": {{ site.data.store.rating | jsonify }},
+          "ratingCount": {{ site.data.store.reviews | jsonify }},
+          "bestRating": 5,
+          "worstRating": 1
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "{{ site_url }}#faq",
+        "mainEntity": [
+          {%- for item in faq_items offset: 1 -%}
+            {%- assign q = item | split: '**' | first | strip -%}
+            {%- assign a = item | remove_first: q | remove_first: '**' | replace: '
+  - ', '
+- ' | strip | markdownify | strip_html | normalize_whitespace | strip %}
+          {
+            "@type": "Question",
+            "name": {{ q | jsonify }},
+            "acceptedAnswer": { "@type": "Answer", "text": {{ a | jsonify }} }
+          }{% unless forloop.last %},{% endunless %}
+          {%- endfor %}
+        ]
+      }
+    ]
+  }
+  </script>

@@ -57,6 +57,14 @@ Update the permanent store metadata text files in `metadata/`:
 - [metadata/description.txt](file:///Users/wwarby/GIT/walker/metadata/description.txt)
 - [metadata/whatsnew.txt](file:///Users/wwarby/GIT/walker/metadata/whatsnew.txt) (user-facing, non-technical release notes)
 
+### 7. Refresh Store Figures on the Website
+The website hero and its structured data (Google star ratings) show the Connect IQ Store rating, review count and downloads from [_data/store.yml](file:///Users/wwarby/GIT/walker/_data/store.yml). Refresh them:
+```bash
+curl -s https://apps.garmin.com/api/appsLibraryExternalServices/api/asw/apps/6cfd1ea6-e841-4c6a-98d2-b87a0b68ee74 \
+  | python3 -c "import json,sys; d=json.load(sys.stdin); print(f\"rating: {d['averageRating']}\nreviews: {d['reviewCount']}\ndownloads: {d['downloadCount']}\")"
+```
+Copy the three values into `_data/store.yml` and include it in the release commit.
+
 ---
 
 ## PART 2: RELEASE EXECUTION & PUBLICATION
@@ -66,7 +74,7 @@ Perform this part to compile, commit, push, create a GitHub release, and upload/
 ### 1. Commit and Merge Changes
 - Commit your local preparation changes to a feature branch (e.g. `release/vX.Y.Z`):
   ```bash
-  git add manifest.xml README.md metadata/description.txt metadata/whatsnew.txt
+  git add manifest.xml README.md metadata/description.txt metadata/whatsnew.txt _data/store.yml
   git commit -m "chore: prepare release vX.Y.Z"
   ```
 - Push and raise a pull request:
