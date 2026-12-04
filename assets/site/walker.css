@@ -175,11 +175,6 @@ strong { font-weight: 650; }
   background: linear-gradient(140deg, rgba(255,255,255,.14), transparent 38%);
 }
 .screen { width: 100%; height: 100%; border-radius: 50%; display: block; overflow: hidden; }
-.watch-btn { position: absolute; width: 4.5%; height: 11%; border-radius: 6px; background: linear-gradient(90deg, #1b1e1d, #5b625e, #1b1e1d); }
-.watch-btn--tl { left: -2.6%; top: 22%; transform: rotate(-28deg); }
-.watch-btn--bl { left: -2.6%; bottom: 22%; transform: rotate(28deg); }
-.watch-btn--tr { right: -2.6%; top: 22%; transform: rotate(28deg); }
-.watch-btn--br { right: -2.6%; bottom: 22%; transform: rotate(-28deg); }
 
 .screen text { font-family: "Roboto Condensed", "Arial Narrow", Arial, sans-serif; font-weight: 700; }
 .screen .s-bg { fill: #000; }
