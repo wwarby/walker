@@ -158,6 +158,34 @@ strong { font-weight: 650; }
 .watch--hero { --watch: clamp(260px, 36vw, 430px); animation: float 7s ease-in-out infinite; }
 .watch--explore { --watch: clamp(260px, 32vw, 400px); }
 @keyframes float { 50% { transform: translateY(-12px) rotate(-1deg); } }
+/* Case details behind the bezel: strap, lugs and side buttons (Garmin-style: three left, two right) */
+.watch-strap {
+  pointer-events: none;
+  position: absolute; left: 29%; right: 29%; top: -24%; bottom: -24%; border-radius: 14px;
+  background: linear-gradient(90deg, #121513, #262c29 18%, #2e3431 50%, #262c29 82%, #121513);
+  -webkit-mask-image: linear-gradient(transparent, #000 30%, #000 70%, transparent);
+          mask-image: linear-gradient(transparent, #000 30%, #000 70%, transparent);
+}
+.watch-lugs {
+  pointer-events: none;
+  position: absolute; left: 24%; right: 24%; top: -6%; bottom: -6%; border-radius: 22% / 12%;
+  background: linear-gradient(90deg, #1c201e, #5f6763 22%, #3b413e 50%, #5f6763 78%, #1c201e);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.08);
+}
+.watch-btn {
+  pointer-events: none;
+  position: absolute; left: 50%; top: 50%;
+  width: 7%; height: 11.5%; margin: -5.75% 0 0 -3.5%;
+  transform: rotate(var(--a)) translateX(calc(var(--watch) * .5));
+  border-radius: 2px 7px 7px 2px;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 3px, rgba(0,0,0,.22) 3px 4px) 60% 0 / 40% 100% no-repeat,
+    linear-gradient(#171a19, #6d7571 28%, #4a514d 55%, #141716);
+  box-shadow: inset -1px 0 0 rgba(255,255,255,.12), 0 2px 4px rgba(0,0,0,.5);
+}
+.watch-btn--start { background:
+    linear-gradient(90deg, transparent 72%, var(--lime) 72% 84%, transparent 84%),
+    linear-gradient(#171a19, #6d7571 28%, #4a514d 55%, #141716); }
 .watch-bezel {
   position: absolute; inset: 0; border-radius: 50%;
   padding: 7.5%;
