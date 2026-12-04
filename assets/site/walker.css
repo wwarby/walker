@@ -450,6 +450,8 @@ strong { font-weight: 650; }
 .footer .brand { color: var(--text-d); margin-bottom: 14px; }
 .footer a { color: var(--text-d); text-underline-offset: 3px; }
 .credits p + p { margin-top: 8px; }
+.footer .byline { color: var(--text-d); margin-bottom: 8px; }
+.footer .byline a { font-weight: 600; }
 
 /* ───────── Responsive ───────── */
 @media (max-width: 1000px) {
