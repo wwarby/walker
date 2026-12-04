@@ -83,7 +83,7 @@ layout: null
         <span class="brand-mark" aria-hidden="true"><img src="assets/site/img/icon.png" alt="" width="28" height="28"></span>
         <span>Walker</span>
       </a>
-      <nav class="nav-links" aria-label="Sections">
+      <nav class="nav-links" id="nav-links" aria-label="Sections">
         <a href="#features">Features</a>
         <a href="#screenshots">Screens</a>
         <a href="#installation">Setup</a>
@@ -92,6 +92,7 @@ layout: null
         <a href="#changelog">Changelog</a>
       </nav>
       <a class="btn btn--sm btn--accent" href="{{ store_url }}" target="_blank" rel="noopener">Get it free</a>
+      <button type="button" class="nav-menu" aria-expanded="false" aria-controls="nav-links" data-nav-menu><span class="visually-hidden">Menu</span><span class="nav-menu-bars" aria-hidden="true"></span></button>
     </div>
   </header>
 
@@ -108,8 +109,10 @@ layout: null
             <a class="store-badge" href="{{ store_url }}" target="_blank" rel="noopener"><img src="supporting-files/available-connect-iq-badge.svg" alt="Available on Garmin Connect IQ" width="270" height="56"></a>
             <a class="btn btn--ghost" href="#installation">How to set it up <span aria-hidden="true">→</span></a>
           </div>
-          <a class="rating" href="{{ store_url }}" target="_blank" rel="noopener"><span class="rating-stars" aria-hidden="true">★</span> <strong>{{ site.data.store.rating }}</strong>/5 from {{ site.data.store.reviews }} reviews <span aria-hidden="true">·</span> {{ site.data.store.downloads | divided_by: 1000 }}K+ downloads on Connect IQ</a>
-          <a class="bga" href="https://bestgarminapps.com/apps/walker/" target="_blank" rel="noopener"><img src="https://bestgarminapps.com/badge/apps-walker.svg" width="192" height="48" alt="Featured on Best Garmin Apps" loading="lazy"></a>
+          <div class="hero-proof">
+            <a class="rating" href="{{ store_url }}" target="_blank" rel="noopener"><span class="rating-stars" aria-hidden="true">★</span> <strong>{{ site.data.store.rating }}</strong>/5 from {{ site.data.store.reviews }} reviews <span aria-hidden="true">·</span> {{ site.data.store.downloads | divided_by: 1000 }}K+ downloads on Connect IQ</a>
+            <a class="bga" href="https://bestgarminapps.com/apps/walker/" target="_blank" rel="noopener"><img src="https://bestgarminapps.com/badge/apps-walker.svg" width="192" height="48" alt="Featured on Best Garmin Apps" loading="lazy"></a>
+          </div>
         </div>
         <div class="hero-visual">
           <div class="ripples" aria-hidden="true"><span></span><span></span><span></span></div>

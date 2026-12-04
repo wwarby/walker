@@ -11,6 +11,26 @@
   window.addEventListener("scroll", onScroll, { passive: true });
   window.requestAnimationFrame(onScroll);
 
+  /* ───────── Phone menu for the section links ───────── */
+  var menuBtn = $("[data-nav-menu]");
+  if (menuBtn) {
+    var setMenu = function (open) {
+      nav.classList.toggle("is-open", open);
+      menuBtn.setAttribute("aria-expanded", String(open));
+    };
+    menuBtn.addEventListener("click", function () {
+      var open = menuBtn.getAttribute("aria-expanded") !== "true";
+      setMenu(open);
+      // The links come before the button in the markup, so move focus into them or Tab would skip them.
+      if (open) { $(".nav-links a").focus({ preventScroll: true }); }
+    });
+    $$(".nav-links a").forEach(function (a) { a.addEventListener("click", function () { setMenu(false); }); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("is-open")) { setMenu(false); menuBtn.focus(); }
+    });
+    document.addEventListener("click", function (e) { if (!nav.contains(e.target)) { setMenu(false); } });
+  }
+
   /* ───────── Live watch simulation ─────────
      Mirrors the real Walker layout; numbers tick along like a walk in progress. */
   var watches = $$("[data-watch]");
@@ -178,7 +198,18 @@
       panel.setAttribute("role", "tabpanel");
       panel.id = "guide-panel";
       panel.tabIndex = 0;
-      ui.appendChild(tabs); ui.appendChild(panel);
+      // Phones: a native picker in place of the tab list (CSS shows one or the other).
+      var pick = document.createElement("div");
+      pick.className = "guide-pick";
+      var pickLabel = document.createElement("label");
+      pickLabel.htmlFor = "guide-select";
+      pickLabel.textContent = "Your watch";
+      var pickSelect = document.createElement("select");
+      pickSelect.id = "guide-select";
+      pick.appendChild(pickLabel); pick.appendChild(pickSelect);
+      pickSelect.addEventListener("change", function () { select(Number(pickSelect.value), false); });
+
+      ui.appendChild(pick); ui.appendChild(tabs); ui.appendChild(panel);
 
       var tabEls = groups.map(function (g, i) {
         var t = document.createElement("button");
@@ -192,6 +223,10 @@
         label = label.replace(/\s*\(recommended\)/i, "");
         t.textContent = label;
         if (rec) { var r = document.createElement("span"); r.className = "rec"; r.textContent = "Easiest"; t.appendChild(r); }
+        var opt = document.createElement("option");
+        opt.value = String(i);
+        opt.textContent = label;
+        pickSelect.appendChild(opt);
         t.addEventListener("click", function () { select(i, true); });
         t.addEventListener("keydown", function (e) {
           var n = null;
@@ -215,6 +250,7 @@
           t.tabIndex = j === i ? 0 : -1;
         });
         panel.setAttribute("aria-labelledby", tabEls[i].id);
+        pickSelect.value = String(i);
         panel.innerHTML = "";
         groups[i].nodes.forEach(function (n) { panel.appendChild(n.cloneNode(true)); });
         if (tip) { var tc = tip.cloneNode(true); tc.classList.add("guide-tip"); panel.appendChild(tc); }
@@ -269,8 +305,21 @@
       };
     });
     var empty = $("[data-devices-empty]");
+
+    // Phones: start with the list folded to a few families (CSS only folds it on narrow screens).
+    var deviceList = $("[data-devices]");
+    var expanded = false;
+    var more = document.createElement("button");
+    more.type = "button";
+    more.className = "devices-more";
+    more.textContent = "Show all " + $$("li", deviceList).length + " watches";
+    deviceList.parentNode.insertBefore(more, deviceList.nextSibling);
+    deviceList.classList.add("is-collapsed");
+    more.addEventListener("click", function () { expanded = true; deviceList.classList.remove("is-collapsed"); });
+
     search.addEventListener("input", function () {
       var q = fold(search.value);
+      deviceList.classList.toggle("is-collapsed", !expanded && !q);
       var words = q ? q.split(" ") : [];
       var any = false;
       families.forEach(function (fam) {

@@ -95,9 +95,34 @@ strong { font-weight: 650; }
 .nav-links { display: flex; gap: 4px; margin-left: auto; }
 .nav-links a { padding: 8px 12px; border-radius: 999px; text-decoration: none; font-size: .95rem; font-weight: 500; color: var(--muted-d); transition: color .2s, background .2s; }
 .nav-links a:hover { color: var(--text-d); background: rgba(255,255,255,.06); }
+.nav-menu { display: none; }
 @media (max-width: 880px) {
-  .nav-links { display: none; }
+  .nav-inner { gap: 12px; }
   .nav-inner > .btn { margin-left: auto; }
+  .nav-links {
+    display: none; position: absolute; top: 100%; left: 0; right: 0;
+    flex-direction: column; gap: 2px; margin: 0; padding: 8px var(--gutter) 18px;
+    max-height: calc(100vh - 68px); max-height: calc(100dvh - 68px); overflow-y: auto; overscroll-behavior: contain;
+    background: rgba(7, 16, 11, .96); border-bottom: 1px solid var(--line-d);
+    backdrop-filter: blur(14px) saturate(1.4); -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  }
+  .nav.is-open .nav-links { display: flex; }
+  .nav.is-open { background: rgba(7, 16, 11, .96); border-color: var(--line-d); }
+  .nav-links a { padding: 13px 12px; font-size: 1.05rem; color: var(--text-d); border-radius: 12px; }
+  .nav-menu {
+    display: grid; place-items: center; flex: none; width: 44px; height: 44px; margin-right: -8px; padding: 0;
+    border: 0; border-radius: 12px; background: transparent; color: var(--text-d); cursor: pointer;
+  }
+  .nav-menu-bars, .nav-menu-bars::before, .nav-menu-bars::after {
+    display: block; width: 20px; height: 2px; border-radius: 2px; background: currentColor; transition: transform .25s ease, background .25s ease;
+  }
+  .nav-menu-bars { position: relative; }
+  .nav-menu-bars::before, .nav-menu-bars::after { content: ""; position: absolute; left: 0; }
+  .nav-menu-bars::before { top: -6px; }
+  .nav-menu-bars::after { top: 6px; }
+  .nav.is-open .nav-menu-bars { background: transparent; }
+  .nav.is-open .nav-menu-bars::before { transform: translateY(6px) rotate(45deg); }
+  .nav.is-open .nav-menu-bars::after { transform: translateY(-6px) rotate(-45deg); }
 }
 
 /* ───────── Hero ───────── */
@@ -257,7 +282,10 @@ strong { font-weight: 650; }
 }
 .toggle:hover { border-color: rgba(69,240,127,.5); }
 .toggle-k { color: var(--muted-d); }
-.toggle-v { font-weight: 700; min-width: 3.2em; padding: 5px 9px; border-radius: 999px; background: rgba(255,255,255,.08); text-align: center; }
+.toggle-v { display: inline-flex; flex-direction: column; align-items: center; font-weight: 700; min-width: 3.2em; padding: 5px 9px; border-radius: 999px; background: rgba(255,255,255,.08); text-align: center; }
+/* Invisible copies of both labels keep the pill at the width of the longer one, so toggling never moves anything */
+.toggle-v::before, .toggle-v::after { content: attr(data-on); height: 0; overflow: hidden; visibility: hidden; }
+.toggle-v::after { content: attr(data-off); }
 .toggle[aria-pressed="true"] .toggle-v { background: var(--lime); color: var(--ink); }
 
 .explore-list { list-style: none; margin: 0; padding: 0; counter-reset: ex; }
@@ -377,6 +405,16 @@ strong { font-weight: 650; }
 }
 .guide-panel strong { color: #fff; }
 .guide-tip { margin-top: 22px; }
+/* Phones get a native picker instead of the long list of model tabs */
+.guide-pick { display: none; }
+.guide-pick label { display: block; margin-bottom: 8px; font-size: .85rem; font-weight: 600; color: var(--muted-d); }
+.guide-pick select {
+  -webkit-appearance: none; appearance: none; width: 100%; margin: 0; cursor: pointer;
+  padding: 14px 46px 14px 16px; border-radius: 14px; border: 1px solid rgba(69,240,127,.5);
+  background: var(--ink-3) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2345f07f' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") right 14px center / 20px no-repeat;
+  color: var(--text-d); font: 600 16px/1.35 var(--body);
+}
+.guide-pick select:focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; }
 
 /* ───────── FAQ ───────── */
 .faq-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(32px, 6vw, 80px); align-items: start; }
@@ -416,6 +454,18 @@ strong { font-weight: 650; }
 .family li { padding: 5px 11px; border-radius: 999px; background: rgba(255,255,255,.06); font-size: .86rem; color: var(--muted-d); transition: background .2s, color .2s; }
 .family li.is-match { background: var(--lime); color: var(--ink); font-weight: 600; }
 .family[hidden], .family li[hidden] { display: none; }
+.devices-more { display: none; }
+@media (max-width: 860px) {
+  /* The full list is several screens long on a phone: show the first few families until asked */
+  .devices.is-collapsed { -webkit-mask-image: linear-gradient(#000 60%, transparent); mask-image: linear-gradient(#000 60%, transparent); }
+  .devices.is-collapsed .family:nth-child(n+5) { display: none; }
+  .devices.is-collapsed + .devices-more {
+    display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; margin-top: 4px; cursor: pointer;
+    padding: 14px 20px; border-radius: 999px; border: 1px solid var(--line-d); background: var(--ink-3);
+    color: var(--text-d); font: 600 1rem/1 var(--body);
+  }
+  .devices.is-collapsed + .devices-more::after { content: "↓"; color: var(--lime); }
+}
 .devices-empty { padding: 22px; border-radius: var(--radius); border: 1px dashed var(--line-d); color: var(--muted-d); }
 .devices-empty a, .devices-note a { color: var(--lime); }
 .devices-note { margin-top: 26px; color: var(--muted-d); font-size: .92rem; }
@@ -482,17 +532,41 @@ strong { font-weight: 650; }
   .cards--3 { grid-template-columns: 1fr; }
 }
 @media (max-width: 860px) {
-  .hero { padding: 112px 0 72px; }
-  .hero-grid { grid-template-columns: 1fr; gap: 24px; }
-  .hero-visual { min-height: 0; padding: 36px 0 8px; }
-  .watch--hero { --watch: min(74vw, 340px); }
-  .explore { grid-template-columns: 1fr; }
-  .explore-watch { position: sticky; top: 68px; z-index: 2; padding: 14px 0 18px; background: linear-gradient(var(--ink) 82%, rgba(7,16,11,0)); gap: 18px; }
-  .watch--explore { --watch: min(60vw, 280px); }
+  /* Hero: headline, the watch, then the download button, so the watch is on the first screen.
+     The release pill and the store proof move below the buttons. */
+  .hero { padding: 92px 0 56px; }
+  .hero-grid { display: flex; flex-direction: column; align-items: center; gap: 0; text-align: center; }
+  .hero-copy { display: contents; }
+  .hero-title { order: 1; margin: 0; font-size: clamp(3rem, 12.5vw, 5.6rem); }
+  .hero-lede { order: 2; margin: 14px auto 0; font-size: clamp(1rem, 4.2vw, 1.2rem); line-height: 1.5; max-width: 26em; }
+  .hero-visual { order: 3; min-height: 0; padding: 30px 0 46px; width: 100%; }
+  .watch--hero { --watch: min(56vw, 280px); }
+  .hero-cta { order: 4; margin-top: 0; justify-content: center; gap: 12px; }
+  .hero-proof { order: 5; display: flex; flex-direction: column; align-items: center; }
+  .rating { margin: 22px auto 0; font-size: .9rem; }
+  .bga { margin-top: 16px; }
+  .pill { order: 6; margin-top: 18px; font-size: .85rem; }
+
+  /* Explore: a compact sticky watch with one fixed row of settings, so the list stays visible below */
+  .explore { grid-template-columns: 1fr; gap: 0; }
+  .explore-watch {
+    position: sticky; top: 68px; z-index: 2; gap: 14px;
+    margin: 0 calc(var(--gutter) * -1); padding: 34px var(--gutter) 12px;
+    background: var(--ink);
+  }
+  .explore-watch::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 22px; background: linear-gradient(var(--ink), rgba(7,16,11,0)); pointer-events: none; }
+  .watch--explore { --watch: min(48vw, 230px); }
+  .toggles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; width: 100%; max-width: 440px; }
+  .toggle { flex-direction: column; justify-content: center; gap: 5px; min-width: 0; padding: 8px 4px; border-radius: 14px; }
+  .toggle-k { font-size: min(.7rem, 3.1vw); line-height: 1.1; white-space: nowrap; }
+  .toggle-v { width: 100%; min-width: 0; padding: 4px 0; font-size: .8rem; }
+  .explore-list { margin-top: 16px; }
   .band { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr; }
   .step:not(:last-child)::after { top: auto; bottom: -14px; right: auto; left: 50px; transform: rotate(135deg); }
-  .guide-ui { grid-template-columns: 1fr; }
+  .guide-ui { grid-template-columns: 1fr; gap: 16px; }
+  .guide-tabs { display: none; }
+  .guide-pick { display: block; }
   .faq-grid { grid-template-columns: 1fr; }
   .faq-grid .section-head { position: static; }
   .release { grid-template-columns: 1fr; gap: 10px; }
@@ -500,12 +574,25 @@ strong { font-weight: 650; }
 }
 @media (max-width: 560px) {
   body { font-size: 16px; }
+  .section { padding: 72px 0; }
+  .section-head { margin-bottom: 36px; }
+  /* Feature cards and setup steps: icon or number beside the heading instead of stacked above it */
+  .cards { margin-top: 56px; gap: 12px; }
+  .cards:not(.cards--3) .card { display: grid; grid-template-columns: 40px 1fr; column-gap: 16px; align-items: center; padding: 20px; }
+  .cards:not(.cards--3) .card-ic { width: 40px; height: 40px; border-radius: 12px; margin: 0; }
+  .cards:not(.cards--3) .card p { grid-column: 1 / -1; margin-top: 12px; }
+  .steps { gap: 14px; }
+  .step { display: grid; grid-template-columns: 44px 1fr; column-gap: 16px; align-items: center; padding: 20px; }
+  .step-n { width: 44px; height: 44px; font-size: 1.25rem; margin: 0; }
+  .step h3 { font-size: 1.25rem; }
+  .step p { grid-column: 2; margin-top: 4px; }
+  .step:not(:last-child)::after { left: 37px; bottom: -12px; }
+  .guide { margin-top: 48px; }
   .stats-grid { grid-template-columns: repeat(2, 1fr); }
   .stat { padding: 22px 16px; }
   .stat:nth-child(odd) { border-left: 0; padding-left: 0; }
   .stat:nth-child(n+3) { border-top: 1.5px solid rgba(7,16,11,.16); }
   .cards { grid-template-columns: 1fr; }
-  .toggle { padding: 7px 10px; gap: 6px; font-size: .82rem; }
   .gallery figure { flex-basis: 62vw; }
   .gallery figure:nth-child(even) { transform: none; }
   .faq-a { padding-right: 0; }
