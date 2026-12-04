@@ -110,7 +110,7 @@ strong { font-weight: 650; }
     var(--ink);
 }
 .topo {
-  position: absolute; inset: -10% -5%;
+  position: absolute; inset: -80px -5%; /* fixed top offset so font swap doesn't shift it (CLS) */
   background: var(--lime);
   -webkit-mask: url(img/topo.svg) center / cover no-repeat;
           mask: url(img/topo.svg) center / cover no-repeat;
@@ -528,3 +528,9 @@ strong { font-weight: 650; }
   .guide-panel { padding: 20px 16px; }
   .gallery figcaption { white-space: nowrap; font-size: .82rem; }
 }
+
+/* Connect IQ Store rating under the hero buttons */
+.rating { display: block; width: fit-content; margin-top: 22px; font-size: .95rem; color: var(--muted-d); text-decoration: none; }
+.rating strong { color: var(--text-d); font-weight: 700; }
+.rating-stars { color: var(--lime); margin-right: 2px; }
+.rating:hover { color: var(--text-d); }

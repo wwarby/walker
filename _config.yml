@@ -1,1 +1,22 @@
-theme: jekyll-theme-slate
+title: Walker
+description: A free, open-source Garmin Connect IQ data field for walking.
+url: https://walker.wwarby.com
+
+# Only the website (index.html, assets/site, the badge in supporting-files and
+# a few root files) is published. Keep the watch app's source, tests and
+# internal notes out of the build so they aren't served or indexed.
+exclude:
+  - CLAUDE.md
+  - RELEASE_CHECKLIST.md
+  - README.md
+  - app-uuids.txt
+  - manifest.xml
+  - monkey.jungle
+  - metadata
+  - scratch
+  - source
+  - "source-*"
+  - "resources*"
+  - supporting-files/design
+  - supporting-files/hero.png
+  - test

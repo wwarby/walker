@@ -37,21 +37,41 @@ layout: null
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Walker · A free Garmin data field for walking</title>
-  <meta name="description" content="Walker is a free, open-source Garmin data field built for casual walking. Steps, distance, pace, heart rate and calories on one clean, easy-to-read screen.">
+  {%- assign page_title = 'Walker · Free Garmin walking data field for Connect IQ' -%}
+  {%- assign page_desc = 'Walker is a free, open-source Garmin data field built for casual walking. Steps, distance, pace, heart rate and calories on one clean, easy-to-read screen.' %}
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ page_desc }}">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="William Warby">
   <meta name="theme-color" content="#07100b">
-  <link rel="canonical" href="https://walker.wwarby.com/">
+  <link rel="canonical" href="{{ site.url }}/">
   <link rel="icon" type="image/png" href="assets/site/img/icon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Walker · A free Garmin data field for walking">
+  <meta property="og:site_name" content="Walker">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="{{ page_title }}">
   <meta property="og:description" content="Steps, distance, pace, heart rate and calories on one clean, easy-to-read screen. Free and open source.">
-  <meta property="og:image" content="https://walker.wwarby.com/assets/site/img/og.jpg">
-  <meta property="og:url" content="https://walker.wwarby.com/">
+  <meta property="og:url" content="{{ site.url }}/">
+  <meta property="og:image" content="{{ site.url }}/assets/site/img/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="The Walker data field on a Garmin watch, over two people walking along a forest path">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page_title }}">
+  <meta name="twitter:description" content="Steps, distance, pace, heart rate and calories on one clean, easy-to-read screen. Free and open source.">
+  <meta name="twitter:image" content="{{ site.url }}/assets/site/img/og.jpg">
+  <meta name="twitter:image:alt" content="The Walker data field on a Garmin watch, over two people walking along a forest path">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&display=swap&text=0123456789:%25/.kmiaphPACETIMRSD">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&display=swap&text=0123456789:%25/.kmiaphPACETIMRSD" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&display=swap&text=0123456789:%25/.kmiaphPACETIMRSD">
+  </noscript>
+  {%- include structured-data.html %}
   <link rel="stylesheet" href="assets/site/walker.css">
 </head>
 <body>
@@ -85,9 +105,10 @@ layout: null
           <h1 class="hero-title">Every step.<br><span class="hl">One glance.</span></h1>
           <p class="hero-lede">Walker is a free Garmin data field made for casual walking. Steps, distance, pace, heart rate and calories on one clean, easy-to-read screen.</p>
           <div class="hero-cta" id="download">
-            <a class="store-badge" href="{{ store_url }}" target="_blank" rel="noopener"><img src="supporting-files/available-connect-iq-badge.svg" alt="Available on Garmin Connect IQ" height="56"></a>
+            <a class="store-badge" href="{{ store_url }}" target="_blank" rel="noopener"><img src="supporting-files/available-connect-iq-badge.svg" alt="Available on Garmin Connect IQ" width="270" height="56"></a>
             <a class="btn btn--ghost" href="#installation">How to set it up <span aria-hidden="true">→</span></a>
           </div>
+          <a class="rating" href="{{ store_url }}" target="_blank" rel="noopener"><span class="rating-stars" aria-hidden="true">★</span> <strong>{{ site.data.store.rating }}</strong>/5 from {{ site.data.store.reviews }} reviews <span aria-hidden="true">·</span> {{ site.data.store.downloads | divided_by: 1000 }}K+ downloads on Connect IQ</a>
           <a class="bga" href="https://bestgarminapps.com/apps/walker/" target="_blank" rel="noopener"><img src="https://bestgarminapps.com/badge/apps-walker.svg" width="192" height="48" alt="Featured on Best Garmin Apps" loading="lazy"></a>
         </div>
         <div class="hero-visual">
@@ -167,7 +188,7 @@ layout: null
 
     <!-- ───────────── PHOTO BAND ───────────── -->
     <section class="band">
-      <picture><img class="band-img" src="assets/site/img/walk.webp" alt="Two people walking along a forest path" loading="lazy" width="840" height="720"></picture>
+      <picture><img class="band-img" src="assets/site/img/walk.webp" srcset="assets/site/img/walk-480.webp 480w, assets/site/img/walk.webp 840w" sizes="(max-width: 860px) 100vw, 53vw" alt="Two people walking along a forest path" loading="lazy" width="840" height="720"></picture>
       <div class="band-copy">
         <p class="eyebrow">Built for the walk</p>
         <h2>Not the summit.</h2>
@@ -185,11 +206,11 @@ layout: null
         </div>
       </div>
       <div class="gallery" tabindex="0" aria-label="Screenshots of Walker on Garmin watches">
-        <figure><img src="assets/site/img/watch-1.webp" alt="Walker on fēnix 9 Pro 51mm (Dark Mode)" loading="lazy" width="740" height="960"><figcaption><strong>fēnix 9 Pro</strong> Dark mode</figcaption></figure>
-        <figure><img src="assets/site/img/watch-2.webp" alt="Walker on Forerunner 970 (Speed &amp; Heart Rate Zone)" loading="lazy" width="696" height="960"><figcaption><strong>Forerunner 970</strong> Speed &amp; HR zone</figcaption></figure>
-        <figure><img src="assets/site/img/watch-4.webp" alt="Walker on Venu 4 45mm (Light Mode)" loading="lazy" width="678" height="960"><figcaption><strong>Venu 4</strong> Light mode</figcaption></figure>
-        <figure><img src="assets/site/img/watch-3.webp" alt="Walker on Venu X1 (Dark Mode)" loading="lazy" width="763" height="960"><figcaption><strong>Venu X1</strong> Dark mode</figcaption></figure>
-        <figure><img src="assets/site/img/watch-5.webp" alt="Walker on Enduro 4 (MIP Light Mode)" loading="lazy" width="689" height="960"><figcaption><strong>Enduro 4</strong> MIP light mode</figcaption></figure>
+        <figure><img src="assets/site/img/watch-1-520.webp" srcset="assets/site/img/watch-1-260.webp 260w, assets/site/img/watch-1-520.webp 520w, assets/site/img/watch-1.webp 740w" sizes="(max-width: 560px) 62vw, 250px" alt="Walker on fēnix 9 Pro 51mm (Dark Mode)" loading="lazy" width="740" height="960"><figcaption><strong>fēnix 9 Pro</strong> Dark mode</figcaption></figure>
+        <figure><img src="assets/site/img/watch-2-520.webp" srcset="assets/site/img/watch-2-260.webp 260w, assets/site/img/watch-2-520.webp 520w, assets/site/img/watch-2.webp 696w" sizes="(max-width: 560px) 62vw, 250px" alt="Walker on Forerunner 970 (Speed &amp; Heart Rate Zone)" loading="lazy" width="696" height="960"><figcaption><strong>Forerunner 970</strong> Speed &amp; HR zone</figcaption></figure>
+        <figure><img src="assets/site/img/watch-4-520.webp" srcset="assets/site/img/watch-4-260.webp 260w, assets/site/img/watch-4-520.webp 520w, assets/site/img/watch-4.webp 678w" sizes="(max-width: 560px) 62vw, 250px" alt="Walker on Venu 4 45mm (Light Mode)" loading="lazy" width="678" height="960"><figcaption><strong>Venu 4</strong> Light mode</figcaption></figure>
+        <figure><img src="assets/site/img/watch-3-520.webp" srcset="assets/site/img/watch-3-260.webp 260w, assets/site/img/watch-3-520.webp 520w, assets/site/img/watch-3.webp 763w" sizes="(max-width: 560px) 62vw, 250px" alt="Walker on Venu X1 (Dark Mode)" loading="lazy" width="763" height="960"><figcaption><strong>Venu X1</strong> Dark mode</figcaption></figure>
+        <figure><img src="assets/site/img/watch-5-520.webp" srcset="assets/site/img/watch-5-260.webp 260w, assets/site/img/watch-5-520.webp 520w, assets/site/img/watch-5.webp 689w" sizes="(max-width: 560px) 62vw, 250px" alt="Walker on Enduro 4 (MIP Light Mode)" loading="lazy" width="689" height="960"><figcaption><strong>Enduro 4</strong> MIP light mode</figcaption></figure>
       </div>
     </section>
 
@@ -342,7 +363,7 @@ layout: null
         <div class="cta">
           <h2>Lace up.</h2>
           <p class="lede">Walker is free, and always will be.</p>
-          <a class="store-badge store-badge--lg" href="{{ store_url }}" target="_blank" rel="noopener"><img src="supporting-files/available-connect-iq-badge.svg" alt="Available on Garmin Connect IQ" height="64"></a>
+          <a class="store-badge store-badge--lg" href="{{ store_url }}" target="_blank" rel="noopener"><img src="supporting-files/available-connect-iq-badge.svg" alt="Available on Garmin Connect IQ" width="309" height="64"></a>
         </div>
         <div class="cards cards--3">
           <article class="card">

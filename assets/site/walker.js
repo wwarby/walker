@@ -9,7 +9,7 @@
   var nav = $("[data-nav]");
   var onScroll = function () { nav.classList.toggle("is-scrolled", window.scrollY > 24); };
   window.addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
+  window.requestAnimationFrame(onScroll);
 
   /* ───────── Live watch simulation ─────────
      Mirrors the real Walker layout; numbers tick along like a walk in progress. */
