@@ -102,6 +102,7 @@ strong { font-weight: 650; }
   .nav-links {
     display: none; position: absolute; top: 100%; left: 0; right: 0;
     flex-direction: column; gap: 2px; margin: 0; padding: 8px var(--gutter) 18px;
+    max-height: calc(100vh - 68px); max-height: calc(100dvh - 68px); overflow-y: auto; overscroll-behavior: contain;
     background: rgba(7, 16, 11, .96); border-bottom: 1px solid var(--line-d);
     backdrop-filter: blur(14px) saturate(1.4); -webkit-backdrop-filter: blur(14px) saturate(1.4);
   }

@@ -18,7 +18,12 @@
       nav.classList.toggle("is-open", open);
       menuBtn.setAttribute("aria-expanded", String(open));
     };
-    menuBtn.addEventListener("click", function () { setMenu(menuBtn.getAttribute("aria-expanded") !== "true"); });
+    menuBtn.addEventListener("click", function () {
+      var open = menuBtn.getAttribute("aria-expanded") !== "true";
+      setMenu(open);
+      // The links come before the button in the markup, so move focus into them or Tab would skip them.
+      if (open) { $(".nav-links a").focus({ preventScroll: true }); }
+    });
     $$(".nav-links a").forEach(function (a) { a.addEventListener("click", function () { setMenu(false); }); });
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && nav.classList.contains("is-open")) { setMenu(false); menuBtn.focus(); }
