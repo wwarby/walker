@@ -1,0 +1,265 @@
+# Hungarian website text. Keys and %placeholders% match en.yml.
+title: "Walker · Ingyenes Garmin adatmező gyalogláshoz a Connect IQ-ban"
+description: "A Walker ingyenes, nyílt forráskódú Garmin adatmező a mindennapi sétákhoz. Lépések, táv, tempó, pulzus és kalória egyetlen áttekinthető képernyőn."
+og_description: "Lépések, táv, tempó, pulzus és kalória egyetlen áttekinthető képernyőn. Ingyenes és nyílt forráskódú."
+og_image_alt: "A Walker adatmező egy Garmin órán, két erdei ösvényen sétáló ember felett"
+
+skip: "Ugrás a tartalomra"
+home_label: "Walker kezdőlap"
+nav_label: "Szakaszok"
+nav_features: "Funkciók"
+nav_screens: "Képernyők"
+nav_setup: "Telepítés"
+nav_faq: "GYIK"
+nav_devices: "Órák"
+nav_changelog: "Újdonságok"
+get_free: "Ingyenes"
+menu: "Menü"
+language: "Nyelv"
+
+pill: "Megjelent a %version% verzió · újdonságok"
+hero_title_1: "Minden lépés."
+hero_title_2: "Egy pillantás."
+hero_scale: 0.8
+hero_lede: "A Walker ingyenes Garmin adatmező a mindennapi sétákhoz. Lépések, táv, tempó, pulzus és kalória egyetlen áttekinthető képernyőn."
+badge_alt: "Elérhető a Garmin Connect IQ-ban"
+how_to: "Beállítás"
+rating: '<strong>%rating%</strong>/5 %reviews% értékelés alapján <span aria-hidden="true">·</span> több mint %downloads% ezer letöltés a Connect IQ-ban'
+decimal: ","
+bga_alt: "Bemutatva a Best Garmin Apps oldalon"
+watch_aria: "A Walker adatmező az időt, az átlagtempót, a távot, az aktuális tempót, a pulzust, a stoppert, a lépéseket, a kalóriát és az akkumulátort mutatja"
+watch_pace: "TEMPÓ"
+watch_timer: "IDŐ"
+
+stats_label: "A Walker röviden"
+stat_free: "Ingyenes"
+stat_free_l: "Reklám és csapda nélkül"
+stat_watches_l: "Garmin óra"
+stat_langs_l: "Nyelv"
+stat_mit_l: "Nyílt forrás"
+
+feat_eyebrow: "Egy képernyő"
+feat_title: "Minden, ami egy sétához kell.<br>Semmi több."
+feat_lede: "A Walker kihagyja a hegyi adatokat, mint a magasság és az irány, és egy képernyőre gyűjti azokat a számokat, amelyeket séta közben tényleg nézel."
+toggles_label: "Próbáld ki a Walker beállításait"
+tg_bg: "Háttér"
+tg_bg_on: "Fehér"
+tg_bg_off: "Fekete"
+tg_units: "Mértékegység"
+tg_units_on: "Mérföld"
+tg_units_off: "km"
+tg_zone: "Pulzuszóna"
+tg_zone_on: "Be"
+tg_zone_off: "Ki"
+tg_demo: "Demó"
+tg_demo_on: "Szünet"
+tg_demo_off: "Élő"
+explore:
+  - { t: "Idő", d: "12 vagy 24 órás formátum, ahogy az órán be van állítva." }
+  - { t: "Átlagtempó és táv", d: "Átlagtempó vagy sebesség és a séta teljes távja, km-ben vagy mérföldben." }
+  - { t: "Aktuális tempó vagy sebesség", d: "Pillanatnyi, vagy az utolsó 5, 10, 30 vagy 60 másodpercre simítva." }
+  - { t: "Pulzus", d: "Pillanatnyi vagy mozgóátlag, kérésre színes zónával a szívben." }
+  - { t: "Tevékenység stopper", d: "Mióta vagy úton, a képernyő közepén." }
+  - { t: "Lépéscél haladás", d: "Sáv, amely megtelik, ahogy közeledsz a napi lépéscélhoz." }
+  - { t: "Lépések: séta és nap", d: "Fent a tevékenység lépései, alatta a napi összesen." }
+  - { t: "Kalória: séta és nap", d: "Fent a tevékenység kalóriája, alatta a napi összesen." }
+  - { t: "Akkumulátor", d: "Töltöttségi szint és egy ikon, amely színt vált, ahogy merül az akku." }
+card_watch_h: "Követi az órát"
+card_watch_p: "A mértékegység, az időformátum és a háttérszín automatikusan az óra beállításait követi."
+card_way_h: "Vagy ahogy te akarod"
+card_way_p: "Kényszeríts km-t vagy mérföldet, fekete hátteret, mutass sebességet tempó helyett, és válaszd meg a tempó és a pulzus simítását."
+card_connect_h: "Mentés a Garmin Connectbe"
+card_connect_p: "Az összes lépés, a körönkénti lépések és az átlagos lépésszám km-enként, mérföldenként és óránként bekerül a tevékenység összesítőjébe."
+card_langs_h: "%count% nyelven beszél"
+card_langs_p: "Az órán a feliratok és a beállítások le vannak fordítva, az arabtól a vietnámiig."
+
+band_alt: "Két ember sétál egy erdei ösvényen"
+band_eyebrow: "Gyalogláshoz készült"
+band_title: "Nem csúcsokra."
+band_text: "A Walker a mindennapi sétákhoz való: az ebéd utáni körhöz, a hosszabb hazaúthoz, a tízezer lépés hajszolásához. Használd a Gyaloglás tevékenységben, de akár a Túrázásban, a Futópadon vagy bárhol máshol is."
+
+scr_eyebrow: "Képernyők"
+scr_title: "Otthon van minden Garminon."
+scr_lede: "Kerek vagy szögletes, AMOLED vagy MIP, világos vagy sötét. Az elrendezés minden képernyőmérethez igazodik."
+gallery_label: "Walker képernyőképek Garmin órákon"
+shot_alt: "Walker ezen: %model% (%mode%)"
+mode_dark: "Sötét mód"
+mode_light: "Világos mód"
+mode_speed_zone: "Sebesség és pulzuszóna"
+mode_mip_light: "MIP, világos mód"
+
+setup_eyebrow: "Telepítés"
+setup_title: "A csuklódon három lépésben."
+setup_lede: "A Walker <strong>adatmező</strong>, nem alkalmazás és nem számlap. Telepítés után egy 1 mezős adatképernyőre kell felvenni egy tevékenységben, például a Gyaloglásban."
+step1_h: "Telepítsd"
+step1_p: 'Nyisd meg a telefonon a Connect IQ Store alkalmazást (vagy <a href="%store%" target="_blank" rel="noopener">a Walker áruházi oldalát</a>), válaszd ki az órát, és koppints a <strong>Telepítés</strong> gombra.'
+step2_h: "Szinkronizáld"
+step2_p: "Nyisd meg a Garmin Connect alkalmazást, és szinkronizáld az órát, hogy a Walker felkerüljön rá."
+step3_h: "Add a Gyalogláshoz"
+step3_p: "Adj a Gyaloglás tevékenységhez egy <strong>1 mezős</strong> adatképernyőt, és a Connect IQ mezők közül válaszd a <strong>Walker</strong> mezőt."
+guide_h: "Lépésről lépésre az órádhoz"
+guide_p: "Válassz modellt a pontos menükért."
+guide_pick: "Az órád"
+guide_easiest: "Legegyszerűbb"
+
+faq_eyebrow: "GYIK"
+faq_title: "Kérdések és válaszok."
+faq_lede: 'Nincs itt a kérdésed? <a href="#contact">Írj nekem</a>.'
+
+dev_eyebrow: "Támogatott órák"
+dev_title: "Támogatott az órám?"
+dev_search_label: "Keresd meg az órádat"
+dev_search_placeholder: "Keresés, pl. fenix 7 vagy Venu 3"
+dev_empty: 'Nincs találat. Ellenőrizd, hogy friss-e az óra szoftvere, vagy <a href="#contact">írj nekem</a>, ha vadonatúj modellről van szó.'
+dev_note: 'A nagyon régi, adatmezőknek mindössze 16 KB memóriát adó órák és az egyszínű Instinct modellek nem támogatottak. Részletek a <a href="#faq">GYIK-ban</a>.'
+dev_show_all: "Összes óra mutatása (%count%)"
+
+langs_label: "Támogatott nyelvek"
+langs_pause: "Szünet"
+langs_play: "Lejátszás"
+
+cl_eyebrow: "Újdonságok"
+cl_title: "Mi újság."
+cl_latest: "Legújabb"
+cl_earlier: "Korábbi verziók"
+
+cta_title: "Fel a cipőt."
+cta_lede: "A Walker ingyenes, és az is marad."
+help_h: "Segítség"
+help_p: 'Segítségért és visszajelzésért nyisd meg <a href="%store%" target="_blank" rel="noopener">a Walker áruházi oldalát</a>, és válaszd a <strong>Kapcsolat a fejlesztővel</strong> lehetőséget.'
+bug_h: "Hiba jelentése vagy segítség"
+bug_p: 'Nyiss issue-t vagy pull requestet a <a href="https://github.com/wwarby/walker/issues" target="_blank" rel="noopener">GitHubon</a>. Az anyanyelvi beszélők fordítási javításait nagyon szívesen fogadom.'
+coffee_h: "Hívj meg egy kávéra"
+coffee_p: 'Ha hasznos számodra a Walker, egy kis támogatást a karbantartásra szívesen fogadok a <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a> címen. Soha nem kötelező.'
+
+byline: 'Tervezte és készítette: <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+license: 'Nyílt forráskód MIT licenccel: <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
+credits_code: 'A kódot és az ötleteket kpaumann <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> és rgergely <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> projektje ihlette.'
+credits_icons: 'Ikonok: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, láng ikon: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, forrás: <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+
+faq:
+  - q: "Telepítettem a Walkert, de nem találom az órán. Hol van?"
+    a: "A Walker **adatmező**, nem önálló alkalmazás vagy számlap. Csak akkor jelenik meg, ha felveszed egy 1 mezős adatképernyőre egy tevékenységben, például a **Gyaloglásban**. Lásd a fenti [telepítési útmutatót](#installation)."
+  - q: "Az órám km-re van állítva, de a Walker mérföldet mutat (vagy fordítva)."
+    a: |
+      - A legegyszerűbb, ha a telefonon a **Connect IQ Store** alkalmazásban megnyitod a Walker beállításait, és a **Mértékegység** értékét közvetlenül **Kilométer (km)** vagy **Mérföld (mi)** értékre állítod.
+      - Ha a **Mértékegység** értéke **Óra beállítása** (alapértelmezett), a Walker az óra külön **Távolság mértékegysége** és **Tempó/sebesség mértékegysége** beállítását használja (az órán a **Beállítások → Rendszer → Mértékegységek** alatt), amelyek felülírják a Garmin Connect általános metrikus/angolszász beállítását. Ügyelj rá, hogy mindkettő km vagy mindkettő mérföld legyen.
+  - q: "Hogyan kapcsolom be a fekete hátteret?"
+    a: "Nyisd meg a Walker beállításait a telefonon a **Connect IQ Store** alkalmazásban, és kapcsold be a **Fekete háttér** opciót (mindig sötét mód), vagy hagyd kikapcsolva, hogy az órán az egyes tevékenységek **Háttérszín** beállítása érvényesüljön."
+  - q: "Miért nem jelenik meg még a legújabb frissítés?"
+    a: "A Garmin fokozatosan teszi közzé a Connect IQ frissítéseket, így egy új verzió csak néhány óra múlva jelenhet meg. Nyisd meg a Connect IQ Store alkalmazást, keress frissítést, és szinkronizáld az órát."
+  - q: "Az órám nem szerepel kompatibilisként."
+    a: |
+      - Először nézd meg lent a [támogatott órák](#devices) listáját. Ha az órád szerepel benne, ellenőrizd, hogy friss-e a szoftvere (az elavult szoftver blokkolja a Connect IQ telepítéseket). Ha vadonatúj órád van, ami még nincs a listán, [írj nekem](#contact).
+      - *Megjegyzés: a nagyon régi, adatmezőknek mindössze 16 KB memóriát adó órák (pl. Forerunner 230/235/630/920XT, fēnix 3, az első vívoactive, D2 Bravo) és az egyszínű Instinct modellek nem támogatottak. A 16 KB-os eszközök utolsó verziója a v1.6.1 volt.*
+  - q: "Hozzá tudnád adni a magasságot, a kadenciát vagy a navigációt?"
+    a: "A javaslatokat mindig szívesen fogadom, de a Walker szándékosan a mindennapi sétákra összpontosít, nem a komoly túrázásra vagy a futásra."
+  - q: "A fordítás az én nyelvemre jobb is lehetne, vagy hiányzik a nyelvem."
+    a: "Az anyanyelvi beszélők javításait és fejlesztéseit nagyon szívesen fogadom: [írj nekem](#contact), vagy nyiss pull requestet a GitHubon."
+  - q: "Azt hiszem, hibát találtam."
+    a: "A Connect IQ alkalmazásban ellenőrizd, hogy a Walker és az óra szoftvere is friss-e, majd [írj nekem](#contact), vagy nyiss [issue-t a GitHubon](https://github.com/wwarby/walker/issues) az óra típusával és a történtek leírásával."
+  - q: "Hozzájárulhatok a Walkerhez, vagy készíthetek forkot?"
+    a: "Igen! A Walker nyílt forráskódú, MIT licenccel. A Walker mindennapi gyaloglásra fókuszáló céljához illő pull requesteket (amelyek megtartják a kompatibilitást minden támogatott órával) szívesen fogadom. Ha forkot teszel közzé, maradjon nyílt forráskódú, és ne nevezd *Walker 2*-nek vagy *Walker Pro*-nak."
+
+changelog:
+  "1.9.0": |
+    - 30 új Garmin óra támogatása, köztük a fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 és 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 és S72, valamint a Descent Mk3 és G2
+    - Új Mértékegység beállítás: Óra beállítása, Kilométer (km) vagy Mérföld (mi) közvetlenül az alkalmazás beállításaiban
+    - Javítva egy összeomlás a thai nyelvre állított órákon, és javultak a thai fordítások
+    - Javítva egy lehetséges összeomlás kör mentésekor
+    - Jobb szövegméret és margók a Forerunner 165-ön, valamint az egy óránál hosszabb sétáknál a nagy felbontású órákon
+  "1.8.0": |
+    - Javítva a lehetséges összeomlások a lépések, célok vagy kalória megjelenítésekor
+    - Javítva a lehetséges összeomlások tevékenységek mentésekor
+    - Megszűnt a nagyon régi modellek támogatása, hogy legyen hely az új funkcióknak
+    - Javultak az indonéz fordítások
+  "1.7.1": |
+    - Javítva az összeomlás szüneteltetéskor/folytatáskor
+    - Javítva a hiányzó FIT mezők
+  "1.7.0": |
+    - Új eszközök támogatása
+    - Összeomlás megelőzése, ha a FIT adatok nem írhatók
+    - Megszűnt a nagyon régi eszközök támogatása
+  "1.6.1": |
+    - Javítva az 1.6.0-ban bekerült hiba
+  "1.6.0": |
+    - Új eszközök támogatása, frissített fordítások
+  "1.5.1": |
+    - A sebesség/tempó mértékegysége fordítható, héber fordítással együtt
+  "1.5.0": |
+    - D2 Mach 1, Forerunner 55, 255, 255S és 955 támogatása
+    - Belső munka, hogy a kevés memóriájú régebbi eszközök (pl. Forerunner 235) kódja befagyasztható legyen, és az újabbakon új funkciók jöhessenek
+    - Javítva egy régi hiba, amely a „Folytatás később” után összezavarta a lépéseket
+    - Javultak a magyar és a héber fordítások (köszönet: [flocsy](https://github.com/flocsy))
+    - Angol, camelCase stílusú nevek a saját FIT mezőkhöz
+  "1.4.0": |
+    - Új eszközök támogatása
+  "1.3.1": |
+    - Új eszközök támogatása, frissített kínai fordítás (köszönet: [Chuanyi](https://github.com/Likenttt))
+  "1.3.0": |
+    - Venu 2 és Venu 2S támogatása
+  "1.2.0": |
+    - Új eszközök támogatása
+  "1.1.2": |
+    - Frissített lengyel fordítás
+  "1.1.1": |
+    - Javítva a betűméret csökkenése az egy óránál hosszabb sétáknál
+  "1.1.0": |
+    - Fekete háttér beállítás
+    - Memóriaoptimalizálás
+  "1.0.8": |
+    - Javítva egy számítási hiba a sebesség mérföldben való megjelenítésekor
+  "1.0.7": |
+    - Fekete akkumulátor-százalék szöveg, amikor az akku sárga (10–20%)
+  "1.0.6": |
+    - „English” hozzáadva külön nyelvként az alapértelmezett mellé
+  "1.0.5": |
+    - „BETA” eltávolítva az alkalmazás nevéből
+  "1.0.4": |
+    - Eltávolítva a kiadásban véletlenül bennmaradt képernyőkép-értékek
+  "1.0.3": |
+    - Nagyobb betűk a Forerunner 230, 235, 630 és 735XT órákon
+  "1.0.2": |
+    - Javítva egy számítási hiba, amikor a sebesség megjelenítése van kiválasztva
+  "1.0.1": |
+    - Arab, héber és thai fordítás hozzáadva
+  "1.0.0": |
+    - FIT mezők átlagos lépésszámmal km-enként/mérföldenként/óránként
+    - Kisebb szív ikon, ha a pulzuszónák ki vannak kapcsolva
+    - + vagy − jelzés, ha a pulzus a zónákon kívül van
+    - Memóriaoptimalizálás
+    - Az összes többi Garmin által támogatott nyelv támogatása
+  "0.6.3": |
+    - Javítva a rossz pulzuszóna megjelenítése
+    - Javítva a mérföldes sebesség hibás számítása bekapcsolt sebességkijelzésnél
+    - Javítva, hogy az óra tempó-mértékegysége figyelmen kívül maradt (a távolság mértékegysége érvényesült)
+  "0.6.2": |
+    - Javítva egy duplikált felirat a beállításokban
+  "0.6.1": |
+    - Javított francia és orosz fordítás
+  "0.6.0": |
+    - Javítva a hiányzó beállítások
+    - Beállítás a sebesség megjelenítéséhez tempó helyett
+    - Néhány további nyelv támogatása
+  "0.5.0": |
+    - Nagyobb betűk, ahol lehet, minden eszközön
+    - Sötétebb napi lépés- és kalóriaszám fehér háttéren
+    - Új óramodellek támogatása
+  "0.4.1": |
+    - Javítva az akkumulátor ikon helyzete 240×240-es kijelzőkön
+  "0.4.0": |
+    - Pulzuszóna a szív ikonban (a beállításokban kapcsolható, alapból ki)
+    - Szív ikon színe a pulzuszóna szerint
+  "0.3.0": |
+    - FIT mező a lépésekkel
+    - „Folytatás később” támogatása a tevékenységekben
+    - Fordítás több európai nyelvre
+    - Javítva, hogy a tevékenység lépései „stop” (nem „reset”) után nullázódtak
+    - Memóriahasználat optimalizálása
+  "0.2.0": |
+    - Lépéscél haladási sáv
+    - Remélhetőleg megbízható éjféli átfordulás a lépésszámlálónál
+    - Tömörítésre optimalizált képek
+    - Képernyőképek a Garmin Store-hoz
+  "0.1.0": |
+    - Első alfa kiadás

@@ -1,0 +1,264 @@
+# Romanian website text. Keys and %placeholders% match en.yml.
+title: "Walker · Câmp de date Garmin gratuit pentru mers în Connect IQ"
+description: "Walker este un câmp de date Garmin gratuit și open source, creat pentru plimbările de zi cu zi. Pași, distanță, ritm, puls și calorii pe un singur ecran clar."
+og_description: "Pași, distanță, ritm, puls și calorii pe un singur ecran clar. Gratuit și open source."
+og_image_alt: "Câmpul de date Walker pe un ceas Garmin, deasupra a două persoane pe o potecă prin pădure"
+
+skip: "Salt la conținut"
+home_label: "Pagina principală Walker"
+nav_label: "Secțiuni"
+nav_features: "Funcții"
+nav_screens: "Ecrane"
+nav_setup: "Instalare"
+nav_faq: "Întrebări"
+nav_devices: "Ceasuri"
+nav_changelog: "Noutăți"
+get_free: "Gratuit"
+menu: "Meniu"
+language: "Limbă"
+
+pill: "A apărut versiunea %version% · ce e nou"
+hero_title_1: "Fiecare pas."
+hero_title_2: "O privire."
+hero_lede: "Walker este un câmp de date Garmin gratuit, creat pentru plimbările de zi cu zi. Pași, distanță, ritm, puls și calorii pe un singur ecran clar."
+badge_alt: "Disponibil în Garmin Connect IQ"
+how_to: "Cum îl configurezi"
+rating: '<strong>%rating%</strong>/5 din %reviews% recenzii <span aria-hidden="true">·</span> peste %downloads% mii de descărcări în Connect IQ'
+decimal: ","
+bga_alt: "Prezentat pe Best Garmin Apps"
+watch_aria: "Câmpul de date Walker afișând ora, ritmul mediu, distanța, ritmul curent, pulsul, cronometrul, pașii, caloriile și bateria"
+watch_pace: "RITM"
+watch_timer: "TIMP"
+
+stats_label: "Walker pe scurt"
+stat_free: "Gratuit"
+stat_free_l: "Fără reclame, fără capcane"
+stat_watches_l: "Ceasuri Garmin"
+stat_langs_l: "Limbi"
+stat_mit_l: "Open source"
+
+feat_eyebrow: "Un singur ecran"
+feat_title: "Tot ce-ți trebuie la plimbare.<br>Nimic în plus."
+feat_lede: "Walker lasă deoparte datele de munte, precum altitudinea și direcția, și adună pe un singur ecran cifrele la care te uiți cu adevărat când mergi."
+toggles_label: "Încearcă setările Walker"
+tg_bg: "Fundal"
+tg_bg_on: "Alb"
+tg_bg_off: "Negru"
+tg_units: "Unități"
+tg_units_on: "Mile"
+tg_units_off: "km"
+tg_zone: "Zonă puls"
+tg_zone_on: "Pornit"
+tg_zone_off: "Oprit"
+tg_demo: "Demo"
+tg_demo_on: "Pauză"
+tg_demo_off: "Live"
+explore:
+  - { t: "Ora", d: "Format de 12 sau 24 de ore, ca pe ceasul tău." }
+  - { t: "Ritm mediu și distanță", d: "Ritmul mediu sau viteza și distanța totală a plimbării, în km sau mile." }
+  - { t: "Ritm sau viteză curentă", d: "Instantaneu sau netezit pe ultimele 5, 10, 30 sau 60 de secunde." }
+  - { t: "Puls", d: "Instantaneu sau medie mobilă, cu zonă colorată opțională în inimă." }
+  - { t: "Cronometrul activității", d: "Cât timp ești pe drum, în centrul ecranului." }
+  - { t: "Progresul obiectivului de pași", d: "O bară care se umple pe măsură ce te apropii de obiectivul zilnic." }
+  - { t: "Pași: plimbare și zi", d: "Sus pașii activității, dedesubt totalul zilei." }
+  - { t: "Calorii: plimbare și zi", d: "Sus caloriile activității, dedesubt totalul zilei." }
+  - { t: "Baterie", d: "Nivelul de încărcare și o pictogramă care își schimbă culoarea când bateria scade." }
+card_watch_h: "Urmează ceasul"
+card_watch_p: "Unitățile, formatul orei și culoarea fundalului urmează automat setările ceasului."
+card_way_h: "Sau cum vrei tu"
+card_way_p: "Impune km sau mile, impune fundal negru, afișează viteza în loc de ritm și alege cât să fie netezite ritmul și pulsul."
+card_connect_h: "Salvat în Garmin Connect"
+card_connect_p: "Pașii totali, pașii pe tură și media pașilor pe km, milă și oră ajung în rezumatul activității."
+card_langs_h: "Vorbește %count% de limbi"
+card_langs_p: "Etichetele și setările de pe ceas sunt traduse, de la arabă la vietnameză."
+
+band_alt: "Două persoane mergând pe o potecă prin pădure"
+band_eyebrow: "Făcut pentru mers"
+band_title: "Nu pentru vârfuri."
+band_text: "Walker e pentru plimbările de zi cu zi: tura de după prânz, drumul mai lung spre casă, vânătoarea celor zece mii de pași. Folosește-l în activitatea Mers, dar și în Drumeție, pe Bandă sau oriunde vrei."
+
+scr_eyebrow: "Ecrane"
+scr_title: "Ca acasă pe orice Garmin."
+scr_lede: "Rotund sau dreptunghiular, AMOLED sau MIP, luminos sau întunecat. Aspectul e ajustat pentru fiecare mărime de ecran."
+gallery_label: "Capturi de ecran Walker pe ceasuri Garmin"
+shot_alt: "Walker pe %model% (%mode%)"
+mode_dark: "Mod întunecat"
+mode_light: "Mod luminos"
+mode_speed_zone: "Viteză și zonă puls"
+mode_mip_light: "MIP, mod luminos"
+
+setup_eyebrow: "Instalare"
+setup_title: "Pe încheietură în trei pași."
+setup_lede: "Walker este un <strong>câmp de date</strong>, nu o aplicație sau un cadran. După instalare, îl adaugi pe un ecran de date cu 1 câmp într-o activitate precum Mers."
+step1_h: "Instalează"
+step1_p: 'Deschide aplicația Connect IQ Store pe telefon (sau <a href="%store%" target="_blank" rel="noopener">pagina Walker din magazin</a>), alege ceasul și atinge <strong>Instalare</strong>.'
+step2_h: "Sincronizează"
+step2_p: "Deschide aplicația Garmin Connect și sincronizează ceasul ca Walker să apară pe el."
+step3_h: "Adaugă la Mers"
+step3_p: "Adaugă activității Mers un ecran de date cu <strong>1 câmp</strong> și alege <strong>Walker</strong> din câmpurile Connect IQ."
+guide_h: "Pas cu pas pentru ceasul tău"
+guide_p: "Alege modelul pentru meniurile exacte."
+guide_pick: "Ceasul tău"
+guide_easiest: "Cel mai simplu"
+
+faq_eyebrow: "Întrebări"
+faq_title: "Întrebări și răspunsuri."
+faq_lede: 'Nu-ți găsești întrebarea? <a href="#contact">Scrie-mi</a>.'
+
+dev_eyebrow: "Ceasuri compatibile"
+dev_title: "Este ceasul meu compatibil?"
+dev_search_label: "Caută-ți ceasul"
+dev_search_placeholder: "Caută, de ex. fenix 7 sau Venu 3"
+dev_empty: 'Niciun rezultat. Verifică dacă software-ul ceasului e actualizat sau <a href="#contact">scrie-mi</a> dacă e un model nou-nouț.'
+dev_note: 'Ceasurile foarte vechi cu doar 16 KB de memorie pentru câmpuri de date și modelele Instinct monocrome nu sunt compatibile. Detalii la <a href="#faq">întrebări</a>.'
+dev_show_all: "Arată toate ceasurile (%count%)"
+
+langs_label: "Limbi disponibile"
+langs_pause: "Pauză"
+langs_play: "Redă"
+
+cl_eyebrow: "Noutăți"
+cl_title: "Ce e nou."
+cl_latest: "Cea mai nouă"
+cl_earlier: "Arată versiunile anterioare"
+
+cta_title: "Încalță-te."
+cta_lede: "Walker e gratuit și va fi mereu."
+help_h: "Ajutor"
+help_p: 'Pentru ajutor și feedback, deschide <a href="%store%" target="_blank" rel="noopener">pagina Walker din magazin</a> și alege <strong>Contactează dezvoltatorul</strong>.'
+bug_h: "Raportează o eroare sau ajută"
+bug_p: 'Deschide un issue sau un pull request pe <a href="https://github.com/wwarby/walker/issues" target="_blank" rel="noopener">GitHub</a>. Corecturile de traducere de la vorbitori nativi sunt foarte binevenite.'
+coffee_h: "Fă-mi cinste cu o cafea"
+coffee_p: 'Dacă Walker îți e util, un mic sprijin pentru întreținere e binevenit la <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>. Nu e niciodată obligatoriu.'
+
+byline: 'Conceput și creat de <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+license: 'Open source sub licența MIT la <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
+credits_code: 'Cod și idei inspirate de <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> de kpaumann și <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> de rgergely.'
+credits_icons: 'Pictograme de <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, pictograma flăcării de <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, de pe <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+
+faq:
+  - q: "Am instalat Walker, dar nu-l găsesc pe ceas. Unde e?"
+    a: "Walker este un **câmp de date**, nu o aplicație separată sau un cadran. Apare doar după ce îl adaugi pe un ecran de date cu 1 câmp într-o activitate precum **Mers**. Vezi [instrucțiunile de instalare](#installation) de mai sus."
+  - q: "Ceasul meu e setat pe km, dar Walker arată mile (sau invers)."
+    a: |
+      - Cel mai simplu e să deschizi setările Walker în aplicația **Connect IQ Store** de pe telefon și să setezi **Unități** direct pe **Kilometri (km)** sau **Mile (mi)**.
+      - Când **Unități** este **Setarea ceasului** (implicit), Walker folosește setările separate ale ceasului **Unități distanță** și **Unități ritm/viteză** (pe ceas în **Setări → Sistem → Unități**), care au prioritate față de setarea generală metric/imperial din Garmin Connect. Asigură-te că ambele sunt pe km sau ambele pe mile.
+  - q: "Cum activez fundalul negru?"
+    a: "Deschide setările Walker în aplicația **Connect IQ Store** de pe telefon și activează **Fundal negru** (mereu mod întunecat) sau lasă-l oprit ca să se aplice setarea **Culoare fundal** a fiecărei activități de pe ceas."
+  - q: "De ce nu apare încă cea mai nouă actualizare?"
+    a: "Garmin lansează actualizările Connect IQ treptat, așa că o versiune nouă poate apărea după câteva ore. Deschide aplicația Connect IQ Store, caută actualizări și sincronizează ceasul."
+  - q: "Ceasul meu nu apare ca fiind compatibil."
+    a: |
+      - Verifică întâi lista de [ceasuri compatibile](#devices) de mai jos. Dacă ceasul tău e acolo, asigură-te că are software-ul la zi (un software vechi blochează instalările din Connect IQ). Dacă ai un ceas nou-nouț care nu e încă în listă, [scrie-mi](#contact).
+      - *Notă: ceasurile foarte vechi cu doar 16 KB de memorie pentru câmpuri de date (de ex. Forerunner 230/235/630/920XT, fēnix 3, primul vívoactive, D2 Bravo) și modelele Instinct monocrome nu sunt compatibile. Ultima versiune pentru dispozitivele de 16 KB a fost v1.6.1.*
+  - q: "Poți adăuga altitudine, cadență sau navigație?"
+    a: "Sugestiile sunt mereu binevenite, dar Walker se concentrează intenționat pe plimbările de zi cu zi, nu pe drumeții tehnice sau alergare."
+  - q: "Traducerea în limba mea ar putea fi mai bună sau limba mea lipsește."
+    a: "Corecturile și îmbunătățirile de la vorbitori nativi sunt foarte binevenite: [scrie-mi](#contact) sau deschide un pull request pe GitHub."
+  - q: "Cred că am găsit o eroare."
+    a: "Verifică în aplicația Connect IQ că Walker și software-ul ceasului sunt la zi, apoi [scrie-mi](#contact) sau deschide un [issue pe GitHub](https://github.com/wwarby/walker/issues) cu modelul ceasului și ce s-a întâmplat."
+  - q: "Pot contribui la Walker sau face un fork?"
+    a: "Da! Walker este open source sub licența MIT. Pull request-urile care se potrivesc cu ideea Walker de mers zilnic (și păstrează compatibilitatea cu toate ceasurile suportate) sunt binevenite. Dacă publici un fork, păstrează-l open source și nu-l numi *Walker 2* sau *Walker Pro*."
+
+changelog:
+  "1.9.0": |
+    - Suport pentru 30 de ceasuri Garmin noi, printre care fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 și 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 și S72 și Descent Mk3 și G2
+    - Setare nouă Unități, pentru a alege Setarea ceasului, Kilometri (km) sau Mile (mi) direct din setările aplicației
+    - Remediată o blocare pe ceasurile setate în thailandeză și îmbunătățite traducerile thailandeze
+    - Remediată o posibilă blocare la salvarea unei ture
+    - Dimensiune mai bună a textului și margini pe Forerunner 165 și la plimbările de peste o oră pe ceasurile cu rezoluție mare
+  "1.8.0": |
+    - Remediate posibile blocări la afișarea pașilor, obiectivelor sau caloriilor
+    - Remediate posibile blocări la salvarea activităților
+    - Renunțat la suportul pentru modelele foarte vechi, pentru a face loc funcțiilor noi
+    - Îmbunătățite traducerile indoneziene
+  "1.7.1": |
+    - Remediată blocarea la pauză/reluare
+    - Remediate câmpurile FIT lipsă
+  "1.7.0": |
+    - Suport pentru dispozitive noi
+    - Prevenirea blocării când datele FIT nu pot fi scrise
+    - Renunțat la suportul pentru dispozitive foarte vechi
+  "1.6.1": |
+    - Remediată o eroare introdusă în 1.6.0
+  "1.6.0": |
+    - Suport pentru dispozitive noi, traduceri actualizate
+  "1.5.1": |
+    - Unitățile de viteză/ritm pot fi traduse, inclusiv traducerea în ebraică
+  "1.5.0": |
+    - Suport pentru D2 Mach 1, Forerunner 55, 255, 255S și 955
+    - Lucru intern pentru a îngheța codul pentru dispozitivele mai vechi cu memorie mică, precum Forerunner 235, și a permite funcții noi pe cele mai noi
+    - Remediată o eroare veche care dădea peste cap pașii după „Reluare mai târziu”
+    - Îmbunătățite traducerile maghiare și ebraice (mulțumiri lui [flocsy](https://github.com/flocsy))
+    - Nume englezești în stil camelCase pentru câmpurile FIT proprii
+  "1.4.0": |
+    - Suport pentru dispozitive noi
+  "1.3.1": |
+    - Suport pentru dispozitive noi, traducere chineză actualizată (mulțumiri lui [Chuanyi](https://github.com/Likenttt))
+  "1.3.0": |
+    - Suport pentru Venu 2 și Venu 2S
+  "1.2.0": |
+    - Suport pentru dispozitive noi
+  "1.1.2": |
+    - Traducere poloneză actualizată
+  "1.1.1": |
+    - Remediată micșorarea fontului la plimbările de peste o oră
+  "1.1.0": |
+    - Setare pentru fundal negru
+    - Optimizarea memoriei
+  "1.0.8": |
+    - Remediată o eroare de calcul la afișarea vitezei în mile
+  "1.0.7": |
+    - Text negru pentru procentul bateriei când bateria e galbenă (10–20%)
+  "1.0.6": |
+    - Adăugată „English” ca limbă separată pe lângă cea implicită
+  "1.0.5": |
+    - Eliminat „BETA” din numele aplicației
+  "1.0.4": |
+    - Eliminate valorile pentru capturi de ecran lăsate din greșeală în versiune
+  "1.0.3": |
+    - Fonturi mai mari pe Forerunner 230, 235, 630 și 735XT
+  "1.0.2": |
+    - Remediată o eroare de calcul când este aleasă afișarea vitezei
+  "1.0.1": |
+    - Adăugate traduceri în arabă, ebraică și thailandeză
+  "1.0.0": |
+    - Câmpuri FIT cu media pașilor pe km/milă/oră
+    - Pictogramă mai mică a inimii când zonele de puls sunt oprite
+    - Afișarea + sau − când pulsul e în afara zonelor
+    - Optimizarea memoriei
+    - Suport pentru toate celelalte limbi acceptate de Garmin
+  "0.6.3": |
+    - Remediată afișarea unei zone de puls greșite
+    - Remediat calculul greșit al vitezei în mile când afișarea vitezei e activă
+    - Remediată ignorarea unității de ritm a ceasului (se folosea unitatea de distanță)
+  "0.6.2": |
+    - Remediată o etichetă dublată în setări
+  "0.6.1": |
+    - Traduceri franceze și ruse corectate
+  "0.6.0": |
+    - Remediate setările lipsă
+    - Setare pentru afișarea vitezei în loc de ritm
+    - Suport pentru încă câteva limbi
+  "0.5.0": |
+    - Fonturi mai mari unde e posibil, pe toate dispozitivele
+    - Pași și calorii zilnice mai închise pe fundal alb
+    - Suport pentru modele noi de ceasuri
+  "0.4.1": |
+    - Remediată poziția pictogramei bateriei pe ecranele 240×240
+  "0.4.0": |
+    - Zona de puls în pictograma inimii (se activează din setări, oprită implicit)
+    - Culoarea pictogramei inimii după zona de puls
+  "0.3.0": |
+    - Câmp FIT cu pașii
+    - Suport pentru „Reluare mai târziu” în activități
+    - Traduceri în mai multe limbi europene
+    - Remediată resetarea pașilor activității după „oprire” (în loc de „resetare”)
+    - Optimizarea consumului de memorie
+  "0.2.0": |
+    - Bară de progres pentru obiectivul de pași
+    - Sperăm că trecerea contorului de pași peste miezul nopții e acum sigură
+    - Imagini optimizate pentru compresie
+    - Capturi de ecran pentru Garmin Store
+  "0.1.0": |
+    - Prima versiune alfa
