@@ -1,0 +1,265 @@
+# Malay website text. Keys and %placeholders% match en.yml.
+title: "Walker · Medan data Garmin percuma untuk berjalan di Connect IQ"
+description: "Walker ialah medan data Garmin percuma dan sumber terbuka, direka untuk berjalan kaki setiap hari. Langkah, jarak, rentak, kadar jantung dan kalori pada satu skrin yang jelas."
+og_description: "Langkah, jarak, rentak, kadar jantung dan kalori pada satu skrin yang jelas. Percuma dan sumber terbuka."
+og_image_alt: "Medan data Walker pada jam Garmin, di atas dua orang di laluan hutan"
+
+skip: "Langkau ke kandungan"
+home_label: "Laman utama Walker"
+nav_label: "Bahagian"
+nav_features: "Ciri"
+nav_screens: "Skrin"
+nav_setup: "Pemasangan"
+nav_faq: "Soalan"
+nav_devices: "Jam"
+nav_changelog: "Kemas kini"
+get_free: "Percuma"
+menu: "Menu"
+language: "Bahasa"
+
+pill: "Versi %version% sudah keluar · lihat yang baharu"
+hero_title_1: "Setiap langkah."
+hero_title_2: "Sekali lihat."
+hero_scale: 0.76
+hero_lede: "Walker ialah medan data Garmin percuma yang direka untuk berjalan kaki setiap hari. Langkah, jarak, rentak, kadar jantung dan kalori pada satu skrin yang jelas."
+badge_alt: "Boleh didapati di Garmin Connect IQ"
+how_to: "Cara menyediakan"
+rating: '<strong>%rating%</strong>/5 daripada %reviews% ulasan <span aria-hidden="true">·</span> lebih %downloads% ribu muat turun di Connect IQ'
+decimal: "."
+bga_alt: "Dipaparkan di Best Garmin Apps"
+watch_aria: "Medan data Walker menunjukkan masa, rentak purata, jarak, rentak semasa, kadar jantung, pemasa, langkah, kalori dan bateri"
+watch_pace: "RENTAK"
+watch_timer: "PEMASA"
+
+stats_label: "Walker secara ringkas"
+stat_free: "Percuma"
+stat_free_l: "Tiada iklan, tiada helah"
+stat_watches_l: "Jam Garmin"
+stat_langs_l: "Bahasa"
+stat_mit_l: "Sumber terbuka"
+
+feat_eyebrow: "Satu skrin"
+feat_title: "Semua yang perlu untuk berjalan.<br>Tidak lebih."
+feat_lede: "Walker tidak memaparkan data gunung seperti altitud dan arah, dan menghimpunkan nombor yang benar-benar anda lihat semasa berjalan pada satu skrin."
+toggles_label: "Cuba tetapan Walker"
+tg_bg: "Latar"
+tg_bg_on: "Putih"
+tg_bg_off: "Hitam"
+tg_units: "Unit"
+tg_units_on: "Batu"
+tg_units_off: "km"
+tg_zone: "Zon jantung"
+tg_zone_on: "Hidup"
+tg_zone_off: "Mati"
+tg_demo: "Demo"
+tg_demo_on: "Jeda"
+tg_demo_off: "Langsung"
+explore:
+  - { t: "Masa", d: "Format 12 atau 24 jam, sama seperti jam anda." }
+  - { t: "Rentak purata dan jarak", d: "Rentak atau kelajuan purata dan jumlah jarak berjalan, dalam km atau batu." }
+  - { t: "Rentak atau kelajuan semasa", d: "Serta-merta atau dilicinkan sepanjang 5, 10, 30 atau 60 saat terakhir." }
+  - { t: "Kadar jantung", d: "Serta-merta atau purata bergerak, dengan zon berwarna pilihan dalam hati." }
+  - { t: "Pemasa aktiviti", d: "Berapa lama anda sudah berjalan, di tengah skrin." }
+  - { t: "Kemajuan sasaran langkah", d: "Bar yang terisi apabila anda menghampiri sasaran langkah harian." }
+  - { t: "Langkah: berjalan dan hari", d: "Langkah aktiviti di atas, jumlah sehari di bawahnya." }
+  - { t: "Kalori: berjalan dan hari", d: "Kalori aktiviti di atas, jumlah sehari di bawahnya." }
+  - { t: "Bateri", d: "Paras cas dan ikon yang bertukar warna apabila bateri berkurang." }
+card_watch_h: "Mengikut jam anda"
+card_watch_p: "Unit, format masa dan warna latar mengikut tetapan jam secara automatik."
+card_way_h: "Atau cara anda"
+card_way_p: "Paksa km atau batu, paksa latar hitam, tunjukkan kelajuan dan bukan rentak, dan pilih tahap pelicinan rentak dan kadar jantung."
+card_connect_h: "Disimpan ke Garmin Connect"
+card_connect_p: "Jumlah langkah, langkah setiap pusingan dan purata langkah setiap km, batu dan jam masuk ke ringkasan aktiviti."
+card_langs_h: "Bertutur %count% bahasa"
+card_langs_p: "Label dan tetapan pada jam telah diterjemah, dari bahasa Arab hingga Vietnam."
+
+band_alt: "Dua orang berjalan di laluan hutan"
+band_eyebrow: "Dibina untuk berjalan"
+band_title: "Bukan untuk puncak."
+band_text: "Walker untuk berjalan kaki setiap hari: pusingan selepas makan tengah hari, jalan pulang yang lebih jauh, memburu sepuluh ribu langkah. Gunakannya dalam aktiviti Berjalan, juga dalam Mendaki, di Treadmill atau di mana sahaja."
+
+scr_eyebrow: "Skrin"
+scr_title: "Serasi pada setiap Garmin."
+scr_lede: "Bulat atau segi empat, AMOLED atau MIP, cerah atau gelap. Susun atur dilaras untuk setiap saiz skrin."
+gallery_label: "Tangkapan skrin Walker pada jam Garmin"
+shot_alt: "Walker pada %model% (%mode%)"
+mode_dark: "Mod gelap"
+mode_light: "Mod cerah"
+mode_speed_zone: "Kelajuan dan zon jantung"
+mode_mip_light: "MIP, mod cerah"
+
+setup_eyebrow: "Pemasangan"
+setup_title: "Di pergelangan dalam tiga langkah."
+setup_lede: "Walker ialah <strong>medan data</strong>, bukan aplikasi atau muka jam. Selepas dipasang, tambahkannya ke skrin data 1 medan dalam aktiviti seperti Berjalan."
+step1_h: "Pasang"
+step1_p: 'Buka aplikasi Connect IQ Store pada telefon (atau <a href="%store%" target="_blank" rel="noopener">halaman Walker di kedai</a>), pilih jam anda dan ketik <strong>Pasang</strong>.'
+step2_h: "Segerakkan"
+step2_p: "Buka aplikasi Garmin Connect dan segerakkan jam supaya Walker sampai ke jam."
+step3_h: "Tambah pada Berjalan"
+step3_p: "Tambahkan skrin data <strong>1 medan</strong> pada aktiviti Berjalan dan pilih <strong>Walker</strong> daripada medan Connect IQ."
+guide_h: "Langkah demi langkah untuk jam anda"
+guide_p: "Pilih model untuk melihat menu yang tepat."
+guide_pick: "Jam anda"
+guide_easiest: "Paling mudah"
+
+faq_eyebrow: "Soalan"
+faq_title: "Soal jawab."
+faq_lede: 'Soalan anda tiada di sini? <a href="#contact">Hubungi saya</a>.'
+
+dev_eyebrow: "Jam yang disokong"
+dev_title: "Adakah jam saya disokong?"
+dev_search_label: "Cari jam anda"
+dev_search_placeholder: "Cari, cth. fenix 7 atau Venu 3"
+dev_empty: 'Tiada padanan. Pastikan perisian jam terkini, atau <a href="#contact">hubungi saya</a> jika ia model yang baru sahaja keluar.'
+dev_note: 'Jam yang sangat lama dengan hanya 16 KB memori untuk medan data dan model Instinct monokrom tidak disokong. Butiran dalam <a href="#faq">soalan lazim</a>.'
+dev_show_all: "Tunjukkan semua jam (%count%)"
+
+langs_label: "Bahasa yang disokong"
+langs_pause: "Jeda"
+langs_play: "Main"
+
+cl_eyebrow: "Kemas kini"
+cl_title: "Apa yang baharu."
+cl_latest: "Terkini"
+cl_earlier: "Tunjukkan versi terdahulu"
+
+cta_title: "Ikat tali kasut."
+cta_lede: "Walker percuma dan akan sentiasa percuma."
+help_h: "Bantuan"
+help_p: 'Untuk bantuan dan maklum balas, buka <a href="%store%" target="_blank" rel="noopener">halaman Walker di kedai</a> dan pilih <strong>Hubungi Pembangun</strong>.'
+bug_h: "Laporkan pepijat atau bantu"
+bug_p: 'Buka issue atau pull request di <a href="https://github.com/wwarby/walker/issues" target="_blank" rel="noopener">GitHub</a>. Pembetulan terjemahan daripada penutur asli amat dialu-alukan.'
+coffee_h: "Belanja saya kopi"
+coffee_p: 'Jika Walker berguna, sokongan kecil untuk penyelenggaraan dialu-alukan di <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>. Ia tidak pernah wajib.'
+
+byline: 'Direka dan dibina oleh <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+license: 'Sumber terbuka di bawah lesen MIT di <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
+credits_code: 'Kod dan idea diilhamkan oleh <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> oleh kpaumann dan <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> oleh rgergely.'
+credits_icons: 'Ikon oleh <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, ikon api oleh <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, dari <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+
+faq:
+  - q: "Saya sudah memasang Walker tetapi tidak menjumpainya pada jam. Di mana ia?"
+    a: "Walker ialah **medan data**, bukan aplikasi atau muka jam berasingan. Ia hanya muncul selepas anda menambahkannya ke skrin data 1 medan dalam aktiviti seperti **Berjalan**. Lihat [arahan pemasangan](#installation) di atas."
+  - q: "Jam saya ditetapkan kepada km, tetapi Walker menunjukkan batu (atau sebaliknya)."
+    a: |
+      - Cara paling mudah ialah membuka tetapan Walker dalam aplikasi **Connect IQ Store** pada telefon dan tetapkan **Unit** terus kepada **Kilometer (km)** atau **Batu (mi)**.
+      - Apabila **Unit** ialah **Tetapan jam** (lalai), Walker menggunakan tetapan jam berasingan **Unit jarak** dan **Unit rentak/kelajuan** (pada jam di **Tetapan → Sistem → Unit**), yang mengatasi tetapan umum metrik/imperial dalam Garmin Connect. Pastikan kedua-duanya km atau kedua-duanya batu.
+  - q: "Bagaimana untuk menghidupkan latar hitam?"
+    a: "Buka tetapan Walker dalam aplikasi **Connect IQ Store** pada telefon dan hidupkan **Latar hitam** (sentiasa mod gelap), atau biarkan mati supaya tetapan **Warna latar** setiap aktiviti pada jam digunakan."
+  - q: "Mengapa kemas kini terbaharu belum muncul?"
+    a: "Garmin melancarkan kemas kini Connect IQ secara berperingkat, jadi versi baharu mungkin muncul beberapa jam kemudian. Buka aplikasi Connect IQ Store, semak kemas kini dan segerakkan jam."
+  - q: "Jam saya tidak disenaraikan sebagai serasi."
+    a: |
+      - Mula-mula semak senarai [jam yang disokong](#devices) di bawah. Jika jam anda ada di situ, pastikan perisiannya terkini (perisian lama menyekat pemasangan Connect IQ). Jika jam anda baru sahaja keluar dan belum disenaraikan, [hubungi saya](#contact).
+      - *Nota: jam yang sangat lama dengan hanya 16 KB memori untuk medan data (cth. Forerunner 230/235/630/920XT, fēnix 3, vívoactive pertama, D2 Bravo) dan model Instinct monokrom tidak disokong. Versi terakhir untuk peranti 16 KB ialah v1.6.1.*
+  - q: "Bolehkah anda menambah altitud, kadens atau navigasi?"
+    a: "Cadangan sentiasa dialu-alukan, tetapi Walker sengaja memberi tumpuan kepada berjalan kaki setiap hari, bukan mendaki teknikal atau berlari."
+  - q: "Terjemahan bahasa saya boleh diperbaiki, atau bahasa saya tiada."
+    a: "Pembetulan dan penambahbaikan daripada penutur asli amat dialu-alukan: [hubungi saya](#contact) atau buka pull request di GitHub."
+  - q: "Saya rasa saya menjumpai pepijat."
+    a: "Semak dalam aplikasi Connect IQ bahawa Walker dan perisian jam adalah terkini, kemudian [hubungi saya](#contact) atau buka [issue di GitHub](https://github.com/wwarby/walker/issues) dengan model jam dan apa yang berlaku."
+  - q: "Bolehkah saya menyumbang kepada Walker atau membuat fork?"
+    a: "Boleh! Walker ialah sumber terbuka di bawah lesen MIT. Pull request yang sesuai dengan tumpuan Walker pada berjalan kaki harian (dan kekal serasi dengan semua jam yang disokong) dialu-alukan. Jika anda menerbitkan fork, kekalkannya sumber terbuka dan jangan namakannya *Walker 2* atau *Walker Pro*."
+
+changelog:
+  "1.9.0": |
+    - Sokongan untuk 30 jam Garmin baharu, termasuk fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 dan 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 dan S72, serta Descent Mk3 dan G2
+    - Tetapan Unit baharu untuk memilih Tetapan jam, Kilometer (km) atau Batu (mi) terus daripada tetapan aplikasi
+    - Membetulkan ranap pada jam berbahasa Thai dan memperbaik terjemahan Thai
+    - Membetulkan kemungkinan ranap semasa menyimpan pusingan
+    - Saiz teks dan jidar lebih baik pada Forerunner 165 dan semasa berjalan lebih sejam pada jam beresolusi tinggi
+  "1.8.0": |
+    - Membetulkan kemungkinan ranap semasa memaparkan langkah, sasaran atau kalori
+    - Membetulkan kemungkinan ranap semasa menyimpan aktiviti
+    - Menghentikan sokongan model yang sangat lama untuk memberi ruang kepada ciri baharu
+    - Memperbaik terjemahan Indonesia
+  "1.7.1": |
+    - Membetulkan ranap semasa jeda/sambung
+    - Membetulkan medan FIT yang hilang
+  "1.7.0": |
+    - Sokongan peranti baharu
+    - Mencegah ranap apabila data FIT tidak dapat ditulis
+    - Menghentikan sokongan peranti yang sangat lama
+  "1.6.1": |
+    - Membetulkan pepijat yang muncul dalam 1.6.0
+  "1.6.0": |
+    - Sokongan peranti baharu, terjemahan dikemas kini
+  "1.5.1": |
+    - Unit kelajuan/rentak boleh diterjemah, termasuk terjemahan Ibrani
+  "1.5.0": |
+    - Sokongan untuk D2 Mach 1, Forerunner 55, 255, 255S dan 955
+    - Kerja dalaman untuk membekukan kod bagi peranti lama bermemori kecil seperti Forerunner 235 dan membuka jalan untuk ciri baharu pada peranti lebih baharu
+    - Membetulkan pepijat lama yang mengelirukan langkah selepas „Sambung Kemudian”
+    - Memperbaik terjemahan Hungary dan Ibrani (terima kasih [flocsy](https://github.com/flocsy))
+    - Nama bahasa Inggeris gaya camelCase untuk medan FIT tersuai
+  "1.4.0": |
+    - Sokongan peranti baharu
+  "1.3.1": |
+    - Sokongan peranti baharu, terjemahan Cina dikemas kini (terima kasih [Chuanyi](https://github.com/Likenttt))
+  "1.3.0": |
+    - Sokongan untuk Venu 2 dan Venu 2S
+  "1.2.0": |
+    - Sokongan peranti baharu
+  "1.1.2": |
+    - Terjemahan Poland dikemas kini
+  "1.1.1": |
+    - Membetulkan fon yang mengecil semasa berjalan lebih sejam
+  "1.1.0": |
+    - Tetapan latar hitam
+    - Pengoptimuman memori
+  "1.0.8": |
+    - Membetulkan ralat kiraan semasa memaparkan kelajuan dalam batu
+  "1.0.7": |
+    - Teks peratus bateri hitam apabila bateri kuning (10–20%)
+  "1.0.6": |
+    - Menambah „English” sebagai bahasa berasingan di samping bahasa lalai
+  "1.0.5": |
+    - Membuang „BETA” daripada nama aplikasi
+  "1.0.4": |
+    - Membuang nilai tangkapan skrin yang tertinggal dalam keluaran
+  "1.0.3": |
+    - Fon lebih besar pada Forerunner 230, 235, 630 dan 735XT
+  "1.0.2": |
+    - Membetulkan ralat kiraan apabila paparan kelajuan dipilih
+  "1.0.1": |
+    - Menambah terjemahan Arab, Ibrani dan Thai
+  "1.0.0": |
+    - Medan FIT purata langkah setiap km/batu/jam
+    - Ikon hati lebih kecil apabila zon kadar jantung dimatikan
+    - Paparan + atau − apabila kadar jantung di luar zon
+    - Pengoptimuman memori
+    - Sokongan untuk semua bahasa lain yang disokong Garmin
+  "0.6.3": |
+    - Membetulkan paparan zon kadar jantung yang salah
+    - Membetulkan kiraan kelajuan dalam batu yang salah apabila paparan kelajuan dihidupkan
+    - Membetulkan unit rentak jam yang diabaikan (unit jarak digunakan)
+  "0.6.2": |
+    - Membetulkan label berganda dalam tetapan
+  "0.6.1": |
+    - Membetulkan terjemahan Perancis dan Rusia
+  "0.6.0": |
+    - Membetulkan tetapan yang hilang
+    - Tetapan untuk memaparkan kelajuan dan bukan rentak
+    - Sokongan beberapa bahasa lagi
+  "0.5.0": |
+    - Fon lebih besar jika boleh, pada semua peranti
+    - Langkah dan kalori harian lebih gelap pada latar putih
+    - Sokongan model jam baharu
+  "0.4.1": |
+    - Membetulkan kedudukan ikon bateri pada skrin 240×240
+  "0.4.0": |
+    - Zon kadar jantung dalam ikon hati (dihidupkan dalam tetapan, mati secara lalai)
+    - Warna ikon hati mengikut zon kadar jantung
+  "0.3.0": |
+    - Medan FIT langkah
+    - Sokongan „Sambung Kemudian” dalam aktiviti
+    - Terjemahan ke beberapa bahasa Eropah
+    - Membetulkan langkah aktiviti yang diset semula selepas „berhenti” (bukan „set semula”)
+    - Pengoptimuman penggunaan memori
+  "0.2.0": |
+    - Bar kemajuan sasaran langkah
+    - Diharap pertukaran pembilang langkah pada tengah malam kini boleh dipercayai
+    - Imej dioptimumkan untuk mampatan
+    - Tangkapan skrin untuk Garmin Store
+  "0.1.0": |
+    - Keluaran alfa pertama
