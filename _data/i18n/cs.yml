@@ -1,0 +1,335 @@
+# Czech website text. Keys and %placeholders% match en.yml.
+title: "Walker · Bezplatné datové pole Garmin pro chůzi v Connect IQ"
+description: "Walker je bezplatné datové pole Garmin s otevřeným kódem, navržené pro každodenní procházky. Kroky, vzdálenost, tempo, tep a kalorie na jedné přehledné obrazovce."
+og_description: "Kroky, vzdálenost, tempo, tep a kalorie na jedné přehledné obrazovce. Zdarma a s otevřeným kódem."
+og_image_alt: "Datové pole Walker na hodinkách Garmin nad dvěma lidmi na lesní cestě"
+
+skip: "Přejít na obsah"
+home_label: "Domovská stránka Walker"
+nav_label: "Sekce"
+nav_features: "Funkce"
+nav_screens: "Obrazovky"
+nav_setup: "Instalace"
+nav_faq: "FAQ"
+nav_devices: "Hodinky"
+nav_changelog: "Novinky"
+get_free: "Stáhnout zdarma"
+menu: "Menu"
+language: "Jazyk"
+
+pill: "Verze %version% je venku · co je nového"
+hero_title_1: "Každý krok."
+hero_title_2: "Jeden pohled."
+hero_scale: 0.84
+hero_lede: "Walker je bezplatné datové pole Garmin navržené pro každodenní procházky. Kroky, vzdálenost, tempo, tep a kalorie na jedné přehledné obrazovce."
+badge_alt: "Dostupné v Garmin Connect IQ"
+how_to: "Jak to nastavit"
+rating: '<strong>%rating%</strong>/5 z %reviews% hodnocení <span aria-hidden="true">·</span> přes %downloads% tis. stažení v Connect IQ'
+decimal: ","
+bga_alt: "Uvedeno na Best Garmin Apps"
+watch_aria: "Datové pole Walker zobrazující čas, průměrné tempo, vzdálenost, aktuální tempo, tep, stopky, kroky, kalorie a baterii"
+watch_pace: "TEMPO"
+watch_timer: "STOPKY"
+
+stats_label: "Walker v kostce"
+stat_free: "Zdarma"
+stat_free_l: "Bez reklam, bez háčků"
+stat_watches_l: "Hodinek Garmin"
+stat_langs_l: "Jazyků"
+stat_mit_l: "Otevřený kód"
+
+feat_eyebrow: "Jedna obrazovka"
+feat_title: "Vše, co na procházku potřebujete.<br>Nic navíc."
+feat_lede: "Walker vynechává horské údaje jako nadmořskou výšku a kurz a soustředí na jednu obrazovku čísla, na která se při chůzi opravdu díváte."
+toggles_label: "Vyzkoušejte nastavení Walkeru"
+tg_bg: "Pozadí"
+tg_bg_on: "Bílé"
+tg_bg_off: "Černé"
+tg_units: "Jednotky"
+tg_units_on: "Míle"
+tg_units_off: "km"
+tg_zone: "Tepová zóna"
+tg_zone_on: "Zap."
+tg_zone_off: "Vyp."
+tg_demo: "Ukázka"
+tg_demo_on: "Pauza"
+tg_demo_off: "Živě"
+explore:
+  - { t: "Čas", d: "12- nebo 24hodinový formát, podle nastavení hodinek." }
+  - { t: "Průměrné tempo a vzdálenost", d: "Průměrné tempo nebo rychlost a celková vzdálenost procházky, v km nebo mílích." }
+  - { t: "Aktuální tempo nebo rychlost", d: "Okamžité, nebo vyhlazené za posledních 5, 10, 30 či 60 sekund." }
+  - { t: "Tep", d: "Okamžitý nebo klouzavý průměr, s volitelnou barevnou zónou v srdci." }
+  - { t: "Stopky aktivity", d: "Jak dlouho už jdete, uprostřed obrazovky." }
+  - { t: "Plnění cíle kroků", d: "Lišta, která se plní, jak se blížíte k dennímu cíli kroků." }
+  - { t: "Kroky: procházka a den", d: "Nahoře kroky z aktivity, pod nimi součet za celý den." }
+  - { t: "Kalorie: procházka a den", d: "Nahoře kalorie z aktivity, pod nimi součet za celý den." }
+  - { t: "Baterie", d: "Stav nabití a ikona, která mění barvu, když se baterie vybíjí." }
+card_watch_h: "Řídí se hodinkami"
+card_watch_p: "Jednotky, formát času a barva pozadí se automaticky přizpůsobí nastavení hodinek."
+card_way_h: "Nebo po svém"
+card_way_p: "Vynuťte km nebo míle, vynuťte černé pozadí, zobrazte rychlost místo tempa a zvolte, jak moc vyhlazovat tempo a tep."
+card_connect_h: "Ukládá se do Garmin Connect"
+card_connect_p: "Celkové kroky, kroky na okruh a průměrné kroky na km, míli a hodinu se ukládají do souhrnu aktivity."
+card_langs_h: "Mluví %count% jazyky"
+card_langs_p: "Popisky a nastavení v hodinkách jsou přeložené, od arabštiny po vietnamštinu."
+
+band_alt: "Dva lidé jdoucí po lesní cestě"
+band_eyebrow: "Stvořený pro chůzi"
+band_title: "Ne pro vrcholy."
+band_text: "Walker je pro každodenní procházky: kolečko po obědě, delší cestu domů, honbu za deseti tisíci kroky. Používejte ho v aktivitě Chůze, ale klidně i v Turistice, na Pásu nebo kdekoli jinde."
+
+scr_eyebrow: "Obrazovky"
+scr_title: "Jako doma na každém Garminu."
+scr_lede: "Kulatý i hranatý displej, AMOLED i MIP, světlý i tmavý. Rozvržení je vyladěné pro každou velikost obrazovky."
+gallery_label: "Snímky obrazovky Walkeru na hodinkách Garmin"
+shot_alt: "Walker na %model% (%mode%)"
+mode_dark: "Tmavý režim"
+mode_light: "Světlý režim"
+mode_speed_zone: "Rychlost a tepová zóna"
+mode_mip_light: "MIP, světlý režim"
+
+setup_eyebrow: "Instalace"
+setup_title: "Na zápěstí ve třech krocích."
+setup_lede: "Walker je <strong>datové pole</strong>, ne aplikace ani ciferník. Po instalaci ho přidáte na obrazovku s 1 datovým polem v aktivitě, jako je Chůze."
+step1_h: "Nainstalujte"
+step1_p: 'Otevřete v telefonu aplikaci Connect IQ Store (nebo <a href="%store%" target="_blank" rel="noopener">stránku Walkeru v obchodě</a>), vyberte hodinky a klepněte na <strong>Instalovat</strong>.'
+step2_h: "Synchronizujte"
+step2_p: "Otevřete aplikaci Garmin Connect a synchronizujte hodinky, aby se do nich Walker nahrál."
+step3_h: "Přidejte do Chůze"
+step3_p: "Přidejte do aktivity Chůze datovou obrazovku s <strong>1 polem</strong> a z polí Connect IQ vyberte <strong>Walker</strong>."
+guide_h: "Postup pro vaše hodinky"
+guide_p: "Vyberte model a zobrazí se přesná nabídka."
+guide_pick: "Vaše hodinky"
+guide_easiest: "Nejsnazší"
+
+faq_eyebrow: "FAQ"
+faq_title: "Otázky a odpovědi."
+faq_lede: 'Nenašli jste svou otázku? <a href="#contact">Napište mi</a>.'
+
+dev_eyebrow: "Podporované hodinky"
+dev_title: "Jsou moje hodinky podporované?"
+dev_search_label: "Vyhledejte své hodinky"
+dev_search_placeholder: "Hledat, např. fenix 7 nebo Venu 3"
+dev_empty: 'Nic nenalezeno. Zkontrolujte, zda mají hodinky aktuální firmware, nebo mi <a href="#contact">napište</a>, pokud jde o úplně nový model.'
+dev_note: 'Velmi staré hodinky s pouhými 16 KB paměti pro datová pole a jednobarevné modely Instinct podporovány nejsou. Podrobnosti najdete ve <a href="#faq">FAQ</a>.'
+dev_show_all: "Zobrazit všechny hodinky (%count%)"
+
+langs_label: "Podporované jazyky"
+langs_pause: "Pauza"
+langs_play: "Přehrát"
+
+cl_eyebrow: "Novinky"
+cl_title: "Co je nového."
+cl_latest: "Nejnovější"
+cl_earlier: "Zobrazit starší verze"
+
+cta_title: "Zavažte si boty."
+cta_lede: "Walker je zdarma a vždy bude."
+help_h: "Získejte pomoc"
+help_p: 'Pro pomoc a zpětnou vazbu otevřete <a href="%store%" target="_blank" rel="noopener">stránku Walkeru v obchodě</a> a zvolte <strong>Kontaktovat vývojáře</strong>.'
+bug_h: "Nahlaste chybu nebo pomozte"
+bug_p: 'Založte issue nebo pull request na <a href="https://github.com/wwarby/walker/issues" target="_blank" rel="noopener">GitHubu</a>. Opravy překladů od rodilých mluvčích jsou velmi vítány.'
+coffee_h: "Kupte mi kávu"
+coffee_p: 'Pokud je pro vás Walker užitečný, malý příspěvek na údržbu uvítám na <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>. Nikdy to není povinné.'
+
+byline: 'Navrhl a vytvořil <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+license: 'Otevřený kód pod licencí MIT na <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
+credits_code: 'Kód a nápady inspirované projekty <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> od kpaumann a <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> od rgergely.'
+credits_icons: 'Ikony od <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, ikona plamene od <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, z <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+
+install_md: |
+  <a name="install-phone-app"></a>
+  #### Přes aplikaci Garmin Connect
+  *Funguje na hodinkách, které podporují nastavení v reálném čase, mimo jiné fēnix 7/8/9, epix 2, Enduro 2/3/4, Forerunner 165/170/255/265/570/955/965/970, Venu 3/4/X1, vívoactive 5/6, Instinct 3 AMOLED, Approach S50/S70/S72, MARQ (Gen 2 & 3), D2 Mach 1/2 a Descent G2/Mk3.*
+
+  1. Otevřete v telefonu aplikaci **Garmin Connect**.
+  2. Klepněte nahoře na ikonu hodinek (nebo **Více** → **Zařízení Garmin** → vaše hodinky).
+  3. Vyberte **Aktivity a aplikace** → **Chůze** → **Datové obrazovky**.
+  4. Klepněte na **Přidat datovou obrazovku** (nebo vyberte existující) a zvolte rozvržení **1 pole**.
+  5. Klepněte na datové pole, vyberte **Pole Connect IQ** a pak **Walker**.
+  6. Volitelně obrazovku přesuňte na začátek, aby se Walker zobrazil jako první po zahájení procházky. Změny se synchronizují automaticky.
+
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 / 9, Enduro 3 / 4, Forerunner 570 / 970, MARQ (Gen 3), D2 Mach 2
+  1. Na ciferníku stiskněte **START/STOP** (pravé horní tlačítko).
+  2. Vyberte **Aktivity** → **Chůze**.
+  3. Sjeďte dolů a vyberte **Nastavení chůze** → **Datové obrazovky**.
+  4. Přejděte na **Přidat novou** → **Vlastní data** (nebo vyberte existující obrazovku → **Upravit**).
+  5. Zvolte rozvržení **1 pole**, vyberte **Pole Connect IQ** a pak **Walker**.
+  6. Volitelně: vyberte **Změnit pořadí** a přesuňte Walker na začátek seznamu, aby se zobrazoval jako první.
+
+  <a name="install-classic-5button"></a>
+  #### fēnix 5 / 6 / 7, epix 2, Enduro 1–2, Forerunner 55 / 70 / 165 / 170 / 245 / 255 / 265 / 645 / 745 / 935 / 945 / 955 / 965, Instinct 3 AMOLED, MARQ 1–2, Descent, D2
+  1. Na ciferníku podržte **UP / MENU** (prostřední tlačítko vlevo).
+  2. Vyberte **Aktivity a aplikace** → **Chůze** → **Nastavení chůze** → **Datové obrazovky**.
+     *(U některých modelů můžete také stisknout **START/STOP**, označit **Chůze** a podržet **UP / MENU** → **Nastavení chůze**.)*
+  3. Přejděte na **Přidat novou** → **Vlastní data** (nebo upravte existující obrazovku).
+  4. Zvolte rozvržení **1 pole** a pak **Pole Connect IQ** → **Walker**.
+  5. Volitelně: vyberte obrazovku Walker → **Změnit pořadí**, posuňte ji nahoru a potvrďte tlačítkem **START/STOP**.
+
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6
+  1. Na ciferníku přejeďte doleva (nebo stiskněte pravé horní tlačítko) a vyberte **Aktivity**.
+  2. Vyberte **Chůze** a sjeďte na **Nastavení chůze** → **Datové obrazovky**.
+  3. Vyberte existující obrazovku (nebo **Přidat novou**), nastavte **Rozvržení** na **1 pole** a klepněte na datové pole.
+  4. Sjeďte na **Connect IQ** a vyberte **Walker**.
+
+  <a name="install-venu2-3-va5"></a>
+  #### Venu 2 / 3, vívoactive 5, Approach S50 / S70 / S72
+  1. Stiskněte pravé horní akční tlačítko a vyberte **Chůze**.
+  2. Přejeďte nahoru (nebo klepněte na ikonu nastavení/nabídky) a otevřete **Nastavení chůze** → **Datové obrazovky**.
+  3. Vyberte obrazovku (nebo **Přidat novou**), nastavte **Rozvržení** na **1 pole** a vyberte **Upravit datová pole**.
+  4. Klepněte na datové pole, sjeďte na **Connect IQ** a vyberte **Walker**.
+
+  <a name="install-venusq"></a>
+  #### Venu, Venu Sq, Venu Sq 2
+  1. Podržte spodní tlačítko.
+  2. Vyberte **Nastavení** (ozubené kolo) → **Aktivity a aplikace** → **Chůze** → **Nastavení chůze** → **Datové obrazovky**.
+  3. Vyberte obrazovku, nastavte **Rozvržení** na **1 pole** a pak otevřete **Datová pole** → **Connect IQ** → **Walker**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  *(Postup ověřený uživateli, díky Tomovi)*
+  1. Stiskněte boční tlačítko pro seznam aktivit, sjeďte na **Chůze** a klepněte.
+  2. Klepněte na **Nastavení** → **Datové obrazovky**.
+  3. Klepněte na **Rozvržení**, sjeďte na **1 pole** a klepněte.
+  4. Vyberte **Obrazovka 1** → **Upravit datová pole** a pak klepněte na pole na obrazovce.
+  5. Sjeďte na **Connect IQ** a klepněte na **Walker**.
+
+  <a name="install-va4"></a>
+  #### vívoactive 4 / 4S
+  *(Postup ověřený uživateli, díky Garymu)*
+  1. Otevřete seznam aktivit a podržte spodní tlačítko.
+  2. Vyberte **Spravovat aplikace** → **Chůze** → **Nastavení chůze** → **Datové obrazovky**.
+  3. Vyberte **Obrazovka 1** → **Rozvržení**, přejeďte na **1 datové pole** a potvrďte klepnutím.
+  4. Klepněte na **Upravit datová pole**, klepněte na pole a vyberte **Pole Connect IQ** → **Walker**.
+
+  > **Tip:** přesné názvy nabídek se mohou po aktualizacích firmwaru Garmin mírně lišit. Pokud se zaseknete, podívejte se do oficiální příručky Garmin pro své hodinky do části *„Přizpůsobení datových obrazovek“*, nebo mi [napište](#contact).
+
+faq:
+  - q: "Walker jsem nainstaloval, ale v hodinkách ho nemůžu najít. Kde je?"
+    a: "Walker je **datové pole**, ne samostatná aplikace ani ciferník. Objeví se, až ho přidáte na datovou obrazovku s 1 polem v aktivitě, jako je **Chůze**. Viz [návod k instalaci](#installation) výše."
+  - q: "Hodinky mám nastavené na km, ale Walker ukazuje míle (nebo naopak)."
+    a: |
+      - Nejsnazší je otevřít nastavení Walkeru v aplikaci **Connect IQ Store** v telefonu a nastavit **Jednotky** přímo na **Kilometry (km)** nebo **Míle (mi)**.
+      - Když jsou **Jednotky** nastavené na **Nastavení hodinek** (výchozí), Walker používá samostatná nastavení hodinek **Jednotky vzdálenosti** a **Jednotky tempa/rychlosti** (v hodinkách v **Nastavení → Systém → Jednotky**), která mají přednost před obecným nastavením metrické/imperiální v Garmin Connect. Ujistěte se, že obě jsou na km, nebo obě na míle.
+  - q: "Jak zapnu černé pozadí?"
+    a: "Otevřete nastavení Walkeru v aplikaci **Connect IQ Store** v telefonu a zapněte **Černé pozadí** (vždy tmavý režim), nebo ho nechte vypnuté a platí nastavení **Barva pozadí** každé aktivity v hodinkách."
+  - q: "Proč se mi nejnovější aktualizace ještě neukazuje?"
+    a: "Garmin zveřejňuje aktualizace Connect IQ postupně, takže nová verze se může objevit až za několik hodin. Otevřete aplikaci Connect IQ Store, zkontrolujte aktualizace a synchronizujte hodinky."
+  - q: "Moje hodinky nejsou uvedené jako kompatibilní."
+    a: |
+      - Nejdřív zkontrolujte seznam [podporovaných hodinek](#devices) níže. Pokud tam vaše hodinky jsou, ověřte, že mají aktuální firmware (zastaralý firmware blokuje instalace z Connect IQ). Pokud máte úplně nové hodinky, které v seznamu ještě nejsou, [napište mi](#contact).
+      - *Poznámka: velmi staré hodinky s pouhými 16 KB paměti pro datová pole (např. Forerunner 230/235/630/920XT, fēnix 3, původní vívoactive, D2 Bravo) a jednobarevné modely Instinct podporovány nejsou. Poslední verzí pro zařízení s 16 KB byla v1.6.1.*
+  - q: "Můžete přidat nadmořskou výšku, kadenci nebo navigaci?"
+    a: "Návrhy jsou vždy vítány, ale Walker se záměrně soustředí na každodenní procházky, ne na náročnou turistiku nebo běh."
+  - q: "Překlad do mého jazyka by mohl být lepší, nebo můj jazyk chybí."
+    a: "Opravy a vylepšení od rodilých mluvčích jsou velmi vítány: [napište mi](#contact) nebo založte pull request na GitHubu."
+  - q: "Myslím, že jsem našel chybu."
+    a: "V aplikaci Connect IQ ověřte, že Walker i firmware hodinek jsou aktuální, a pak mi [napište](#contact) nebo založte [issue na GitHubu](https://github.com/wwarby/walker/issues) s modelem hodinek a popisem, co se stalo."
+  - q: "Můžu do Walkeru přispět nebo si ho forknout?"
+    a: "Ano! Walker má otevřený kód pod licencí MIT. Pull requesty, které odpovídají zaměření Walkeru na každodenní chůzi (a zachovají kompatibilitu se všemi podporovanými hodinkami), jsou vítány. Pokud zveřejníte fork, ponechte ho s otevřeným kódem a nepojmenujte ho *Walker 2* ani *Walker Pro*."
+
+changelog:
+  "1.9.0": |
+    - Podpora 30 nových hodinek Garmin, mimo jiné fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 a 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 a S72 a Descent Mk3 a G2
+    - Nové nastavení Jednotky, kde lze přímo v nastavení aplikace zvolit Nastavení hodinek, Kilometry (km) nebo Míle (mi)
+    - Opraven pád na hodinkách nastavených na thajštinu a vylepšeny thajské překlady
+    - Opraven možný pád při ukládání okruhu
+    - Lepší velikost textu a okraje na Forerunneru 165 a při procházkách delších než hodinu na hodinkách s vysokým rozlišením
+  "1.8.0": |
+    - Opraveny možné pády při zobrazení kroků, cílů nebo kalorií
+    - Opraveny možné pády při ukládání aktivit
+    - Ukončena podpora velmi starých modelů, aby bylo místo pro nové funkce
+    - Vylepšeny indonéské překlady
+  "1.7.1": |
+    - Opraven pád při pozastavení/obnovení
+    - Opravena chybějící pole FIT
+  "1.7.0": |
+    - Podpora nových zařízení
+    - Ochrana před pádem, když nelze zapsat data FIT
+    - Ukončena podpora velmi starých zařízení
+  "1.6.1": |
+    - Opravena chyba zavedená ve verzi 1.6.0
+  "1.6.0": |
+    - Podpora nových zařízení, aktualizované překlady
+  "1.5.1": |
+    - Jednotky rychlosti/tempa lze překládat, včetně hebrejského překladu
+  "1.5.0": |
+    - Podpora D2 Mach 1, Forerunner 55, 255, 255S a 955
+    - Interní práce, která zmrazí kód pro starší zařízení s malou pamětí, jako je Forerunner 235, a umožní nové funkce na novějších
+    - Opravena dlouholetá chyba, kdy se kroky po „Pokračovat později“ chovaly divně
+    - Vylepšeny maďarské a hebrejské překlady (díky [flocsy](https://github.com/flocsy))
+    - Anglické názvy ve stylu camelCase pro vlastní pole FIT
+  "1.4.0": |
+    - Podpora nových zařízení
+  "1.3.1": |
+    - Podpora nových zařízení, aktualizovaný čínský překlad (díky [Chuanyi](https://github.com/Likenttt))
+  "1.3.0": |
+    - Podpora Venu 2 a Venu 2S
+  "1.2.0": |
+    - Podpora nových zařízení
+  "1.1.2": |
+    - Aktualizovaný polský překlad
+  "1.1.1": |
+    - Opraveno zmenšování písma při procházkách delších než hodinu
+  "1.1.0": |
+    - Nastavení černého pozadí
+    - Optimalizace paměti
+  "1.0.8": |
+    - Opravena chyba ve výpočtu při zobrazení rychlosti v mílích
+  "1.0.7": |
+    - Černý text procent baterie, když je baterie žlutá (10–20 %)
+  "1.0.6": |
+    - Přidána „English“ jako samostatný jazyk vedle výchozího
+  "1.0.5": |
+    - Z názvu aplikace odstraněno „BETA“
+  "1.0.4": |
+    - Odstraněny hodnoty pro snímky obrazovky, které omylem zůstaly ve vydání
+  "1.0.3": |
+    - Větší písmo na Forerunnerech 230, 235, 630 a 735XT
+  "1.0.2": |
+    - Opravena chyba ve výpočtu při zvoleném zobrazení rychlosti
+  "1.0.1": |
+    - Přidány překlady do arabštiny, hebrejštiny a thajštiny
+  "1.0.0": |
+    - Pole FIT s průměrnými kroky na km/míli/hodinu
+    - Menší ikona srdce, když jsou tepové zóny vypnuté
+    - Zobrazení + nebo −, když je tep mimo zóny
+    - Optimalizace paměti
+    - Podpora všech zbývajících jazyků, které Garmin podporuje
+  "0.6.3": |
+    - Opraveno zobrazení špatné tepové zóny
+    - Opraven chybný výpočet rychlosti v mílích při zapnutém zobrazení rychlosti
+    - Opraveno ignorování jednotky tempa z hodinek (použila se jednotka vzdálenosti)
+  "0.6.2": |
+    - Opraven zdvojený popisek v nastavení
+  "0.6.1": |
+    - Správné francouzské a ruské překlady
+  "0.6.0": |
+    - Opravena chybějící nastavení
+    - Nastavení pro zobrazení rychlosti místo tempa
+    - Podpora několika dalších jazyků
+  "0.5.0": |
+    - Větší písmo všude, kde to jde, na všech zařízeních
+    - Tmavší denní kroky a kalorie na bílém pozadí
+    - Podpora nových modelů hodinek
+  "0.4.1": |
+    - Opravena pozice ikony baterie na displejích 240×240
+  "0.4.0": |
+    - Tepová zóna v ikoně srdce (zapíná se v nastavení, ve výchozím stavu vypnuto)
+    - Barva ikony srdce podle tepové zóny
+  "0.3.0": |
+    - Pole FIT s kroky
+    - Podpora „Pokračovat později“ u aktivit
+    - Překlady do několika evropských jazyků
+    - Opraveno nulování kroků aktivity po „zastavení“ (místo „resetu“)
+    - Optimalizace využití paměti
+  "0.2.0": |
+    - Lišta plnění cíle kroků
+    - Snad spolehlivý přechod počítadla kroků přes půlnoc
+    - Obrázky optimalizované pro kompresi
+    - Snímky obrazovky pro Garmin Store
+  "0.1.0": |
+    - První alfa verze
