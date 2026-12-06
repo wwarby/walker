@@ -100,7 +100,7 @@ guide_h: "Stap voor stap voor jouw horloge"
 guide_p: "Kies je model voor de precieze menu's."
 guide_pick: "Je horloge"
 guide_prompt: "Kies je horloge"
-guide_result: "Dit zijn de stappen voor je %watch%."
+guide_result: "Dit zijn de stappen voor %watch%."
 
 faq_eyebrow: "FAQ"
 faq_title: "Vragen en antwoorden."

@@ -101,7 +101,7 @@ guide_h: "Pas à pas pour votre montre"
 guide_p: "Choisissez votre modèle pour voir les menus exacts."
 guide_pick: "Votre montre"
 guide_prompt: "Choisissez votre montre"
-guide_result: "Voici les étapes pour votre %watch%."
+guide_result: "Voici les étapes pour %watch%."
 
 faq_eyebrow: "FAQ"
 faq_title: "Vos questions, nos réponses."

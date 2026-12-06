@@ -100,7 +100,7 @@ guide_h: "Paso a paso para tu reloj"
 guide_p: "Elige tu modelo para ver los menús exactos."
 guide_pick: "Tu reloj"
 guide_prompt: "Elige tu reloj"
-guide_result: "Estos son los pasos para tu %watch%."
+guide_result: "Estos son los pasos para %watch%."
 
 faq_eyebrow: "Preguntas"
 faq_title: "Preguntas y respuestas."

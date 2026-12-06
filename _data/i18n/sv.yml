@@ -100,7 +100,7 @@ guide_h: "Steg för steg för din klocka"
 guide_p: "Välj din modell för att se exakt vilka menyer du ska gå igenom."
 guide_pick: "Din klocka"
 guide_prompt: "Välj din klocka"
-guide_result: "Så här gör du på din %watch%."
+guide_result: "Så här gör du på %watch%."
 
 faq_eyebrow: "Frågor"
 faq_title: "Frågor och svar."

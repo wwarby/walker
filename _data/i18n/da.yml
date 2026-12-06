@@ -100,7 +100,7 @@ guide_h: "Trin for trin til dit ur"
 guide_p: "Vælg din model for at se de præcise menuer."
 guide_pick: "Dit ur"
 guide_prompt: "Vælg dit ur"
-guide_result: "Sådan gør du på dit %watch%."
+guide_result: "Sådan gør du på %watch%."
 
 faq_eyebrow: "FAQ"
 faq_title: "Spørgsmål og svar."
