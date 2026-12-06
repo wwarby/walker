@@ -159,8 +159,10 @@ echo "Will delete:"
 if [ "$BUILD_RUNNING" -eq 0 ]; then
   # Keep the newest device build and its sidecar files; the release package is kept below.
   KEEP=""
-  newest="$(ls -t bin/*.prg 2>/dev/null | head -n 1 || true)"
-  if [ -n "$newest" ]; then
+  # With nullglob, no match gives an empty array; never call ls with no arguments.
+  prgs=(bin/*.prg)
+  if [ "${#prgs[@]}" -gt 0 ]; then
+    newest="$(ls -t -- "${prgs[@]}" | head -n 1)"
     KEEP="${newest%.prg}"
   fi
   kept=""
