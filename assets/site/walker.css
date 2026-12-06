@@ -748,10 +748,8 @@ strong { font-weight: 650; }
 [dir="rtl"] .step:not(:last-child)::after { right: auto; left: -14px; transform: rotate(-135deg); }
 [dir="rtl"] .guide-body ol { padding-left: 0; padding-right: 1.3em; }
 [dir="rtl"] .guide-body blockquote { border-left: 0; border-right: 3px solid var(--lime); border-radius: 12px 0 0 12px; }
-[dir="rtl"] .guide-tab .rec { margin-left: 0; margin-right: 6px; }
-[dir="rtl"] .guide-panel ol { padding: 0; }
-[dir="rtl"] .guide-panel ol > li { padding: 0 48px 0 0; }
-[dir="rtl"] .guide-panel ol > li::before { left: auto; right: 0; }
+[dir="rtl"] .guide-family ol > li { padding: 0 48px 0 0; }
+[dir="rtl"] .guide-family ol > li::before { left: auto; right: 0; }
 [dir="rtl"] .faq-a { padding: 0 0 24px 54px; }
 [dir="rtl"] .release-notes ul { padding-left: 0; padding-right: 1.1em; }
 [dir="rtl"] .rating-stars { margin-right: 0; margin-left: 2px; }
@@ -763,6 +761,7 @@ strong { font-weight: 650; }
   [dir="rtl"] .step:not(:last-child)::after { right: 37px; }
   [dir="rtl"] .stat:nth-child(odd) { border-right: 0; padding-right: 0; }
   [dir="rtl"] .faq-a { padding-left: 0; }
+  [dir="rtl"] .guide-family ol > li { padding-left: 0; padding-right: 42px; }
 }
 
 /* Scripts with tall marks (Thai, Vietnamese) need taller heading lines; cursive

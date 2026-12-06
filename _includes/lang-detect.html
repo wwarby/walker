@@ -15,7 +15,8 @@
     var langs = [{% for l in site.data.languages %}"{{ l.code }}"{% unless forloop.last %},{% endunless %}{% endfor %}];
     var here = "{{ page.lang }}";
     if (/bot|crawl|spider|slurp|preview|facebookexternalhit|embedly|lighthouse/i.test(navigator.userAgent)) return;
-    var saved = localStorage.getItem('lang');
+    var saved = null;
+    try { saved = localStorage.getItem('lang'); } catch (e) { /* storage blocked: fall back to the browser's languages */ }
     if (saved && saved === here) return;
     function pick(tag) {
       tag = String(tag || '').toLowerCase().replace('_', '-');
