@@ -1,0 +1,334 @@
+# Swedish website text. Keys and %placeholders% match en.yml.
+title: "Walker · Gratis Garmin-datafält för promenader i Connect IQ"
+description: "Walker är ett gratis datafält med öppen källkod för Garmin, gjort för vardagspromenader. Steg, sträcka, tempo, puls och kalorier på en ren och lättläst skärm."
+og_description: "Steg, sträcka, tempo, puls och kalorier på en ren och lättläst skärm. Gratis och med öppen källkod."
+og_image_alt: "Datafältet Walker på en Garmin-klocka, ovanför två personer som promenerar längs en skogsstig"
+
+skip: "Hoppa till innehållet"
+home_label: "Walker startsida"
+nav_label: "Avsnitt"
+nav_features: "Funktioner"
+nav_screens: "Skärmar"
+nav_setup: "Installation"
+nav_faq: "Frågor"
+nav_devices: "Klockor"
+nav_changelog: "Nyheter"
+get_free: "Hämta gratis"
+menu: "Meny"
+language: "Språk"
+
+pill: "v%version% är här · se vad som är nytt"
+hero_title_1: "Varje steg."
+hero_title_2: "En blick."
+hero_lede: "Walker är ett gratis Garmin-datafält gjort för vardagspromenader. Steg, sträcka, tempo, puls och kalorier på en ren och lättläst skärm."
+badge_alt: "Finns på Garmin Connect IQ"
+how_to: "Så kommer du igång"
+rating: '<strong>%rating%</strong>/5 av %reviews% omdömen <span aria-hidden="true">·</span> över %downloads% 000 nedladdningar på Connect IQ'
+decimal: ","
+bga_alt: "Utvald på Best Garmin Apps"
+watch_aria: "Datafältet Walker visar tid, medeltempo, sträcka, aktuellt tempo, puls, timer, steg, kalorier och batteri"
+watch_pace: "TEMPO"
+watch_timer: "TID"
+
+stats_label: "Walker i korthet"
+stat_free: "Gratis"
+stat_free_l: "Ingen reklam, inga haken"
+stat_watches_l: "Garmin-klockor"
+stat_langs_l: "Språk"
+stat_mit_l: "Öppen källkod"
+
+feat_eyebrow: "En skärm"
+feat_title: "Allt en promenad behöver.<br>Inget mer."
+feat_lede: "Walker hoppar över vandringsmått som höjd och kurs och samlar siffrorna du faktiskt tittar på på en enda skärm."
+toggles_label: "Prova Walkers inställningar"
+tg_bg: "Bakgrund"
+tg_bg_on: "Vit"
+tg_bg_off: "Svart"
+tg_units: "Enheter"
+tg_units_on: "Miles"
+tg_units_off: "km"
+tg_zone: "Pulszon"
+tg_zone_on: "På"
+tg_zone_off: "Av"
+tg_demo: "Demo"
+tg_demo_on: "Pausad"
+tg_demo_off: "Live"
+explore:
+  - { t: "Klockslag", d: "12- eller 24-timmarsformat, som på din klocka." }
+  - { t: "Medeltempo &amp; sträcka", d: "Medeltempo eller medelhastighet och total sträcka för promenaden, i km eller miles." }
+  - { t: "Aktuellt tempo eller hastighet", d: "Momentant, eller utjämnat över rullande 5, 10, 30 eller 60 sekunder." }
+  - { t: "Puls", d: "Momentan eller rullande medel, med en färgad pulszon i hjärtat om du vill." }
+  - { t: "Aktivitetstimer", d: "Hur länge du har varit ute, mitt på skärmen." }
+  - { t: "Framsteg mot stegmålet", d: "En stapel som fylls på ju närmare du kommer ditt dagliga stegmål." }
+  - { t: "Steg, promenad &amp; idag", d: "Aktivitetens steg överst, dagens totalsumma under." }
+  - { t: "Kalorier, promenad &amp; idag", d: "Aktivitetens kalorier överst, dagens totalsumma under." }
+  - { t: "Batteri", d: "Laddningsnivå, med en ikon som byter färg när batteriet tar slut." }
+card_watch_h: "Följer din klocka"
+card_watch_p: "Enheter, tidsformat och bakgrundsfärg följer automatiskt klockans egna inställningar."
+card_way_h: "Eller gör det på ditt sätt"
+card_way_p: "Välj alltid km eller miles, alltid svart bakgrund, visa hastighet i stället för tempo och välj hur mycket tempo och puls ska jämnas ut."
+card_connect_h: "Sparas i Garmin Connect"
+card_connect_p: "Totalt antal steg, steg per varv och genomsnittliga steg per km, mile och timme sparas i aktivitetens sammanfattning."
+card_langs_h: "Talar %count% språk"
+card_langs_p: "Texter och inställningar på klockan är översatta, från arabiska till vietnamesiska."
+
+band_alt: "Två personer som promenerar längs en skogsstig"
+band_eyebrow: "Gjort för promenaden"
+band_title: "Inte för toppen."
+band_text: "Walker är gjort för vardagspromenader: rundan efter middagen, omvägen hem, jakten på tiotusen steg. Använd det i aktiviteten Promenad, eller Vandring, Löpband och vad du vill."
+
+scr_eyebrow: "Skärmar"
+scr_title: "Hemma på alla Garmin."
+scr_lede: "Rund eller rektangulär, AMOLED eller MIP, ljus eller mörk. Layouten är anpassad för varje skärmstorlek."
+gallery_label: "Skärmbilder av Walker på Garmin-klockor"
+shot_alt: "Walker på %model% (%mode%)"
+mode_dark: "Mörkt läge"
+mode_light: "Ljust läge"
+mode_speed_zone: "Hastighet &amp; pulszon"
+mode_mip_light: "MIP, ljust läge"
+
+setup_eyebrow: "Installation"
+setup_title: "På handleden i tre steg."
+setup_lede: "Walker är ett <strong>datafält</strong>, inte en app eller en urtavla. När det är installerat lägger du till det på en dataskärm med 1 fält i en aktivitet som Promenad."
+step1_h: "Installera"
+step1_p: 'Öppna appen Connect IQ Store i telefonen (eller <a href="%store%" target="_blank" rel="noopener">Walkers sida i butiken</a>), välj din klocka och tryck på <strong>Installera</strong>.'
+step2_h: "Synka"
+step2_p: "Öppna appen Garmin Connect och synka klockan så att Walker hamnar på den."
+step3_h: "Lägg till i Promenad"
+step3_p: "Ge aktiviteten Promenad en dataskärm med <strong>1 fält</strong> och välj <strong>Walker</strong> bland Connect IQ-fälten."
+guide_h: "Steg för steg för din klocka"
+guide_p: "Välj din modell för att se exakt vilka menyer du ska gå igenom."
+guide_pick: "Din klocka"
+guide_easiest: "Enklast"
+
+faq_eyebrow: "Frågor"
+faq_title: "Frågor och svar."
+faq_lede: 'Hittar du inte din fråga? <a href="#contact">Hör av dig</a>.'
+
+dev_eyebrow: "Klockor som stöds"
+dev_title: "Stöds min klocka?"
+dev_search_label: "Sök efter din klocka"
+dev_search_placeholder: "Sök, t.ex. fenix 7 eller Venu 3"
+dev_empty: 'Ingen träff. Kontrollera att klockans programvara är uppdaterad, eller <a href="#contact">hör av dig</a> om det är en helt ny modell.'
+dev_note: 'Mycket gamla klockor med bara 16 KB minne för datafält och svartvita Instinct-modeller stöds inte. Mer i <a href="#faq">frågorna</a>.'
+dev_show_all: "Visa alla %count% klockor"
+
+langs_label: "Språk som stöds"
+langs_pause: "Pausa"
+langs_play: "Spela"
+
+cl_eyebrow: "Nyheter"
+cl_title: "Vad är nytt."
+cl_latest: "Senaste"
+cl_earlier: "Visa tidigare versioner"
+
+cta_title: "Snöra på dig."
+cta_lede: "Walker är gratis, och kommer alltid att vara det."
+help_h: "Få hjälp"
+help_p: 'För support och synpunkter, öppna <a href="%store%" target="_blank" rel="noopener">Walkers sida i butiken</a> och välj <strong>Kontakta utvecklaren</strong>.'
+bug_h: "Rapportera en bugg eller bidra"
+bug_p: 'Öppna ett ärende eller en pull request på <a href="https://github.com/wwarby/walker/issues" target="_blank" rel="noopener">GitHub</a>. Översättningsrättelser från modersmålstalare är mycket välkomna.'
+coffee_h: "Bjud mig på en kaffe"
+coffee_p: 'Om du har nytta av Walker uppskattas små bidrag till underhållet på <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>. Aldrig ett krav.'
+
+byline: 'Designat och byggt av <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+license: 'Öppen källkod under MIT-licensen på <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
+credits_code: 'Kod och idéer inspirerade av <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> av kpaumann och <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> av rgergely.'
+credits_icons: 'Ikoner av <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> och flamikon av <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, från <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+
+install_md: |
+  <a name="install-phone-app"></a>
+  #### Med appen Garmin Connect
+  *Fungerar på klockor med realtidsinställningar, bland andra fēnix 7/8/9, epix 2, Enduro 2/3/4, Forerunner 165/170/255/265/570/955/965/970, Venu 3/4/X1, vívoactive 5/6, Instinct 3 AMOLED, Approach S50/S70/S72, MARQ (Gen 2 & 3), D2 Mach 1/2 och Descent G2/Mk3.*
+
+  1. Öppna appen **Garmin Connect** i telefonen.
+  2. Tryck på klockikonen högst upp (eller **Mer** → **Garmin-enheter** → din klocka).
+  3. Välj **Aktiviteter och appar** → **Promenad** → **Dataskärmar**.
+  4. Tryck på **Lägg till dataskärm** (eller välj en befintlig) och välj layouten **1 fält**.
+  5. Tryck på datafältet, välj **Connect IQ-fält** och sedan **Walker**.
+  6. Flytta gärna skärmen överst så att Walker visas först när du börjar promenera. Ändringarna synkas automatiskt.
+
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 / 9, Enduro 3 / 4, Forerunner 570 / 970, MARQ (Gen 3), D2 Mach 2
+  1. Tryck på **START/STOP** (knappen uppe till höger) från urtavlan.
+  2. Välj **Aktiviteter** → **Promenad**.
+  3. Bläddra nedåt och välj **Promenadinställningar** → **Dataskärmar**.
+  4. Gå till **Lägg till ny** → **Anpassade data** (eller välj en befintlig skärm → **Redigera**).
+  5. Välj layouten **1 fält**, välj **Connect IQ-fält** och sedan **Walker**.
+  6. Valfritt: välj **Ändra ordning** och flytta Walker överst i listan så att det visas först.
+
+  <a name="install-classic-5button"></a>
+  #### fēnix 5 / 6 / 7, epix 2, Enduro 1–2, Forerunner 55 / 70 / 165 / 170 / 245 / 255 / 265 / 645 / 745 / 935 / 945 / 955 / 965, Instinct 3 AMOLED, MARQ 1–2, Descent, D2
+  1. Håll in **UP / MENU** (mittknappen till vänster) från urtavlan.
+  2. Välj **Aktiviteter och appar** → **Promenad** → **Promenadinställningar** → **Dataskärmar**.
+     *(På vissa modeller kan du också trycka på **START/STOP**, markera **Promenad** och hålla in **UP / MENU** → **Promenadinställningar**.)*
+  3. Gå till **Lägg till ny** → **Anpassade data** (eller redigera en befintlig skärm).
+  4. Välj layouten **1 fält** och sedan **Connect IQ-fält** → **Walker**.
+  5. Valfritt: välj Walker-skärmen → **Ändra ordning**, flytta den överst och bekräfta med **START/STOP**.
+
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6
+  1. Svep åt vänster från urtavlan (eller tryck på knappen uppe till höger) och välj **Aktiviteter**.
+  2. Välj **Promenad** och bläddra ner till **Promenadinställningar** → **Dataskärmar**.
+  3. Välj en befintlig skärm (eller **Lägg till ny**), ställ **Layout** på **1 fält** och tryck på datafältet.
+  4. Bläddra till **Connect IQ** och välj **Walker**.
+
+  <a name="install-venu2-3-va5"></a>
+  #### Venu 2 / 3, vívoactive 5, Approach S50 / S70 / S72
+  1. Tryck på åtgärdsknappen uppe till höger och välj **Promenad**.
+  2. Svep uppåt (eller tryck på inställnings-/menyikonen) för att öppna **Promenadinställningar** → **Dataskärmar**.
+  3. Välj en skärm (eller **Lägg till ny**), ställ **Layout** på **1 fält** och välj **Redigera datafält**.
+  4. Tryck på datafältet, bläddra till **Connect IQ** och välj **Walker**.
+
+  <a name="install-venusq"></a>
+  #### Venu, Venu Sq, Venu Sq 2
+  1. Håll in den nedre knappen.
+  2. Välj **Inställningar** (kugghjul) → **Aktiviteter och appar** → **Promenad** → **Promenadinställningar** → **Dataskärmar**.
+  3. Välj en skärm, ställ **Layout** på **1 fält** och öppna sedan **Datafält** → **Connect IQ** → **Walker**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  *(Stegen är bekräftade av användare, tack till Tom)*
+  1. Tryck på sidoknappen för att öppna aktivitetslistan, bläddra till **Promenad** och tryck på den.
+  2. Tryck på **Inställningar** → **Dataskärmar**.
+  3. Tryck på **Layout**, bläddra till **1 fält** och tryck på det.
+  4. Välj **Skärm 1** → **Redigera datafält** och tryck sedan på fältet på skärmen.
+  5. Bläddra till **Connect IQ** och tryck på **Walker**.
+
+  <a name="install-va4"></a>
+  #### vívoactive 4 / 4S
+  *(Stegen är bekräftade av användare, tack till Gary)*
+  1. Öppna aktivitetslistan och håll in den nedre knappen.
+  2. Välj **Hantera appar** → **Promenad** → **Promenadinställningar** → **Dataskärmar**.
+  3. Välj **Skärm 1** → **Layout**, svep till **1 datafält** och tryck för att bekräfta.
+  4. Tryck på **Redigera datafält**, tryck på fältet och välj **Connect IQ-fält** → **Walker**.
+
+  > **Tips:** de exakta menynamnen kan skilja sig något efter Garmins programuppdateringar. Om du kör fast, se Garmins officiella handbok för din klocka under *”Anpassa dataskärmarna”*, eller [hör av dig](#contact).
+
+faq:
+  - q: "Jag har installerat Walker men hittar det inte på klockan. Var är det?"
+    a: "Walker är ett **datafält**, inte en fristående app eller urtavla. Det syns först när du lägger till det på en dataskärm med 1 fält i en aktivitet som **Promenad**. Se [installationsguiden](#installation) ovan."
+  - q: "Min klocka är inställd på km men Walker visar miles (eller tvärtom)."
+    a: |
+      - Enklast är att öppna Walkers inställningar i appen **Connect IQ Store** i telefonen och ställa **Enheter** direkt på **Kilometer (km)** eller **Miles (mi)**.
+      - När **Enheter** står på **Klockans inställning** (standard) använder Walker klockans separata inställningar **Distansenheter** och **Tempo-/hastighetsenheter** (på klockan under **Inställningar → System → Enheter**), som går före den allmänna inställningen Metriskt/Brittiskt i Garmin Connect. Se till att båda står på km eller båda på miles.
+  - q: "Hur slår jag på svart bakgrund?"
+    a: "Öppna Walkers inställningar i appen **Connect IQ Store** i telefonen och slå på **Svart bakgrund** (alltid mörkt läge), eller låt den vara av för att följa inställningen **Bakgrundsfärg** för varje aktivitet på klockan."
+  - q: "Varför syns inte den senaste uppdateringen än?"
+    a: "Garmin rullar ut Connect IQ-uppdateringar gradvis, så det kan ta några timmar innan en ny version dyker upp. Öppna appen Connect IQ Store, sök efter uppdateringar och synka klockan."
+  - q: "Min klocka visas inte som kompatibel."
+    a: |
+      - Titta först i listan över [klockor som stöds](#devices) nedan. Finns din klocka där, kontrollera att programvaran är uppdaterad (gammal programvara stoppar Connect IQ-installationer). Har du en helt ny klocka som inte finns med än, [hör av dig](#contact).
+      - *Obs: mycket gamla klockor med bara 16 KB minne för datafält (t.ex. Forerunner 230/235/630/920XT, fēnix 3, den första vívoactive, D2 Bravo) och svartvita Instinct-modeller stöds inte. Den sista versionen för 16 KB-enheter var v1.6.1.*
+  - q: "Kan du lägga till höjd, kadens eller navigering?"
+    a: "Förslag är alltid välkomna, men Walker är medvetet inriktat på vardagspromenader och inte på teknisk vandring eller löpning."
+  - q: "Översättningen till mitt språk kan bli bättre, eller mitt språk saknas."
+    a: "Rättelser och förbättringar från modersmålstalare är mycket välkomna: [hör av dig](#contact) eller öppna en pull request på GitHub."
+  - q: "Jag tror att jag har hittat en bugg."
+    a: "Kontrollera i Connect IQ-appen att Walker och klockans programvara är uppdaterade, och [hör sedan av dig](#contact) eller öppna ett [ärende på GitHub](https://github.com/wwarby/walker/issues) med din klockmodell och vad som hände."
+  - q: "Får jag bidra till Walker eller göra en fork?"
+    a: "Ja! Walker har öppen källkod under MIT-licensen. Pull requests som passar Walkers fokus på vardagspromenader (och behåller stödet för alla klockor) är välkomna. Om du publicerar en fork, håll den öppen och kalla den inte *Walker 2* eller *Walker Pro*."
+
+changelog:
+  "1.9.0": |
+    - Stöd för 30 nya Garmin-klockor, bland andra fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 och 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 och S72 samt Descent Mk3 och G2
+    - Ny inställning Enheter för att välja Klockans inställning, Kilometer (km) eller Miles (mi) direkt i appinställningarna
+    - Fixat en krasch på klockor inställda på thailändska och förbättrat de thailändska översättningarna
+    - Fixat en möjlig krasch när ett varv sparas
+    - Bättre textstorlek och skärmmarginaler på Forerunner 165 och vid promenader över 1 timme på högupplösta klockor
+  "1.8.0": |
+    - Fixat möjliga krascher när steg, mål eller kalorier visas
+    - Fixat möjliga krascher när aktiviteter sparas
+    - Tagit bort stödet för mycket gamla modeller för att ge plats åt nya funktioner
+    - Förbättrade indonesiska översättningar
+  "1.7.1": |
+    - Fixat en krasch vid paus/återuppta
+    - Fixat saknade FIT-fält
+  "1.7.0": |
+    - Stöd för nya enheter
+    - Förhindrat en krasch när FIT-data inte kan skrivas
+    - Tagit bort stödet för mycket gamla enheter
+  "1.6.1": |
+    - Fixat en bugg som kom med 1.6.0
+  "1.6.0": |
+    - Stöd för nya enheter, uppdaterade översättningar
+  "1.5.1": |
+    - Enheter för hastighet/tempo kan översättas, med hebreisk översättning
+  "1.5.0": |
+    - Stöd för D2 Mach 1, Forerunner 55, 255, 255S och 955
+    - Internt arbete för att låsa koden för äldre enheter med lite minne, som Forerunner 235, så att nya funktioner kan byggas för nyare enheter
+    - Fixat en gammal bugg där stegen blev konstiga efter ”Fortsätt senare”
+    - Rättade ungerska och hebreiska översättningar (tack [flocsy](https://github.com/flocsy))
+    - Engelska camelCase-namn för egna FIT-fält
+  "1.4.0": |
+    - Stöd för nya enheter
+  "1.3.1": |
+    - Stöd för nya enheter, uppdaterad kinesisk översättning (tack [Chuanyi](https://github.com/Likenttt))
+  "1.3.0": |
+    - Stöd för Venu 2 och Venu 2S
+  "1.2.0": |
+    - Stöd för nya enheter
+  "1.1.2": |
+    - Uppdaterad polsk översättning
+  "1.1.1": |
+    - Fixat att texten krympte vid promenader över 1 timme
+  "1.1.0": |
+    - Inställning för svart bakgrund
+    - Minnesoptimering
+  "1.0.8": |
+    - Fixat ett räknefel när hastighetsvisning kombinerades med miles
+  "1.0.7": |
+    - Svart batteriprocent när batteriet är gult (10–20 %)
+  "1.0.6": |
+    - Lagt till ”English” som eget språk utöver standardspråket
+  "1.0.5": |
+    - Tagit bort ”BETA” från appnamnet
+  "1.0.4": |
+    - Tagit bort skärmbildsvärden som av misstag låg kvar i versionen
+  "1.0.3": |
+    - Större text på Forerunner 230, 235, 630 och 735XT
+  "1.0.2": |
+    - Fixat ett räknefel när hastighetsvisning var vald
+  "1.0.1": |
+    - Lagt till arabiska, hebreiska och thailändska översättningar
+  "1.0.0": |
+    - FIT-fält för genomsnittliga steg per km/mile/timme
+    - Mindre hjärtikon när pulszoner är avstängda
+    - Visar + eller − när pulsen ligger utanför pulszonerna
+    - Minnesoptimering
+    - Stöd för alla övriga språk som Garmin stöder
+  "0.6.3": |
+    - Fixat att fel pulszon visades
+    - Fixat att hastigheten räknades fel med miles och hastighetsvisning på
+    - Fixat att klockans tempoenhet ignorerades (distansenheten användes)
+  "0.6.2": |
+    - Fixat en dubblerad etikett i inställningarna
+  "0.6.1": |
+    - Korrekta franska och ryska översättningar
+  "0.6.0": |
+    - Fixat saknade inställningar
+    - Inställning för att visa hastighet i stället för tempo
+    - Stöd för flera nya språk
+  "0.5.0": |
+    - Större text där det går på alla enheter
+    - Dagens steg och kalorier mörkare på vit bakgrund
+    - Stöd för nya klockmodeller
+  "0.4.1": |
+    - Fixat batteriikonens position på 240×240-skärmar
+  "0.4.0": |
+    - Pulszon i hjärtikonen (via inställning, av som standard)
+    - Hjärtikonen färgas efter pulszon
+  "0.3.0": |
+    - FIT-fält för steg
+    - Stöd för ”Fortsätt senare” i aktiviteter
+    - Översättningar till flera europeiska språk
+    - Fixat att aktivitetens steg nollställdes vid ”stopp” (i stället för ”återställ”)
+    - Optimerad minnesanvändning
+  "0.2.0": |
+    - Förloppsstapel för stegmålet
+    - Förhoppningsvis stabil övergång vid midnatt för stegräknaren
+    - Bilder optimerade för bättre komprimering
+    - Skärmbilder för Garmin Store
+  "0.1.0": |
+    - Första alfaversionen

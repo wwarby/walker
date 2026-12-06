@@ -1,0 +1,334 @@
+# Dutch website text. Keys and %placeholders% match en.yml.
+title: "Walker · Gratis Garmin-gegevensveld om te wandelen voor Connect IQ"
+description: "Walker is een gratis, open-source gegevensveld voor Garmin, gemaakt voor ontspannen wandelen. Stappen, afstand, tempo, hartslag en calorieën op één helder, goed leesbaar scherm."
+og_description: "Stappen, afstand, tempo, hartslag en calorieën op één helder, goed leesbaar scherm. Gratis en open source."
+og_image_alt: "Het Walker-gegevensveld op een Garmin-horloge, boven twee mensen die over een bospad wandelen"
+
+skip: "Naar de inhoud"
+home_label: "Walker home"
+nav_label: "Onderdelen"
+nav_features: "Functies"
+nav_screens: "Schermen"
+nav_setup: "Installatie"
+nav_faq: "FAQ"
+nav_devices: "Horloges"
+nav_changelog: "Wat is nieuw"
+get_free: "Gratis"
+menu: "Menu"
+language: "Taal"
+
+pill: "v%version% is uit · bekijk wat nieuw is"
+hero_title_1: "Elke stap."
+hero_title_2: "Eén blik."
+hero_lede: "Walker is een gratis Garmin-gegevensveld voor ontspannen wandelen. Stappen, afstand, tempo, hartslag en calorieën op één helder, goed leesbaar scherm."
+badge_alt: "Beschikbaar in Garmin Connect IQ"
+how_to: "Zo stel je het in"
+rating: '<strong>%rating%</strong>/5 uit %reviews% beoordelingen <span aria-hidden="true">·</span> meer dan %downloads%K downloads in Connect IQ'
+decimal: ","
+bga_alt: "Uitgelicht op Best Garmin Apps"
+watch_aria: "Het Walker-gegevensveld met tijd, gemiddeld tempo, afstand, huidig tempo, hartslag, timer, stappen, calorieën en batterij"
+watch_pace: "TEMPO"
+watch_timer: "TIMER"
+
+stats_label: "Walker in het kort"
+stat_free: "Gratis"
+stat_free_l: "Geen reclame, geen addertje"
+stat_watches_l: "Garmin-horloges"
+stat_langs_l: "Talen"
+stat_mit_l: "Open source"
+
+feat_eyebrow: "Eén scherm"
+feat_title: "Alles wat een wandeling nodig heeft.<br>Niets meer."
+feat_lede: "Walker laat bergsportgegevens als hoogte en koers weg en zet de cijfers waar je echt naar kijkt op één scherm."
+toggles_label: "Probeer de instellingen van Walker"
+tg_bg: "Achtergrond"
+tg_bg_on: "Wit"
+tg_bg_off: "Zwart"
+tg_units: "Eenheden"
+tg_units_on: "Mijl"
+tg_units_off: "km"
+tg_zone: "HS-zone"
+tg_zone_on: "Aan"
+tg_zone_off: "Uit"
+tg_demo: "Demo"
+tg_demo_on: "Gepauzeerd"
+tg_demo_off: "Live"
+explore:
+  - { t: "Tijd", d: "12- of 24-uursnotatie, net als je horloge." }
+  - { t: "Gemiddeld tempo &amp; afstand", d: "Gemiddeld tempo of gemiddelde snelheid en totale afstand van de wandeling, in km of mijl." }
+  - { t: "Huidig tempo of snelheid", d: "Direct, of afgevlakt over voortschrijdende 5, 10, 30 of 60 seconden." }
+  - { t: "Hartslag", d: "Direct of voortschrijdend gemiddelde, met desgewenst een gekleurde zone in het hart." }
+  - { t: "Activiteitstimer", d: "Hoe lang je al onderweg bent, groot in het midden." }
+  - { t: "Voortgang naar je stapdoel", d: "Een balk die volloopt naarmate je je dagelijkse stapdoel nadert." }
+  - { t: "Stappen, wandeling &amp; vandaag", d: "Bovenaan de stappen van de activiteit, daaronder je dagtotaal." }
+  - { t: "Calorieën, wandeling &amp; vandaag", d: "Bovenaan de calorieën van de activiteit, daaronder je dagtotaal." }
+  - { t: "Batterij", d: "Laadniveau, met een pictogram dat van kleur verandert naarmate hij leegraakt." }
+card_watch_h: "Volgt je horloge"
+card_watch_p: "Eenheden, tijdnotatie en achtergrondkleur volgen automatisch de instellingen van je horloge."
+card_way_h: "Of stel het zelf in"
+card_way_p: "Kies vast voor km of mijl of een zwarte achtergrond, toon snelheid in plaats van tempo en kies hoeveel tempo en hartslag worden afgevlakt."
+card_connect_h: "Opgeslagen in Garmin Connect"
+card_connect_p: "Totaal aantal stappen, stappen per ronde en gemiddelde stappen per km, mijl en uur komen in het overzicht van je activiteit."
+card_langs_h: "Spreekt %count% talen"
+card_langs_p: "Labels en instellingen op het horloge zijn vertaald, van Arabisch tot Vietnamees."
+
+band_alt: "Twee mensen die over een bospad wandelen"
+band_eyebrow: "Gemaakt om te wandelen"
+band_title: "Niet voor de top."
+band_text: "Walker draait om gewoon wandelen: het rondje na het eten, de lange weg terug, de jacht op tienduizend stappen. Gebruik het in je activiteit Wandelen, of bij Hiken, op de loopband en waar je maar wilt."
+
+scr_eyebrow: "Schermen"
+scr_title: "Thuis op elke Garmin."
+scr_lede: "Rond of rechthoekig, AMOLED of MIP, licht of donker. De indeling is afgestemd op elk schermformaat."
+gallery_label: "Screenshots van Walker op Garmin-horloges"
+shot_alt: "Walker op %model% (%mode%)"
+mode_dark: "Donkere modus"
+mode_light: "Lichte modus"
+mode_speed_zone: "Snelheid &amp; HS-zone"
+mode_mip_light: "MIP, lichte modus"
+
+setup_eyebrow: "Installatie"
+setup_title: "In drie stappen om je pols."
+setup_lede: "Walker is een <strong>gegevensveld</strong>, geen app en geen wijzerplaat. Na installatie voeg je het toe aan een gegevensscherm met 1 veld in een activiteit zoals Wandelen."
+step1_h: "Installeer"
+step1_p: 'Open de Connect IQ Store-app op je telefoon (of de <a href="%store%" target="_blank" rel="noopener">Walker-pagina in de Store</a>), kies je horloge en tik op <strong>Installeren</strong>.'
+step2_h: "Synchroniseer"
+step2_p: "Open de Garmin Connect-app en synchroniseer je horloge zodat Walker erop komt."
+step3_h: "Voeg toe aan Wandelen"
+step3_p: "Geef je activiteit Wandelen een gegevensscherm met <strong>1 veld</strong> en kies <strong>Walker</strong> bij de Connect IQ-velden."
+guide_h: "Stap voor stap voor jouw horloge"
+guide_p: "Kies je model voor de precieze menu's."
+guide_pick: "Je horloge"
+guide_easiest: "Makkelijkst"
+
+faq_eyebrow: "FAQ"
+faq_title: "Vragen en antwoorden."
+faq_lede: 'Staat je vraag er niet bij? <a href="#contact">Neem contact op</a>.'
+
+dev_eyebrow: "Ondersteunde horloges"
+dev_title: "Wordt mijn horloge ondersteund?"
+dev_search_label: "Zoek je horloge"
+dev_search_placeholder: "Zoek, bijv. fenix 7 of Venu 3"
+dev_empty: 'Geen resultaat. Controleer of de software van je horloge up-to-date is, of <a href="#contact">neem contact op</a> als het een gloednieuw model is.'
+dev_note: 'Heel oude horloges met maar 16 KB geheugen voor gegevensvelden en zwart-wit Instinct-modellen worden niet ondersteund. Meer in de <a href="#faq">FAQ</a>.'
+dev_show_all: "Toon alle %count% horloges"
+
+langs_label: "Ondersteunde talen"
+langs_pause: "Pauze"
+langs_play: "Afspelen"
+
+cl_eyebrow: "Wat is nieuw"
+cl_title: "Wat is er nieuw."
+cl_latest: "Nieuwste"
+cl_earlier: "Eerdere versies tonen"
+
+cta_title: "Veters strikken."
+cta_lede: "Walker is gratis, en dat blijft zo."
+help_h: "Hulp krijgen"
+help_p: 'Voor ondersteuning en feedback open je de <a href="%store%" target="_blank" rel="noopener">Walker-pagina in de Store</a> en kies je <strong>Contact opnemen met ontwikkelaar</strong>.'
+bug_h: "Meld een bug of draag bij"
+bug_p: 'Open een issue of pull request op <a href="https://github.com/wwarby/walker/issues" target="_blank" rel="noopener">GitHub</a>. Verbeteringen van de vertaling door moedertaalsprekers zijn heel welkom.'
+coffee_h: "Trakteer me op koffie"
+coffee_p: 'Heb je iets aan Walker, dan zijn kleine donaties voor het onderhoud welkom via <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>. Nooit verplicht.'
+
+byline: 'Ontworpen en gebouwd door <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+license: 'Open source onder de MIT-licentie op <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
+credits_code: 'Code en ideeën geïnspireerd door <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> van kpaumann en <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> van rgergely.'
+credits_icons: 'Pictogrammen van <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> en vlampictogram van <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, via <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+
+install_md: |
+  <a name="install-phone-app"></a>
+  #### Met de Garmin Connect-app
+  *Werkt op horloges met realtime-instellingen, waaronder fēnix 7/8/9, epix 2, Enduro 2/3/4, Forerunner 165/170/255/265/570/955/965/970, Venu 3/4/X1, vívoactive 5/6, Instinct 3 AMOLED, Approach S50/S70/S72, MARQ (Gen 2 & 3), D2 Mach 1/2 en Descent G2/Mk3.*
+
+  1. Open de **Garmin Connect**-app op je telefoon.
+  2. Tik bovenaan op het pictogram van je horloge (of **Meer** → **Garmin-apparaten** → je horloge).
+  3. Kies **Activiteiten en apps** → **Wandelen** → **Gegevensschermen**.
+  4. Tik op **Gegevensscherm toevoegen** (of kies een bestaand scherm) en kies de indeling met **1 veld**.
+  5. Tik op het gegevensveld, kies **Connect IQ-velden** en selecteer **Walker**.
+  6. Zet het scherm eventueel bovenaan, zodat Walker als eerste verschijnt als je gaat wandelen. Wijzigingen synchroniseren vanzelf.
+
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 / 9, Enduro 3 / 4, Forerunner 570 / 970, MARQ (Gen 3), D2 Mach 2
+  1. Druk op de wijzerplaat op **START/STOP** (knop rechtsboven).
+  2. Kies **Activiteiten** → **Wandelen**.
+  3. Scrol omlaag en kies **Wandelinstellingen** → **Gegevensschermen**.
+  4. Ga naar **Nieuw toevoegen** → **Aangepaste gegevens** (of kies een bestaand scherm → **Wijzig**).
+  5. Kies de indeling met **1 veld**, selecteer **Connect IQ-velden** en kies **Walker**.
+  6. Optioneel: kies **Volgorde wijzigen** en zet Walker bovenaan de lijst, zodat het als eerste wordt getoond.
+
+  <a name="install-classic-5button"></a>
+  #### fēnix 5 / 6 / 7, epix 2, Enduro 1–2, Forerunner 55 / 70 / 165 / 170 / 245 / 255 / 265 / 645 / 745 / 935 / 945 / 955 / 965, Instinct 3 AMOLED, MARQ 1–2, Descent, D2
+  1. Houd op de wijzerplaat **UP / MENU** ingedrukt (middelste knop links).
+  2. Kies **Activiteiten en apps** → **Wandelen** → **Wandelinstellingen** → **Gegevensschermen**.
+     *(Op sommige modellen kun je ook op **START/STOP** drukken, **Wandelen** markeren en **UP / MENU** ingedrukt houden → **Wandelinstellingen**.)*
+  3. Ga naar **Nieuw toevoegen** → **Aangepaste gegevens** (of wijzig een bestaand scherm).
+  4. Kies de indeling met **1 veld** en daarna **Connect IQ-velden** → **Walker**.
+  5. Optioneel: kies het Walker-scherm → **Volgorde wijzigen**, zet het bovenaan en bevestig met **START/STOP**.
+
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6
+  1. Veeg op de wijzerplaat naar links (of druk op de knop rechtsboven) en kies **Activiteiten**.
+  2. Kies **Wandelen** en scrol omlaag naar **Wandelinstellingen** → **Gegevensschermen**.
+  3. Kies een bestaand scherm (of **Nieuw toevoegen**), zet **Indeling** op **1 veld** en tik op het gegevensveld.
+  4. Scrol naar **Connect IQ** en kies **Walker**.
+
+  <a name="install-venu2-3-va5"></a>
+  #### Venu 2 / 3, vívoactive 5, Approach S50 / S70 / S72
+  1. Druk op de actieknop rechtsboven en kies **Wandelen**.
+  2. Veeg omhoog (of tik op het instellingen-/menupictogram) om **Wandelinstellingen** → **Gegevensschermen** te openen.
+  3. Kies een scherm (of **Nieuw toevoegen**), zet **Indeling** op **1 veld** en kies **Gegevensvelden bewerken**.
+  4. Tik op het gegevensveld, scrol naar **Connect IQ** en kies **Walker**.
+
+  <a name="install-venusq"></a>
+  #### Venu, Venu Sq, Venu Sq 2
+  1. Houd de onderste knop ingedrukt.
+  2. Kies **Instellingen** (tandwiel) → **Activiteiten en apps** → **Wandelen** → **Wandelinstellingen** → **Gegevensschermen**.
+  3. Kies een scherm, zet **Indeling** op **1 veld** en open dan **Gegevensvelden** → **Connect IQ** → **Walker**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  *(Door de community gecontroleerd, met dank aan Tom)*
+  1. Druk op de zijknop om de activiteitenlijst te openen, scrol naar **Wandelen** en tik erop.
+  2. Tik op **Instellingen** → **Gegevensschermen**.
+  3. Tik op **Indeling**, scrol naar **1 veld** en tik erop.
+  4. Kies **Scherm 1** → **Gegevensvelden bewerken** en tik op het veld op het scherm.
+  5. Scrol naar **Connect IQ** en tik op **Walker**.
+
+  <a name="install-va4"></a>
+  #### vívoactive 4 / 4S
+  *(Door de community gecontroleerd, met dank aan Gary)*
+  1. Open de activiteitenlijst en houd de onderste knop ingedrukt.
+  2. Kies **Apps beheren** → **Wandelen** → **Wandelinstellingen** → **Gegevensschermen**.
+  3. Kies **Scherm 1** → **Indeling**, veeg naar **1 gegevensveld** en tik om te bevestigen.
+  4. Tik op **Gegevensvelden bewerken**, tik op het veld en kies **Connect IQ-velden** → **Walker**.
+
+  > **Tip:** de precieze menunamen kunnen na software-updates van Garmin iets afwijken. Kom je er niet uit, kijk dan in de officiële Garmin-handleiding van je horloge onder *'Gegevensschermen aanpassen'*, of [neem contact op](#contact).
+
+faq:
+  - q: "Ik heb Walker geïnstalleerd, maar ik kan het niet vinden op mijn horloge. Waar is het?"
+    a: "Walker is een **gegevensveld**, geen losse app en geen wijzerplaat. Het verschijnt pas als je het toevoegt aan een gegevensscherm met 1 veld in een activiteit zoals **Wandelen**. Zie de [installatiegids](#installation) hierboven."
+  - q: "Mijn horloge staat op km, maar Walker toont mijlen (of andersom)."
+    a: |
+      - Het makkelijkst is om de instellingen van Walker te openen in de **Connect IQ Store**-app op je telefoon en **Eenheden** direct op **Kilometer (km)** of **Mijl (mi)** te zetten.
+      - Staat **Eenheden** op **Horloge-instelling** (standaard), dan gebruikt Walker de aparte instellingen **Afstandseenheden** en **Tempo-/snelheidseenheden** van je horloge (op het horloge onder **Instellingen → Systeem → Eenheden**), die voorgaan op de algemene instelling Metrisch/Imperiaal in Garmin Connect. Zorg dat ze allebei op km of allebei op mijl staan.
+  - q: "Hoe zet ik de zwarte achtergrond aan?"
+    a: "Open de instellingen van Walker in de **Connect IQ Store**-app op je telefoon en zet **Zwarte achtergrond** aan (altijd donkere modus), of laat het uit om de instelling **Achtergrondkleur** van elke activiteit op je horloge te volgen."
+  - q: "Waarom zie ik de nieuwste update nog niet?"
+    a: "Garmin rolt Connect IQ-updates geleidelijk uit, dus een nieuwe versie kan een paar uur op zich laten wachten. Open de Connect IQ Store-app, zoek naar updates en synchroniseer je horloge."
+  - q: "Mijn horloge staat niet als compatibel vermeld."
+    a: |
+      - Kijk eerst in de lijst met [ondersteunde horloges](#devices) hieronder. Staat je horloge erbij, controleer dan of de software up-to-date is (verouderde software blokkeert Connect IQ-installaties). Heb je een gloednieuw horloge dat er nog niet bij staat, [neem dan contact op](#contact).
+      - *Let op: heel oude horloges met maar 16 KB geheugen voor gegevensvelden (bijv. Forerunner 230/235/630/920XT, fēnix 3, de eerste vívoactive, D2 Bravo) en zwart-wit Instinct-modellen worden niet ondersteund. De laatste versie voor 16 KB-apparaten was v1.6.1.*
+  - q: "Kun je hoogte, cadans of navigatie toevoegen?"
+    a: "Suggesties zijn altijd welkom, al richt Walker zich bewust op ontspannen wandelen en niet op technisch bergwandelen of hardlopen."
+  - q: "De vertaling in mijn taal kan beter, of mijn taal ontbreekt."
+    a: "Correcties en verbeteringen van moedertaalsprekers zijn heel welkom: [neem contact op](#contact) of open een pull request op GitHub."
+  - q: "Ik denk dat ik een bug heb gevonden."
+    a: "Controleer via de Connect IQ-app of Walker en de software van je horloge up-to-date zijn, en [neem dan contact op](#contact) of open een [GitHub-issue](https://github.com/wwarby/walker/issues) met je horlogemodel en wat er gebeurde."
+  - q: "Mag ik bijdragen aan Walker of het forken?"
+    a: "Ja! Walker is open source onder de MIT-licentie. Pull requests die passen bij Walkers focus op ontspannen wandelen (en de compatibiliteit met alle ondersteunde horloges behouden) zijn welkom. Publiceer je een fork, houd hem dan open source en noem hem geen *Walker 2* of *Walker Pro*."
+
+changelog:
+  "1.9.0": |
+    - Ondersteuning voor 30 nieuwe Garmin-horloges, waaronder fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 en 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 en S72, en Descent Mk3 en G2
+    - Nieuwe instelling Eenheden om Horloge-instelling, Kilometer (km) of Mijl (mi) direct in de app-instellingen te kiezen
+    - Crash op horloges die op Thai staan opgelost en Thaise vertalingen verbeterd
+    - Mogelijke crash bij het vastleggen van een ronde opgelost
+    - Betere tekstgrootte en schermmarges op de Forerunner 165 en bij wandelingen langer dan 1 uur op horloges met hoge resolutie
+  "1.8.0": |
+    - Mogelijke crashes bij het tonen van stappen, doelen of calorieën opgelost
+    - Mogelijke crashes bij het opslaan van activiteiten opgelost
+    - Ondersteuning voor heel oude modellen geschrapt om ruimte te maken voor nieuwe functies
+    - Indonesische vertalingen verbeterd
+  "1.7.1": |
+    - Crash bij pauzeren/hervatten opgelost
+    - Ontbrekende FIT-velden opgelost
+  "1.7.0": |
+    - Ondersteuning voor nieuwe apparaten
+    - Crash voorkomen als FIT-gegevens niet kunnen worden geschreven
+    - Ondersteuning voor heel oude apparaten geschrapt
+  "1.6.1": |
+    - Bug uit 1.6.0 opgelost
+  "1.6.0": |
+    - Ondersteuning voor nieuwe apparaten, vertalingen bijgewerkt
+  "1.5.1": |
+    - Eenheden voor snelheid/tempo kunnen worden vertaald, inclusief Hebreeuwse vertaling
+  "1.5.0": |
+    - Ondersteuning voor D2 Mach 1, Forerunner 55, 255, 255S en 955
+    - Intern werk om de code voor oudere apparaten met weinig geheugen, zoals de Forerunner 235, vast te zetten en nieuwe functies op nieuwere apparaten mogelijk te maken
+    - Oude bug opgelost waarbij de stappen in de war raakten na 'Later hervatten'
+    - Hongaarse en Hebreeuwse vertalingen verbeterd (met dank aan [flocsy](https://github.com/flocsy))
+    - Engelse camelCase-namen voor eigen FIT-velden
+  "1.4.0": |
+    - Ondersteuning voor nieuwe apparaten
+  "1.3.1": |
+    - Ondersteuning voor nieuwe apparaten, Chinese vertaling bijgewerkt (met dank aan [Chuanyi](https://github.com/Likenttt))
+  "1.3.0": |
+    - Ondersteuning voor Venu 2 en Venu 2S
+  "1.2.0": |
+    - Ondersteuning voor nieuwe apparaten
+  "1.1.2": |
+    - Poolse vertaling bijgewerkt
+  "1.1.1": |
+    - Verkleining van de tekst bij wandelingen langer dan 1 uur opgelost
+  "1.1.0": |
+    - Instelling voor zwarte achtergrond
+    - Geheugenoptimalisatie
+  "1.0.8": |
+    - Rekenfout opgelost bij snelheidsweergave in combinatie met mijlen
+  "1.0.7": |
+    - Zwarte batterijpercentagetekst als de batterij geel is (10–20%)
+  "1.0.6": |
+    - 'English' toegevoegd als aparte taal naast de standaardtaal
+  "1.0.5": |
+    - 'BETA' uit de app-naam gehaald
+  "1.0.4": |
+    - Per ongeluk achtergebleven screenshotwaarden uit de build gehaald
+  "1.0.3": |
+    - Grotere tekst op Forerunner 230, 235, 630 en 735XT
+  "1.0.2": |
+    - Rekenfout opgelost bij gekozen snelheidsweergave
+  "1.0.1": |
+    - Arabische, Hebreeuwse en Thaise vertalingen toegevoegd
+  "1.0.0": |
+    - FIT-velden voor gemiddelde stappen per km/mijl/uur
+    - Kleiner hartpictogram als hartslagzones uit staan
+    - + of − tonen als de hartslag buiten de zones valt
+    - Geheugenoptimalisatie
+    - Ondersteuning voor alle overige talen die Garmin ondersteunt
+  "0.6.3": |
+    - Bug opgelost waarbij een verkeerde hartslagzone werd getoond
+    - Bug opgelost waarbij de snelheid verkeerd werd berekend met mijlen en snelheidsweergave aan
+    - Bug opgelost waarbij de tempo-eenheid van het horloge werd genegeerd (de afstandseenheid werd gebruikt)
+  "0.6.2": |
+    - Dubbel label in de instellingen opgelost
+  "0.6.1": |
+    - Juiste Franse en Russische vertalingen
+  "0.6.0": |
+    - Ontbrekende instellingen opgelost
+    - Instelling om snelheid in plaats van tempo te tonen
+    - Ondersteuning voor een aantal nieuwe talen
+  "0.5.0": |
+    - Waar mogelijk grotere tekst op alle apparaten
+    - Dagstappen en dagcalorieën donkerder op een witte achtergrond
+    - Ondersteuning voor nieuwe horlogemodellen
+  "0.4.1": |
+    - Positie van het batterijpictogram op 240×240-schermen opgelost
+  "0.4.0": |
+    - Hartslagzone in het hartpictogram (via instelling, standaard uit)
+    - Hartpictogram gekleurd naar hartslagzone
+  "0.3.0": |
+    - FIT-veld voor stappen
+    - Ondersteuning voor 'Later hervatten' bij activiteiten
+    - Vertalingen voor een aantal Europese talen
+    - Bug opgelost waarbij de activiteitsstappen bij 'stoppen' (in plaats van 'resetten') werden gewist
+    - Geheugengebruik geoptimaliseerd
+  "0.2.0": |
+    - Voortgangsbalk voor het stapdoel
+    - Hopelijk een stabiele overgang van de stappenteller rond middernacht
+    - Afbeeldingen geoptimaliseerd voor betere compressie
+    - Screenshots voor de Garmin Store
+  "0.1.0": |
+    - Eerste alfaversie
