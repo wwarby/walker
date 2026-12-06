@@ -112,6 +112,9 @@ strong { font-weight: 650; }
   .nav-inner > .btn { margin-inline-start: auto; }
   .lang--nav { margin-inline-start: auto; }
   .nav-inner > .lang--nav + .btn { margin-inline-start: 0; }
+  .lang--nav { min-width: 0; }
+  .lang--nav select { min-width: 0; }
+  .nav-inner > .btn, .nav-inner > .nav-menu, .nav-inner > .brand { flex: none; }
   .nav-links {
     display: none; position: absolute; top: 100%; left: 0; right: 0;
     flex-direction: column; gap: 2px; margin: 0; padding: 8px var(--gutter) 18px;
