@@ -1,0 +1,49 @@
+{%- comment -%}
+  Automatic language choice, as on rainbow-yatzy.wwarby.com. Runs first thing
+  in <head>, before anything renders:
+  - A language the visitor picked from the menu (saved in localStorage "lang")
+    always wins, on every page.
+  - Otherwise, only the English home page redirects: to the first language in
+    the browser's preferred languages that the site has, unless English comes
+    first. Translated pages never redirect on their own, so shared links work.
+  - Search engine and link-preview bots are never redirected; they follow the
+    hreflang links instead.
+{%- endcomment -%}
+<script>
+(function () {
+  try {
+    var langs = [{% for l in site.data.languages %}"{{ l.code }}"{% unless forloop.last %},{% endunless %}{% endfor %}];
+    var here = "{{ page.lang }}";
+    if (/bot|crawl|spider|slurp|preview|facebookexternalhit|embedly|lighthouse/i.test(navigator.userAgent)) return;
+    var saved = localStorage.getItem('lang');
+    if (saved && saved === here) return;
+    function pick(tag) {
+      tag = String(tag || '').toLowerCase().replace('_', '-');
+      var p = tag.split('-'), base = p[0];
+      var alias = {
+        'zh-cn': 'zh-hans', 'zh-sg': 'zh-hans', 'zh-my': 'zh-hans', 'zh-hans': 'zh-hans',
+        'zh-tw': 'zh-hant', 'zh-hk': 'zh-hant', 'zh-mo': 'zh-hant', 'zh-hant': 'zh-hant',
+        'nb': 'no', 'nn': 'no', 'no': 'no', 'iw': 'he', 'in': 'id', 'zsm': 'ms'
+      };
+      var want = alias[tag] || alias[base];
+      if (!want) {
+        if (base === 'zh') want = /hant|tw|hk|mo/.test(tag) ? 'zh-hant' : 'zh-hans';
+        else want = base;
+      }
+      return langs.indexOf(want) >= 0 ? want : null;
+    }
+    var target = saved && langs.indexOf(saved) >= 0 ? saved : null;
+    if (!target) {
+      if (here !== "en") return;
+      var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+      for (var i = 0; i < prefs.length && !target; i++) {
+        if (/^en\b/i.test(prefs[i])) return;
+        target = pick(prefs[i]);
+      }
+    }
+    if (target && target !== here) {
+      location.replace((target === 'en' ? '' : '/' + target) + '/' + location.hash);
+    }
+  } catch (e) { /* stay on this page */ }
+})();
+</script>

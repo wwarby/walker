@@ -5,6 +5,16 @@
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
+  /* ───────── Language menus ─────────
+     Remember the choice so automatic language detection never overrides it. */
+  $$("[data-lang-menu]").forEach(function (menu) {
+    menu.addEventListener("change", function () {
+      var opt = menu.options[menu.selectedIndex];
+      try { localStorage.setItem("lang", opt.getAttribute("data-code")); } catch (e) { /* private mode */ }
+      window.location.href = menu.value + location.hash;
+    });
+  });
+
   /* ───────── Nav background on scroll ───────── */
   var nav = $("[data-nav]");
   var onScroll = function () { nav.classList.toggle("is-scrolled", window.scrollY > 24); };
@@ -107,7 +117,7 @@
     if (!reduceMotion) { simTimer = setInterval(tick, 1000); }
     else {
       var simBtn = $("[data-sim-toggle]");
-      if (simBtn) { simBtn.setAttribute("aria-pressed", "true"); $(".toggle-v", simBtn).textContent = "Paused"; }
+      if (simBtn) { simBtn.setAttribute("aria-pressed", "true"); var sv = $(".toggle-v", simBtn); sv.textContent = sv.getAttribute("data-on"); }
     }
   }
 
@@ -203,7 +213,7 @@
       pick.className = "guide-pick";
       var pickLabel = document.createElement("label");
       pickLabel.htmlFor = "guide-select";
-      pickLabel.textContent = "Your watch";
+      pickLabel.textContent = $("[data-guide]").getAttribute("data-label-pick") || "Your watch";
       var pickSelect = document.createElement("select");
       pickSelect.id = "guide-select";
       pick.appendChild(pickLabel); pick.appendChild(pickSelect);
@@ -219,10 +229,11 @@
         t.setAttribute("role", "tab");
         t.setAttribute("aria-controls", "guide-panel");
         var label = g.title.replace(/^Option [A-Z]:\s*/i, "").replace(/^Using the\s+/i, "");
-        var rec = /\(recommended\)/i.test(label);
+        // The phone-app method is the easiest; English marks it "(recommended)", translations don't need to.
+        var rec = /\(recommended\)/i.test(label) || g.anchors.indexOf("install-phone-app") !== -1;
         label = label.replace(/\s*\(recommended\)/i, "");
         t.textContent = label;
-        if (rec) { var r = document.createElement("span"); r.className = "rec"; r.textContent = "Easiest"; t.appendChild(r); }
+        if (rec) { var r = document.createElement("span"); r.className = "rec"; r.textContent = $("[data-guide]").getAttribute("data-label-easiest") || "Easiest"; t.appendChild(r); }
         var opt = document.createElement("option");
         opt.value = String(i);
         opt.textContent = label;
@@ -286,7 +297,7 @@
     langsPause.addEventListener("click", function () {
       var paused = langsPause.getAttribute("aria-pressed") !== "true";
       langsPause.setAttribute("aria-pressed", String(paused));
-      langsPause.textContent = paused ? "Play" : "Pause";
+      langsPause.textContent = langsPause.getAttribute(paused ? "data-label-play" : "data-label-pause");
       langsPause.closest(".langs").classList.toggle("is-paused", paused);
     });
   }
@@ -312,7 +323,7 @@
     var more = document.createElement("button");
     more.type = "button";
     more.className = "devices-more";
-    more.textContent = "Show all " + $$("li", deviceList).length + " watches";
+    more.textContent = (deviceList.getAttribute("data-label-show-all") || "Show all %count% watches").replace("%count%", $$("li", deviceList).length);
     deviceList.parentNode.insertBefore(more, deviceList.nextSibling);
     deviceList.classList.add("is-collapsed");
     more.addEventListener("click", function () { expanded = true; deviceList.classList.remove("is-collapsed"); });

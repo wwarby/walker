@@ -1,4 +1,4 @@
-<div class="watch{% if include.class %} {{ include.class }}{% endif %}" data-watch>
+<div dir="ltr" class="watch{% if include.class %} {{ include.class }}{% endif %}" data-watch>
   <span class="watch-strap" aria-hidden="true"></span>
   <span class="watch-lugs" aria-hidden="true"></span>
   <span class="watch-btn" style="--a: 212deg" aria-hidden="true"></span>
@@ -7,7 +7,7 @@
   <span class="watch-btn watch-btn--start" style="--a: -32deg" aria-hidden="true"></span>
   <span class="watch-btn" style="--a: 32deg" aria-hidden="true"></span>
   <div class="watch-bezel">
-    <svg class="screen" viewBox="0 0 260 260" role="img" aria-label="The Walker data field showing time, average pace, distance, current pace, heart rate, timer, steps, calories and battery">
+    <svg class="screen" viewBox="0 0 260 260" role="img" aria-label="{{ t.watch_aria | default: e.watch_aria }}">
       <defs><clipPath id="screen-clip-{{ include.id }}"><circle cx="130" cy="130" r="130"/></clipPath></defs>
       <g clip-path="url(#screen-clip-{{ include.id }})">
         <rect class="s-bg" width="260" height="260"/>
@@ -25,7 +25,7 @@
           <text class="s-t" x="183" y="67" font-size="20.5" text-anchor="middle" data-v="dist">1.92km</text>
         </g>
         <g data-r="pace">
-          <text class="s-t" x="53" y="111" font-size="20" text-anchor="middle" data-v="paceLabel">PACE</text>
+          <text class="s-t" x="53" y="111" font-size="20" text-anchor="middle" data-v="paceLabel">{{ t.watch_pace | default: e.watch_pace }}</text>
           <text class="s-t" x="53" y="149" font-size="38" text-anchor="middle" data-v="pace">12:15</text>
         </g>
         <g data-r="hr">
@@ -34,7 +34,7 @@
           <text class="s-t" x="130" y="145" font-size="23" text-anchor="middle" data-v="hr">106</text>
         </g>
         <g data-r="timer">
-          <text class="s-t" x="209" y="111" font-size="20" text-anchor="middle">TIMER</text>
+          <text class="s-t" x="209" y="111" font-size="20" text-anchor="middle">{{ t.watch_timer | default: e.watch_timer }}</text>
           <text class="s-t" x="208" y="149" font-size="38" text-anchor="middle" data-v="timer">23:31</text>
         </g>
         <g data-r="goal"><rect class="s-goal" x="0" y="159.5" width="193" height="3.5" data-v="goal"/></g>

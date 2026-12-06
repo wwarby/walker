@@ -1,0 +1,43 @@
+# Website languages: one per watch-app language (resources-<res>/strings.xml).
+# code      URL slug (/<code>/), language-menu value, saved choice and _data/i18n/<code>.yml. English lives at /. Quote "no", or YAML reads it as false.
+# hreflang  value for <html lang> and hreflang links.
+# name      the language's own name, shown in the language menus.
+# locale    Open Graph locale.
+# dir       rtl for right-to-left scripts.
+# English first, then by code, as on rainbow-yatzy.wwarby.com (which also puts Norwegian at /no/ with hreflang nb).
+- { code: en, hreflang: en, name: English, english: English, locale: en_GB, res: eng }
+- { code: ar, hreflang: ar, name: العربية, english: Arabic, locale: ar_AR, res: ara, dir: rtl }
+- { code: bg, hreflang: bg, name: Български, english: Bulgarian, locale: bg_BG, res: bul }
+- { code: cs, hreflang: cs, name: Čeština, english: Czech, locale: cs_CZ, res: ces }
+- { code: da, hreflang: da, name: Dansk, english: Danish, locale: da_DK, res: dan }
+- { code: de, hreflang: de, name: Deutsch, english: German, locale: de_DE, res: deu }
+- { code: el, hreflang: el, name: Ελληνικά, english: Greek, locale: el_GR, res: gre }
+- { code: es, hreflang: es, name: Español, english: Spanish, locale: es_ES, res: spa }
+- { code: et, hreflang: et, name: Eesti, english: Estonian, locale: et_EE, res: est }
+- { code: fi, hreflang: fi, name: Suomi, english: Finnish, locale: fi_FI, res: fin }
+- { code: fr, hreflang: fr, name: Français, english: French, locale: fr_FR, res: fre }
+- { code: he, hreflang: he, name: עברית, english: Hebrew, locale: he_IL, res: heb, dir: rtl }
+- { code: hr, hreflang: hr, name: Hrvatski, english: Croatian, locale: hr_HR, res: hrv }
+- { code: hu, hreflang: hu, name: Magyar, english: Hungarian, locale: hu_HU, res: hun }
+- { code: id, hreflang: id, name: Bahasa Indonesia, english: Indonesian, locale: id_ID, res: ind }
+- { code: it, hreflang: it, name: Italiano, english: Italian, locale: it_IT, res: ita }
+- { code: ja, hreflang: ja, name: 日本語, english: Japanese, locale: ja_JP, res: jpn }
+- { code: ko, hreflang: ko, name: 한국어, english: Korean, locale: ko_KR, res: kor }
+- { code: lt, hreflang: lt, name: Lietuvių, english: Lithuanian, locale: lt_LT, res: lit }
+- { code: lv, hreflang: lv, name: Latviešu, english: Latvian, locale: lv_LV, res: lav }
+- { code: ms, hreflang: ms, name: Bahasa Melayu, english: Malay, locale: ms_MY, res: zsm }
+- { code: nl, hreflang: nl, name: Nederlands, english: Dutch, locale: nl_NL, res: dut }
+- { code: "no", hreflang: nb, name: Norsk, english: Norwegian, locale: nb_NO, res: nob }
+- { code: pl, hreflang: pl, name: Polski, english: Polish, locale: pl_PL, res: pol }
+- { code: pt, hreflang: pt, name: Português, english: Portuguese, locale: pt_BR, res: por }
+- { code: ro, hreflang: ro, name: Română, english: Romanian, locale: ro_RO, res: ron }
+- { code: ru, hreflang: ru, name: Русский, english: Russian, locale: ru_RU, res: rus }
+- { code: sk, hreflang: sk, name: Slovenčina, english: Slovak, locale: sk_SK, res: slo }
+- { code: sl, hreflang: sl, name: Slovenščina, english: Slovenian, locale: sl_SI, res: slv }
+- { code: sv, hreflang: sv, name: Svenska, english: Swedish, locale: sv_SE, res: swe }
+- { code: th, hreflang: th, name: ไทย, english: Thai, locale: th_TH, res: tha }
+- { code: tr, hreflang: tr, name: Türkçe, english: Turkish, locale: tr_TR, res: tur }
+- { code: uk, hreflang: uk, name: Українська, english: Ukrainian, locale: uk_UA, res: ukr }
+- { code: vi, hreflang: vi, name: Tiếng Việt, english: Vietnamese, locale: vi_VN, res: vie }
+- { code: zh-hans, hreflang: zh-Hans, name: 简体中文, english: Chinese (Simplified), locale: zh_CN, res: zhs }
+- { code: zh-hant, hreflang: zh-Hant, name: 繁體中文, english: Chinese (Traditional), locale: zh_TW, res: zht }

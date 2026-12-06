@@ -1,0 +1,14 @@
+{%- comment -%}
+  Language menu, as on rainbow-yatzy.wwarby.com: a native select of every
+  language, in its own name. walker.js saves the choice so automatic
+  detection (_includes/lang-detect.html) never overrides it.
+{%- endcomment -%}
+<label class="lang{% if include.class %} {{ include.class }}{% endif %}">
+  <span class="visually-hidden">{{ t.language | default: e.language }}</span>
+  <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg>
+  <select data-lang-menu aria-label="{{ t.language | default: e.language }}">
+    {%- for l in site.data.languages %}
+    <option value="/{% unless l.code == 'en' %}{{ l.code }}/{% endunless %}" data-code="{{ l.code }}" lang="{{ l.hreflang }}"{% if l.code == page.lang %} selected{% endif %}>{{ l.name }}</option>
+    {%- endfor %}
+  </select>
+</label>
