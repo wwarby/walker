@@ -1,0 +1,16 @@
+# Walker Pro, the paid sibling app, promoted on the home page (_includes/pro.html).
+# Facts here are not translated; the words around them are in _data/i18n/<code>.yml (pro_* keys).
+#
+# At launch: set released to true and fill in store_url. The section then says
+# "Out now" and its main button goes to the Connect IQ Store instead of the Walker Pro site.
+released: false
+store_url: ""
+site_url: "https://walker-pro.wwarby.com/"
+setup_url: "https://walker-pro.wwarby.com/setup/"
+price: "$1.99"
+fields: "100+"
+layouts: "5"
+watches: "98"
+# Feature cards, in order. Each name has pro_<name>_h (heading) and pro_<name>_p (text) strings,
+# and an icon in _includes/pro.html. Add a name here and those strings to add a card.
+cards: [fields, layouts, browser, extras, hills, price]

@@ -1,0 +1,65 @@
+{%- comment -%}
+  Walker Pro, the paid sibling app. When the page has set t (this page's
+  strings) and e (English), every string falls back key by key to English;
+  otherwise English is used. Facts, links and the list of cards live in
+  _data/pro.yml: set released: true and store_url there at launch.
+{%- endcomment -%}
+{%- unless e -%}{%- assign e = site.data.i18n.en -%}{%- assign t = e -%}{%- endunless -%}
+{%- assign pro = site.data.pro -%}
+{%- assign pro_href = pro.site_url -%}
+{%- if pro.released and pro.store_url != "" -%}{%- assign pro_href = pro.store_url -%}{%- endif -%}
+    <!-- ───────────── WALKER PRO ───────────── -->
+    <section class="section pro" id="pro" aria-labelledby="pro-title">
+      <div class="topo topo--soft" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="pro-grid">
+          <div class="pro-copy">
+            <p class="pro-pill"><span class="pro-dot" aria-hidden="true"></span>{% if pro.released %}{{ t.pro_out | default: e.pro_out }}{% else %}{{ t.pro_soon | default: e.pro_soon }}{% endif %}</p>
+            <h2 id="pro-title">{{ t.pro_title_1 | default: e.pro_title_1 }}<br><span class="pro-hl">{{ t.pro_title_2 | default: e.pro_title_2 }}</span></h2>
+            <p class="lede">{{ t.pro_lede | default: e.pro_lede }}</p>
+            <ul class="pro-facts">
+              <li><strong>{{ pro.fields }}</strong><span>{{ t.pro_fact_fields | default: e.pro_fact_fields }}</span></li>
+              <li><strong>{{ pro.layouts }}</strong><span>{{ t.pro_fact_layouts | default: e.pro_fact_layouts }}</span></li>
+              <li><strong>{{ pro.watches }}</strong><span>{{ t.pro_fact_watches | default: e.pro_fact_watches }}</span></li>
+              <li><strong>{{ pro.price }}</strong><span>{{ t.pro_fact_price | default: e.pro_fact_price }}</span></li>
+            </ul>
+            <div class="pro-cta">
+              <a class="btn btn--pro" href="{{ pro_href }}" target="_blank" rel="noopener">{% if pro.released %}{% assign get = t.pro_get | default: e.pro_get %}{{ get | replace: '%price%', pro.price }}{% else %}{{ t.pro_peek | default: e.pro_peek }}{% endif %} <span class="arrow" aria-hidden="true">→</span></a>
+              <a class="btn btn--ghost btn--ghost-pro" href="{{ pro.setup_url }}" target="_blank" rel="noopener">{{ t.pro_designer | default: e.pro_designer }}</a>
+            </div>
+          </div>
+          <div class="pro-visual">
+            <div class="pro-glow" aria-hidden="true"></div>
+            <img class="pro-watch pro-watch--side pro-watch--a" src="/assets/site/img/pro-rings-320.webp" srcset="/assets/site/img/pro-rings-320.webp 320w, /assets/site/img/pro-rings-640.webp 640w" sizes="(max-width: 560px) 38vw, 230px" alt="" width="320" height="320" loading="lazy">
+            <img class="pro-watch pro-watch--side pro-watch--b" src="/assets/site/img/pro-graph-320.webp" srcset="/assets/site/img/pro-graph-320.webp 320w, /assets/site/img/pro-graph-640.webp 640w" sizes="(max-width: 560px) 38vw, 230px" alt="" width="320" height="320" loading="lazy">
+            <img class="pro-watch pro-watch--main" src="/assets/site/img/pro-big-640.webp" srcset="/assets/site/img/pro-big-320.webp 320w, /assets/site/img/pro-big-640.webp 640w" sizes="(max-width: 560px) 56vw, 320px" alt="{{ t.pro_watch_alt | default: e.pro_watch_alt }}" width="640" height="640" loading="lazy">
+          </div>
+        </div>
+
+        <div class="pro-cards">
+          {%- for c in pro.cards %}
+          {%- assign hk = 'pro_' | append: c | append: '_h' -%}
+          {%- assign pk = 'pro_' | append: c | append: '_p' -%}
+          {%- assign ph = t[hk] | default: e[hk] -%}
+          {%- assign pp = t[pk] | default: e[pk] -%}
+          <article class="card pro-card">
+            <div class="card-ic" aria-hidden="true"><svg viewBox="0 0 24 24">
+              {%- case c -%}
+              {%- when 'fields' -%}<rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><path d="M17.25 14v6.5M14 17.25h6.5"/>
+              {%- when 'layouts' -%}<circle cx="12" cy="12" r="9"/><path d="M4.5 9h15M3.5 14h17M12 9v5"/>
+              {%- when 'browser' -%}<rect x="2.5" y="4" width="19" height="14" rx="2.5"/><path d="M2.5 8h19M12 11.5l2 7 1.3-2.7 2.7-1.3z"/>
+              {%- when 'extras' -%}<path d="M4 20V13M9.3 20V8M14.7 20v-5M20 20V4"/>
+              {%- when 'hills' -%}<path d="M2 20l6.5-11 4 6.5 2.5-4 7 8.5z"/><path d="M15 5.5l1.5-2 1.5 2"/>
+              {%- when 'price' -%}<path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM16 10.5h1.5a2.5 2.5 0 0 1 0 5H16M8 3.5v2.5M12 3.5v2.5"/>
+              {%- else -%}<path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/>
+              {%- endcase -%}
+            </svg></div>
+            <h3>{{ ph }}</h3>
+            <p>{{ pp | replace: '%price%', pro.price }}</p>
+          </article>
+          {%- endfor %}
+        </div>
+
+        <p class="pro-free">{{ t.pro_free | default: e.pro_free }}</p>
+      </div>
+    </section>
