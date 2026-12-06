@@ -1,0 +1,266 @@
+# Japanese website text. Keys and %placeholders% match en.yml.
+title: "Walker · Connect IQ 用の無料 Garmin ウォーキング データフィールド"
+description: "Walker は、毎日のウォーキングのために作られた無料・オープンソースの Garmin データフィールドです。歩数、距離、ペース、心拍数、カロリーを見やすい 1 画面に。"
+og_description: "歩数、距離、ペース、心拍数、カロリーを見やすい 1 画面に。無料でオープンソース。"
+og_image_alt: "Garmin ウォッチに表示された Walker データフィールドと、森の小道を歩く 2 人"
+
+skip: "本文へスキップ"
+home_label: "Walker ホーム"
+nav_label: "セクション"
+nav_features: "機能"
+nav_screens: "画面"
+nav_setup: "設定方法"
+nav_faq: "FAQ"
+nav_devices: "対応機種"
+nav_changelog: "更新履歴"
+get_free: "無料で入手"
+menu: "メニュー"
+language: "言語"
+
+pill: "バージョン %version% 公開 · 新機能を見る"
+hero_title_1: "一歩一歩を、"
+hero_title_2: "ひと目で。"
+hero_scale: 0.74
+hero_lede: "Walker は、毎日のウォーキングのために作られた無料の Garmin データフィールドです。歩数、距離、ペース、心拍数、カロリーを見やすい 1 画面に表示します。"
+badge_alt: "Garmin Connect IQ で入手"
+how_to: "設定方法"
+rating: '%reviews% 件のレビューで <strong>%rating%</strong>/5 <span aria-hidden="true">·</span> Connect IQ で %downloads%K 以上のダウンロード'
+decimal: "."
+bga_alt: "Best Garmin Apps で紹介"
+watch_aria: "時刻、平均ペース、距離、現在のペース、心拍数、タイマー、歩数、カロリー、バッテリーを表示する Walker データフィールド"
+watch_pace: "ペース"
+watch_timer: "タイマー"
+
+stats_label: "Walker の概要"
+stat_free: "無料"
+stat_free_l: "広告なし、条件なし"
+stat_watches_l: "Garmin ウォッチ"
+stat_langs_l: "言語"
+stat_mit_l: "オープンソース"
+
+feat_eyebrow: "1 画面"
+feat_title: "ウォーキングに必要なものをすべて。<br>余計なものはなし。"
+feat_lede: "Walker は高度や方位のような山向けのデータを省き、歩きながら本当に見る数字だけを 1 画面にまとめます。"
+toggles_label: "Walker の設定を試す"
+tg_bg: "背景"
+tg_bg_on: "白"
+tg_bg_off: "黒"
+tg_units: "単位"
+tg_units_on: "マイル"
+tg_units_off: "km"
+tg_zone: "心拍ゾーン"
+tg_zone_on: "オン"
+tg_zone_off: "オフ"
+tg_demo: "デモ"
+tg_demo_on: "一時停止"
+tg_demo_off: "ライブ"
+explore:
+  - { t: "時刻", d: "ウォッチと同じ 12 時間または 24 時間表示。" }
+  - { t: "平均ペースと距離", d: "平均ペースまたは速度と、ウォーキングの総距離（km またはマイル）。" }
+  - { t: "現在のペースまたは速度", d: "瞬間値、または直近 5・10・30・60 秒で平滑化した値。" }
+  - { t: "心拍数", d: "瞬間値または移動平均。ハートの中に色付きゾーンも表示できます。" }
+  - { t: "アクティビティタイマー", d: "歩き始めてからの時間を画面中央に。" }
+  - { t: "歩数目標の進み具合", d: "1 日の歩数目標に近づくにつれて伸びるバー。" }
+  - { t: "歩数：ウォーキングと 1 日", d: "上にアクティビティの歩数、下に 1 日の合計。" }
+  - { t: "カロリー：ウォーキングと 1 日", d: "上にアクティビティのカロリー、下に 1 日の合計。" }
+  - { t: "バッテリー", d: "残量と、減るにつれて色が変わるアイコン。" }
+card_watch_h: "ウォッチの設定に合わせる"
+card_watch_p: "単位、時刻表示、背景色はウォッチの設定に自動で合わせます。"
+card_way_h: "好みに合わせても"
+card_way_p: "km かマイルの固定、黒背景の固定、ペースの代わりに速度の表示、ペースと心拍数の平滑化の強さを選べます。"
+card_connect_h: "Garmin Connect に保存"
+card_connect_p: "総歩数、ラップごとの歩数、km・マイル・1 時間あたりの平均歩数がアクティビティの概要に記録されます。"
+card_langs_h: "%count% 言語に対応"
+card_langs_p: "ウォッチのラベルと設定は、アラビア語からベトナム語まで翻訳済みです。"
+
+band_alt: "森の小道を歩く 2 人"
+band_eyebrow: "歩くために"
+band_title: "山頂のためではなく。"
+band_text: "Walker は毎日のウォーキングのためのもの。昼食後のひと回り、少し遠回りの帰り道、1 万歩への挑戦に。ウォーキングのアクティビティで使うのはもちろん、ハイキングやトレッドミルなど、どこでも使えます。"
+
+scr_eyebrow: "画面"
+scr_title: "どの Garmin にもなじむ。"
+scr_lede: "丸型も角型も、AMOLED も MIP も、ライトもダークも。画面サイズごとにレイアウトを調整しています。"
+gallery_label: "Garmin ウォッチ上の Walker のスクリーンショット"
+shot_alt: "%model% の Walker（%mode%）"
+mode_dark: "ダークモード"
+mode_light: "ライトモード"
+mode_speed_zone: "速度と心拍ゾーン"
+mode_mip_light: "MIP、ライトモード"
+
+setup_eyebrow: "設定方法"
+setup_title: "3 ステップで手首に。"
+setup_lede: "Walker は<strong>データフィールド</strong>で、アプリやウォッチフェイスではありません。インストール後、ウォーキングなどのアクティビティで 1 項目のデータ画面に追加します。"
+step1_h: "インストール"
+step1_p: 'スマートフォンで Connect IQ Store アプリ（または <a href="%store%" target="_blank" rel="noopener">Walker のストアページ</a>）を開き、ウォッチを選んで<strong>インストール</strong>をタップします。'
+step2_h: "同期"
+step2_p: "Garmin Connect アプリを開いてウォッチを同期すると、Walker がウォッチに届きます。"
+step3_h: "ウォーキングに追加"
+step3_p: "ウォーキングのアクティビティに <strong>1 項目</strong>のデータ画面を追加し、Connect IQ 項目から <strong>Walker</strong> を選びます。"
+guide_h: "お使いのウォッチ別の手順"
+guide_p: "機種を選ぶと、操作するメニューが正確にわかります。"
+guide_pick: "お使いのウォッチ"
+guide_prompt: "ウォッチを選択"
+guide_result: "%watch% の手順はこちらです。"
+
+faq_eyebrow: "FAQ"
+faq_title: "よくある質問。"
+faq_lede: '質問が見つかりませんか？ <a href="#contact">お問い合わせください</a>。'
+
+dev_eyebrow: "対応機種"
+dev_title: "自分のウォッチは対応していますか？"
+dev_search_label: "ウォッチを検索"
+dev_search_placeholder: "検索（例：fenix 7、Venu 3）"
+dev_empty: '見つかりません。ウォッチのソフトウェアが最新か確認するか、発売されたばかりの機種なら<a href="#contact">お問い合わせください</a>。'
+dev_note: 'データフィールド用メモリが 16 KB しかないごく古いウォッチと、モノクロの Instinct は対象外です。詳しくは <a href="#faq">FAQ</a> をご覧ください。'
+dev_show_all: "すべてのウォッチを表示（%count%）"
+
+langs_label: "対応言語"
+langs_pause: "一時停止"
+langs_play: "再生"
+
+cl_eyebrow: "更新履歴"
+cl_title: "新機能。"
+cl_latest: "最新"
+cl_earlier: "以前のバージョンを表示"
+
+cta_title: "さあ、歩こう。"
+cta_lede: "Walker は無料で、これからもずっと無料です。"
+help_h: "サポート"
+help_p: 'サポートやご意見は、<a href="%store%" target="_blank" rel="noopener">Walker のストアページ</a>を開いて<strong>開発者に連絡</strong>を選んでください。'
+bug_h: "不具合の報告や協力"
+bug_p: '<a href="https://github.com/wwarby/walker/issues" target="_blank" rel="noopener">GitHub</a> で issue か pull request を作成してください。ネイティブスピーカーによる翻訳の修正は大歓迎です。'
+coffee_h: "コーヒーをおごる"
+coffee_p: 'Walker が役に立ったら、保守のためのささやかな支援を <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a> で受け付けています。もちろん任意です。'
+
+byline: 'デザイン・開発：<a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>'
+license: 'MIT ライセンスのオープンソース：<a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>'
+credits_code: 'コードとアイデアは kpaumann の <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> と rgergely の <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> に着想を得ています。'
+credits_icons: 'アイコン：<a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>、炎アイコン：<a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>（<a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>）'
+
+faq:
+  - q: "Walker をインストールしたのに、ウォッチで見つかりません。どこにありますか？"
+    a: "Walker は**データフィールド**で、単独のアプリやウォッチフェイスではありません。**ウォーキング**などのアクティビティで 1 項目のデータ画面に追加すると表示されます。上の[設定方法](#installation)をご覧ください。"
+  - q: "ウォッチは km 設定なのに、Walker がマイルで表示されます（またはその逆）。"
+    a: |
+      - いちばん簡単なのは、スマートフォンの **Connect IQ Store** アプリで Walker の設定を開き、**単位**を **キロメートル (km)** か **マイル (mi)** に直接設定することです。
+      - **単位**が **ウォッチの設定**（初期値）のとき、Walker はウォッチの **距離の単位** と **ペース/速度の単位**（ウォッチの **設定 → システム → 単位**）を個別に使います。これらは Garmin Connect のメートル法/ヤード・ポンド法の全体設定より優先されます。両方を km か、両方をマイルにそろえてください。
+  - q: "黒背景にするには？"
+    a: "スマートフォンの **Connect IQ Store** アプリで Walker の設定を開き、**黒背景**（常にダークモード）をオンにします。オフのままなら、ウォッチの各アクティビティの **背景色** 設定に従います。"
+  - q: "最新のアップデートがまだ表示されないのはなぜ？"
+    a: "Garmin は Connect IQ のアップデートを段階的に配信するため、新しいバージョンが表示されるまで数時間かかることがあります。Connect IQ Store アプリでアップデートを確認し、ウォッチを同期してください。"
+  - q: "自分のウォッチが対応機種に載っていません。"
+    a: |
+      - まず下の[対応機種](#devices)一覧を確認してください。一覧にある場合は、ウォッチのソフトウェアが最新か確認してください（古いソフトウェアでは Connect IQ からインストールできません）。発売されたばかりでまだ一覧にない場合は、[お問い合わせください](#contact)。
+      - *注：データフィールド用メモリが 16 KB しかないごく古いウォッチ（Forerunner 230/235/630/920XT、fēnix 3、初代 vívoactive、D2 Bravo など）と、モノクロの Instinct は対象外です。16 KB の機種向けの最終版は v1.6.1 です。*
+  - q: "高度、ケイデンス、ナビを追加できますか？"
+    a: "ご提案はいつでも歓迎ですが、Walker は本格的なハイキングやランニングではなく、毎日のウォーキングに意図的に絞っています。"
+  - q: "自分の言語の翻訳を改善したい、または自分の言語がありません。"
+    a: "ネイティブスピーカーによる修正や改善は大歓迎です。[お問い合わせいただく](#contact)か、GitHub で pull request を作成してください。"
+  - q: "不具合を見つけたかもしれません。"
+    a: "Connect IQ アプリで Walker とウォッチのソフトウェアが最新か確認したうえで、[お問い合わせいただく](#contact)か、ウォッチの機種と状況を添えて [GitHub に issue](https://github.com/wwarby/walker/issues) を作成してください。"
+  - q: "Walker に貢献したり、フォークしたりできますか？"
+    a: "はい。Walker は MIT ライセンスのオープンソースです。毎日のウォーキングという Walker の方向性に合い、すべての対応機種との互換性を保つ pull request を歓迎します。フォークを公開する場合はオープンソースのままにし、*Walker 2* や *Walker Pro* といった名前は付けないでください。"
+
+changelog:
+  "1.9.0": |
+    - fēnix 9、fēnix 9 Pro、fēnix 8 Pro、Forerunner 70・170・570・970、Venu 4、Venu X1、vívoactive 6、Enduro 4、Instinct 3 AMOLED、MARQ (Gen 3)、D2 Mach 2、Approach S50・S72、Descent Mk3・G2 など、30 機種の Garmin ウォッチに新たに対応
+    - アプリの設定から「ウォッチの設定」「キロメートル (km)」「マイル (mi)」を直接選べる単位設定を追加
+    - タイ語設定のウォッチでのクラッシュを修正し、タイ語の翻訳を改善
+    - ラップ保存時に起こりうるクラッシュを修正
+    - Forerunner 165 と、高解像度ウォッチで 1 時間を超えるウォーキング中の文字サイズと余白を改善
+  "1.8.0": |
+    - 歩数、目標、カロリーの表示中に起こりうるクラッシュを修正
+    - アクティビティ保存時に起こりうるクラッシュを修正
+    - 新機能のための余地を作るため、ごく古い機種のサポートを終了
+    - インドネシア語の翻訳を改善
+  "1.7.1": |
+    - 一時停止/再開時のクラッシュを修正
+    - FIT 項目の欠落を修正
+  "1.7.0": |
+    - 新しいデバイスに対応
+    - FIT データを書き込めないときのクラッシュを防止
+    - ごく古いデバイスのサポートを終了
+  "1.6.1": |
+    - 1.6.0 で発生した不具合を修正
+  "1.6.0": |
+    - 新しいデバイスに対応、翻訳を更新
+  "1.5.1": |
+    - 速度/ペースの単位を翻訳可能に（ヘブライ語訳を含む）
+  "1.5.0": |
+    - D2 Mach 1、Forerunner 55・255・255S・955 に対応
+    - Forerunner 235 のようなメモリの少ない古い機種向けのコードを固定し、新しい機種で新機能を出せるようにする内部作業
+    - 「後で再開」の後に歩数がおかしくなる長年の不具合を修正
+    - ハンガリー語とヘブライ語の翻訳を改善（[flocsy](https://github.com/flocsy) さんに感謝）
+    - 独自 FIT 項目に camelCase 形式の英語名を採用
+  "1.4.0": |
+    - 新しいデバイスに対応
+  "1.3.1": |
+    - 新しいデバイスに対応、中国語の翻訳を更新（[Chuanyi](https://github.com/Likenttt) さんに感謝）
+  "1.3.0": |
+    - Venu 2 と Venu 2S に対応
+  "1.2.0": |
+    - 新しいデバイスに対応
+  "1.1.2": |
+    - ポーランド語の翻訳を更新
+  "1.1.1": |
+    - 1 時間を超えるウォーキングで文字が小さくなる問題を修正
+  "1.1.0": |
+    - 黒背景の設定を追加
+    - メモリを最適化
+  "1.0.8": |
+    - 速度をマイルで表示するときの計算ミスを修正
+  "1.0.7": |
+    - バッテリーが黄色（10〜20%）のとき、残量の数字を黒に
+  "1.0.6": |
+    - 既定の言語とは別に「English」を追加
+  "1.0.5": |
+    - アプリ名から「BETA」を削除
+  "1.0.4": |
+    - 誤ってリリースに残っていたスクリーンショット用の値を削除
+  "1.0.3": |
+    - Forerunner 230・235・630・735XT で文字を大きく
+  "1.0.2": |
+    - 速度表示を選んだときの計算ミスを修正
+  "1.0.1": |
+    - アラビア語、ヘブライ語、タイ語の翻訳を追加
+  "1.0.0": |
+    - km/マイル/時間あたりの平均歩数の FIT 項目を追加
+    - 心拍ゾーンがオフのときはハートアイコンを小さく
+    - 心拍数がゾーン外のときは + または − を表示
+    - メモリを最適化
+    - Garmin が対応する残りすべての言語に対応
+  "0.6.3": |
+    - 誤った心拍ゾーンが表示される問題を修正
+    - 速度表示オン時にマイルでの速度計算が誤る問題を修正
+    - ウォッチのペース単位が無視される問題を修正（距離の単位が使われていました）
+  "0.6.2": |
+    - 設定で重複していたラベルを修正
+  "0.6.1": |
+    - フランス語とロシア語の翻訳を修正
+  "0.6.0": |
+    - 欠けていた設定を修正
+    - ペースの代わりに速度を表示する設定を追加
+    - いくつかの言語に新たに対応
+  "0.5.0": |
+    - すべてのデバイスで可能な限り文字を大きく
+    - 白背景での 1 日の歩数とカロリーを濃く
+    - 新しいウォッチ機種に対応
+  "0.4.1": |
+    - 240×240 画面でのバッテリーアイコンの位置を修正
+  "0.4.0": |
+    - ハートアイコン内に心拍ゾーンを表示（設定でオン、初期値はオフ）
+    - 心拍ゾーンに応じてハートアイコンの色を変更
+  "0.3.0": |
+    - 歩数の FIT 項目を追加
+    - アクティビティの「後で再開」に対応
+    - いくつかのヨーロッパ言語に翻訳
+    - 「リセット」ではなく「停止」の後にアクティビティの歩数がリセットされる問題を修正
+    - メモリ使用量を最適化
+  "0.2.0": |
+    - 歩数目標の進捗バー
+    - 深夜 0 時をまたぐ歩数カウントの切り替えを（たぶん）確実に
+    - 圧縮に最適化した画像
+    - Garmin Store 用のスクリーンショット
+  "0.1.0": |
+    - 最初のアルファ版

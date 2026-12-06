@@ -681,3 +681,9 @@ strong { font-weight: 650; }
 :lang(th) :is(h1, h2), :lang(vi) :is(h1, h2) { line-height: 1.22; }
 :lang(th) .cta h2, :lang(vi) .cta h2 { line-height: 1.1; }
 :lang(ar) :is(h1, h2, .stat-n), :lang(th) :is(h1, h2), :lang(ja) :is(h1, h2), :lang(ko) :is(h1, h2), :lang(zh) :is(h1, h2) { letter-spacing: 0; }
+/* CJK: keep each hero line whole and give the glyphs room; Korean breaks between words. */
+:lang(ja) .hero-title, :lang(zh) .hero-title { word-break: keep-all; line-height: 1.08; }
+:lang(ko) { word-break: keep-all; }
+:lang(ko) .hero-title { line-height: 1.08; }
+:lang(ja) h2, :lang(zh) h2, :lang(ko) h2 { line-height: 1.18; }
+:lang(ja) .cta h2, :lang(zh) .cta h2, :lang(ko) .cta h2 { line-height: 1.05; }
