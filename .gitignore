@@ -2,3 +2,7 @@
 *.class
 *crashes.json
 scratch/
+.DS_Store
+*.prg
+*.prg.debug.xml
+*.iq
