@@ -563,7 +563,7 @@ strong { font-weight: 650; }
 .pro-dot { position: relative; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--amber); }
 .pro-dot::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--amber); animation: pro-ping 2s ease-out infinite; }
 @keyframes pro-ping { from { transform: scale(1); opacity: .7; } to { transform: scale(3.2); opacity: 0; } }
-.pro h2 { font-size: clamp(2.6rem, 6vw, 5rem); }
+.pro h2 { font-size: calc(clamp(2.6rem, 6vw, 5rem) * var(--pro-scale, 1)); }
 .pro-hl { background: linear-gradient(100deg, var(--amber-2), var(--amber) 70%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .pro-facts { display: flex; flex-wrap: wrap; gap: 0; margin: 34px 0 0; padding: 0; list-style: none; }
 .pro-facts li { display: flex; flex-direction: column; gap: 4px; padding: 0 24px; border-left: 1px solid rgba(255, 255, 255, .12); }
