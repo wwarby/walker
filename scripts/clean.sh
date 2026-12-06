@@ -33,8 +33,21 @@ for arg in "$@"; do
   esac
 done
 
-REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd -P)"
 cd "$REPO_ROOT"
+
+if ! git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
+  echo "clean.sh: $REPO_ROOT is not a readable git work tree; nothing deleted." >&2
+  exit 1
+fi
+
+# Never follow a symlinked output folder out of the project.
+for dir in bin scratch; do
+  if [ -L "$dir" ]; then
+    echo "clean.sh: $dir/ is a symlink; refusing to clean through it. Nothing deleted." >&2
+    exit 1
+  fi
+done
 
 USER_TMP="$(getconf DARWIN_USER_TEMP_DIR 2>/dev/null || true)"
 USER_TMP="${USER_TMP:-${TMPDIR:-/tmp/}}"
@@ -58,9 +71,18 @@ human() {
   }'
 }
 
+# True if git tracks the path or anything under it. Stops the whole run if git
+# can't answer, so a failed lookup is never taken as "untracked".
 is_tracked() {
+  local out
   case "$1" in
-    "$REPO_ROOT"/*) [ -n "$(git ls-files -- "${1#"$REPO_ROOT"/}" | head -n 1)" ] ;;
+    "$REPO_ROOT"/*)
+      if ! out="$(git ls-files -- "${1#"$REPO_ROOT"/}")"; then
+        echo "clean.sh: git ls-files failed for $1; stopping without deleting anything else." >&2
+        exit 1
+      fi
+      [ -n "$out" ]
+      ;;
     *) return 1 ;;
   esac
 }
@@ -103,13 +125,25 @@ du -sk "$REPO_ROOT"/* "$REPO_ROOT"/.git 2>/dev/null | sort -rn | head -n 6 | whi
   printf '    %7s  %s\n' "$(human "$kb")" "${path#"$REPO_ROOT"/}"
 done
 
-# A Walker build or test run: a Connect IQ tool or run_tests.sh whose arguments name
-# Walker's paths. Other Garmin projects (walker-pro, pacemaker, ...) don't count.
+# A Walker build or test run: a Connect IQ tool or run_tests.sh, however it was
+# started, whose arguments name Walker's paths or whose working folder is this
+# repo. Other Garmin projects (walker-pro, pacemaker, ...) don't count.
 walker_build_running() {
-  ps -axo command= 2>/dev/null \
-    | grep -E 'monkeybrains|monkeyc|monkeydo|run_tests\.sh' \
-    | grep -vE 'walker-pro|walkerpro' \
-    | grep -qE "$REPO_ROOT/|bin/walker[-.]|walker_tests_"
+  local pid cmd cwd
+  for pid in $(pgrep -f 'monkeybrains|monkeyc|monkeydo|run_tests\.sh' 2>/dev/null); do
+    [ "$pid" = "$$" ] && continue
+    cmd="$(ps -o command= -p "$pid" 2>/dev/null || true)"
+    [ -n "$cmd" ] || continue
+    if printf '%s\n' "$cmd" | grep -vE 'walker-pro|walkerpro' \
+        | grep -qE "$REPO_ROOT/|bin/walker[-.]|walker_tests_"; then
+      return 0
+    fi
+    cwd="$(lsof -a -p "$pid" -d cwd -Fn 2>/dev/null | sed -n 's/^n//p' | head -n 1)"
+    case "$cwd" in
+      "$REPO_ROOT"|"$REPO_ROOT"/*) return 0 ;;
+    esac
+  done
+  return 1
 }
 
 BUILD_RUNNING=0
