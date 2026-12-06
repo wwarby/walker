@@ -1,0 +1,265 @@
+# Traditional Chinese (Taiwan) website text. Keys and %placeholders% match en.yml.
+title: "Walker · 免費的 Connect IQ Garmin 步行資料欄位"
+description: "Walker 是一款免費開源的 Garmin 資料欄位，專為日常步行打造。步數、距離、配速、心率和卡路里，一個畫面清楚呈現。"
+og_description: "步數、距離、配速、心率和卡路里，一個畫面清楚呈現。免費且開源。"
+og_image_alt: "Garmin 手錶上的 Walker 資料欄位，下方是兩個人走在林間小徑上"
+
+skip: "跳到主要內容"
+home_label: "Walker 首頁"
+nav_label: "章節"
+nav_features: "功能"
+nav_screens: "畫面"
+nav_setup: "設定"
+nav_faq: "常見問題"
+nav_devices: "支援手錶"
+nav_changelog: "更新記錄"
+get_free: "免費下載"
+menu: "選單"
+language: "語言"
+
+pill: "%version% 版已推出 · 看看有什麼新功能"
+hero_title_1: "每一步，"
+hero_title_2: "一眼看清。"
+hero_lede: "Walker 是一款免費的 Garmin 資料欄位，專為日常步行打造。步數、距離、配速、心率和卡路里，一個畫面清楚呈現。"
+badge_alt: "可在 Garmin Connect IQ 取得"
+how_to: "如何設定"
+rating: '<strong>%rating%</strong>/5，共 %reviews% 則評價 <span aria-hidden="true">·</span> Connect IQ 下載次數超過 %downloads%K'
+decimal: "."
+bga_alt: "入選 Best Garmin Apps"
+watch_aria: "Walker 資料欄位，顯示時間、平均配速、距離、目前配速、心率、計時器、步數、卡路里和電量"
+watch_pace: "步伐"
+watch_timer: "計時器"
+
+stats_label: "Walker 概覽"
+stat_free: "免費"
+stat_free_l: "無廣告，無附帶條件"
+stat_watches_l: "款 Garmin 手錶"
+stat_langs_l: "種語言"
+stat_mit_l: "開源"
+
+feat_eyebrow: "一個畫面"
+feat_title: "步行所需，一應俱全。<br>多餘的，一概沒有。"
+feat_lede: "Walker 拿掉了海拔、方位這類登山資料，把步行時真正會看的數字集中在一個畫面。"
+toggles_label: "試試 Walker 的設定"
+tg_bg: "背景"
+tg_bg_on: "白色"
+tg_bg_off: "黑色"
+tg_units: "單位"
+tg_units_on: "英里"
+tg_units_off: "公里"
+tg_zone: "心率區間"
+tg_zone_on: "開"
+tg_zone_off: "關"
+tg_demo: "示範"
+tg_demo_on: "暫停"
+tg_demo_off: "即時"
+explore:
+  - { t: "時間", d: "12 或 24 小時制，與手錶一致。" }
+  - { t: "平均配速和距離", d: "平均配速或速度，以及這次步行的總距離，單位為公里或英里。" }
+  - { t: "目前配速或速度", d: "即時值，或依最近 5、10、30、60 秒平滑。" }
+  - { t: "心率", d: "即時值或移動平均，可在愛心內顯示彩色區間。" }
+  - { t: "活動計時器", d: "已經走了多久，顯示在畫面中央。" }
+  - { t: "步數目標進度", d: "離每日步數目標越近，進度條越滿。" }
+  - { t: "步數：這次與全天", d: "上方是這次活動的步數，下方是全天總計。" }
+  - { t: "卡路里：這次與全天", d: "上方是這次活動的卡路里，下方是全天總計。" }
+  - { t: "電量", d: "剩餘電量，圖示顏色會隨電量下降而改變。" }
+card_watch_h: "跟隨手錶設定"
+card_watch_p: "單位、時間格式和背景色會自動跟隨手錶設定。"
+card_way_h: "也能隨心設定"
+card_way_p: "固定公里或英里、固定黑色背景、以速度取代配速，還能選擇配速和心率的平滑程度。"
+card_connect_h: "儲存到 Garmin Connect"
+card_connect_p: "總步數、每圈步數，以及每公里、每英里、每小時的平均步數，都會寫入活動摘要。"
+card_langs_h: "支援 %count% 種語言"
+card_langs_p: "手錶上的文字和設定已翻譯成從阿拉伯文到越南文的多種語言。"
+
+band_alt: "兩個人走在林間小徑上"
+band_eyebrow: "為步行而生"
+band_title: "不為攻頂。"
+band_text: "Walker 為日常步行而生：午餐後散步一圈、繞遠一點的回家路、挑戰一萬步。可在步行活動中使用，也可用於健行、跑步機等任何活動。"
+
+scr_eyebrow: "畫面"
+scr_title: "每款 Garmin 都合適。"
+scr_lede: "圓形或方形，AMOLED 或 MIP，淺色或深色。版面針對每種螢幕尺寸調整。"
+gallery_label: "Walker 在 Garmin 手錶上的截圖"
+shot_alt: "%model% 上的 Walker（%mode%）"
+mode_dark: "深色模式"
+mode_light: "淺色模式"
+mode_speed_zone: "速度和心率區間"
+mode_mip_light: "MIP，淺色模式"
+
+setup_eyebrow: "設定"
+setup_title: "三個步驟戴上手腕。"
+setup_lede: "Walker 是<strong>資料欄位</strong>，不是應用程式或錶面。安裝後，把它加到步行等活動的單欄位資料畫面中。"
+step1_h: "安裝"
+step1_p: '在手機上開啟 Connect IQ Store 應用程式（或 <a href="%store%" target="_blank" rel="noopener">Walker 商店頁面</a>），選擇手錶並點選<strong>安裝</strong>。'
+step2_h: "同步"
+step2_p: "開啟 Garmin Connect 應用程式並同步手錶，Walker 就會傳到手錶上。"
+step3_h: "加到步行"
+step3_p: "為步行活動新增一個<strong>單欄位</strong>資料畫面，並從 Connect IQ 欄位中選擇 <strong>Walker</strong>。"
+guide_h: "依你的手錶逐步設定"
+guide_p: "選擇型號，查看要點選的確切選單。"
+guide_pick: "你的手錶"
+guide_prompt: "選擇你的手錶"
+guide_result: "以下是 %watch% 的設定步驟。"
+
+faq_eyebrow: "常見問題"
+faq_title: "問與答。"
+faq_lede: '找不到你的問題？<a href="#contact">聯絡我</a>。'
+
+dev_eyebrow: "支援的手錶"
+dev_title: "我的手錶有支援嗎？"
+dev_search_label: "搜尋你的手錶"
+dev_search_placeholder: "搜尋，例如 fenix 7 或 Venu 3"
+dev_empty: '沒有結果。請確認手錶軟體已是最新版本；如果是剛推出的新款，請<a href="#contact">聯絡我</a>。'
+dev_note: '資料欄位記憶體只有 16 KB 的舊款手錶以及黑白螢幕 Instinct 不在支援範圍內。詳情請見<a href="#faq">常見問題</a>。'
+dev_show_all: "顯示所有手錶（%count%）"
+
+langs_label: "支援的語言"
+langs_pause: "暫停"
+langs_play: "播放"
+
+cl_eyebrow: "更新記錄"
+cl_title: "新功能。"
+cl_latest: "最新"
+cl_earlier: "查看舊版本"
+
+cta_title: "出發吧。"
+cta_lede: "Walker 免費，而且永遠免費。"
+help_h: "取得協助"
+help_p: '如需協助或提供意見，請開啟 <a href="%store%" target="_blank" rel="noopener">Walker 商店頁面</a>，選擇<strong>聯絡開發人員</strong>。'
+bug_h: "回報問題或參與貢獻"
+bug_p: '在 <a href="https://github.com/wwarby/walker/issues" target="_blank" rel="noopener">GitHub</a> 上提交 issue 或 pull request。非常歡迎母語人士修正翻譯。'
+coffee_h: "請我喝杯咖啡"
+coffee_p: '如果 Walker 對你有幫助，歡迎透過 <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a> 小額支持維護。完全自由。'
+
+byline: '由 <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a> 設計與開發。'
+license: '以 MIT 授權開源：<a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>。'
+credits_code: '程式碼和構想受到 kpaumann 的 <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> 和 rgergely 的 <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> 啟發。'
+credits_icons: '圖示來自 <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>，火焰圖示來自 <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>，皆取自 <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>。'
+
+faq:
+  - q: "我裝好 Walker 了，但在手錶上找不到。它在哪裡？"
+    a: "Walker 是**資料欄位**，不是獨立的應用程式或錶面。要把它加到**步行**等活動的單欄位資料畫面後才會出現。請參閱上方的[設定步驟](#installation)。"
+  - q: "手錶設為公里，但 Walker 顯示英里（或相反）。"
+    a: |
+      - 最簡單的方法是在手機上的 **Connect IQ Store** 應用程式中開啟 Walker 設定，把**單位**直接設為**公里 (km)**或**英里 (mi)**。
+      - 當**單位**為**手錶設定**（預設）時，Walker 會分別使用手錶的**距離單位**和**配速/速度單位**（在手錶的**設定 → 系統 → 單位**中），它們優先於 Garmin Connect 中的公制/英制整體設定。請確認兩者都是公里，或都是英里。
+  - q: "怎麼開啟黑色背景？"
+    a: "在手機上的 **Connect IQ Store** 應用程式中開啟 Walker 設定，開啟**黑色背景**（永遠深色模式）；關閉時則沿用手錶上各活動的**背景顏色**設定。"
+  - q: "為什麼還看不到最新更新？"
+    a: "Garmin 會分批推送 Connect IQ 更新，新版本可能要幾個小時後才會出現。開啟 Connect IQ Store 應用程式檢查更新，然後同步手錶。"
+  - q: "我的手錶不在相容清單中。"
+    a: |
+      - 請先查看下方的[支援手錶](#devices)清單。如果你的手錶在清單中，請確認手錶軟體已是最新版本（舊軟體會讓 Connect IQ 無法安裝）。如果是剛推出、還沒列入的新錶，請[聯絡我](#contact)。
+      - *注意：資料欄位記憶體只有 16 KB 的舊款手錶（如 Forerunner 230/235/630/920XT、fēnix 3、初代 vívoactive、D2 Bravo）以及黑白螢幕 Instinct 不在支援範圍內。16 KB 裝置的最後一個版本是 v1.6.1。*
+  - q: "可以加入海拔、步頻或導航嗎？"
+    a: "歡迎提出建議，但 Walker 刻意專注於日常步行，而不是專業健行或跑步。"
+  - q: "我的語言翻譯可以更好，或者沒有我的語言。"
+    a: "非常歡迎母語人士修正和改進：請[聯絡我](#contact)，或在 GitHub 上提交 pull request。"
+  - q: "我好像發現了一個問題。"
+    a: "請在 Connect IQ 應用程式中確認 Walker 和手錶軟體都是最新版本，然後[聯絡我](#contact)，或附上手錶型號和發生的情況，在 GitHub 上[提交 issue](https://github.com/wwarby/walker/issues)。"
+  - q: "我可以為 Walker 貢獻或 fork 嗎？"
+    a: "可以！Walker 以 MIT 授權開源。歡迎符合 Walker 日常步行定位（並維持與所有支援手錶相容）的 pull request。如果發布 fork，請保持開源，也不要命名為 *Walker 2* 或 *Walker Pro*。"
+
+changelog:
+  "1.9.0": |
+    - 新增支援 30 款 Garmin 手錶，包括 fēnix 9、fēnix 9 Pro、fēnix 8 Pro、Forerunner 70、170、570 和 970、Venu 4、Venu X1、vívoactive 6、Enduro 4、Instinct 3 AMOLED、MARQ (Gen 3)、D2 Mach 2、Approach S50 和 S72，以及 Descent Mk3 和 G2
+    - 新增單位設定，可在應用程式設定中直接選擇手錶設定、公里 (km) 或英里 (mi)
+    - 修正手錶語言為泰文時的當機，並改善泰文翻譯
+    - 修正儲存一圈時可能發生的當機
+    - 改善 Forerunner 165 以及高解析度手錶上步行超過一小時時的文字大小和邊界
+  "1.8.0": |
+    - 修正顯示步數、目標或卡路里時可能發生的當機
+    - 修正儲存活動時可能發生的當機
+    - 停止支援非常舊的型號，為新功能騰出空間
+    - 改善印尼文翻譯
+  "1.7.1": |
+    - 修正暫停/繼續時的當機
+    - 修正遺失的 FIT 欄位
+  "1.7.0": |
+    - 支援新裝置
+    - 無法寫入 FIT 資料時避免當機
+    - 停止支援非常舊的裝置
+  "1.6.1": |
+    - 修正 1.6.0 造成的問題
+  "1.6.0": |
+    - 支援新裝置，更新翻譯
+  "1.5.1": |
+    - 速度/配速單位可翻譯，包含希伯來文翻譯
+  "1.5.0": |
+    - 支援 D2 Mach 1、Forerunner 55、255、255S 和 955
+    - 內部調整：凍結 Forerunner 235 等低記憶體舊裝置的程式碼，為新裝置的新功能鋪路
+    - 修正「稍後繼續」後步數錯亂的老問題
+    - 改善匈牙利文和希伯來文翻譯（感謝 [flocsy](https://github.com/flocsy)）
+    - 自訂 FIT 欄位改用 camelCase 風格的英文名稱
+  "1.4.0": |
+    - 支援新裝置
+  "1.3.1": |
+    - 支援新裝置，更新中文翻譯（感謝 [Chuanyi](https://github.com/Likenttt)）
+  "1.3.0": |
+    - 支援 Venu 2 和 Venu 2S
+  "1.2.0": |
+    - 支援新裝置
+  "1.1.2": |
+    - 更新波蘭文翻譯
+  "1.1.1": |
+    - 修正步行超過一小時後字體變小的問題
+  "1.1.0": |
+    - 黑色背景設定
+    - 記憶體最佳化
+  "1.0.8": |
+    - 修正以英里顯示速度時的計算錯誤
+  "1.0.7": |
+    - 電量為黃色（10–20%）時，電量百分比文字改為黑色
+  "1.0.6": |
+    - 在預設語言之外另外加入「English」
+  "1.0.5": |
+    - 從應用程式名稱移除「BETA」
+  "1.0.4": |
+    - 移除誤留在發布版中的截圖數值
+  "1.0.3": |
+    - Forerunner 230、235、630 和 735XT 上字體更大
+  "1.0.2": |
+    - 修正選擇顯示速度時的計算錯誤
+  "1.0.1": |
+    - 新增阿拉伯文、希伯來文和泰文翻譯
+  "1.0.0": |
+    - 每公里/英里/小時平均步數 FIT 欄位
+    - 關閉心率區間時愛心圖示較小
+    - 心率超出區間時顯示 + 或 −
+    - 記憶體最佳化
+    - 支援 Garmin 支援的其餘所有語言
+  "0.6.3": |
+    - 修正顯示錯誤心率區間的問題
+    - 修正開啟速度顯示時英里速度計算錯誤的問題
+    - 修正忽略手錶配速單位的問題（之前使用的是距離單位）
+  "0.6.2": |
+    - 修正設定中重複的標籤
+  "0.6.1": |
+    - 修正法文和俄文翻譯
+  "0.6.0": |
+    - 修正遺失的設定
+    - 新增以速度取代配速的設定
+    - 新增支援幾種語言
+  "0.5.0": |
+    - 所有裝置上盡可能使用更大的字體
+    - 白色背景下每日步數和卡路里顏色更深
+    - 支援新的手錶型號
+  "0.4.1": |
+    - 修正 240×240 螢幕上電池圖示的位置
+  "0.4.0": |
+    - 愛心圖示中顯示心率區間（在設定中開啟，預設關閉）
+    - 愛心圖示顏色隨心率區間變化
+  "0.3.0": |
+    - 步數 FIT 欄位
+    - 活動支援「稍後繼續」
+    - 翻譯成多種歐洲語言
+    - 修正「停止」（而非「重設」）後活動步數被歸零的問題
+    - 最佳化記憶體使用
+  "0.2.0": |
+    - 步數目標進度條
+    - 步數計數器跨午夜切換（希望）更可靠
+    - 圖片針對壓縮最佳化
+    - Garmin Store 截圖
+  "0.1.0": |
+    - 首個 alpha 版本
