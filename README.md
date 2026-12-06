@@ -65,12 +65,13 @@ Walker is a **data field**, not an app or a watch face. It fills a whole data sc
 2. Choose your watch and tap **Install**.
 3. Sync your watch with the **Garmin Connect** app so Walker arrives on it.
 
+<a name="install-classic-5button"></a>
+<a name="install-venu2-3-va5"></a>
 ### Step 2: Add Walker to your walk
 Find your watch below for the exact menus to tap through.
 
 <a name="install-watches"></a>
 <a name="install-menu"></a>
-<a name="install-classic-5button"></a>
 #### fēnix 6 and 7, epix (Gen 2), Enduro and Enduro 2, Forerunner 745, 945 LTE, 955 and 965, MARQ (first generation and Gen 2), D2 Mach 1, Descent G2, Mk2 and Mk3, Instinct 3 AMOLED, quatix 6 and 7, tactix Delta and 7
 1. From the watch face, hold **MENU**, the middle button on the left.
 2. Select **Activities & Apps**, then **Walk** (or **Hike**).
@@ -130,7 +131,6 @@ Find your watch below for the exact menus to tap through.
 5. To see Walker first when you start, swipe left on the screen, choose **Reorder** and move it to the top.
 
 <a name="install-press-a"></a>
-<a name="install-venu2-3-va5"></a>
 #### Venu 3 and 3S, vívoactive 5
 1. From the watch face, press **A**, the top button on the right, and select **Walk**.
 2. Select the menu icon, then **Walk Settings** › **Data Screens**.
