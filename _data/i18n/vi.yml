@@ -100,7 +100,8 @@ step3_p: "Thêm màn hình dữ liệu <strong>1 trường</strong> vào hoạt 
 guide_h: "Từng bước cho đồng hồ của bạn"
 guide_p: "Chọn mẫu đồng hồ để xem đúng menu."
 guide_pick: "Đồng hồ của bạn"
-guide_easiest: "Dễ nhất"
+guide_prompt: "Chọn đồng hồ của bạn"
+guide_result: "Đây là các bước cho %watch% của bạn."
 
 faq_eyebrow: "Hỏi đáp"
 faq_title: "Câu hỏi thường gặp."

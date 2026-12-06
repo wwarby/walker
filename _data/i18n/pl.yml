@@ -100,7 +100,8 @@ step3_p: "Dodaj do aktywności Chodzenie ekran danych z <strong>1 polem</strong>
 guide_h: "Krok po kroku dla Twojego zegarka"
 guide_p: "Wybierz model, aby zobaczyć dokładne menu."
 guide_pick: "Twój zegarek"
-guide_easiest: "Najprościej"
+guide_prompt: "Wybierz swój zegarek"
+guide_result: "Oto kroki dla zegarka %watch%."
 
 faq_eyebrow: "FAQ"
 faq_title: "Pytania i odpowiedzi."
@@ -136,76 +137,6 @@ byline: 'Zaprojektował i stworzył <a href="https://wwarby.com" target="_blank"
 license: 'Otwarty kod na licencji MIT na <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Kod i pomysły inspirowane projektami <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> autorstwa kpaumann i <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> autorstwa rgergely.'
 credits_icons: 'Ikony: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, ikona płomienia: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, z <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
-
-install_md: |
-  <a name="install-phone-app"></a>
-  #### Przez aplikację Garmin Connect
-  *Działa w zegarkach obsługujących ustawienia w czasie rzeczywistym, m.in. fēnix 7/8/9, epix 2, Enduro 2/3/4, Forerunner 165/170/255/265/570/955/965/970, Venu 3/4/X1, vívoactive 5/6, Instinct 3 AMOLED, Approach S50/S70/S72, MARQ (Gen 2 & 3), D2 Mach 1/2 i Descent G2/Mk3.*
-
-  1. Otwórz aplikację **Garmin Connect** w telefonie.
-  2. Stuknij ikonę zegarka u góry (lub **Więcej** → **Urządzenia Garmin** → Twój zegarek).
-  3. Wybierz **Aktywności i aplikacje** → **Chodzenie** → **Ekrany danych**.
-  4. Stuknij **Dodaj ekran danych** (lub wybierz istniejący) i wybierz układ **1 pole**.
-  5. Stuknij pole danych, wybierz **Pola Connect IQ**, a potem **Walker**.
-  6. Opcjonalnie przesuń ekran na początek, żeby Walker pokazywał się jako pierwszy po rozpoczęciu spaceru. Zmiany synchronizują się automatycznie.
-
-  <a name="install-modern-5button"></a>
-  #### fēnix 8 / 9, Enduro 3 / 4, Forerunner 570 / 970, MARQ (Gen 3), D2 Mach 2
-  1. Na tarczy zegarka naciśnij **START/STOP** (prawy górny przycisk).
-  2. Wybierz **Aktywności** → **Chodzenie**.
-  3. Przewiń w dół i wybierz **Ustawienia chodzenia** → **Ekrany danych**.
-  4. Przejdź do **Dodaj nowy** → **Dane niestandardowe** (lub wybierz istniejący ekran → **Edytuj**).
-  5. Wybierz układ **1 pole**, wybierz **Pola Connect IQ**, a potem **Walker**.
-  6. Opcjonalnie: wybierz **Zmień kolejność** i przesuń Walkera na początek listy, żeby był wyświetlany jako pierwszy.
-
-  <a name="install-classic-5button"></a>
-  #### fēnix 5 / 6 / 7, epix 2, Enduro 1–2, Forerunner 55 / 70 / 165 / 170 / 245 / 255 / 265 / 645 / 745 / 935 / 945 / 955 / 965, Instinct 3 AMOLED, MARQ 1–2, Descent, D2
-  1. Na tarczy zegarka przytrzymaj **UP / MENU** (środkowy przycisk po lewej).
-  2. Wybierz **Aktywności i aplikacje** → **Chodzenie** → **Ustawienia chodzenia** → **Ekrany danych**.
-     *(W niektórych modelach możesz też nacisnąć **START/STOP**, zaznaczyć **Chodzenie** i przytrzymać **UP / MENU** → **Ustawienia chodzenia**.)*
-  3. Przejdź do **Dodaj nowy** → **Dane niestandardowe** (lub edytuj istniejący ekran).
-  4. Wybierz układ **1 pole**, a potem **Pola Connect IQ** → **Walker**.
-  5. Opcjonalnie: wybierz ekran Walkera → **Zmień kolejność**, przesuń go na górę i potwierdź przyciskiem **START/STOP**.
-
-  <a name="install-venu4-va6"></a>
-  #### Venu 4, Venu X1, vívoactive 6
-  1. Na tarczy zegarka przesuń w lewo (lub naciśnij prawy górny przycisk) i wybierz **Aktywności**.
-  2. Wybierz **Chodzenie** i przewiń do **Ustawienia chodzenia** → **Ekrany danych**.
-  3. Wybierz istniejący ekran (lub **Dodaj nowy**), ustaw **Układ** na **1 pole** i stuknij pole danych.
-  4. Przewiń do **Connect IQ** i wybierz **Walker**.
-
-  <a name="install-venu2-3-va5"></a>
-  #### Venu 2 / 3, vívoactive 5, Approach S50 / S70 / S72
-  1. Naciśnij prawy górny przycisk akcji i wybierz **Chodzenie**.
-  2. Przesuń w górę (lub stuknij ikonę ustawień/menu), aby otworzyć **Ustawienia chodzenia** → **Ekrany danych**.
-  3. Wybierz ekran (lub **Dodaj nowy**), ustaw **Układ** na **1 pole** i wybierz **Edytuj pola danych**.
-  4. Stuknij pole danych, przewiń do **Connect IQ** i wybierz **Walker**.
-
-  <a name="install-venusq"></a>
-  #### Venu, Venu Sq, Venu Sq 2
-  1. Przytrzymaj dolny przycisk.
-  2. Wybierz **Ustawienia** (koło zębate) → **Aktywności i aplikacje** → **Chodzenie** → **Ustawienia chodzenia** → **Ekrany danych**.
-  3. Wybierz ekran, ustaw **Układ** na **1 pole**, a potem otwórz **Pola danych** → **Connect IQ** → **Walker**.
-
-  <a name="install-va3"></a>
-  <a name="othermodels"></a>
-  #### vívoactive 3
-  *(Kroki sprawdzone przez użytkowników, dzięki Tomowi)*
-  1. Naciśnij boczny przycisk, aby otworzyć listę aktywności, przewiń do **Chodzenie** i stuknij.
-  2. Stuknij **Ustawienia** → **Ekrany danych**.
-  3. Stuknij **Układ**, przewiń do **1 pole** i stuknij.
-  4. Wybierz **Ekran 1** → **Edytuj pola danych**, a potem stuknij pole na ekranie.
-  5. Przewiń do **Connect IQ** i stuknij **Walker**.
-
-  <a name="install-va4"></a>
-  #### vívoactive 4 / 4S
-  *(Kroki sprawdzone przez użytkowników, dzięki Gary'emu)*
-  1. Otwórz listę aktywności i przytrzymaj dolny przycisk.
-  2. Wybierz **Zarządzaj aplikacjami** → **Chodzenie** → **Ustawienia chodzenia** → **Ekrany danych**.
-  3. Wybierz **Ekran 1** → **Układ**, przesuń do **1 pole danych** i stuknij, aby potwierdzić.
-  4. Stuknij **Edytuj pola danych**, stuknij pole i wybierz **Pola Connect IQ** → **Walker**.
-
-  > **Wskazówka:** dokładne nazwy menu mogą się nieco różnić po aktualizacjach oprogramowania Garmin. Jeśli utkniesz, zajrzyj do oficjalnej instrukcji Garmin dla swojego zegarka, do części *„Dostosowywanie ekranów danych”*, albo [napisz do mnie](#contact).
 
 faq:
   - q: "Zainstalowałem Walkera, ale nie mogę go znaleźć w zegarku. Gdzie jest?"

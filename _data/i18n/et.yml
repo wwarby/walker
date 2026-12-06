@@ -99,7 +99,8 @@ step3_p: "Lisa tegevusele Kõndimine <strong>1 väljaga</strong> andmeekraan ja 
 guide_h: "Samm-sammult sinu kellale"
 guide_p: "Vali mudel, et näha täpseid menüüsid."
 guide_pick: "Sinu kell"
-guide_easiest: "Lihtsaim"
+guide_prompt: "Vali oma kell"
+guide_result: "Need on sammud kellale %watch%."
 
 faq_eyebrow: "KKK"
 faq_title: "Küsimused ja vastused."

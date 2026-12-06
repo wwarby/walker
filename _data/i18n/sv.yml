@@ -99,7 +99,8 @@ step3_p: "Ge aktiviteten Promenad en dataskärm med <strong>1 fält</strong> och
 guide_h: "Steg för steg för din klocka"
 guide_p: "Välj din modell för att se exakt vilka menyer du ska gå igenom."
 guide_pick: "Din klocka"
-guide_easiest: "Enklast"
+guide_prompt: "Välj din klocka"
+guide_result: "Så här gör du på din %watch%."
 
 faq_eyebrow: "Frågor"
 faq_title: "Frågor och svar."
@@ -135,76 +136,6 @@ byline: 'Designat och byggt av <a href="https://wwarby.com" target="_blank" rel=
 license: 'Öppen källkod under MIT-licensen på <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Kod och idéer inspirerade av <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> av kpaumann och <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> av rgergely.'
 credits_icons: 'Ikoner av <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> och flamikon av <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, från <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
-
-install_md: |
-  <a name="install-phone-app"></a>
-  #### Med appen Garmin Connect
-  *Fungerar på klockor med realtidsinställningar, bland andra fēnix 7/8/9, epix 2, Enduro 2/3/4, Forerunner 165/170/255/265/570/955/965/970, Venu 3/4/X1, vívoactive 5/6, Instinct 3 AMOLED, Approach S50/S70/S72, MARQ (Gen 2 & 3), D2 Mach 1/2 och Descent G2/Mk3.*
-
-  1. Öppna appen **Garmin Connect** i telefonen.
-  2. Tryck på klockikonen högst upp (eller **Mer** → **Garmin-enheter** → din klocka).
-  3. Välj **Aktiviteter och appar** → **Promenad** → **Dataskärmar**.
-  4. Tryck på **Lägg till dataskärm** (eller välj en befintlig) och välj layouten **1 fält**.
-  5. Tryck på datafältet, välj **Connect IQ-fält** och sedan **Walker**.
-  6. Flytta gärna skärmen överst så att Walker visas först när du börjar promenera. Ändringarna synkas automatiskt.
-
-  <a name="install-modern-5button"></a>
-  #### fēnix 8 / 9, Enduro 3 / 4, Forerunner 570 / 970, MARQ (Gen 3), D2 Mach 2
-  1. Tryck på **START/STOP** (knappen uppe till höger) från urtavlan.
-  2. Välj **Aktiviteter** → **Promenad**.
-  3. Bläddra nedåt och välj **Promenadinställningar** → **Dataskärmar**.
-  4. Gå till **Lägg till ny** → **Anpassade data** (eller välj en befintlig skärm → **Redigera**).
-  5. Välj layouten **1 fält**, välj **Connect IQ-fält** och sedan **Walker**.
-  6. Valfritt: välj **Ändra ordning** och flytta Walker överst i listan så att det visas först.
-
-  <a name="install-classic-5button"></a>
-  #### fēnix 5 / 6 / 7, epix 2, Enduro 1–2, Forerunner 55 / 70 / 165 / 170 / 245 / 255 / 265 / 645 / 745 / 935 / 945 / 955 / 965, Instinct 3 AMOLED, MARQ 1–2, Descent, D2
-  1. Håll in **UP / MENU** (mittknappen till vänster) från urtavlan.
-  2. Välj **Aktiviteter och appar** → **Promenad** → **Promenadinställningar** → **Dataskärmar**.
-     *(På vissa modeller kan du också trycka på **START/STOP**, markera **Promenad** och hålla in **UP / MENU** → **Promenadinställningar**.)*
-  3. Gå till **Lägg till ny** → **Anpassade data** (eller redigera en befintlig skärm).
-  4. Välj layouten **1 fält** och sedan **Connect IQ-fält** → **Walker**.
-  5. Valfritt: välj Walker-skärmen → **Ändra ordning**, flytta den överst och bekräfta med **START/STOP**.
-
-  <a name="install-venu4-va6"></a>
-  #### Venu 4, Venu X1, vívoactive 6
-  1. Svep åt vänster från urtavlan (eller tryck på knappen uppe till höger) och välj **Aktiviteter**.
-  2. Välj **Promenad** och bläddra ner till **Promenadinställningar** → **Dataskärmar**.
-  3. Välj en befintlig skärm (eller **Lägg till ny**), ställ **Layout** på **1 fält** och tryck på datafältet.
-  4. Bläddra till **Connect IQ** och välj **Walker**.
-
-  <a name="install-venu2-3-va5"></a>
-  #### Venu 2 / 3, vívoactive 5, Approach S50 / S70 / S72
-  1. Tryck på åtgärdsknappen uppe till höger och välj **Promenad**.
-  2. Svep uppåt (eller tryck på inställnings-/menyikonen) för att öppna **Promenadinställningar** → **Dataskärmar**.
-  3. Välj en skärm (eller **Lägg till ny**), ställ **Layout** på **1 fält** och välj **Redigera datafält**.
-  4. Tryck på datafältet, bläddra till **Connect IQ** och välj **Walker**.
-
-  <a name="install-venusq"></a>
-  #### Venu, Venu Sq, Venu Sq 2
-  1. Håll in den nedre knappen.
-  2. Välj **Inställningar** (kugghjul) → **Aktiviteter och appar** → **Promenad** → **Promenadinställningar** → **Dataskärmar**.
-  3. Välj en skärm, ställ **Layout** på **1 fält** och öppna sedan **Datafält** → **Connect IQ** → **Walker**.
-
-  <a name="install-va3"></a>
-  <a name="othermodels"></a>
-  #### vívoactive 3
-  *(Stegen är bekräftade av användare, tack till Tom)*
-  1. Tryck på sidoknappen för att öppna aktivitetslistan, bläddra till **Promenad** och tryck på den.
-  2. Tryck på **Inställningar** → **Dataskärmar**.
-  3. Tryck på **Layout**, bläddra till **1 fält** och tryck på det.
-  4. Välj **Skärm 1** → **Redigera datafält** och tryck sedan på fältet på skärmen.
-  5. Bläddra till **Connect IQ** och tryck på **Walker**.
-
-  <a name="install-va4"></a>
-  #### vívoactive 4 / 4S
-  *(Stegen är bekräftade av användare, tack till Gary)*
-  1. Öppna aktivitetslistan och håll in den nedre knappen.
-  2. Välj **Hantera appar** → **Promenad** → **Promenadinställningar** → **Dataskärmar**.
-  3. Välj **Skärm 1** → **Layout**, svep till **1 datafält** och tryck för att bekräfta.
-  4. Tryck på **Redigera datafält**, tryck på fältet och välj **Connect IQ-fält** → **Walker**.
-
-  > **Tips:** de exakta menynamnen kan skilja sig något efter Garmins programuppdateringar. Om du kör fast, se Garmins officiella handbok för din klocka under *”Anpassa dataskärmarna”*, eller [hör av dig](#contact).
 
 faq:
   - q: "Jag har installerat Walker men hittar det inte på klockan. Var är det?"

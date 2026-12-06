@@ -99,7 +99,8 @@ step3_p: "Geef je activiteit Wandelen een gegevensscherm met <strong>1 veld</str
 guide_h: "Stap voor stap voor jouw horloge"
 guide_p: "Kies je model voor de precieze menu's."
 guide_pick: "Je horloge"
-guide_easiest: "Makkelijkst"
+guide_prompt: "Kies je horloge"
+guide_result: "Dit zijn de stappen voor je %watch%."
 
 faq_eyebrow: "FAQ"
 faq_title: "Vragen en antwoorden."
@@ -135,76 +136,6 @@ byline: 'Ontworpen en gebouwd door <a href="https://wwarby.com" target="_blank" 
 license: 'Open source onder de MIT-licentie op <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Code en ideeën geïnspireerd door <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> van kpaumann en <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> van rgergely.'
 credits_icons: 'Pictogrammen van <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> en vlampictogram van <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, via <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
-
-install_md: |
-  <a name="install-phone-app"></a>
-  #### Met de Garmin Connect-app
-  *Werkt op horloges met realtime-instellingen, waaronder fēnix 7/8/9, epix 2, Enduro 2/3/4, Forerunner 165/170/255/265/570/955/965/970, Venu 3/4/X1, vívoactive 5/6, Instinct 3 AMOLED, Approach S50/S70/S72, MARQ (Gen 2 & 3), D2 Mach 1/2 en Descent G2/Mk3.*
-
-  1. Open de **Garmin Connect**-app op je telefoon.
-  2. Tik bovenaan op het pictogram van je horloge (of **Meer** → **Garmin-apparaten** → je horloge).
-  3. Kies **Activiteiten en apps** → **Wandelen** → **Gegevensschermen**.
-  4. Tik op **Gegevensscherm toevoegen** (of kies een bestaand scherm) en kies de indeling met **1 veld**.
-  5. Tik op het gegevensveld, kies **Connect IQ-velden** en selecteer **Walker**.
-  6. Zet het scherm eventueel bovenaan, zodat Walker als eerste verschijnt als je gaat wandelen. Wijzigingen synchroniseren vanzelf.
-
-  <a name="install-modern-5button"></a>
-  #### fēnix 8 / 9, Enduro 3 / 4, Forerunner 570 / 970, MARQ (Gen 3), D2 Mach 2
-  1. Druk op de wijzerplaat op **START/STOP** (knop rechtsboven).
-  2. Kies **Activiteiten** → **Wandelen**.
-  3. Scrol omlaag en kies **Wandelinstellingen** → **Gegevensschermen**.
-  4. Ga naar **Nieuw toevoegen** → **Aangepaste gegevens** (of kies een bestaand scherm → **Wijzig**).
-  5. Kies de indeling met **1 veld**, selecteer **Connect IQ-velden** en kies **Walker**.
-  6. Optioneel: kies **Volgorde wijzigen** en zet Walker bovenaan de lijst, zodat het als eerste wordt getoond.
-
-  <a name="install-classic-5button"></a>
-  #### fēnix 5 / 6 / 7, epix 2, Enduro 1–2, Forerunner 55 / 70 / 165 / 170 / 245 / 255 / 265 / 645 / 745 / 935 / 945 / 955 / 965, Instinct 3 AMOLED, MARQ 1–2, Descent, D2
-  1. Houd op de wijzerplaat **UP / MENU** ingedrukt (middelste knop links).
-  2. Kies **Activiteiten en apps** → **Wandelen** → **Wandelinstellingen** → **Gegevensschermen**.
-     *(Op sommige modellen kun je ook op **START/STOP** drukken, **Wandelen** markeren en **UP / MENU** ingedrukt houden → **Wandelinstellingen**.)*
-  3. Ga naar **Nieuw toevoegen** → **Aangepaste gegevens** (of wijzig een bestaand scherm).
-  4. Kies de indeling met **1 veld** en daarna **Connect IQ-velden** → **Walker**.
-  5. Optioneel: kies het Walker-scherm → **Volgorde wijzigen**, zet het bovenaan en bevestig met **START/STOP**.
-
-  <a name="install-venu4-va6"></a>
-  #### Venu 4, Venu X1, vívoactive 6
-  1. Veeg op de wijzerplaat naar links (of druk op de knop rechtsboven) en kies **Activiteiten**.
-  2. Kies **Wandelen** en scrol omlaag naar **Wandelinstellingen** → **Gegevensschermen**.
-  3. Kies een bestaand scherm (of **Nieuw toevoegen**), zet **Indeling** op **1 veld** en tik op het gegevensveld.
-  4. Scrol naar **Connect IQ** en kies **Walker**.
-
-  <a name="install-venu2-3-va5"></a>
-  #### Venu 2 / 3, vívoactive 5, Approach S50 / S70 / S72
-  1. Druk op de actieknop rechtsboven en kies **Wandelen**.
-  2. Veeg omhoog (of tik op het instellingen-/menupictogram) om **Wandelinstellingen** → **Gegevensschermen** te openen.
-  3. Kies een scherm (of **Nieuw toevoegen**), zet **Indeling** op **1 veld** en kies **Gegevensvelden bewerken**.
-  4. Tik op het gegevensveld, scrol naar **Connect IQ** en kies **Walker**.
-
-  <a name="install-venusq"></a>
-  #### Venu, Venu Sq, Venu Sq 2
-  1. Houd de onderste knop ingedrukt.
-  2. Kies **Instellingen** (tandwiel) → **Activiteiten en apps** → **Wandelen** → **Wandelinstellingen** → **Gegevensschermen**.
-  3. Kies een scherm, zet **Indeling** op **1 veld** en open dan **Gegevensvelden** → **Connect IQ** → **Walker**.
-
-  <a name="install-va3"></a>
-  <a name="othermodels"></a>
-  #### vívoactive 3
-  *(Door de community gecontroleerd, met dank aan Tom)*
-  1. Druk op de zijknop om de activiteitenlijst te openen, scrol naar **Wandelen** en tik erop.
-  2. Tik op **Instellingen** → **Gegevensschermen**.
-  3. Tik op **Indeling**, scrol naar **1 veld** en tik erop.
-  4. Kies **Scherm 1** → **Gegevensvelden bewerken** en tik op het veld op het scherm.
-  5. Scrol naar **Connect IQ** en tik op **Walker**.
-
-  <a name="install-va4"></a>
-  #### vívoactive 4 / 4S
-  *(Door de community gecontroleerd, met dank aan Gary)*
-  1. Open de activiteitenlijst en houd de onderste knop ingedrukt.
-  2. Kies **Apps beheren** → **Wandelen** → **Wandelinstellingen** → **Gegevensschermen**.
-  3. Kies **Scherm 1** → **Indeling**, veeg naar **1 gegevensveld** en tik om te bevestigen.
-  4. Tik op **Gegevensvelden bewerken**, tik op het veld en kies **Connect IQ-velden** → **Walker**.
-
-  > **Tip:** de precieze menunamen kunnen na software-updates van Garmin iets afwijken. Kom je er niet uit, kijk dan in de officiële Garmin-handleiding van je horloge onder *'Gegevensschermen aanpassen'*, of [neem contact op](#contact).
 
 faq:
   - q: "Ik heb Walker geïnstalleerd, maar ik kan het niet vinden op mijn horloge. Waar is het?"

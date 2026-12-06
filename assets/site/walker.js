@@ -176,10 +176,16 @@
     }
   }
 
-  /* ───────── Setup guide: turn the README's per-model sections into tabs ───────── */
+  /* ───────── Setup guide: pick your watch, see only its steps ─────────
+     README.md has one "####" section per family of watches that share the same menus, each after an
+     <a name="install-<family>"> marker; _data/install_watches.yml says which watches use which family. */
+  var guide = $("[data-guide]");
   var guideSource = $("[data-guide-source]");
-  if (guideSource) {
-    var groups = [], cur = null, pendingAnchors = [], tip = null;
+  var watchData = $("[data-guide-watches]");
+  if (guide && guideSource && watchData) {
+    var familyWatches = {};
+    try { familyWatches = JSON.parse(watchData.textContent) || {}; } catch (e) { /* leave the plain guide */ }
+    var guideFamilies = [], cur = null, pendingAnchors = [], extras = [];
     Array.prototype.slice.call(guideSource.children).forEach(function (el) {
       var anchors = $$("a[name]", el);
       if (el.tagName === "P" && anchors.length && !el.textContent.trim()) {
@@ -187,106 +193,130 @@
         return;
       }
       if (el.tagName === "H4") {
-        cur = { title: el.textContent.trim(), nodes: [el], anchors: pendingAnchors };
+        var key = null;
+        pendingAnchors.forEach(function (n) {
+          var k = n.replace(/^install-/, "");
+          if (!key && familyWatches[k]) { key = k; }
+        });
+        cur = { key: key, title: el.innerHTML, nodes: [], anchors: pendingAnchors };
         pendingAnchors = [];
-        groups.push(cur);
+        guideFamilies.push(cur);
         return;
       }
-      if (el.tagName === "BLOCKQUOTE") { tip = el; return; }
-      if (cur) { cur.nodes.push(el); }
+      if (el.tagName === "OL" && cur && !cur.nodes.length) { cur.nodes.push(el); return; }
+      // Anything after a family's steps (the phone note, the tip) is shown under the list.
+      cur = null;
+      if (pendingAnchors.length) { el.id = el.id || pendingAnchors[0]; pendingAnchors = []; }
+      extras.push(el);
     });
 
-    if (groups.length > 1) {
-      var ui = document.createElement("div");
-      ui.className = "guide-ui";
-      var tabs = document.createElement("div");
-      tabs.className = "guide-tabs";
-      tabs.setAttribute("role", "tablist");
-      tabs.setAttribute("aria-orientation", "vertical");
-      var panel = document.createElement("div");
-      panel.className = "guide-panel";
-      panel.setAttribute("role", "tabpanel");
-      panel.id = "guide-panel";
-      panel.tabIndex = 0;
-      // Phones: a native picker in place of the tab list (CSS shows one or the other).
+    if (guideFamilies.length > 1) {
+      var STORE_KEY = "walker.watch";
+      var label = function (name, fallback) { return guide.getAttribute("data-pick-" + name) || fallback; };
+      var familyOf = {};
+      Object.keys(familyWatches).forEach(function (k) {
+        familyWatches[k].forEach(function (w) { familyOf[w] = k; });
+      });
+
       var pick = document.createElement("div");
       pick.className = "guide-pick";
       var pickLabel = document.createElement("label");
-      pickLabel.htmlFor = "guide-select";
-      pickLabel.textContent = $("[data-guide]").getAttribute("data-label-pick") || "Your watch";
+      pickLabel.htmlFor = "guide-watch";
+      pickLabel.textContent = label("label", "Your watch");
       var pickSelect = document.createElement("select");
-      pickSelect.id = "guide-select";
-      pick.appendChild(pickLabel); pick.appendChild(pickSelect);
-      pickSelect.addEventListener("change", function () { select(Number(pickSelect.value), false); });
-
-      ui.appendChild(pick); ui.appendChild(tabs); ui.appendChild(panel);
-
-      var tabEls = groups.map(function (g, i) {
-        var t = document.createElement("button");
-        t.type = "button";
-        t.className = "guide-tab";
-        t.id = "guide-tab-" + i;
-        t.setAttribute("role", "tab");
-        t.setAttribute("aria-controls", "guide-panel");
-        var label = g.title.replace(/^Option [A-Z]:\s*/i, "").replace(/^Using the\s+/i, "");
-        // The phone-app method is the easiest; English marks it "(recommended)", translations don't need to.
-        var rec = /\(recommended\)/i.test(label) || g.anchors.indexOf("install-phone-app") !== -1;
-        label = label.replace(/\s*\(recommended\)/i, "");
-        t.textContent = label;
-        if (rec) { var r = document.createElement("span"); r.className = "rec"; r.textContent = $("[data-guide]").getAttribute("data-label-easiest") || "Easiest"; t.appendChild(r); }
-        var opt = document.createElement("option");
-        opt.value = String(i);
-        opt.textContent = label;
-        pickSelect.appendChild(opt);
-        t.addEventListener("click", function () { select(i, true); });
-        t.addEventListener("keydown", function (e) {
-          var n = null;
-          if (e.key === "ArrowDown" || e.key === "ArrowRight") { n = (i + 1) % groups.length; }
-          if (e.key === "ArrowUp" || e.key === "ArrowLeft") { n = (i - 1 + groups.length) % groups.length; }
-          if (n !== null) { e.preventDefault(); select(n, true); tabEls[n].focus(); }
-        });
-        tabs.appendChild(t);
-        return t;
+      pickSelect.id = "guide-watch";
+      var promptOpt = document.createElement("option");
+      promptOpt.value = "";
+      promptOpt.textContent = label("prompt", "Choose your watch");
+      pickSelect.appendChild(promptOpt);
+      // Watches sorted by name and grouped by series ("fēnix 7 Pro" goes under fēnix).
+      var names = Object.keys(familyOf).sort(function (a, b) {
+        return a.localeCompare(b, "en", { numeric: true, sensitivity: "base" });
       });
-
-      // Keep the README anchors (#install-va4, #othermodels…) alive as invisible targets.
-      var anchorHost = document.createElement("div");
+      var groups = [], byKey = {};
+      names.forEach(function (n) {
+        var series = n.split(" ")[0];
+        var k = series.toLowerCase();
+        if (!byKey[k]) { byKey[k] = { label: series, list: [] }; groups.push(byKey[k]); }
+        byKey[k].list.push(n);
+      });
+      var option = function (n) { var o = document.createElement("option"); o.value = n; o.textContent = n; return o; };
       groups.forEach(function (g) {
-        g.anchors.forEach(function (name) { var a = document.createElement("a"); a.id = name; anchorHost.appendChild(a); });
+        if (g.list.length === 1) { pickSelect.appendChild(option(g.list[0])); return; }
+        var og = document.createElement("optgroup");
+        og.label = g.label;
+        g.list.forEach(function (n) { og.appendChild(option(n)); });
+        pickSelect.appendChild(og);
+      });
+      var result = document.createElement("p");
+      result.className = "guide-result";
+      result.setAttribute("aria-live", "polite");
+      pick.appendChild(pickLabel); pick.appendChild(pickSelect); pick.appendChild(result);
+
+      var list = document.createElement("div");
+      list.className = "guide-families";
+      guideFamilies.forEach(function (f) {
+        var d = document.createElement("details");
+        d.className = "guide-family";
+        if (f.key) { d.setAttribute("data-guide-family", f.key); }
+        // Keep the README anchors (#install-va4, #othermodels…) alive as targets.
+        if (f.anchors.length) { d.id = f.anchors[0]; }
+        f.anchors.slice(1).forEach(function (n) { var a = document.createElement("a"); a.id = n; d.appendChild(a); });
+        var s = document.createElement("summary");
+        s.innerHTML = "<span>" + f.title + "</span>";
+        var plus = document.createElement("span");
+        plus.className = "guide-plus";
+        plus.setAttribute("aria-hidden", "true");
+        s.appendChild(plus);
+        d.appendChild(s);
+        f.nodes.forEach(function (n) { d.appendChild(n); });
+        f.el = d;
+        list.appendChild(d);
       });
 
-      var select = function (i, fromUser) {
-        tabEls.forEach(function (t, j) {
-          t.setAttribute("aria-selected", String(j === i));
-          t.tabIndex = j === i ? 0 : -1;
+      var show = function (name) {
+        var family = familyOf[name];
+        guideFamilies.forEach(function (f) {
+          var mine = !!family && f.key === family;
+          f.el.hidden = !!family && !mine;
+          f.el.open = mine;
         });
-        panel.setAttribute("aria-labelledby", tabEls[i].id);
-        pickSelect.value = String(i);
-        panel.innerHTML = "";
-        groups[i].nodes.forEach(function (n) { panel.appendChild(n.cloneNode(true)); });
-        if (tip) { var tc = tip.cloneNode(true); tc.classList.add("guide-tip"); panel.appendChild(tc); }
-        if (fromUser && window.matchMedia("(max-width: 860px)").matches) {
-          panel.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
-        }
+        result.textContent = family ? label("result", "These are the steps for your %watch%.").replace("%watch%", name) : "";
+        guide.classList.toggle("is-chosen", !!family);
       };
 
-      guideSource.innerHTML = "";
-      guideSource.appendChild(anchorHost);
-      guideSource.appendChild(ui);
+      pickSelect.addEventListener("change", function () {
+        try {
+          if (pickSelect.value) { localStorage.setItem(STORE_KEY, pickSelect.value); }
+          else { localStorage.removeItem(STORE_KEY); }
+        } catch (e) { /* private mode */ }
+        show(pickSelect.value);
+      });
 
+      guideSource.innerHTML = "";
+      guideSource.appendChild(pick);
+      guideSource.appendChild(list);
+      extras.forEach(function (el) { el.classList.add("guide-note"); guideSource.appendChild(el); });
+      guideSource.classList.add("is-enhanced");
+
+      var saved = null;
+      try { saved = localStorage.getItem(STORE_KEY); } catch (e) { /* private mode */ }
+      if (saved && familyOf[saved]) { pickSelect.value = saved; show(saved); }
+
+      // Links to a family's old anchor (#install-va4) open that family's steps.
       var fromHash = function () {
         var h = location.hash.slice(1);
         try { h = decodeURIComponent(h); } catch (e) { /* leave malformed fragments as-is */ }
-        for (var i = 0; i < groups.length; i++) {
-          if (groups[i].anchors.indexOf(h) !== -1) {
-            select(i, false);
-            $("[data-guide]").scrollIntoView({ block: "start" });
-            return true;
+        for (var i = 0; i < guideFamilies.length; i++) {
+          if (guideFamilies[i].anchors.indexOf(h) !== -1) {
+            if (guideFamilies[i].el.hidden) { pickSelect.value = ""; show(""); }
+            guideFamilies[i].el.open = true;
+            guideFamilies[i].el.scrollIntoView({ block: "start" });
+            return;
           }
         }
-        return false;
       };
-      if (!fromHash()) { select(0, false); }
+      fromHash();
       window.addEventListener("hashchange", fromHash);
     }
   }

@@ -100,7 +100,8 @@ step3_p: "Aktivnosti Hodanje dodajte podatkovni zaslon s <strong>1 poljem</stron
 guide_h: "Korak po korak za vaš sat"
 guide_p: "Odaberite model za točne izbornike."
 guide_pick: "Vaš sat"
-guide_easiest: "Najlakše"
+guide_prompt: "Odaberite svoj sat"
+guide_result: "Ovo su koraci za %watch%."
 
 faq_eyebrow: "FAQ"
 faq_title: "Pitanja i odgovori."

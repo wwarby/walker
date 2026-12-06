@@ -100,7 +100,8 @@ step3_p: "Adj a Gyaloglás tevékenységhez egy <strong>1 mezős</strong> adatk�
 guide_h: "Lépésről lépésre az órádhoz"
 guide_p: "Válassz modellt a pontos menükért."
 guide_pick: "Az órád"
-guide_easiest: "Legegyszerűbb"
+guide_prompt: "Válaszd ki az órádat"
+guide_result: "Ezek a lépések ehhez: %watch%."
 
 faq_eyebrow: "GYIK"
 faq_title: "Kérdések és válaszok."

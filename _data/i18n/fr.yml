@@ -100,7 +100,8 @@ step3_p: "Donnez à votre activité Marche une page de données à <strong>1 cha
 guide_h: "Pas à pas pour votre montre"
 guide_p: "Choisissez votre modèle pour voir les menus exacts."
 guide_pick: "Votre montre"
-guide_easiest: "Le plus simple"
+guide_prompt: "Choisissez votre montre"
+guide_result: "Voici les étapes pour votre %watch%."
 
 faq_eyebrow: "FAQ"
 faq_title: "Vos questions, nos réponses."
@@ -136,76 +137,6 @@ byline: 'Conçu et développé par <a href="https://wwarby.com" target="_blank" 
 license: 'Open source sous licence MIT sur <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Code et idées inspirés de <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> par kpaumann et <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> par rgergely.'
 credits_icons: 'Icônes de <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> et icône de flamme de <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, sur <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
-
-install_md: |
-  <a name="install-phone-app"></a>
-  #### Avec l'appli Garmin Connect
-  *Fonctionne avec les montres compatibles avec les réglages en temps réel, dont fēnix 7/8/9, epix 2, Enduro 2/3/4, Forerunner 165/170/255/265/570/955/965/970, Venu 3/4/X1, vívoactive 5/6, Instinct 3 AMOLED, Approach S50/S70/S72, MARQ (Gen 2 & 3), D2 Mach 1/2 et Descent G2/Mk3.*
-
-  1. Ouvrez l'appli **Garmin Connect** sur votre téléphone.
-  2. Touchez l'icône de votre montre en haut (ou **Plus** → **Appareils Garmin** → votre montre).
-  3. Sélectionnez **Activités et applications** → **Marche** → **Pages de données**.
-  4. Touchez **Ajouter une page de données** (ou choisissez une page existante) et choisissez une mise en page à **1 champ**.
-  5. Touchez le champ de données, choisissez **Champs Connect IQ**, puis **Walker**.
-  6. Si vous le souhaitez, placez la page en premier pour que Walker s'affiche dès le début de la marche. Les modifications se synchronisent automatiquement.
-
-  <a name="install-modern-5button"></a>
-  #### fēnix 8 / 9, Enduro 3 / 4, Forerunner 570 / 970, MARQ (Gen 3), D2 Mach 2
-  1. Depuis le cadran, appuyez sur **START/STOP** (bouton en haut à droite).
-  2. Sélectionnez **Activités** → **Marche**.
-  3. Faites défiler et sélectionnez **Paramètres Marche** → **Pages de données**.
-  4. Allez à **Ajouter nouveau** → **Données personnalisées** (ou choisissez une page existante → **Modifier**).
-  5. Choisissez la mise en page à **1 champ**, sélectionnez **Champs Connect IQ**, puis **Walker**.
-  6. Facultatif : sélectionnez **Réorganiser** et placez Walker en haut de la liste pour qu'il s'affiche en premier.
-
-  <a name="install-classic-5button"></a>
-  #### fēnix 5 / 6 / 7, epix 2, Enduro 1–2, Forerunner 55 / 70 / 165 / 170 / 245 / 255 / 265 / 645 / 745 / 935 / 945 / 955 / 965, Instinct 3 AMOLED, MARQ 1–2, Descent, D2
-  1. Depuis le cadran, maintenez **UP / MENU** (bouton du milieu à gauche).
-  2. Sélectionnez **Activités et applications** → **Marche** → **Paramètres Marche** → **Pages de données**.
-     *(Sur certains modèles, vous pouvez aussi appuyer sur **START/STOP**, mettre **Marche** en surbrillance et maintenir **UP / MENU** → **Paramètres Marche**.)*
-  3. Allez à **Ajouter nouveau** → **Données personnalisées** (ou modifiez une page existante).
-  4. Choisissez la mise en page à **1 champ**, puis **Champs Connect IQ** → **Walker**.
-  5. Facultatif : sélectionnez la page Walker → **Réorganiser**, placez-la en haut et confirmez avec **START/STOP**.
-
-  <a name="install-venu4-va6"></a>
-  #### Venu 4, Venu X1, vívoactive 6
-  1. Depuis le cadran, balayez vers la gauche (ou appuyez sur le bouton en haut à droite) et sélectionnez **Activités**.
-  2. Sélectionnez **Marche**, puis faites défiler jusqu'à **Paramètres Marche** → **Pages de données**.
-  3. Choisissez une page existante (ou **Ajouter nouveau**), réglez **Mise en page** sur **1 champ** et touchez le champ de données.
-  4. Allez à **Connect IQ** et sélectionnez **Walker**.
-
-  <a name="install-venu2-3-va5"></a>
-  #### Venu 2 / 3, vívoactive 5, Approach S50 / S70 / S72
-  1. Appuyez sur le bouton d'action en haut à droite et sélectionnez **Marche**.
-  2. Balayez vers le haut (ou touchez l'icône des réglages/du menu) pour ouvrir **Paramètres Marche** → **Pages de données**.
-  3. Choisissez une page (ou **Ajouter nouveau**), réglez **Mise en page** sur **1 champ** et choisissez **Modifier les champs de données**.
-  4. Touchez le champ de données, allez à **Connect IQ** et sélectionnez **Walker**.
-
-  <a name="install-venusq"></a>
-  #### Venu, Venu Sq, Venu Sq 2
-  1. Maintenez le bouton du bas.
-  2. Sélectionnez **Paramètres** (roue dentée) → **Activités et applications** → **Marche** → **Paramètres Marche** → **Pages de données**.
-  3. Choisissez une page, réglez **Mise en page** sur **1 champ**, puis ouvrez **Champs de données** → **Connect IQ** → **Walker**.
-
-  <a name="install-va3"></a>
-  <a name="othermodels"></a>
-  #### vívoactive 3
-  *(Étapes vérifiées par la communauté, merci à Tom)*
-  1. Appuyez sur le bouton latéral pour ouvrir la liste des activités, faites défiler jusqu'à **Marche** et touchez-la.
-  2. Touchez **Paramètres** → **Pages de données**.
-  3. Touchez **Mise en page**, faites défiler jusqu'à **1 champ** et touchez-le.
-  4. Sélectionnez **Page 1** → **Modifier les champs de données**, puis touchez le champ à l'écran.
-  5. Allez à **Connect IQ** et touchez **Walker**.
-
-  <a name="install-va4"></a>
-  #### vívoactive 4 / 4S
-  *(Étapes vérifiées par la communauté, merci à Gary)*
-  1. Ouvrez la liste des activités et maintenez le bouton du bas.
-  2. Sélectionnez **Gérer les applications** → **Marche** → **Paramètres Marche** → **Pages de données**.
-  3. Sélectionnez **Page 1** → **Mise en page**, balayez jusqu'à **1 champ de données** et touchez pour confirmer.
-  4. Touchez **Modifier les champs de données**, touchez le champ, puis sélectionnez **Champs Connect IQ** → **Walker**.
-
-  > **Astuce :** l'intitulé exact des menus peut varier légèrement selon les mises à jour logicielles de Garmin. En cas de blocage, consultez le manuel Garmin officiel de votre montre à la rubrique *« Personnalisation des pages de données »*, ou [contactez-moi](#contact).
 
 faq:
   - q: "J'ai installé Walker, mais je ne le trouve pas sur ma montre. Où est-il ?"

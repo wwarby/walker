@@ -22,8 +22,7 @@ layout: null
 {%- if page.lang == 'en' -%}{%- assign page_path = '/' -%}{%- else -%}{%- assign page_path = '/' | append: page.lang | append: '/' -%}{%- endif -%}
 {%- assign page_url = site.url | append: page_path -%}
 {%- capture readme -%}{% include_relative README.md %}{%- endcapture -%}
-{%- assign install_md = readme | split: '<a name="install-phone-app"></a>' | last | split: '<a name="faq"></a>' | first -%}
-{%- assign install_md = install_md | prepend: '<a name="install-phone-app"></a>' -%}
+{%- assign install_md = readme | split: '<a name="install-watches"></a>' | last | split: '<a name="faq"></a>' | first -%}
 {%- assign faq_md = readme | split: '<a name="faq"></a>' | last | split: '<a name="contact"></a>' | first -%}
 {%- assign faq_items = faq_md | split: '
 - **' -%}
@@ -73,7 +72,8 @@ layout: null
   <link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ site.url }}/{% unless l.code == 'en' %}{{ l.code }}/{% endunless %}">
   {%- endfor %}
   <link rel="alternate" hreflang="x-default" href="{{ site.url }}/">
-  <link rel="icon" type="image/png" href="/assets/site/img/icon.png">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/site/img/favicon-192.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Walker">
@@ -279,11 +279,13 @@ layout: null
           </li>
         </ol>
 
-        <div class="guide" data-guide data-label-pick="{{ t.guide_pick | default: e.guide_pick }}" data-label-easiest="{{ t.guide_easiest | default: e.guide_easiest }}">
+        <div class="guide" data-guide data-pick-label="{{ t.guide_pick | default: e.guide_pick }}" data-pick-prompt="{{ t.guide_prompt | default: e.guide_prompt }}" data-pick-result="{{ t.guide_result | default: e.guide_result }}">
           <div class="guide-head">
+            <a id="install-classic-5button" aria-hidden="true"></a><a id="install-venu2-3-va5" aria-hidden="true"></a>
             <h3>{{ t.guide_h | default: e.guide_h }}</h3>
             <p>{{ t.guide_p | default: e.guide_p }}</p>
           </div>
+          <script type="application/json" data-guide-watches>{{ site.data.install_watches | jsonify }}</script>
           <div class="guide-body" data-guide-source>
             {%- if t.install_md %}
             {{ t.install_md | markdownify }}

@@ -100,7 +100,8 @@ step3_p: "Aggiungi all'attività Camminata una pagina dati a <strong>1 campo</st
 guide_h: "Passo per passo per il tuo orologio"
 guide_p: "Scegli il tuo modello per vedere i menu esatti."
 guide_pick: "Il tuo orologio"
-guide_easiest: "Il più facile"
+guide_prompt: "Scegli il tuo orologio"
+guide_result: "Ecco i passaggi per il tuo %watch%."
 
 faq_eyebrow: "FAQ"
 faq_title: "Domande e risposte."
@@ -136,76 +137,6 @@ byline: 'Progettato e sviluppato da <a href="https://wwarby.com" target="_blank"
 license: 'Open source con licenza MIT su <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Codice e idee ispirati a <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> di kpaumann e <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> di rgergely.'
 credits_icons: 'Icone di <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> e icona della fiamma di <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, da <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
-
-install_md: |
-  <a name="install-phone-app"></a>
-  #### Con l'app Garmin Connect
-  *Funziona sugli orologi che supportano le impostazioni in tempo reale, tra cui fēnix 7/8/9, epix 2, Enduro 2/3/4, Forerunner 165/170/255/265/570/955/965/970, Venu 3/4/X1, vívoactive 5/6, Instinct 3 AMOLED, Approach S50/S70/S72, MARQ (Gen 2 & 3), D2 Mach 1/2 e Descent G2/Mk3.*
-
-  1. Apri l'app **Garmin Connect** sul telefono.
-  2. Tocca l'icona dell'orologio in alto (oppure **Altro** → **Dispositivi Garmin** → il tuo orologio).
-  3. Seleziona **Attività e app** → **Camminata** → **Pagine dati**.
-  4. Tocca **Aggiungi pagina dati** (o scegli una pagina esistente) e scegli il layout a **1 campo**.
-  5. Tocca il campo dati, scegli **Campi Connect IQ** e seleziona **Walker**.
-  6. Se vuoi, sposta la pagina in cima perché Walker compaia per primo quando inizi a camminare. Le modifiche si sincronizzano da sole.
-
-  <a name="install-modern-5button"></a>
-  #### fēnix 8 / 9, Enduro 3 / 4, Forerunner 570 / 970, MARQ (Gen 3), D2 Mach 2
-  1. Dal quadrante, premi **START/STOP** (tasto in alto a destra).
-  2. Seleziona **Attività** → **Camminata**.
-  3. Scorri in basso e seleziona **Impostazioni Camminata** → **Pagine dati**.
-  4. Vai su **Aggiungi nuova** → **Dati personalizzati** (o scegli una pagina esistente → **Modifica**).
-  5. Scegli il layout a **1 campo**, seleziona **Campi Connect IQ** e scegli **Walker**.
-  6. Facoltativo: seleziona **Riordina** e sposta Walker in cima all'elenco perché venga mostrato per primo.
-
-  <a name="install-classic-5button"></a>
-  #### fēnix 5 / 6 / 7, epix 2, Enduro 1–2, Forerunner 55 / 70 / 165 / 170 / 245 / 255 / 265 / 645 / 745 / 935 / 945 / 955 / 965, Instinct 3 AMOLED, MARQ 1–2, Descent, D2
-  1. Dal quadrante, tieni premuto **UP / MENU** (tasto centrale a sinistra).
-  2. Seleziona **Attività e app** → **Camminata** → **Impostazioni Camminata** → **Pagine dati**.
-     *(Su alcuni modelli puoi anche premere **START/STOP**, evidenziare **Camminata** e tenere premuto **UP / MENU** → **Impostazioni Camminata**.)*
-  3. Vai su **Aggiungi nuova** → **Dati personalizzati** (o modifica una pagina esistente).
-  4. Scegli il layout a **1 campo**, poi **Campi Connect IQ** → **Walker**.
-  5. Facoltativo: seleziona la pagina di Walker → **Riordina**, spostala in cima e premi **START/STOP** per confermare.
-
-  <a name="install-venu4-va6"></a>
-  #### Venu 4, Venu X1, vívoactive 6
-  1. Dal quadrante, scorri verso sinistra (o premi il tasto in alto a destra) e seleziona **Attività**.
-  2. Seleziona **Camminata**, poi scorri fino a **Impostazioni Camminata** → **Pagine dati**.
-  3. Scegli una pagina esistente (o **Aggiungi nuova**), imposta **Layout** su **1 campo** e tocca il campo dati.
-  4. Scorri fino a **Connect IQ** e seleziona **Walker**.
-
-  <a name="install-venu2-3-va5"></a>
-  #### Venu 2 / 3, vívoactive 5, Approach S50 / S70 / S72
-  1. Premi il tasto azione in alto a destra e seleziona **Camminata**.
-  2. Scorri verso l'alto (o tocca l'icona impostazioni/menu) per aprire **Impostazioni Camminata** → **Pagine dati**.
-  3. Scegli una pagina (o **Aggiungi nuova**), imposta **Layout** su **1 campo** e scegli **Modifica campi dati**.
-  4. Tocca il campo dati, scorri fino a **Connect IQ** e seleziona **Walker**.
-
-  <a name="install-venusq"></a>
-  #### Venu, Venu Sq, Venu Sq 2
-  1. Tieni premuto il tasto inferiore.
-  2. Seleziona **Impostazioni** (ingranaggio) → **Attività e app** → **Camminata** → **Impostazioni Camminata** → **Pagine dati**.
-  3. Scegli una pagina, imposta **Layout** su **1 campo**, poi apri **Campi dati** → **Connect IQ** → **Walker**.
-
-  <a name="install-va3"></a>
-  <a name="othermodels"></a>
-  #### vívoactive 3
-  *(Passaggi verificati dalla community, grazie a Tom)*
-  1. Premi il tasto laterale per aprire l'elenco attività, scorri fino a **Camminata** e toccala.
-  2. Tocca **Impostazioni** → **Pagine dati**.
-  3. Tocca **Layout**, scorri fino a **1 campo** e toccalo.
-  4. Seleziona **Pagina 1** → **Modifica campi dati**, poi tocca il campo sullo schermo.
-  5. Scorri fino a **Connect IQ** e tocca **Walker**.
-
-  <a name="install-va4"></a>
-  #### vívoactive 4 / 4S
-  *(Passaggi verificati dalla community, grazie a Gary)*
-  1. Apri l'elenco attività e tieni premuto il tasto inferiore.
-  2. Seleziona **Gestisci app** → **Camminata** → **Impostazioni Camminata** → **Pagine dati**.
-  3. Seleziona **Pagina 1** → **Layout**, scorri fino a **1 campo dati** e tocca per confermare.
-  4. Tocca **Modifica campi dati**, tocca il campo, poi seleziona **Campi Connect IQ** → **Walker**.
-
-  > **Suggerimento:** i nomi esatti dei menu possono cambiare leggermente con gli aggiornamenti software di Garmin. Se ti blocchi, consulta il manuale ufficiale Garmin del tuo orologio alla voce *"Personalizzare le pagine dati"*, oppure [scrivimi](#contact).
 
 faq:
   - q: "Ho installato Walker, ma non lo trovo sull'orologio. Dov'è?"

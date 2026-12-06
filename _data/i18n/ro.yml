@@ -99,7 +99,8 @@ step3_p: "Adaugă activității Mers un ecran de date cu <strong>1 câmp</strong
 guide_h: "Pas cu pas pentru ceasul tău"
 guide_p: "Alege modelul pentru meniurile exacte."
 guide_pick: "Ceasul tău"
-guide_easiest: "Cel mai simplu"
+guide_prompt: "Alege-ți ceasul"
+guide_result: "Iată pașii pentru %watch%."
 
 faq_eyebrow: "Întrebări"
 faq_title: "Întrebări și răspunsuri."

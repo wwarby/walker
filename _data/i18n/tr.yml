@@ -99,7 +99,8 @@ step3_p: "Yürüyüş aktivitesine <strong>1 alanlı</strong> bir veri ekranı e
 guide_h: "Saatiniz için adım adım"
 guide_p: "Tam menüleri görmek için modelinizi seçin."
 guide_pick: "Saatiniz"
-guide_easiest: "En kolay"
+guide_prompt: "Saatinizi seçin"
+guide_result: "%watch% için adımlar şunlar."
 
 faq_eyebrow: "SSS"
 faq_title: "Soru ve cevaplar."

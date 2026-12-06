@@ -100,7 +100,8 @@ step3_p: "Tambahkan skrin data <strong>1 medan</strong> pada aktiviti Berjalan d
 guide_h: "Langkah demi langkah untuk jam anda"
 guide_p: "Pilih model untuk melihat menu yang tepat."
 guide_pick: "Jam anda"
-guide_easiest: "Paling mudah"
+guide_prompt: "Pilih jam anda"
+guide_result: "Ini langkah-langkah untuk %watch% anda."
 
 faq_eyebrow: "Soalan"
 faq_title: "Soal jawab."

@@ -58,91 +58,141 @@ Walker also records total steps, lap steps, and average steps per km/mile/hour i
 <a name="help"></a>
 <a name="installation"></a>
 ## Installation
-Walker is a **Data Field** (not a standalone app or watch face). After downloading it, you assign it to a **1-field** data screen inside your **Walk** activity (or any other activity such as Hike or Treadmill).
+Walker is a **data field**, not an app or a watch face. It fills a whole data screen in an activity such as Walk or Hike, so once it's installed, give your walk a **1-field** data screen and choose Walker for it.
 
-### Step 1: Download & Sync
-1. Open the **Connect IQ Store** app on your phone (or visit the [Walker Connect IQ page](https://apps.garmin.com/apps/6cfd1ea6-e841-4c6a-98d2-b87a0b68ee74)), select your watch, and tap **Install**.
-2. Open the **Garmin Connect** app and sync your watch.
-
-### Step 2: Add Walker to Your Walk Activity
-Jump to the method for your watch model:
-- [Garmin Connect Phone App (Easiest — most modern watches)](#install-phone-app)
-- [fēnix 8 / 9, Enduro 3 / 4, Forerunner 570 / 970, MARQ (Gen 3), D2 Mach 2](#install-modern-5button)
-- [fēnix 5 / 6 / 7, epix 2, Enduro 1–2, Forerunner 55–965, Instinct 3 AMOLED, MARQ 1–2, Descent, D2](#install-classic-5button)
-- [Venu 4, Venu X1, vívoactive 6](#install-venu4-va6)
-- [Venu 2 / 3, vívoactive 5, Approach S50 / S70 / S72](#install-venu2-3-va5)
-- [Venu, Venu Sq, Venu Sq 2](#install-venusq)
-- [vívoactive 3](#install-va3)
-- [vívoactive 4 / 4S](#install-va4)
-
-<a name="install-phone-app"></a>
-#### Option A: Using the Garmin Connect Phone App (Recommended)
-*Works on watches that support Real-Time Settings, including fēnix 7/8/9, epix 2, Enduro 2/3/4, Forerunner 165/170/255/265/570/955/965/970, Venu 3/4/X1, vívoactive 5/6, Instinct 3 AMOLED, Approach S50/S70/S72, MARQ (Gen 2 & 3), D2 Mach 1/2, and Descent G2/Mk3.*
-
-1. Open the **Garmin Connect** app on your phone.
-2. Tap your watch icon at the top (or **More** → **Garmin Devices** → select your watch).
-3. Select **Activities & Apps** → **Walk** → **Data Screens**.
-4. Tap **Add Data Screen** (or select an existing screen) and choose a **1-Field** layout.
-5. Tap the data field, choose **Connect IQ Fields**, and select **Walker**.
-6. Optionally reorder the screen to the top so Walker appears first when you start a walk. Changes sync automatically.
-
-<a name="install-modern-5button"></a>
-#### fēnix 8 / 9, Enduro 3 / 4, Forerunner 570 / 970, MARQ (Gen 3), D2 Mach 2
-1. From the watch face, press **START/STOP** (top-right button).
-2. Select **Activities** → **Walk**.
-3. Scroll down and select **Walk Settings** → **Data Screens**.
-4. Scroll to **Add New** → **Custom Data** (or select an existing screen → **Edit**).
-5. Choose the **1-Field** layout, select **Connect IQ Fields**, and choose **Walker**.
-6. Optional: select **Reorder** and move Walker to the top of the list so it displays first.
+### Step 1: Install
+1. Open the **Connect IQ Store** app on your phone, or the [Walker store page](https://apps.garmin.com/apps/6cfd1ea6-e841-4c6a-98d2-b87a0b68ee74).
+2. Choose your watch and tap **Install**.
+3. Sync your watch with the **Garmin Connect** app so Walker arrives on it.
 
 <a name="install-classic-5button"></a>
-#### fēnix 5 / 6 / 7, epix 2, Enduro 1–2, Forerunner 55 / 70 / 165 / 170 / 245 / 255 / 265 / 645 / 745 / 935 / 945 / 955 / 965, Instinct 3 AMOLED, MARQ 1–2, Descent, D2
-1. From the watch face, press and hold **UP / MENU** (middle-left button).
-2. Select **Activities & Apps** → **Walk** → **Walk Settings** → **Data Screens**.
-   *(On some models you can also press **START/STOP**, highlight **Walk**, and hold **UP / MENU** → **Walk Settings**.)*
-3. Scroll to **Add New** → **Custom Data** (or edit an existing screen).
-4. Choose the **1-Field** layout, then select **Connect IQ Fields** → **Walker**.
-5. Optional: select the Walker screen → **Reorder**, move it to the top, and press **START/STOP** to confirm.
-
-<a name="install-venu4-va6"></a>
-#### Venu 4, Venu X1, vívoactive 6
-1. From the watch face, swipe left (or press the top-right button) and select **Activities**.
-2. Select **Walk**, then scroll down to **Walk Settings** → **Data Screens**.
-3. Select an existing screen (or **Add New**), set **Layout** to **1 Field**, and tap the data field.
-4. Scroll to **Connect IQ** and select **Walker**.
-
 <a name="install-venu2-3-va5"></a>
-#### Venu 2 / 3, vívoactive 5, Approach S50 / S70 / S72
-1. Press the top-right action button and select **Walk**.
-2. Swipe up (or tap the settings/menu icon) to open **Walk Settings** → **Data Screens**.
-3. Select a screen (or **Add New**), set **Layout** to **1 Field**, and choose **Edit Data Fields**.
-4. Tap the data field, scroll to **Connect IQ**, and select **Walker**.
+### Step 2: Add Walker to your walk
+Find your watch below for the exact menus to tap through.
 
+<a name="install-watches"></a>
+<a name="install-menu"></a>
+#### fēnix 6 and 7, epix (Gen 2), Enduro and Enduro 2, Forerunner 745, 945 LTE, 955 and 965, MARQ (first generation and Gen 2), D2 Mach 1, Descent G2, Mk2 and Mk3, Instinct 3 AMOLED, quatix 6 and 7, tactix Delta and 7
+1. From the watch face, hold **MENU**, the middle button on the left.
+2. Select **Activities & Apps**, then **Walk** (or **Hike**).
+3. Select **Walk Settings** › **Data Screens**.
+4. Select a screen to change, or **Add New** to add one.
+5. Select **Layout** and choose the layout with one field.
+6. Select **Data Fields**, select the field, then choose **Connect IQ** › **Walker**.
+7. To see Walker first when you start, select the screen again, choose **Reorder** and move it to the top.
+
+<a name="install-menu-settings"></a>
+#### fēnix 5, 5 Plus and Chronos, D2 Charlie and Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+1. From the watch face, hold **MENU**, the middle button on the left.
+2. Select **Settings** › **Activities & Apps**, then **Walk** (or **Hike**).
+3. Select **Walk Settings** › **Data Screens**.
+4. Select a screen to change, or **Add New** to add one.
+5. Select **Layout** and choose the layout with one field.
+6. Select the field (on some watches, **Data Fields** first), then choose **Connect IQ** › **Walker**.
+7. To see Walker first when you start, select the screen again, choose **Reorder** and move it to the top.
+
+<a name="install-up"></a>
+#### Forerunner 55, 165, 245, 255 and 265
+1. From the watch face, hold **UP**, the middle button on the left.
+2. Select **Activities & Apps** (on the Forerunner 55, 245 and 245 Music, select **Settings** first), then **Walk**.
+3. Select **Walk Settings** › **Data Screens**.
+4. Select a screen to change, or **Add New** to add one.
+5. Select **Layout** and choose the layout with one field.
+6. Select **Data Fields**, select the field, then choose **Connect IQ** › **Walker**.
+7. To see Walker first when you start, select the screen again, choose **Reorder** and move it to the top.
+
+<a name="install-start-hold"></a>
+#### Forerunner 645 and 935
+1. From the watch face, press **START**, the top button on the right, and select **Walk**.
+2. Hold **UP**, the middle button on the left, and select **Walk Settings** › **Data Screens**.
+3. Select a screen to change, or **Add New** to add one.
+4. Select **Layout** and choose the layout with one field.
+5. Select the field (on some watches, **Data Fields** first), then choose **Connect IQ** › **Walker**.
+6. To see Walker first when you start, select the screen again, choose **Reorder** and move it to the top.
+
+<a name="install-start"></a>
+<a name="install-modern-5button"></a>
+#### fēnix 8 and 9, fēnix E, Enduro 3 and 4, Forerunner 70, 170, 570 and 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+1. From the watch face, press the top button on the right.
+2. Select **Activities**, then **Walk** (or **Hike**).
+3. Scroll down and select **Walk Settings** › **Data Screens**.
+4. Scroll to a screen and select the edit (pencil) icon, or select **Add New** to add one.
+5. Select **Layout** and choose the layout with one field.
+6. Select **Data Fields**, select the field, then choose **Connect IQ** › **Walker**.
+7. To see Walker first when you start, choose **Reorder** and move the screen to the top.
+
+<a name="install-swipe"></a>
+<a name="install-venu4-va6"></a>
+#### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+1. From the watch face, swipe left and select **Activities** (on the Approach S72, the more activities icon), then **Walk**.
+2. Scroll down and select **Walk Settings** › **Data Screens**.
+3. Scroll to a screen and swipe left. Select **Layout** and choose the layout with one field, or **Add New** to add a screen.
+4. Tap the data field, choose **Connect IQ**, and select **Walker**.
+5. To see Walker first when you start, swipe left on the screen, choose **Reorder** and move it to the top.
+
+<a name="install-press-a"></a>
+#### Venu 3 and 3S, vívoactive 5
+1. From the watch face, press **A**, the top button on the right, and select **Walk**.
+2. Select the menu icon, then **Walk Settings** › **Data Screens**.
+3. Select a screen, select **Layout**, and choose the layout with one field.
+4. Select **Edit Data Fields**, tap the field, then choose **Connect IQ** › **Walker**.
+5. If the screen is switched off, turn on its switch in the **Data Screens** list.
+
+<a name="install-hold-b"></a>
 <a name="install-venusq"></a>
-#### Venu, Venu Sq, Venu Sq 2
-1. Press and hold the bottom button.
-2. Select **Settings** (gear icon) → **Activities & Apps** → **Walk** → **Walk Settings** → **Data Screens**.
-3. Select a screen, set **Layout** to **1 Field**, then open **Data Fields** → **Connect IQ** → **Walker**.
+<a name="install-va4"></a>
+#### Venu, Venu 2 and Venu Sq (every version), vívoactive 4, D2 Air and Air X10, Legacy Hero and Legacy Saga
+1. From the watch face, hold **B**, the bottom button.
+2. Select **Settings** › **Activities & Apps** › **Walk** › **Walk Settings** › **Data Screens**.
+3. Select a screen, select **Layout**, and choose the layout with one field.
+4. Select **Edit Data Fields**, tap the field, then choose **Connect IQ** › **Walker**.
+5. If the screen is switched off, turn on its switch in the **Data Screens** list.
 
 <a name="install-va3"></a>
 <a name="othermodels"></a>
 #### vívoactive 3
-*(Community-verified steps — thanks to Tom)*
-1. Press the side button to open the activity list, scroll to **Walk**, and tap to select.
-2. Tap **Settings** → **Data Screens**.
-3. Tap **Layout**, scroll to **1-Field**, and tap to select.
-4. Select **Screen 1** → **Edit Data Fields**, then tap the field on screen.
-5. Scroll to **Connect IQ** and tap **Walker**.
+1. From the watch face, press the button to open your activities, and select **Walk**.
+2. Select **Settings** › **Data Screens**.
+3. Select **Layout** and choose the layout with one field.
+4. Select the screen, select **Edit Data Fields**, tap the field, then choose **Connect IQ** › **Walker**.
+5. If the screen is switched off, turn on its switch in the **Data Screens** list.
 
-<a name="install-va4"></a>
-#### vívoactive 4 / 4S
-*(Community-verified steps — thanks to Gary)*
-1. Open the activity list and long-press the bottom button.
-2. Select **Manage Apps** → **Walk** → **Walk Settings** → **Data Screens**.
-3. Select **Screen 1** → **Layout**, swipe to **1 Data Field**, and tap to confirm.
-4. Tap **Edit Data Fields**, tap the field, then select **Connect IQ Fields** → **Walker**.
+<a name="install-s50"></a>
+#### Approach S50
+1. From the watch face, press the top button, select the more activities icon, then **Walk**.
+2. Select the settings icon, then **Walk Settings** › **Data Screens**.
+3. Select a screen, select **Layout**, and choose the layout with one field.
+4. Select **Edit Data Fields**, tap the field, then choose **Connect IQ** › **Walker**.
+5. If the screen is switched off, turn on its switch in the **Data Screens** list.
 
-> **Tip:** Exact menu wording can vary slightly with Garmin firmware updates. If you get stuck, check your watch's official Garmin manual under *"Customizing the Data Screens"*, or [get in touch](#contact).
+<a name="install-s60"></a>
+#### Approach S60
+1. From the watch face, select the menu icon, then **Settings** › **Apps & Activities**.
+2. Select **Walk** (or another activity), then its settings › **Data Fields**.
+3. Select a screen, select **Layout**, and choose the layout with one field.
+4. Select **Edit Data Fields**, tap the field, then choose **Connect IQ** › **Walker**.
+5. If the screen is switched off, turn on its switch.
+
+<a name="install-s62"></a>
+#### Approach S62
+1. From the watch face, press the action button, select the more activities icon, then **Walk**.
+2. Select **Settings** › **Data Screens**.
+3. Select **Layout** and choose the layout with one field.
+4. Select the screen, select **Edit Data Fields**, tap the field, then choose **Connect IQ** › **Walker**.
+5. If the screen is switched off, turn on its switch.
+
+<a name="install-s70"></a>
+#### Approach S70
+1. From the watch face, press the action button (top right), select the more activities icon, then **Walk**.
+2. Select the settings icon, then **Walk Settings** › **Data Screens**.
+3. Swipe to a screen and press the action button. Select **Layout** and choose the layout with one field, or **Add New** to add a screen.
+4. Select the field, then choose **Connect IQ** › **Walker**.
+5. To see Walker first when you start, choose **Reorder** and move the screen to the top.
+
+<a name="install-phone-app"></a>
+On many newer watches you can also edit data screens from your phone, in the **Garmin Connect** app under your watch's activity settings. What the app offers depends on your watch, so the steps above are the sure way.
+
+> **Tip:** These steps come from each watch's Garmin owner's manual (*Customizing the Data Screens*), checked in December 2026. Menu names can change a little with watch updates. If you get stuck, [get in touch](#contact).
 
 <a name="faq"></a>
 ## FAQ

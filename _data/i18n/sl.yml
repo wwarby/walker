@@ -99,7 +99,8 @@ step3_p: "Dejavnosti Hoja dodajte podatkovni zaslon z <strong>1 poljem</strong> 
 guide_h: "Korak za korakom za vašo uro"
 guide_p: "Izberite model za natančne menije."
 guide_pick: "Vaša ura"
-guide_easiest: "Najlažje"
+guide_prompt: "Izberite svojo uro"
+guide_result: "To so koraki za %watch%."
 
 faq_eyebrow: "Vprašanja"
 faq_title: "Vprašanja in odgovori."

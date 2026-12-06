@@ -395,42 +395,43 @@ strong { font-weight: 650; }
 .guide-body blockquote { margin: 28px 0 0; padding: 16px 20px; border-left: 3px solid var(--lime); background: var(--ink-3); border-radius: 0 12px 12px 0; color: var(--muted-d); }
 .guide-body blockquote p { margin: 0; }
 .guide-body p:empty { display: none; }
-/* Enhanced (JS) two-pane layout */
-.guide-ui { display: grid; grid-template-columns: minmax(240px, 340px) 1fr; gap: 28px; }
-.guide-tabs { display: flex; flex-direction: column; gap: 6px; }
-.guide-tab {
-  all: unset; box-sizing: border-box; cursor: pointer;
-  padding: 14px 16px; border-radius: 14px; border: 1px solid var(--line-d);
-  font: 600 .98rem/1.35 var(--body); color: var(--muted-d);
-  transition: background .2s, color .2s, border-color .2s;
+/* Enhanced (JS): pick your watch, then one accordion per family of watches */
+.guide-pick { background: var(--ink-3); border: 1px solid var(--line-d); border-radius: 20px; padding: 20px 22px; margin-bottom: 12px; }
+.guide-pick label { display: block; margin-bottom: 10px; font: 700 1rem/1.3 var(--display); color: var(--text-d); }
+.guide-pick select {
+  -webkit-appearance: none; appearance: none; width: 100%; margin: 0; cursor: pointer;
+  padding: 14px 46px 14px 16px; border-radius: 14px; border: 1px solid rgba(69,240,127,.5);
+  background: var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2345f07f' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") right 14px center / 20px no-repeat;
+  color: var(--text-d); font: 600 16px/1.35 var(--body);
 }
-.guide-tab:hover { color: var(--text-d); border-color: rgba(69,240,127,.35); }
-.guide-tab:focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; }
-.guide-tab[aria-selected="true"] { background: var(--lime); color: var(--ink); border-color: var(--lime); }
-.guide-tab .rec { display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: 999px; font-size: .72rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; background: rgba(69,240,127,.16); color: var(--lime); vertical-align: 1px; }
-.guide-tab[aria-selected="true"] .rec { background: rgba(7,16,11,.14); color: var(--ink); }
-.guide-panel { background: var(--ink-3); border-radius: 20px; padding: clamp(22px, 3vw, 36px); min-height: 100%; }
-.guide-panel h4 { margin-top: 0; font-size: 1.4rem; letter-spacing: -0.02em; }
-.guide-panel > p { color: var(--muted-d); margin-bottom: 18px; font-size: .95rem; }
-.guide-panel ol { list-style: none; padding: 0; counter-reset: s; }
-.guide-panel ol > li { counter-increment: s; position: relative; padding: 0 0 0 48px; margin: 0 0 16px; min-height: 32px; }
-.guide-panel ol > li::before {
+.guide-pick select:focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; }
+.guide-pick option, .guide-pick optgroup { background: var(--ink); color: var(--text-d); }
+.guide-result { margin: 12px 0 0; color: var(--muted-d); font-size: .92rem; }
+.guide-result:empty { display: none; }
+.guide-families { display: grid; gap: 10px; }
+.guide-family { background: var(--ink-3); border: 1px solid transparent; border-radius: 20px; padding: 0 clamp(18px, 3vw, 28px); transition: border-color .2s; }
+.guide-family[open] { border-color: rgba(69,240,127,.35); }
+.guide-family summary {
+  cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  padding: 18px 0; font: 700 1.05rem/1.4 var(--display); color: var(--text-d);
+}
+.guide-family summary::-webkit-details-marker { display: none; }
+.guide-family summary:focus-visible { outline: 3px solid var(--lime); outline-offset: 4px; border-radius: 8px; }
+.guide-plus { flex: none; position: relative; width: 30px; height: 30px; border-radius: 50%; background: rgba(69,240,127,.14); transition: transform .2s; }
+.guide-plus::before, .guide-plus::after { content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 2px; margin: -1px 0 0 -6px; border-radius: 2px; background: var(--lime); }
+.guide-plus::after { transform: rotate(90deg); }
+.guide-family[open] .guide-plus { transform: rotate(45deg); }
+.guide-family ol { list-style: none; padding: 4px 0 8px; margin: 0; counter-reset: s; }
+.guide-family ol > li { counter-increment: s; position: relative; padding: 0 0 0 48px; margin: 0 0 16px; min-height: 32px; }
+.guide-family ol > li::before {
   content: counter(s); position: absolute; left: 0; top: -2px;
   width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center;
   background: rgba(69,240,127,.14); color: var(--lime); font: 700 .9rem/1 var(--body);
 }
-.guide-panel strong { color: #fff; }
-.guide-tip { margin-top: 22px; }
-/* Phones get a native picker instead of the long list of model tabs */
-.guide-pick { display: none; }
-.guide-pick label { display: block; margin-bottom: 8px; font-size: .85rem; font-weight: 600; color: var(--muted-d); }
-.guide-pick select {
-  -webkit-appearance: none; appearance: none; width: 100%; margin: 0; cursor: pointer;
-  padding: 14px 46px 14px 16px; border-radius: 14px; border: 1px solid rgba(69,240,127,.5);
-  background: var(--ink-3) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2345f07f' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") right 14px center / 20px no-repeat;
-  color: var(--text-d); font: 600 16px/1.35 var(--body);
-}
-.guide-pick select:focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; }
+.guide-family li::marker { content: none; }
+.guide-family strong { color: #fff; }
+.guide-body.is-enhanced > p.guide-note { margin: 22px 0 0; color: var(--muted-d); font-size: .95rem; }
+.guide-body.is-enhanced > blockquote.guide-note { margin-top: 16px; }
 
 /* ───────── FAQ ───────── */
 .faq-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(32px, 6vw, 80px); align-items: start; }
@@ -580,9 +581,6 @@ strong { font-weight: 650; }
   .band { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr; }
   .step:not(:last-child)::after { top: auto; bottom: -14px; right: auto; left: 50px; transform: rotate(135deg); }
-  .guide-ui { grid-template-columns: 1fr; gap: 16px; }
-  .guide-tabs { display: none; }
-  .guide-pick { display: block; }
   .faq-grid { grid-template-columns: 1fr; }
   .faq-grid .section-head { position: static; }
   .release { grid-template-columns: 1fr; gap: 10px; }
@@ -636,7 +634,10 @@ strong { font-weight: 650; }
 
 @media (max-width: 560px) {
   .guide { padding: 22px 16px; border-radius: 22px; }
-  .guide-panel { padding: 20px 16px; }
+  .guide-pick { padding: 16px; }
+  .guide-family { padding: 0 16px; }
+  .guide-family summary { font-size: .98rem; }
+  .guide-family ol > li { padding-left: 42px; }
   .gallery figcaption { white-space: nowrap; font-size: .82rem; }
 }
 

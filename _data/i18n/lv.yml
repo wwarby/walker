@@ -100,7 +100,8 @@ step3_p: "Pievieno aktivitātei Iešana datu ekrānu ar <strong>1 lauku</strong>
 guide_h: "Soli pa solim tavam pulkstenim"
 guide_p: "Izvēlies modeli, lai redzētu precīzas izvēlnes."
 guide_pick: "Tavs pulkstenis"
-guide_easiest: "Vienkāršāk"
+guide_prompt: "Izvēlies savu pulksteni"
+guide_result: "Šie ir soļi pulkstenim %watch%."
 
 faq_eyebrow: "BUJ"
 faq_title: "Jautājumi un atbildes."

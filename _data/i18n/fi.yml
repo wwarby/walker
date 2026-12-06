@@ -100,7 +100,8 @@ step3_p: "Lisää Kävely-suoritukseen <strong>yhden kentän</strong> tietonäyt
 guide_h: "Vaihe vaiheelta kellollesi"
 guide_p: "Valitse mallisi, niin näet tarkat valikot."
 guide_pick: "Kellosi"
-guide_easiest: "Helpoin"
+guide_prompt: "Valitse kellosi"
+guide_result: "Näin se tehdään kellossa %watch%."
 
 faq_eyebrow: "UKK"
 faq_title: "Kysymyksiä ja vastauksia."
@@ -136,76 +137,6 @@ byline: 'Suunnitellut ja toteuttanut <a href="https://wwarby.com" target="_blank
 license: 'Avointa lähdekoodia MIT-lisenssillä: <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Koodi ja ideat saivat innoituksensa projekteista <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> (kpaumann) ja <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> (rgergely).'
 credits_icons: 'Kuvakkeet: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, liekkikuvake: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, lähde <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
-
-install_md: |
-  <a name="install-phone-app"></a>
-  #### Garmin Connect -sovelluksella
-  *Toimii kelloissa, jotka tukevat reaaliaikaisia asetuksia, mm. fēnix 7/8/9, epix 2, Enduro 2/3/4, Forerunner 165/170/255/265/570/955/965/970, Venu 3/4/X1, vívoactive 5/6, Instinct 3 AMOLED, Approach S50/S70/S72, MARQ (Gen 2 & 3), D2 Mach 1/2 ja Descent G2/Mk3.*
-
-  1. Avaa **Garmin Connect** -sovellus puhelimessa.
-  2. Napauta kellon kuvaketta ylhäällä (tai **Lisää** → **Garmin-laitteet** → kellosi).
-  3. Valitse **Suoritukset ja sovellukset** → **Kävely** → **Tietonäytöt**.
-  4. Napauta **Lisää tietonäyttö** (tai valitse olemassa oleva) ja valitse asetteluksi **1 kenttä**.
-  5. Napauta tietokenttää, valitse **Connect IQ -kentät** ja sitten **Walker**.
-  6. Siirrä halutessasi näyttö ensimmäiseksi, jotta Walker näkyy heti kävelyn alussa. Muutokset synkronoituvat automaattisesti.
-
-  <a name="install-modern-5button"></a>
-  #### fēnix 8 / 9, Enduro 3 / 4, Forerunner 570 / 970, MARQ (Gen 3), D2 Mach 2
-  1. Paina kellotaulussa **START/STOP** (oikea yläpainike).
-  2. Valitse **Suoritukset** → **Kävely**.
-  3. Vieritä alas ja valitse **Kävelyn asetukset** → **Tietonäytöt**.
-  4. Siirry kohtaan **Lisää uusi** → **Mukautetut tiedot** (tai valitse olemassa oleva näyttö → **Muokkaa**).
-  5. Valitse asettelu **1 kenttä**, valitse **Connect IQ -kentät** ja sitten **Walker**.
-  6. Valinnainen: valitse **Järjestä uudelleen** ja siirrä Walker listan alkuun, jotta se näkyy ensimmäisenä.
-
-  <a name="install-classic-5button"></a>
-  #### fēnix 5 / 6 / 7, epix 2, Enduro 1–2, Forerunner 55 / 70 / 165 / 170 / 245 / 255 / 265 / 645 / 745 / 935 / 945 / 955 / 965, Instinct 3 AMOLED, MARQ 1–2, Descent, D2
-  1. Paina kellotaulussa pitkään **UP / MENU** (vasen keskipainike).
-  2. Valitse **Suoritukset ja sovellukset** → **Kävely** → **Kävelyn asetukset** → **Tietonäytöt**.
-     *(Joissakin malleissa voit myös painaa **START/STOP**, korostaa **Kävely** ja painaa pitkään **UP / MENU** → **Kävelyn asetukset**.)*
-  3. Siirry kohtaan **Lisää uusi** → **Mukautetut tiedot** (tai muokkaa olemassa olevaa näyttöä).
-  4. Valitse asettelu **1 kenttä** ja sitten **Connect IQ -kentät** → **Walker**.
-  5. Valinnainen: valitse Walker-näyttö → **Järjestä uudelleen**, siirrä se ylös ja vahvista painamalla **START/STOP**.
-
-  <a name="install-venu4-va6"></a>
-  #### Venu 4, Venu X1, vívoactive 6
-  1. Pyyhkäise kellotaulussa vasemmalle (tai paina oikeaa yläpainiketta) ja valitse **Suoritukset**.
-  2. Valitse **Kävely** ja vieritä kohtaan **Kävelyn asetukset** → **Tietonäytöt**.
-  3. Valitse olemassa oleva näyttö (tai **Lisää uusi**), aseta **Asettelu**-kohtaan **1 kenttä** ja napauta tietokenttää.
-  4. Vieritä kohtaan **Connect IQ** ja valitse **Walker**.
-
-  <a name="install-venu2-3-va5"></a>
-  #### Venu 2 / 3, vívoactive 5, Approach S50 / S70 / S72
-  1. Paina oikeaa yläpainiketta ja valitse **Kävely**.
-  2. Pyyhkäise ylös (tai napauta asetus-/valikkokuvaketta) ja avaa **Kävelyn asetukset** → **Tietonäytöt**.
-  3. Valitse näyttö (tai **Lisää uusi**), aseta **Asettelu**-kohtaan **1 kenttä** ja valitse **Muokkaa tietokenttiä**.
-  4. Napauta tietokenttää, vieritä kohtaan **Connect IQ** ja valitse **Walker**.
-
-  <a name="install-venusq"></a>
-  #### Venu, Venu Sq, Venu Sq 2
-  1. Paina alapainiketta pitkään.
-  2. Valitse **Asetukset** (ratas) → **Suoritukset ja sovellukset** → **Kävely** → **Kävelyn asetukset** → **Tietonäytöt**.
-  3. Valitse näyttö, aseta **Asettelu**-kohtaan **1 kenttä** ja avaa sitten **Tietokentät** → **Connect IQ** → **Walker**.
-
-  <a name="install-va3"></a>
-  <a name="othermodels"></a>
-  #### vívoactive 3
-  *(Käyttäjien vahvistamat vaiheet, kiitos Tom)*
-  1. Avaa suoritusluettelo sivupainikkeella, vieritä kohtaan **Kävely** ja napauta sitä.
-  2. Napauta **Asetukset** → **Tietonäytöt**.
-  3. Napauta **Asettelu**, vieritä kohtaan **1 kenttä** ja napauta sitä.
-  4. Valitse **Näyttö 1** → **Muokkaa tietokenttiä** ja napauta näytön kenttää.
-  5. Vieritä kohtaan **Connect IQ** ja napauta **Walker**.
-
-  <a name="install-va4"></a>
-  #### vívoactive 4 / 4S
-  *(Käyttäjien vahvistamat vaiheet, kiitos Gary)*
-  1. Avaa suoritusluettelo ja paina alapainiketta pitkään.
-  2. Valitse **Sovellusten hallinta** → **Kävely** → **Kävelyn asetukset** → **Tietonäytöt**.
-  3. Valitse **Näyttö 1** → **Asettelu**, pyyhkäise kohtaan **1 tietokenttä** ja vahvista napauttamalla.
-  4. Napauta **Muokkaa tietokenttiä**, napauta kenttää ja valitse **Connect IQ -kentät** → **Walker**.
-
-  > **Vinkki:** valikoiden tarkat nimet voivat vaihdella hieman Garminin ohjelmistopäivitysten myötä. Jos jäät jumiin, katso kellosi virallisesta Garmin-käyttöoppaasta kohta *”Tietonäyttöjen mukauttaminen”* tai [ota yhteyttä](#contact).
 
 faq:
   - q: "Asensin Walkerin, mutta en löydä sitä kellosta. Missä se on?"

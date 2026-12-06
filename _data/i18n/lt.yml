@@ -100,7 +100,8 @@ step3_p: "Pridėkite prie veiklos Ėjimas duomenų ekraną su <strong>1 lauku</s
 guide_h: "Žingsnis po žingsnio jūsų laikrodžiui"
 guide_p: "Pasirinkite modelį ir pamatysite tikslius meniu."
 guide_pick: "Jūsų laikrodis"
-guide_easiest: "Paprasčiausia"
+guide_prompt: "Pasirinkite savo laikrodį"
+guide_result: "Štai žingsniai laikrodžiui %watch%."
 
 faq_eyebrow: "DUK"
 faq_title: "Klausimai ir atsakymai."

@@ -5,6 +5,9 @@
 # English only: the setup guide, FAQ and changelog come straight from README.md.
 # Translations carry their own copies in install_md, faq and changelog
 # (keyed by version). A release that has no translation yet shows in English.
+# install_md is the README Installation text from the install-watches marker to
+# the faq marker: same <a name> markers in the same order, one #### heading and
+# one numbered list per watch family, then the phone-app note and the Tip.
 
 title: "Walker · Free Garmin walking data field for Connect IQ"
 description: "Walker is a free, open-source Garmin data field built for casual walking. Steps, distance, pace, heart rate and calories on one clean, easy-to-read screen."
@@ -107,7 +110,8 @@ step3_p: "Give your Walk activity a <strong>1-field</strong> data screen and cho
 guide_h: "Step-by-step for your watch"
 guide_p: "Pick your model for the exact menus to tap through."
 guide_pick: "Your watch"
-guide_easiest: "Easiest"
+guide_prompt: "Choose your watch"
+guide_result: "These are the steps for your %watch%."
 
 faq_eyebrow: "FAQ"
 faq_title: "Questions, answered."

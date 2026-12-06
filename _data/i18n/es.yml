@@ -99,7 +99,8 @@ step3_p: "Dale a tu actividad Caminar una pantalla de datos de <strong>1 campo</
 guide_h: "Paso a paso para tu reloj"
 guide_p: "Elige tu modelo para ver los menús exactos."
 guide_pick: "Tu reloj"
-guide_easiest: "Lo más fácil"
+guide_prompt: "Elige tu reloj"
+guide_result: "Estos son los pasos para tu %watch%."
 
 faq_eyebrow: "Preguntas"
 faq_title: "Preguntas y respuestas."
@@ -135,76 +136,6 @@ byline: 'Diseñado y creado por <a href="https://wwarby.com" target="_blank" rel
 license: 'Código abierto con licencia MIT en <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Código e ideas inspirados en <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> de kpaumann y <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> de rgergely.'
 credits_icons: 'Iconos de <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> e icono de llama de <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, de <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
-
-install_md: |
-  <a name="install-phone-app"></a>
-  #### Con la aplicación Garmin Connect
-  *Funciona en relojes compatibles con los ajustes en tiempo real, como fēnix 7/8/9, epix 2, Enduro 2/3/4, Forerunner 165/170/255/265/570/955/965/970, Venu 3/4/X1, vívoactive 5/6, Instinct 3 AMOLED, Approach S50/S70/S72, MARQ (Gen 2 & 3), D2 Mach 1/2 y Descent G2/Mk3.*
-
-  1. Abre la aplicación **Garmin Connect** en tu teléfono.
-  2. Toca el icono de tu reloj arriba (o **Más** → **Dispositivos Garmin** → tu reloj).
-  3. Selecciona **Actividades y aplicaciones** → **Caminar** → **Pantallas de datos**.
-  4. Toca **Añadir pantalla de datos** (o elige una existente) y elige un diseño de **1 campo**.
-  5. Toca el campo de datos, elige **Campos de Connect IQ** y selecciona **Walker**.
-  6. Si quieres, mueve la pantalla al principio para que Walker aparezca primero al empezar a caminar. Los cambios se sincronizan solos.
-
-  <a name="install-modern-5button"></a>
-  #### fēnix 8 / 9, Enduro 3 / 4, Forerunner 570 / 970, MARQ (Gen 3), D2 Mach 2
-  1. Desde la esfera, pulsa **START/STOP** (botón superior derecho).
-  2. Selecciona **Actividades** → **Caminar**.
-  3. Desplázate hacia abajo y selecciona **Configuración de Caminar** → **Pantallas de datos**.
-  4. Ve a **Añadir nueva** → **Datos personalizados** (o elige una pantalla existente → **Editar**).
-  5. Elige el diseño de **1 campo**, selecciona **Campos de Connect IQ** y elige **Walker**.
-  6. Opcional: selecciona **Reordenar** y mueve Walker al principio de la lista para que se muestre primero.
-
-  <a name="install-classic-5button"></a>
-  #### fēnix 5 / 6 / 7, epix 2, Enduro 1–2, Forerunner 55 / 70 / 165 / 170 / 245 / 255 / 265 / 645 / 745 / 935 / 945 / 955 / 965, Instinct 3 AMOLED, MARQ 1–2, Descent, D2
-  1. Desde la esfera, mantén pulsado **UP / MENU** (botón central izquierdo).
-  2. Selecciona **Actividades y aplicaciones** → **Caminar** → **Configuración de Caminar** → **Pantallas de datos**.
-     *(En algunos modelos también puedes pulsar **START/STOP**, resaltar **Caminar** y mantener pulsado **UP / MENU** → **Configuración de Caminar**.)*
-  3. Ve a **Añadir nueva** → **Datos personalizados** (o edita una pantalla existente).
-  4. Elige el diseño de **1 campo** y luego **Campos de Connect IQ** → **Walker**.
-  5. Opcional: selecciona la pantalla de Walker → **Reordenar**, muévela arriba y pulsa **START/STOP** para confirmar.
-
-  <a name="install-venu4-va6"></a>
-  #### Venu 4, Venu X1, vívoactive 6
-  1. Desde la esfera, desliza a la izquierda (o pulsa el botón superior derecho) y selecciona **Actividades**.
-  2. Selecciona **Caminar** y desplázate hasta **Configuración de Caminar** → **Pantallas de datos**.
-  3. Elige una pantalla existente (o **Añadir nueva**), pon **Diseño** en **1 campo** y toca el campo de datos.
-  4. Ve a **Connect IQ** y selecciona **Walker**.
-
-  <a name="install-venu2-3-va5"></a>
-  #### Venu 2 / 3, vívoactive 5, Approach S50 / S70 / S72
-  1. Pulsa el botón de acción superior derecho y selecciona **Caminar**.
-  2. Desliza hacia arriba (o toca el icono de ajustes/menú) para abrir **Configuración de Caminar** → **Pantallas de datos**.
-  3. Elige una pantalla (o **Añadir nueva**), pon **Diseño** en **1 campo** y elige **Editar campos de datos**.
-  4. Toca el campo de datos, ve a **Connect IQ** y selecciona **Walker**.
-
-  <a name="install-venusq"></a>
-  #### Venu, Venu Sq, Venu Sq 2
-  1. Mantén pulsado el botón inferior.
-  2. Selecciona **Configuración** (rueda dentada) → **Actividades y aplicaciones** → **Caminar** → **Configuración de Caminar** → **Pantallas de datos**.
-  3. Elige una pantalla, pon **Diseño** en **1 campo** y abre **Campos de datos** → **Connect IQ** → **Walker**.
-
-  <a name="install-va3"></a>
-  <a name="othermodels"></a>
-  #### vívoactive 3
-  *(Pasos comprobados por la comunidad, gracias a Tom)*
-  1. Pulsa el botón lateral para abrir la lista de actividades, desplázate hasta **Caminar** y tócala.
-  2. Toca **Configuración** → **Pantallas de datos**.
-  3. Toca **Diseño**, desplázate hasta **1 campo** y tócalo.
-  4. Selecciona **Pantalla 1** → **Editar campos de datos** y toca el campo en pantalla.
-  5. Ve a **Connect IQ** y toca **Walker**.
-
-  <a name="install-va4"></a>
-  #### vívoactive 4 / 4S
-  *(Pasos comprobados por la comunidad, gracias a Gary)*
-  1. Abre la lista de actividades y mantén pulsado el botón inferior.
-  2. Selecciona **Administrar aplicaciones** → **Caminar** → **Configuración de Caminar** → **Pantallas de datos**.
-  3. Selecciona **Pantalla 1** → **Diseño**, desliza hasta **1 campo de datos** y toca para confirmar.
-  4. Toca **Editar campos de datos**, toca el campo y selecciona **Campos de Connect IQ** → **Walker**.
-
-  > **Consejo:** el nombre exacto de los menús puede variar un poco con las actualizaciones de software de Garmin. Si te atascas, consulta el manual oficial de Garmin de tu reloj en *«Personalizar las pantallas de datos»*, o [escríbeme](#contact).
 
 faq:
   - q: "He instalado Walker, pero no lo encuentro en el reloj. ¿Dónde está?"
