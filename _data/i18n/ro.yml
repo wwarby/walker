@@ -137,6 +137,130 @@ license: 'Open source sub licența MIT la <a href="https://github.com/wwarby/wal
 credits_code: 'Cod și idei inspirate de <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> de kpaumann și <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> de rgergely.'
 credits_icons: 'Pictograme de <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, pictograma flăcării de <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, de pe <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 și 7, epix (Gen 2), Enduro și Enduro 2, Forerunner 745, 945 LTE, 955 și 965, MARQ (prima generație și Gen 2), D2 Mach 1, Descent G2, Mk2 și Mk3, Instinct 3 AMOLED, quatix 6 și 7, tactix Delta și 7
+  1. De pe cadran, ține apăsat **MENU**, butonul din mijloc din stânga.
+  2. Selectează **Activități și aplicații**, apoi **Mers pe jos** (sau **Drumeție**).
+  3. Selectează **Setări Mers pe jos** › **Ecrane de date**.
+  4. Selectează un ecran de modificat sau **Adăugare nou** pentru a adăuga unul.
+  5. Selectează **Aspect** și alege aspectul cu un singur câmp.
+  6. Selectează **Câmpuri de date**, selectează câmpul, apoi alege **Connect IQ** › **Walker**.
+  7. Ca să vezi Walker primul la pornire, selectează din nou ecranul, alege **Reordonare** și mută-l sus de tot.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus și Chronos, D2 Charlie și Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. De pe cadran, ține apăsat **MENU**, butonul din mijloc din stânga.
+  2. Selectează **Setări** › **Activități și aplicații**, apoi **Mers pe jos** (sau **Drumeție**).
+  3. Selectează **Setări Mers pe jos** › **Ecrane de date**.
+  4. Selectează un ecran de modificat sau **Adăugare nou** pentru a adăuga unul.
+  5. Selectează **Aspect** și alege aspectul cu un singur câmp.
+  6. Selectează câmpul (pe unele ceasuri, mai întâi **Câmpuri de date**), apoi alege **Connect IQ** › **Walker**.
+  7. Ca să vezi Walker primul la pornire, selectează din nou ecranul, alege **Reordonare** și mută-l sus de tot.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 și 265
+  1. De pe cadran, ține apăsat **UP**, butonul din mijloc din stânga.
+  2. Selectează **Activități și aplicații** (pe Forerunner 55, 245 și 245 Music, selectează mai întâi **Setări**), apoi **Mers pe jos**.
+  3. Selectează **Setări Mers pe jos** › **Ecrane de date**.
+  4. Selectează un ecran de modificat sau **Adăugare nou** pentru a adăuga unul.
+  5. Selectează **Aspect** și alege aspectul cu un singur câmp.
+  6. Selectează **Câmpuri de date**, selectează câmpul, apoi alege **Connect IQ** › **Walker**.
+  7. Ca să vezi Walker primul la pornire, selectează din nou ecranul, alege **Reordonare** și mută-l sus de tot.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 și 935
+  1. De pe cadran, apasă **START**, butonul de sus din dreapta, și selectează **Mers pe jos**.
+  2. Ține apăsat **UP**, butonul din mijloc din stânga, și selectează **Setări Mers pe jos** › **Ecrane de date**.
+  3. Selectează un ecran de modificat sau **Adăugare nou** pentru a adăuga unul.
+  4. Selectează **Aspect** și alege aspectul cu un singur câmp.
+  5. Selectează câmpul (pe unele ceasuri, mai întâi **Câmpuri de date**), apoi alege **Connect IQ** › **Walker**.
+  6. Ca să vezi Walker primul la pornire, selectează din nou ecranul, alege **Reordonare** și mută-l sus de tot.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 și 9, fēnix E, Enduro 3 și 4, Forerunner 70, 170, 570 și 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. De pe cadran, apasă butonul de sus din dreapta.
+  2. Selectează **Activități**, apoi **Mers pe jos** (sau **Drumeție**).
+  3. Derulează în jos și selectează **Setări Mers pe jos** › **Ecrane de date**.
+  4. Derulează până la un ecran și selectează pictograma de editare (creion) sau **Adăugare nou** pentru a adăuga unul.
+  5. Selectează **Aspect** și alege aspectul cu un singur câmp.
+  6. Selectează **Câmpuri de date**, selectează câmpul, apoi alege **Connect IQ** › **Walker**.
+  7. Ca să vezi Walker primul la pornire, alege **Reordonare** și mută ecranul sus de tot.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. De pe cadran, glisează spre stânga și selectează **Activități** (pe Approach S72, pictograma pentru mai multe activități), apoi **Mers pe jos**.
+  2. Derulează în jos și selectează **Setări Mers pe jos** › **Ecrane de date**.
+  3. Derulează până la un ecran și glisează spre stânga. Selectează **Aspect** și alege aspectul cu un singur câmp sau **Adăugare nou** pentru a adăuga un ecran.
+  4. Atinge câmpul de date, alege **Connect IQ** și selectează **Walker**.
+  5. Ca să vezi Walker primul la pornire, glisează spre stânga pe ecran, alege **Reordonare** și mută-l sus de tot.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 și 3S, vívoactive 5
+  1. De pe cadran, apasă **A**, butonul de sus din dreapta, și selectează **Mers pe jos**.
+  2. Selectează pictograma de meniu, apoi **Setări Mers pe jos** › **Ecrane de date**.
+  3. Selectează un ecran, selectează **Aspect** și alege aspectul cu un singur câmp.
+  4. Selectează **Editare câmpuri de date**, atinge câmpul, apoi alege **Connect IQ** › **Walker**.
+  5. Dacă ecranul este dezactivat, activează-i comutatorul din lista **Ecrane de date**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 și Venu Sq (toate versiunile), vívoactive 4, D2 Air și Air X10, Legacy Hero și Legacy Saga
+  1. De pe cadran, ține apăsat **B**, butonul de jos.
+  2. Selectează **Setări** › **Activități și aplicații** › **Mers pe jos** › **Setări Mers pe jos** › **Ecrane de date**.
+  3. Selectează un ecran, selectează **Aspect** și alege aspectul cu un singur câmp.
+  4. Selectează **Editare câmpuri de date**, atinge câmpul, apoi alege **Connect IQ** › **Walker**.
+  5. Dacă ecranul este dezactivat, activează-i comutatorul din lista **Ecrane de date**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. De pe cadran, apasă butonul pentru a deschide activitățile și selectează **Mers pe jos**.
+  2. Selectează **Setări** › **Ecrane de date**.
+  3. Selectează **Aspect** și alege aspectul cu un singur câmp.
+  4. Selectează ecranul, selectează **Editare câmpuri de date**, atinge câmpul, apoi alege **Connect IQ** › **Walker**.
+  5. Dacă ecranul este dezactivat, activează-i comutatorul din lista **Ecrane de date**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. De pe cadran, apasă butonul de sus, selectează pictograma pentru mai multe activități, apoi **Mers pe jos**.
+  2. Selectează pictograma de setări, apoi **Setări Mers pe jos** › **Ecrane de date**.
+  3. Selectează un ecran, selectează **Aspect** și alege aspectul cu un singur câmp.
+  4. Selectează **Editare câmpuri de date**, atinge câmpul, apoi alege **Connect IQ** › **Walker**.
+  5. Dacă ecranul este dezactivat, activează-i comutatorul din lista **Ecrane de date**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. De pe cadran, selectează pictograma de meniu, apoi **Setări** › **Aplicații și activități**.
+  2. Selectează **Mers pe jos** (sau altă activitate), apoi setările ei › **Câmpuri de date**.
+  3. Selectează un ecran, selectează **Aspect** și alege aspectul cu un singur câmp.
+  4. Selectează **Editare câmpuri de date**, atinge câmpul, apoi alege **Connect IQ** › **Walker**.
+  5. Dacă ecranul este dezactivat, activează-i comutatorul.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. De pe cadran, apasă butonul de acțiune, selectează pictograma pentru mai multe activități, apoi **Mers pe jos**.
+  2. Selectează **Setări** › **Ecrane de date**.
+  3. Selectează **Aspect** și alege aspectul cu un singur câmp.
+  4. Selectează ecranul, selectează **Editare câmpuri de date**, atinge câmpul, apoi alege **Connect IQ** › **Walker**.
+  5. Dacă ecranul este dezactivat, activează-i comutatorul.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. De pe cadran, apasă butonul de acțiune (dreapta sus), selectează pictograma pentru mai multe activități, apoi **Mers pe jos**.
+  2. Selectează pictograma de setări, apoi **Setări Mers pe jos** › **Ecrane de date**.
+  3. Glisează până la un ecran și apasă butonul de acțiune. Selectează **Aspect** și alege aspectul cu un singur câmp sau **Adăugare nou** pentru a adăuga un ecran.
+  4. Selectează câmpul, apoi alege **Connect IQ** › **Walker**.
+  5. Ca să vezi Walker primul la pornire, alege **Reordonare** și mută ecranul sus de tot.
+
+  <a name="install-phone-app"></a>
+  Pe multe ceasuri mai noi poți edita ecranele de date și din telefon, în aplicația **Garmin Connect**, la setările de activitate ale ceasului. Ce oferă aplicația depinde de ceas, așa că pașii de mai sus sunt calea sigură.
+
+  > **Sfat:** acești pași provin din manualul de utilizare Garmin al fiecărui ceas (*Personalizarea ecranelor de date*), verificat în decembrie 2026. Numele meniurilor se pot schimba puțin odată cu actualizările ceasului. Dacă te blochezi, [scrie-mi](#contact).
+
 faq:
   - q: "Am instalat Walker, dar nu-l găsesc pe ceas. Unde e?"
     a: "Walker este un **câmp de date**, nu o aplicație separată sau un cadran. Apare doar după ce îl adaugi pe un ecran de date cu 1 câmp într-o activitate precum **Mers**. Vezi [instrucțiunile de instalare](#installation) de mai sus."

@@ -138,6 +138,130 @@ license: 'Mã nguồn mở theo giấy phép MIT tại <a href="https://github.c
 credits_code: 'Mã và ý tưởng lấy cảm hứng từ <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> của kpaumann và <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> của rgergely.'
 credits_icons: 'Biểu tượng của <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, biểu tượng ngọn lửa của <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, từ <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 và 7, epix (Gen 2), Enduro và Enduro 2, Forerunner 745, 945 LTE, 955 và 965, MARQ (thế hệ đầu và Gen 2), D2 Mach 1, Descent G2, Mk2 và Mk3, Instinct 3 AMOLED, quatix 6 và 7, tactix Delta và 7
+  1. Từ mặt đồng hồ, giữ **MENU**, nút giữa bên trái.
+  2. Chọn **Hoạt động & ứng dụng**, rồi **Đi bộ** (hoặc **Leo núi**).
+  3. Chọn **Cài đặt đi bộ** › **Màn hình dữ liệu**.
+  4. Chọn một màn hình để thay đổi, hoặc **Thêm mới** để thêm màn hình.
+  5. Chọn **Bố cục** rồi chọn bố cục một trường.
+  6. Chọn **Trường dữ liệu**, chọn trường, rồi chọn **Connect IQ** › **Walker**.
+  7. Để thấy Walker đầu tiên khi bắt đầu, chọn lại màn hình, chọn **Sắp xếp lại** và đưa nó lên đầu.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus và Chronos, D2 Charlie và Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Từ mặt đồng hồ, giữ **MENU**, nút giữa bên trái.
+  2. Chọn **Cài đặt** › **Hoạt động & ứng dụng**, rồi **Đi bộ** (hoặc **Leo núi**).
+  3. Chọn **Cài đặt đi bộ** › **Màn hình dữ liệu**.
+  4. Chọn một màn hình để thay đổi, hoặc **Thêm mới** để thêm màn hình.
+  5. Chọn **Bố cục** rồi chọn bố cục một trường.
+  6. Chọn trường (trên một số đồng hồ, chọn **Trường dữ liệu** trước), rồi chọn **Connect IQ** › **Walker**.
+  7. Để thấy Walker đầu tiên khi bắt đầu, chọn lại màn hình, chọn **Sắp xếp lại** và đưa nó lên đầu.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 và 265
+  1. Từ mặt đồng hồ, giữ **UP**, nút giữa bên trái.
+  2. Chọn **Hoạt động & ứng dụng** (trên Forerunner 55, 245 và 245 Music, chọn **Cài đặt** trước), rồi **Đi bộ**.
+  3. Chọn **Cài đặt đi bộ** › **Màn hình dữ liệu**.
+  4. Chọn một màn hình để thay đổi, hoặc **Thêm mới** để thêm màn hình.
+  5. Chọn **Bố cục** rồi chọn bố cục một trường.
+  6. Chọn **Trường dữ liệu**, chọn trường, rồi chọn **Connect IQ** › **Walker**.
+  7. Để thấy Walker đầu tiên khi bắt đầu, chọn lại màn hình, chọn **Sắp xếp lại** và đưa nó lên đầu.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 và 935
+  1. Từ mặt đồng hồ, nhấn **START**, nút trên bên phải, rồi chọn **Đi bộ**.
+  2. Giữ **UP**, nút giữa bên trái, rồi chọn **Cài đặt đi bộ** › **Màn hình dữ liệu**.
+  3. Chọn một màn hình để thay đổi, hoặc **Thêm mới** để thêm màn hình.
+  4. Chọn **Bố cục** rồi chọn bố cục một trường.
+  5. Chọn trường (trên một số đồng hồ, chọn **Trường dữ liệu** trước), rồi chọn **Connect IQ** › **Walker**.
+  6. Để thấy Walker đầu tiên khi bắt đầu, chọn lại màn hình, chọn **Sắp xếp lại** và đưa nó lên đầu.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 và 9, fēnix E, Enduro 3 và 4, Forerunner 70, 170, 570 và 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Từ mặt đồng hồ, nhấn nút trên bên phải.
+  2. Chọn **Hoạt động**, rồi **Đi bộ** (hoặc **Leo núi**).
+  3. Cuộn xuống và chọn **Cài đặt đi bộ** › **Màn hình dữ liệu**.
+  4. Cuộn đến một màn hình và chọn biểu tượng sửa (bút chì), hoặc chọn **Thêm mới** để thêm màn hình.
+  5. Chọn **Bố cục** rồi chọn bố cục một trường.
+  6. Chọn **Trường dữ liệu**, chọn trường, rồi chọn **Connect IQ** › **Walker**.
+  7. Để thấy Walker đầu tiên khi bắt đầu, chọn **Sắp xếp lại** và đưa màn hình lên đầu.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Từ mặt đồng hồ, vuốt sang trái và chọn **Hoạt động** (trên Approach S72, biểu tượng thêm hoạt động), rồi **Đi bộ**.
+  2. Cuộn xuống và chọn **Cài đặt đi bộ** › **Màn hình dữ liệu**.
+  3. Cuộn đến một màn hình và vuốt sang trái. Chọn **Bố cục** rồi chọn bố cục một trường, hoặc **Thêm mới** để thêm màn hình.
+  4. Chạm vào trường dữ liệu, chọn **Connect IQ**, rồi chọn **Walker**.
+  5. Để thấy Walker đầu tiên khi bắt đầu, vuốt sang trái trên màn hình, chọn **Sắp xếp lại** và đưa nó lên đầu.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 và 3S, vívoactive 5
+  1. Từ mặt đồng hồ, nhấn **A**, nút trên bên phải, rồi chọn **Đi bộ**.
+  2. Chọn biểu tượng menu, rồi **Cài đặt đi bộ** › **Màn hình dữ liệu**.
+  3. Chọn một màn hình, chọn **Bố cục**, rồi chọn bố cục một trường.
+  4. Chọn **Sửa trường dữ liệu**, chạm vào trường, rồi chọn **Connect IQ** › **Walker**.
+  5. Nếu màn hình đang tắt, bật công tắc của nó trong danh sách **Màn hình dữ liệu**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 và Venu Sq (mọi phiên bản), vívoactive 4, D2 Air và Air X10, Legacy Hero và Legacy Saga
+  1. Từ mặt đồng hồ, giữ **B**, nút dưới.
+  2. Chọn **Cài đặt** › **Hoạt động & ứng dụng** › **Đi bộ** › **Cài đặt đi bộ** › **Màn hình dữ liệu**.
+  3. Chọn một màn hình, chọn **Bố cục**, rồi chọn bố cục một trường.
+  4. Chọn **Sửa trường dữ liệu**, chạm vào trường, rồi chọn **Connect IQ** › **Walker**.
+  5. Nếu màn hình đang tắt, bật công tắc của nó trong danh sách **Màn hình dữ liệu**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Từ mặt đồng hồ, nhấn nút để mở danh sách hoạt động, rồi chọn **Đi bộ**.
+  2. Chọn **Cài đặt** › **Màn hình dữ liệu**.
+  3. Chọn **Bố cục** rồi chọn bố cục một trường.
+  4. Chọn màn hình, chọn **Sửa trường dữ liệu**, chạm vào trường, rồi chọn **Connect IQ** › **Walker**.
+  5. Nếu màn hình đang tắt, bật công tắc của nó trong danh sách **Màn hình dữ liệu**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Từ mặt đồng hồ, nhấn nút trên, chọn biểu tượng thêm hoạt động, rồi **Đi bộ**.
+  2. Chọn biểu tượng cài đặt, rồi **Cài đặt đi bộ** › **Màn hình dữ liệu**.
+  3. Chọn một màn hình, chọn **Bố cục**, rồi chọn bố cục một trường.
+  4. Chọn **Sửa trường dữ liệu**, chạm vào trường, rồi chọn **Connect IQ** › **Walker**.
+  5. Nếu màn hình đang tắt, bật công tắc của nó trong danh sách **Màn hình dữ liệu**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Từ mặt đồng hồ, chọn biểu tượng menu, rồi **Cài đặt** › **Ứng dụng & hoạt động**.
+  2. Chọn **Đi bộ** (hoặc hoạt động khác), rồi cài đặt của nó › **Trường dữ liệu**.
+  3. Chọn một màn hình, chọn **Bố cục**, rồi chọn bố cục một trường.
+  4. Chọn **Sửa trường dữ liệu**, chạm vào trường, rồi chọn **Connect IQ** › **Walker**.
+  5. Nếu màn hình đang tắt, bật công tắc của nó.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Từ mặt đồng hồ, nhấn nút hành động, chọn biểu tượng thêm hoạt động, rồi **Đi bộ**.
+  2. Chọn **Cài đặt** › **Màn hình dữ liệu**.
+  3. Chọn **Bố cục** rồi chọn bố cục một trường.
+  4. Chọn màn hình, chọn **Sửa trường dữ liệu**, chạm vào trường, rồi chọn **Connect IQ** › **Walker**.
+  5. Nếu màn hình đang tắt, bật công tắc của nó.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Từ mặt đồng hồ, nhấn nút hành động (trên bên phải), chọn biểu tượng thêm hoạt động, rồi **Đi bộ**.
+  2. Chọn biểu tượng cài đặt, rồi **Cài đặt đi bộ** › **Màn hình dữ liệu**.
+  3. Vuốt đến một màn hình và nhấn nút hành động. Chọn **Bố cục** rồi chọn bố cục một trường, hoặc **Thêm mới** để thêm màn hình.
+  4. Chọn trường, rồi chọn **Connect IQ** › **Walker**.
+  5. Để thấy Walker đầu tiên khi bắt đầu, chọn **Sắp xếp lại** và đưa màn hình lên đầu.
+
+  <a name="install-phone-app"></a>
+  Trên nhiều đồng hồ mới hơn, bạn cũng có thể sửa màn hình dữ liệu từ điện thoại, trong ứng dụng **Garmin Connect** ở phần cài đặt hoạt động của đồng hồ. Những gì ứng dụng cung cấp tùy vào đồng hồ, nên các bước ở trên là cách chắc chắn.
+
+  > **Mẹo:** các bước này lấy từ hướng dẫn sử dụng Garmin của từng đồng hồ (*Tùy chỉnh màn hình dữ liệu*), kiểm tra vào tháng 12 năm 2026. Tên menu có thể thay đổi đôi chút sau khi cập nhật đồng hồ. Nếu gặp khó khăn, [liên hệ với tôi](#contact).
+
 faq:
   - q: "Tôi đã cài Walker nhưng không thấy trên đồng hồ. Nó ở đâu?"
     a: "Walker là **trường dữ liệu**, không phải ứng dụng hay mặt đồng hồ riêng. Nó chỉ xuất hiện khi bạn thêm vào màn hình dữ liệu 1 trường trong một hoạt động như **Đi bộ**. Xem [hướng dẫn cài đặt](#installation) ở trên."

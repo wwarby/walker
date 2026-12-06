@@ -137,6 +137,130 @@ license: 'Odprta koda z licenco MIT na <a href="https://github.com/wwarby/walker
 credits_code: 'Koda in ideje po zgledu projektov <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> avtorja kpaumann in <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> avtorja rgergely.'
 credits_icons: 'Ikone: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, ikona plamena: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, z <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 in 7, epix (Gen 2), Enduro in Enduro 2, Forerunner 745, 945 LTE, 955 in 965, MARQ (prva generacija in Gen 2), D2 Mach 1, Descent G2, Mk2 in Mk3, Instinct 3 AMOLED, quatix 6 in 7, tactix Delta in 7
+  1. Na številčnici pridržite **MENU**, srednji gumb na levi.
+  2. Izberite **Dejavnosti in aplikacije**, nato **Hoja** (ali **Pohodništvo**).
+  3. Izberite **Nastavitve hoje** › **Podatkovni zasloni**.
+  4. Izberite zaslon, ki ga želite spremeniti, ali **Dodaj novo**, da dodate novega.
+  5. Izberite **Postavitev** in postavitev z enim poljem.
+  6. Izberite **Podatkovna polja**, izberite polje, nato **Connect IQ** › **Walker**.
+  7. Če želite Walker videti prvega ob začetku, znova izberite zaslon, izberite **Spremeni vrstni red** in ga premaknite na vrh.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus in Chronos, D2 Charlie in Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Na številčnici pridržite **MENU**, srednji gumb na levi.
+  2. Izberite **Nastavitve** › **Dejavnosti in aplikacije**, nato **Hoja** (ali **Pohodništvo**).
+  3. Izberite **Nastavitve hoje** › **Podatkovni zasloni**.
+  4. Izberite zaslon, ki ga želite spremeniti, ali **Dodaj novo**, da dodate novega.
+  5. Izberite **Postavitev** in postavitev z enim poljem.
+  6. Izberite polje (pri nekaterih urah najprej **Podatkovna polja**), nato **Connect IQ** › **Walker**.
+  7. Če želite Walker videti prvega ob začetku, znova izberite zaslon, izberite **Spremeni vrstni red** in ga premaknite na vrh.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 in 265
+  1. Na številčnici pridržite **UP**, srednji gumb na levi.
+  2. Izberite **Dejavnosti in aplikacije** (pri Forerunner 55, 245 in 245 Music najprej izberite **Nastavitve**), nato **Hoja**.
+  3. Izberite **Nastavitve hoje** › **Podatkovni zasloni**.
+  4. Izberite zaslon, ki ga želite spremeniti, ali **Dodaj novo**, da dodate novega.
+  5. Izberite **Postavitev** in postavitev z enim poljem.
+  6. Izberite **Podatkovna polja**, izberite polje, nato **Connect IQ** › **Walker**.
+  7. Če želite Walker videti prvega ob začetku, znova izberite zaslon, izberite **Spremeni vrstni red** in ga premaknite na vrh.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 in 935
+  1. Na številčnici pritisnite **START**, zgornji gumb na desni, in izberite **Hoja**.
+  2. Pridržite **UP**, srednji gumb na levi, in izberite **Nastavitve hoje** › **Podatkovni zasloni**.
+  3. Izberite zaslon, ki ga želite spremeniti, ali **Dodaj novo**, da dodate novega.
+  4. Izberite **Postavitev** in postavitev z enim poljem.
+  5. Izberite polje (pri nekaterih urah najprej **Podatkovna polja**), nato **Connect IQ** › **Walker**.
+  6. Če želite Walker videti prvega ob začetku, znova izberite zaslon, izberite **Spremeni vrstni red** in ga premaknite na vrh.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 in 9, fēnix E, Enduro 3 in 4, Forerunner 70, 170, 570 in 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Na številčnici pritisnite zgornji gumb na desni.
+  2. Izberite **Dejavnosti**, nato **Hoja** (ali **Pohodništvo**).
+  3. Pomaknite se navzdol in izberite **Nastavitve hoje** › **Podatkovni zasloni**.
+  4. Pomaknite se do zaslona in izberite ikono za urejanje (svinčnik) ali **Dodaj novo**, da dodate novega.
+  5. Izberite **Postavitev** in postavitev z enim poljem.
+  6. Izberite **Podatkovna polja**, izberite polje, nato **Connect IQ** › **Walker**.
+  7. Če želite Walker videti prvega ob začetku, izberite **Spremeni vrstni red** in premaknite zaslon na vrh.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Na številčnici podrsajte levo in izberite **Dejavnosti** (pri Approach S72 ikono več dejavnosti), nato **Hoja**.
+  2. Pomaknite se navzdol in izberite **Nastavitve hoje** › **Podatkovni zasloni**.
+  3. Pomaknite se do zaslona in podrsajte levo. Izberite **Postavitev** in postavitev z enim poljem ali **Dodaj novo**, da dodate zaslon.
+  4. Tapnite podatkovno polje, izberite **Connect IQ** in nato **Walker**.
+  5. Če želite Walker videti prvega ob začetku, na zaslonu podrsajte levo, izberite **Spremeni vrstni red** in ga premaknite na vrh.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 in 3S, vívoactive 5
+  1. Na številčnici pritisnite **A**, zgornji gumb na desni, in izberite **Hoja**.
+  2. Izberite ikono menija, nato **Nastavitve hoje** › **Podatkovni zasloni**.
+  3. Izberite zaslon, izberite **Postavitev** in postavitev z enim poljem.
+  4. Izberite **Uredi podatkovna polja**, tapnite polje, nato izberite **Connect IQ** › **Walker**.
+  5. Če je zaslon izklopljen, vklopite njegovo stikalo na seznamu **Podatkovni zasloni**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 in Venu Sq (vse različice), vívoactive 4, D2 Air in Air X10, Legacy Hero in Legacy Saga
+  1. Na številčnici pridržite **B**, spodnji gumb.
+  2. Izberite **Nastavitve** › **Dejavnosti in aplikacije** › **Hoja** › **Nastavitve hoje** › **Podatkovni zasloni**.
+  3. Izberite zaslon, izberite **Postavitev** in postavitev z enim poljem.
+  4. Izberite **Uredi podatkovna polja**, tapnite polje, nato izberite **Connect IQ** › **Walker**.
+  5. Če je zaslon izklopljen, vklopite njegovo stikalo na seznamu **Podatkovni zasloni**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Na številčnici pritisnite gumb, da odprete dejavnosti, in izberite **Hoja**.
+  2. Izberite **Nastavitve** › **Podatkovni zasloni**.
+  3. Izberite **Postavitev** in postavitev z enim poljem.
+  4. Izberite zaslon, izberite **Uredi podatkovna polja**, tapnite polje, nato izberite **Connect IQ** › **Walker**.
+  5. Če je zaslon izklopljen, vklopite njegovo stikalo na seznamu **Podatkovni zasloni**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Na številčnici pritisnite zgornji gumb, izberite ikono več dejavnosti, nato **Hoja**.
+  2. Izberite ikono nastavitev, nato **Nastavitve hoje** › **Podatkovni zasloni**.
+  3. Izberite zaslon, izberite **Postavitev** in postavitev z enim poljem.
+  4. Izberite **Uredi podatkovna polja**, tapnite polje, nato izberite **Connect IQ** › **Walker**.
+  5. Če je zaslon izklopljen, vklopite njegovo stikalo na seznamu **Podatkovni zasloni**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Na številčnici izberite ikono menija, nato **Nastavitve** › **Aplikacije in dejavnosti**.
+  2. Izberite **Hoja** (ali drugo dejavnost), nato njene nastavitve › **Podatkovna polja**.
+  3. Izberite zaslon, izberite **Postavitev** in postavitev z enim poljem.
+  4. Izberite **Uredi podatkovna polja**, tapnite polje, nato izberite **Connect IQ** › **Walker**.
+  5. Če je zaslon izklopljen, vklopite njegovo stikalo.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Na številčnici pritisnite gumb za dejanje, izberite ikono več dejavnosti, nato **Hoja**.
+  2. Izberite **Nastavitve** › **Podatkovni zasloni**.
+  3. Izberite **Postavitev** in postavitev z enim poljem.
+  4. Izberite zaslon, izberite **Uredi podatkovna polja**, tapnite polje, nato izberite **Connect IQ** › **Walker**.
+  5. Če je zaslon izklopljen, vklopite njegovo stikalo.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Na številčnici pritisnite gumb za dejanje (zgoraj desno), izberite ikono več dejavnosti, nato **Hoja**.
+  2. Izberite ikono nastavitev, nato **Nastavitve hoje** › **Podatkovni zasloni**.
+  3. Podrsajte do zaslona in pritisnite gumb za dejanje. Izberite **Postavitev** in postavitev z enim poljem ali **Dodaj novo**, da dodate zaslon.
+  4. Izberite polje, nato **Connect IQ** › **Walker**.
+  5. Če želite Walker videti prvega ob začetku, izberite **Spremeni vrstni red** in premaknite zaslon na vrh.
+
+  <a name="install-phone-app"></a>
+  Pri mnogih novejših urah lahko podatkovne zaslone urejate tudi v telefonu, v aplikaciji **Garmin Connect** pod nastavitvami dejavnosti ure. Kaj aplikacija ponuja, je odvisno od ure, zato so zgornji koraki zanesljiva pot.
+
+  > **Namig:** ti koraki so iz Garminovega uporabniškega priročnika za posamezno uro (*Prilagajanje podatkovnih zaslonov*), preverjeno decembra 2026. Imena menijev se lahko s posodobitvami ure nekoliko spremenijo. Če se zataknete, [mi pišite](#contact).
+
 faq:
   - q: "Namestil sem Walker, a ga na uri ne najdem. Kje je?"
     a: "Walker je **podatkovno polje**, ne samostojna aplikacija ali številčnica. Prikaže se šele, ko ga dodate na podatkovni zaslon z 1 poljem v dejavnosti, kot je **Hoja**. Glejte [navodila za namestitev](#installation) zgoraj."

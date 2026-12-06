@@ -137,6 +137,130 @@ license: 'Open source onder de MIT-licentie op <a href="https://github.com/wwarb
 credits_code: 'Code en ideeën geïnspireerd door <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> van kpaumann en <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> van rgergely.'
 credits_icons: 'Pictogrammen van <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> en vlampictogram van <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, via <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 en 7, epix (Gen 2), Enduro en Enduro 2, Forerunner 745, 945 LTE, 955 en 965, MARQ (eerste generatie en Gen 2), D2 Mach 1, Descent G2, Mk2 en Mk3, Instinct 3 AMOLED, quatix 6 en 7, tactix Delta en 7
+  1. Houd op de wijzerplaat **MENU** ingedrukt, de middelste knop links.
+  2. Selecteer **Activiteiten en apps** en daarna **Wandelen** (of **Hiken**).
+  3. Selecteer **Wandelen instellingen** › **Gegevensschermen**.
+  4. Selecteer een scherm om te wijzigen, of **Voeg nieuw toe** om er een toe te voegen.
+  5. Selecteer **Indeling** en kies de indeling met één veld.
+  6. Selecteer **Gegevensvelden**, selecteer het veld en kies daarna **Connect IQ** › **Walker**.
+  7. Wil je Walker als eerste zien bij de start, selecteer het scherm dan opnieuw, kies **Volgorde wijzigen** en zet het bovenaan.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus en Chronos, D2 Charlie en Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Houd op de wijzerplaat **MENU** ingedrukt, de middelste knop links.
+  2. Selecteer **Instellingen** › **Activiteiten en apps** en daarna **Wandelen** (of **Hiken**).
+  3. Selecteer **Wandelen instellingen** › **Gegevensschermen**.
+  4. Selecteer een scherm om te wijzigen, of **Voeg nieuw toe** om er een toe te voegen.
+  5. Selecteer **Indeling** en kies de indeling met één veld.
+  6. Selecteer het veld (op sommige horloges eerst **Gegevensvelden**) en kies daarna **Connect IQ** › **Walker**.
+  7. Wil je Walker als eerste zien bij de start, selecteer het scherm dan opnieuw, kies **Volgorde wijzigen** en zet het bovenaan.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 en 265
+  1. Houd op de wijzerplaat **UP** ingedrukt, de middelste knop links.
+  2. Selecteer **Activiteiten en apps** (op de Forerunner 55, 245 en 245 Music eerst **Instellingen**) en daarna **Wandelen**.
+  3. Selecteer **Wandelen instellingen** › **Gegevensschermen**.
+  4. Selecteer een scherm om te wijzigen, of **Voeg nieuw toe** om er een toe te voegen.
+  5. Selecteer **Indeling** en kies de indeling met één veld.
+  6. Selecteer **Gegevensvelden**, selecteer het veld en kies daarna **Connect IQ** › **Walker**.
+  7. Wil je Walker als eerste zien bij de start, selecteer het scherm dan opnieuw, kies **Volgorde wijzigen** en zet het bovenaan.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 en 935
+  1. Druk op de wijzerplaat op **START**, de bovenste knop rechts, en selecteer **Wandelen**.
+  2. Houd **UP** ingedrukt, de middelste knop links, en selecteer **Wandelen instellingen** › **Gegevensschermen**.
+  3. Selecteer een scherm om te wijzigen, of **Voeg nieuw toe** om er een toe te voegen.
+  4. Selecteer **Indeling** en kies de indeling met één veld.
+  5. Selecteer het veld (op sommige horloges eerst **Gegevensvelden**) en kies daarna **Connect IQ** › **Walker**.
+  6. Wil je Walker als eerste zien bij de start, selecteer het scherm dan opnieuw, kies **Volgorde wijzigen** en zet het bovenaan.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 en 9, fēnix E, Enduro 3 en 4, Forerunner 70, 170, 570 en 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Druk op de wijzerplaat op de bovenste knop rechts.
+  2. Selecteer **Activiteiten** en daarna **Wandelen** (of **Hiken**).
+  3. Scrol omlaag en selecteer **Wandelen instellingen** › **Gegevensschermen**.
+  4. Scrol naar een scherm en selecteer het bewerkpictogram (potlood), of **Voeg nieuw toe** om er een toe te voegen.
+  5. Selecteer **Indeling** en kies de indeling met één veld.
+  6. Selecteer **Gegevensvelden**, selecteer het veld en kies daarna **Connect IQ** › **Walker**.
+  7. Wil je Walker als eerste zien bij de start, kies dan **Volgorde wijzigen** en zet het scherm bovenaan.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Veeg op de wijzerplaat naar links en selecteer **Activiteiten** (op de Approach S72 het pictogram voor meer activiteiten) en daarna **Wandelen**.
+  2. Scrol omlaag en selecteer **Wandelen instellingen** › **Gegevensschermen**.
+  3. Scrol naar een scherm en veeg naar links. Selecteer **Indeling** en kies de indeling met één veld, of **Voeg nieuw toe** om een scherm toe te voegen.
+  4. Tik op het gegevensveld, kies **Connect IQ** en selecteer **Walker**.
+  5. Wil je Walker als eerste zien bij de start, veeg dan op het scherm naar links, kies **Volgorde wijzigen** en zet het bovenaan.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 en 3S, vívoactive 5
+  1. Druk op de wijzerplaat op **A**, de bovenste knop rechts, en selecteer **Wandelen**.
+  2. Selecteer het menupictogram en daarna **Wandelen instellingen** › **Gegevensschermen**.
+  3. Selecteer een scherm, selecteer **Indeling** en kies de indeling met één veld.
+  4. Selecteer **Gegevensvelden bewerken**, tik op het veld en kies daarna **Connect IQ** › **Walker**.
+  5. Staat het scherm uit, zet dan de schakelaar aan in de lijst **Gegevensschermen**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 en Venu Sq (alle versies), vívoactive 4, D2 Air en Air X10, Legacy Hero en Legacy Saga
+  1. Houd op de wijzerplaat **B** ingedrukt, de onderste knop.
+  2. Selecteer **Instellingen** › **Activiteiten en apps** › **Wandelen** › **Wandelen instellingen** › **Gegevensschermen**.
+  3. Selecteer een scherm, selecteer **Indeling** en kies de indeling met één veld.
+  4. Selecteer **Gegevensvelden bewerken**, tik op het veld en kies daarna **Connect IQ** › **Walker**.
+  5. Staat het scherm uit, zet dan de schakelaar aan in de lijst **Gegevensschermen**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Druk op de wijzerplaat op de knop om je activiteiten te openen en selecteer **Wandelen**.
+  2. Selecteer **Instellingen** › **Gegevensschermen**.
+  3. Selecteer **Indeling** en kies de indeling met één veld.
+  4. Selecteer het scherm, selecteer **Gegevensvelden bewerken**, tik op het veld en kies daarna **Connect IQ** › **Walker**.
+  5. Staat het scherm uit, zet dan de schakelaar aan in de lijst **Gegevensschermen**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Druk op de wijzerplaat op de bovenste knop, selecteer het pictogram voor meer activiteiten en daarna **Wandelen**.
+  2. Selecteer het instellingenpictogram en daarna **Wandelen instellingen** › **Gegevensschermen**.
+  3. Selecteer een scherm, selecteer **Indeling** en kies de indeling met één veld.
+  4. Selecteer **Gegevensvelden bewerken**, tik op het veld en kies daarna **Connect IQ** › **Walker**.
+  5. Staat het scherm uit, zet dan de schakelaar aan in de lijst **Gegevensschermen**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Selecteer op de wijzerplaat het menupictogram en daarna **Instellingen** › **Apps en activiteiten**.
+  2. Selecteer **Wandelen** (of een andere activiteit) en daarna de instellingen ervan › **Gegevensvelden**.
+  3. Selecteer een scherm, selecteer **Indeling** en kies de indeling met één veld.
+  4. Selecteer **Gegevensvelden bewerken**, tik op het veld en kies daarna **Connect IQ** › **Walker**.
+  5. Staat het scherm uit, zet dan de schakelaar aan.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Druk op de wijzerplaat op de actieknop, selecteer het pictogram voor meer activiteiten en daarna **Wandelen**.
+  2. Selecteer **Instellingen** › **Gegevensschermen**.
+  3. Selecteer **Indeling** en kies de indeling met één veld.
+  4. Selecteer het scherm, selecteer **Gegevensvelden bewerken**, tik op het veld en kies daarna **Connect IQ** › **Walker**.
+  5. Staat het scherm uit, zet dan de schakelaar aan.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Druk op de wijzerplaat op de actieknop (rechtsboven), selecteer het pictogram voor meer activiteiten en daarna **Wandelen**.
+  2. Selecteer het instellingenpictogram en daarna **Wandelen instellingen** › **Gegevensschermen**.
+  3. Veeg naar een scherm en druk op de actieknop. Selecteer **Indeling** en kies de indeling met één veld, of **Voeg nieuw toe** om een scherm toe te voegen.
+  4. Selecteer het veld en kies daarna **Connect IQ** › **Walker**.
+  5. Wil je Walker als eerste zien bij de start, kies dan **Volgorde wijzigen** en zet het scherm bovenaan.
+
+  <a name="install-phone-app"></a>
+  Op veel nieuwere horloges kun je gegevensschermen ook op je telefoon bewerken, in de **Garmin Connect**-app bij de activiteitsinstellingen van je horloge. Wat de app biedt hangt af van je horloge, dus de stappen hierboven werken altijd.
+
+  > **Tip:** deze stappen komen uit de Garmin-gebruikershandleiding van elk horloge (*Gegevensschermen aanpassen*), gecontroleerd in december 2026. Menunamen kunnen met horloge-updates iets veranderen. Kom je er niet uit, [neem contact op](#contact).
+
 faq:
   - q: "Ik heb Walker geïnstalleerd, maar ik kan het niet vinden op mijn horloge. Waar is het?"
     a: "Walker is een **gegevensveld**, geen losse app en geen wijzerplaat. Het verschijnt pas als je het toevoegt aan een gegevensscherm met 1 veld in een activiteit zoals **Wandelen**. Zie de [installatiegids](#installation) hierboven."

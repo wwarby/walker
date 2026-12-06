@@ -138,6 +138,130 @@ license: 'Atvērtais kods ar MIT licenci: <a href="https://github.com/wwarby/wal
 credits_code: 'Kodu un idejas iedvesmojuši projekti <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> (kpaumann) un <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> (rgergely).'
 credits_icons: 'Ikonas: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, liesmas ikona: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, no <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 un 7, epix (Gen 2), Enduro un Enduro 2, Forerunner 745, 945 LTE, 955 un 965, MARQ (pirmā paaudze un Gen 2), D2 Mach 1, Descent G2, Mk2 un Mk3, Instinct 3 AMOLED, quatix 6 un 7, tactix Delta un 7
+  1. Pulksteņa ciparnīcā turi nospiestu **MENU**, vidējo pogu kreisajā pusē.
+  2. Izvēlies **Aktivitātes un lietotnes**, pēc tam **Iešana** (vai **Pārgājiens**).
+  3. Izvēlies **Iešanas iestatījumi** › **Datu ekrāni**.
+  4. Izvēlies maināmo ekrānu vai **Pievienot jaunu**, lai pievienotu jaunu.
+  5. Izvēlies **Izkārtojums** un izkārtojumu ar vienu lauku.
+  6. Izvēlies **Datu lauki**, izvēlies lauku, pēc tam **Connect IQ** › **Walker**.
+  7. Lai startējot Walker redzētu pirmo, vēlreiz izvēlies ekrānu, izvēlies **Mainīt secību** un pārvieto to uz augšu.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus un Chronos, D2 Charlie un Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Pulksteņa ciparnīcā turi nospiestu **MENU**, vidējo pogu kreisajā pusē.
+  2. Izvēlies **Iestatījumi** › **Aktivitātes un lietotnes**, pēc tam **Iešana** (vai **Pārgājiens**).
+  3. Izvēlies **Iešanas iestatījumi** › **Datu ekrāni**.
+  4. Izvēlies maināmo ekrānu vai **Pievienot jaunu**, lai pievienotu jaunu.
+  5. Izvēlies **Izkārtojums** un izkārtojumu ar vienu lauku.
+  6. Izvēlies lauku (dažos pulksteņos vispirms **Datu lauki**), pēc tam **Connect IQ** › **Walker**.
+  7. Lai startējot Walker redzētu pirmo, vēlreiz izvēlies ekrānu, izvēlies **Mainīt secību** un pārvieto to uz augšu.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 un 265
+  1. Pulksteņa ciparnīcā turi nospiestu **UP**, vidējo pogu kreisajā pusē.
+  2. Izvēlies **Aktivitātes un lietotnes** (Forerunner 55, 245 un 245 Music vispirms izvēlies **Iestatījumi**), pēc tam **Iešana**.
+  3. Izvēlies **Iešanas iestatījumi** › **Datu ekrāni**.
+  4. Izvēlies maināmo ekrānu vai **Pievienot jaunu**, lai pievienotu jaunu.
+  5. Izvēlies **Izkārtojums** un izkārtojumu ar vienu lauku.
+  6. Izvēlies **Datu lauki**, izvēlies lauku, pēc tam **Connect IQ** › **Walker**.
+  7. Lai startējot Walker redzētu pirmo, vēlreiz izvēlies ekrānu, izvēlies **Mainīt secību** un pārvieto to uz augšu.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 un 935
+  1. Pulksteņa ciparnīcā nospied **START**, augšējo pogu labajā pusē, un izvēlies **Iešana**.
+  2. Turi nospiestu **UP**, vidējo pogu kreisajā pusē, un izvēlies **Iešanas iestatījumi** › **Datu ekrāni**.
+  3. Izvēlies maināmo ekrānu vai **Pievienot jaunu**, lai pievienotu jaunu.
+  4. Izvēlies **Izkārtojums** un izkārtojumu ar vienu lauku.
+  5. Izvēlies lauku (dažos pulksteņos vispirms **Datu lauki**), pēc tam **Connect IQ** › **Walker**.
+  6. Lai startējot Walker redzētu pirmo, vēlreiz izvēlies ekrānu, izvēlies **Mainīt secību** un pārvieto to uz augšu.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 un 9, fēnix E, Enduro 3 un 4, Forerunner 70, 170, 570 un 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Pulksteņa ciparnīcā nospied augšējo pogu labajā pusē.
+  2. Izvēlies **Aktivitātes**, pēc tam **Iešana** (vai **Pārgājiens**).
+  3. Ritini uz leju un izvēlies **Iešanas iestatījumi** › **Datu ekrāni**.
+  4. Ritini līdz ekrānam un izvēlies rediģēšanas ikonu (zīmulis) vai **Pievienot jaunu**, lai pievienotu jaunu.
+  5. Izvēlies **Izkārtojums** un izkārtojumu ar vienu lauku.
+  6. Izvēlies **Datu lauki**, izvēlies lauku, pēc tam **Connect IQ** › **Walker**.
+  7. Lai startējot Walker redzētu pirmo, izvēlies **Mainīt secību** un pārvieto ekrānu uz augšu.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Pulksteņa ciparnīcā pavelc pa kreisi un izvēlies **Aktivitātes** (Approach S72 – citu aktivitāšu ikonu), pēc tam **Iešana**.
+  2. Ritini uz leju un izvēlies **Iešanas iestatījumi** › **Datu ekrāni**.
+  3. Ritini līdz ekrānam un pavelc pa kreisi. Izvēlies **Izkārtojums** un izkārtojumu ar vienu lauku vai **Pievienot jaunu**, lai pievienotu ekrānu.
+  4. Pieskaries datu laukam, izvēlies **Connect IQ** un pēc tam **Walker**.
+  5. Lai startējot Walker redzētu pirmo, ekrānā pavelc pa kreisi, izvēlies **Mainīt secību** un pārvieto to uz augšu.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 un 3S, vívoactive 5
+  1. Pulksteņa ciparnīcā nospied **A**, augšējo pogu labajā pusē, un izvēlies **Iešana**.
+  2. Izvēlies izvēlnes ikonu, pēc tam **Iešanas iestatījumi** › **Datu ekrāni**.
+  3. Izvēlies ekrānu, izvēlies **Izkārtojums** un izkārtojumu ar vienu lauku.
+  4. Izvēlies **Rediģēt datu laukus**, pieskaries laukam, pēc tam izvēlies **Connect IQ** › **Walker**.
+  5. Ja ekrāns ir izslēgts, ieslēdz tā slēdzi sarakstā **Datu ekrāni**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 un Venu Sq (visas versijas), vívoactive 4, D2 Air un Air X10, Legacy Hero un Legacy Saga
+  1. Pulksteņa ciparnīcā turi nospiestu **B**, apakšējo pogu.
+  2. Izvēlies **Iestatījumi** › **Aktivitātes un lietotnes** › **Iešana** › **Iešanas iestatījumi** › **Datu ekrāni**.
+  3. Izvēlies ekrānu, izvēlies **Izkārtojums** un izkārtojumu ar vienu lauku.
+  4. Izvēlies **Rediģēt datu laukus**, pieskaries laukam, pēc tam izvēlies **Connect IQ** › **Walker**.
+  5. Ja ekrāns ir izslēgts, ieslēdz tā slēdzi sarakstā **Datu ekrāni**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Pulksteņa ciparnīcā nospied pogu, lai atvērtu aktivitātes, un izvēlies **Iešana**.
+  2. Izvēlies **Iestatījumi** › **Datu ekrāni**.
+  3. Izvēlies **Izkārtojums** un izkārtojumu ar vienu lauku.
+  4. Izvēlies ekrānu, izvēlies **Rediģēt datu laukus**, pieskaries laukam, pēc tam izvēlies **Connect IQ** › **Walker**.
+  5. Ja ekrāns ir izslēgts, ieslēdz tā slēdzi sarakstā **Datu ekrāni**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Pulksteņa ciparnīcā nospied augšējo pogu, izvēlies citu aktivitāšu ikonu, pēc tam **Iešana**.
+  2. Izvēlies iestatījumu ikonu, pēc tam **Iešanas iestatījumi** › **Datu ekrāni**.
+  3. Izvēlies ekrānu, izvēlies **Izkārtojums** un izkārtojumu ar vienu lauku.
+  4. Izvēlies **Rediģēt datu laukus**, pieskaries laukam, pēc tam izvēlies **Connect IQ** › **Walker**.
+  5. Ja ekrāns ir izslēgts, ieslēdz tā slēdzi sarakstā **Datu ekrāni**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Pulksteņa ciparnīcā izvēlies izvēlnes ikonu, pēc tam **Iestatījumi** › **Lietotnes un aktivitātes**.
+  2. Izvēlies **Iešana** (vai citu aktivitāti), pēc tam tās iestatījumus › **Datu lauki**.
+  3. Izvēlies ekrānu, izvēlies **Izkārtojums** un izkārtojumu ar vienu lauku.
+  4. Izvēlies **Rediģēt datu laukus**, pieskaries laukam, pēc tam izvēlies **Connect IQ** › **Walker**.
+  5. Ja ekrāns ir izslēgts, ieslēdz tā slēdzi.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Pulksteņa ciparnīcā nospied darbības pogu, izvēlies citu aktivitāšu ikonu, pēc tam **Iešana**.
+  2. Izvēlies **Iestatījumi** › **Datu ekrāni**.
+  3. Izvēlies **Izkārtojums** un izkārtojumu ar vienu lauku.
+  4. Izvēlies ekrānu, izvēlies **Rediģēt datu laukus**, pieskaries laukam, pēc tam izvēlies **Connect IQ** › **Walker**.
+  5. Ja ekrāns ir izslēgts, ieslēdz tā slēdzi.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Pulksteņa ciparnīcā nospied darbības pogu (augšā pa labi), izvēlies citu aktivitāšu ikonu, pēc tam **Iešana**.
+  2. Izvēlies iestatījumu ikonu, pēc tam **Iešanas iestatījumi** › **Datu ekrāni**.
+  3. Pavelc līdz ekrānam un nospied darbības pogu. Izvēlies **Izkārtojums** un izkārtojumu ar vienu lauku vai **Pievienot jaunu**, lai pievienotu ekrānu.
+  4. Izvēlies lauku, pēc tam **Connect IQ** › **Walker**.
+  5. Lai startējot Walker redzētu pirmo, izvēlies **Mainīt secību** un pārvieto ekrānu uz augšu.
+
+  <a name="install-phone-app"></a>
+  Daudzos jaunākos pulksteņos datu ekrānus vari rediģēt arī tālrunī, lietotnē **Garmin Connect** pulksteņa aktivitāšu iestatījumos. Ko lietotne piedāvā, atkarīgs no pulksteņa, tāpēc iepriekš minētie soļi ir drošs ceļš.
+
+  > **Padoms:** šie soļi ņemti no katra pulksteņa Garmin lietotāja rokasgrāmatas (*Datu ekrānu pielāgošana*), pārbaudīti 2026. gada decembrī. Izvēlņu nosaukumi ar pulksteņa atjauninājumiem var nedaudz mainīties. Ja iestrēgsti, [sazinies ar mani](#contact).
+
 faq:
   - q: "Instalēju Walker, bet nevaru to atrast pulkstenī. Kur tas ir?"
     a: "Walker ir **datu lauks**, nevis atsevišķa lietotne vai ciparnīca. Tas parādās tikai tad, kad to pievieno datu ekrānam ar 1 lauku aktivitātē, piemēram, **Iešana**. Skati [instalēšanas norādījumus](#installation) augstāk."

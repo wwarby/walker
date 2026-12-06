@@ -137,6 +137,130 @@ license: '基于 MIT 许可开源：<a href="https://github.com/wwarby/walker" t
 credits_code: '代码和思路受 kpaumann 的 <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> 和 rgergely 的 <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> 启发。'
 credits_icons: '图标来自 <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>，火焰图标来自 <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>，均取自 <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>。'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 和 7, epix (Gen 2), Enduro 和 Enduro 2, Forerunner 745, 945 LTE, 955 和 965, MARQ (第一代 和 Gen 2), D2 Mach 1, Descent G2, Mk2 和 Mk3, Instinct 3 AMOLED, quatix 6 和 7, tactix Delta 和 7
+  1. 在表盘上，按住左侧中间的 **MENU** 键。
+  2. 选择**活动和应用**，然后选择**步行**（或**徒步**）。
+  3. 选择**步行设置** › **数据页面**。
+  4. 选择要更改的页面，或选择**添加新页面**来添加页面。
+  5. 选择**布局**，然后选择单字段布局。
+  6. 选择**数据字段**，选择字段，然后选择**Connect IQ** › **Walker**。
+  7. 如果想在开始时先看到 Walker，请再次选择该页面，选择**重新排序**，将其移到最上面。
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus 和 Chronos, D2 Charlie 和 Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. 在表盘上，按住左侧中间的 **MENU** 键。
+  2. 选择**设置** › **活动和应用**，然后选择**步行**（或**徒步**）。
+  3. 选择**步行设置** › **数据页面**。
+  4. 选择要更改的页面，或选择**添加新页面**来添加页面。
+  5. 选择**布局**，然后选择单字段布局。
+  6. 选择字段（部分手表需先选择**数据字段**），然后选择**Connect IQ** › **Walker**。
+  7. 如果想在开始时先看到 Walker，请再次选择该页面，选择**重新排序**，将其移到最上面。
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 和 265
+  1. 在表盘上，按住左侧中间的 **UP** 键。
+  2. 选择**活动和应用**（Forerunner 55、245 和 245 Music 需先选择**设置**），然后选择**步行**。
+  3. 选择**步行设置** › **数据页面**。
+  4. 选择要更改的页面，或选择**添加新页面**来添加页面。
+  5. 选择**布局**，然后选择单字段布局。
+  6. 选择**数据字段**，选择字段，然后选择**Connect IQ** › **Walker**。
+  7. 如果想在开始时先看到 Walker，请再次选择该页面，选择**重新排序**，将其移到最上面。
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 和 935
+  1. 在表盘上，按右上方的 **START** 键，然后选择**步行**。
+  2. 按住左侧中间的 **UP** 键，然后选择**步行设置** › **数据页面**。
+  3. 选择要更改的页面，或选择**添加新页面**来添加页面。
+  4. 选择**布局**，然后选择单字段布局。
+  5. 选择字段（部分手表需先选择**数据字段**），然后选择**Connect IQ** › **Walker**。
+  6. 如果想在开始时先看到 Walker，请再次选择该页面，选择**重新排序**，将其移到最上面。
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 和 9, fēnix E, Enduro 3 和 4, Forerunner 70, 170, 570 和 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. 在表盘上，按右上方的按键。
+  2. 选择**活动**，然后选择**步行**（或**徒步**）。
+  3. 向下滚动并选择**步行设置** › **数据页面**。
+  4. 滚动到某个页面并选择编辑（铅笔）图标，或选择**添加新页面**来添加页面。
+  5. 选择**布局**，然后选择单字段布局。
+  6. 选择**数据字段**，选择字段，然后选择**Connect IQ** › **Walker**。
+  7. 如果想在开始时先看到 Walker，请选择**重新排序**，将该页面移到最上面。
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. 在表盘上向左滑动并选择**活动**（Approach S72 上为更多活动图标），然后选择**步行**。
+  2. 向下滚动并选择**步行设置** › **数据页面**。
+  3. 滚动到某个页面并向左滑动。选择**布局**并选择单字段布局，或选择**添加新页面**来添加页面。
+  4. 点击数据字段，选择**Connect IQ**，然后选择**Walker**。
+  5. 如果想在开始时先看到 Walker，请在页面上向左滑动，选择**重新排序**，将其移到最上面。
+
+  <a name="install-press-a"></a>
+  #### Venu 3 和 3S, vívoactive 5
+  1. 在表盘上，按右上方的 **A** 键，然后选择**步行**。
+  2. 选择菜单图标，然后选择**步行设置** › **数据页面**。
+  3. 选择一个页面，选择**布局**，然后选择单字段布局。
+  4. 选择**编辑数据字段**，点击字段，然后选择**Connect IQ** › **Walker**。
+  5. 如果该页面已关闭，请在**数据页面**列表中打开它的开关。
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 和 Venu Sq (所有版本), vívoactive 4, D2 Air 和 Air X10, Legacy Hero 和 Legacy Saga
+  1. 在表盘上，按住底部的 **B** 键。
+  2. 选择**设置** › **活动和应用** › **步行** › **步行设置** › **数据页面**。
+  3. 选择一个页面，选择**布局**，然后选择单字段布局。
+  4. 选择**编辑数据字段**，点击字段，然后选择**Connect IQ** › **Walker**。
+  5. 如果该页面已关闭，请在**数据页面**列表中打开它的开关。
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. 在表盘上，按按键打开活动列表，然后选择**步行**。
+  2. 选择**设置** › **数据页面**。
+  3. 选择**布局**，然后选择单字段布局。
+  4. 选择页面，选择**编辑数据字段**，点击字段，然后选择**Connect IQ** › **Walker**。
+  5. 如果该页面已关闭，请在**数据页面**列表中打开它的开关。
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. 在表盘上，按顶部按键，选择更多活动图标，然后选择**步行**。
+  2. 选择设置图标，然后选择**步行设置** › **数据页面**。
+  3. 选择一个页面，选择**布局**，然后选择单字段布局。
+  4. 选择**编辑数据字段**，点击字段，然后选择**Connect IQ** › **Walker**。
+  5. 如果该页面已关闭，请在**数据页面**列表中打开它的开关。
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. 在表盘上，选择菜单图标，然后选择**设置** › **应用和活动**。
+  2. 选择**步行**（或其他活动），然后选择其设置 › **数据字段**。
+  3. 选择一个页面，选择**布局**，然后选择单字段布局。
+  4. 选择**编辑数据字段**，点击字段，然后选择**Connect IQ** › **Walker**。
+  5. 如果该页面已关闭，请打开它的开关。
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. 在表盘上，按操作键，选择更多活动图标，然后选择**步行**。
+  2. 选择**设置** › **数据页面**。
+  3. 选择**布局**，然后选择单字段布局。
+  4. 选择页面，选择**编辑数据字段**，点击字段，然后选择**Connect IQ** › **Walker**。
+  5. 如果该页面已关闭，请打开它的开关。
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. 在表盘上，按操作键（右上方），选择更多活动图标，然后选择**步行**。
+  2. 选择设置图标，然后选择**步行设置** › **数据页面**。
+  3. 滑动到某个页面并按操作键。选择**布局**并选择单字段布局，或选择**添加新页面**来添加页面。
+  4. 选择字段，然后选择**Connect IQ** › **Walker**。
+  5. 如果想在开始时先看到 Walker，请选择**重新排序**，将该页面移到最上面。
+
+  <a name="install-phone-app"></a>
+  在许多较新的手表上，你也可以在手机上的 **Garmin Connect** 应用中，从手表的活动设置里编辑数据页面。应用提供的选项因手表而异，因此上面的步骤是最可靠的方法。
+
+  > **提示：** 这些步骤来自每款手表的 Garmin 用户手册（*自定义数据页面*），于 2026 年 12 月核对。菜单名称可能会随手表更新略有变化。如果遇到困难，请[联系我](#contact)。
+
 faq:
   - q: "我装好了 Walker，但在手表上找不到。它在哪？"
     a: "Walker 是**数据字段**，不是独立的应用或表盘。只有把它添加到**步行**等活动的单字段数据屏幕后才会出现。请参阅上方的[设置步骤](#installation)。"

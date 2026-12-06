@@ -138,6 +138,130 @@ license: 'Open source sous licence MIT sur <a href="https://github.com/wwarby/wa
 credits_code: 'Code et idées inspirés de <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> par kpaumann et <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> par rgergely.'
 credits_icons: 'Icônes de <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> et icône de flamme de <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, sur <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 et 7, epix (Gen 2), Enduro et Enduro 2, Forerunner 745, 945 LTE, 955 et 965, MARQ (première génération et Gen 2), D2 Mach 1, Descent G2, Mk2 et Mk3, Instinct 3 AMOLED, quatix 6 et 7, tactix Delta et 7
+  1. Depuis le cadran, maintenez **MENU**, le bouton du milieu à gauche.
+  2. Sélectionnez **Activités et applications**, puis **Marche** (ou **Randonnée**).
+  3. Sélectionnez **Paramètres Marche** › **Écrans de données**.
+  4. Sélectionnez un écran à modifier, ou **Ajouter nouveau** pour en ajouter un.
+  5. Sélectionnez **Disposition** et choisissez la disposition à un champ.
+  6. Sélectionnez **Champs de données**, sélectionnez le champ, puis choisissez **Connect IQ** › **Walker**.
+  7. Pour voir Walker en premier au démarrage, sélectionnez à nouveau l'écran, choisissez **Réorganiser** et placez-le en haut.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus et Chronos, D2 Charlie et Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Depuis le cadran, maintenez **MENU**, le bouton du milieu à gauche.
+  2. Sélectionnez **Paramètres** › **Activités et applications**, puis **Marche** (ou **Randonnée**).
+  3. Sélectionnez **Paramètres Marche** › **Écrans de données**.
+  4. Sélectionnez un écran à modifier, ou **Ajouter nouveau** pour en ajouter un.
+  5. Sélectionnez **Disposition** et choisissez la disposition à un champ.
+  6. Sélectionnez le champ (sur certaines montres, **Champs de données** d'abord), puis choisissez **Connect IQ** › **Walker**.
+  7. Pour voir Walker en premier au démarrage, sélectionnez à nouveau l'écran, choisissez **Réorganiser** et placez-le en haut.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 et 265
+  1. Depuis le cadran, maintenez **UP**, le bouton du milieu à gauche.
+  2. Sélectionnez **Activités et applications** (sur les Forerunner 55, 245 et 245 Music, sélectionnez d'abord **Paramètres**), puis **Marche**.
+  3. Sélectionnez **Paramètres Marche** › **Écrans de données**.
+  4. Sélectionnez un écran à modifier, ou **Ajouter nouveau** pour en ajouter un.
+  5. Sélectionnez **Disposition** et choisissez la disposition à un champ.
+  6. Sélectionnez **Champs de données**, sélectionnez le champ, puis choisissez **Connect IQ** › **Walker**.
+  7. Pour voir Walker en premier au démarrage, sélectionnez à nouveau l'écran, choisissez **Réorganiser** et placez-le en haut.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 et 935
+  1. Depuis le cadran, appuyez sur **START**, le bouton en haut à droite, et sélectionnez **Marche**.
+  2. Maintenez **UP**, le bouton du milieu à gauche, et sélectionnez **Paramètres Marche** › **Écrans de données**.
+  3. Sélectionnez un écran à modifier, ou **Ajouter nouveau** pour en ajouter un.
+  4. Sélectionnez **Disposition** et choisissez la disposition à un champ.
+  5. Sélectionnez le champ (sur certaines montres, **Champs de données** d'abord), puis choisissez **Connect IQ** › **Walker**.
+  6. Pour voir Walker en premier au démarrage, sélectionnez à nouveau l'écran, choisissez **Réorganiser** et placez-le en haut.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 et 9, fēnix E, Enduro 3 et 4, Forerunner 70, 170, 570 et 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Depuis le cadran, appuyez sur le bouton en haut à droite.
+  2. Sélectionnez **Activités**, puis **Marche** (ou **Randonnée**).
+  3. Faites défiler vers le bas et sélectionnez **Paramètres Marche** › **Écrans de données**.
+  4. Faites défiler jusqu'à un écran et sélectionnez l'icône de modification (crayon), ou **Ajouter nouveau** pour en ajouter un.
+  5. Sélectionnez **Disposition** et choisissez la disposition à un champ.
+  6. Sélectionnez **Champs de données**, sélectionnez le champ, puis choisissez **Connect IQ** › **Walker**.
+  7. Pour voir Walker en premier au démarrage, choisissez **Réorganiser** et placez l'écran en haut.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Depuis le cadran, balayez vers la gauche et sélectionnez **Activités** (sur l'Approach S72, l'icône d'autres activités), puis **Marche**.
+  2. Faites défiler vers le bas et sélectionnez **Paramètres Marche** › **Écrans de données**.
+  3. Faites défiler jusqu'à un écran et balayez vers la gauche. Sélectionnez **Disposition** et choisissez la disposition à un champ, ou **Ajouter nouveau** pour ajouter un écran.
+  4. Touchez le champ de données, choisissez **Connect IQ**, puis sélectionnez **Walker**.
+  5. Pour voir Walker en premier au démarrage, balayez l'écran vers la gauche, choisissez **Réorganiser** et placez-le en haut.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 et 3S, vívoactive 5
+  1. Depuis le cadran, appuyez sur **A**, le bouton en haut à droite, et sélectionnez **Marche**.
+  2. Sélectionnez l'icône de menu, puis **Paramètres Marche** › **Écrans de données**.
+  3. Sélectionnez un écran, puis **Disposition**, et choisissez la disposition à un champ.
+  4. Sélectionnez **Modifier les champs de données**, touchez le champ, puis choisissez **Connect IQ** › **Walker**.
+  5. Si l'écran est désactivé, activez son interrupteur dans la liste **Écrans de données**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 et Venu Sq (toutes versions), vívoactive 4, D2 Air et Air X10, Legacy Hero et Legacy Saga
+  1. Depuis le cadran, maintenez **B**, le bouton du bas.
+  2. Sélectionnez **Paramètres** › **Activités et applications** › **Marche** › **Paramètres Marche** › **Écrans de données**.
+  3. Sélectionnez un écran, puis **Disposition**, et choisissez la disposition à un champ.
+  4. Sélectionnez **Modifier les champs de données**, touchez le champ, puis choisissez **Connect IQ** › **Walker**.
+  5. Si l'écran est désactivé, activez son interrupteur dans la liste **Écrans de données**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Depuis le cadran, appuyez sur le bouton pour ouvrir vos activités, et sélectionnez **Marche**.
+  2. Sélectionnez **Paramètres** › **Écrans de données**.
+  3. Sélectionnez **Disposition** et choisissez la disposition à un champ.
+  4. Sélectionnez l'écran, puis **Modifier les champs de données**, touchez le champ, puis choisissez **Connect IQ** › **Walker**.
+  5. Si l'écran est désactivé, activez son interrupteur dans la liste **Écrans de données**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Depuis le cadran, appuyez sur le bouton du haut, sélectionnez l'icône d'autres activités, puis **Marche**.
+  2. Sélectionnez l'icône des paramètres, puis **Paramètres Marche** › **Écrans de données**.
+  3. Sélectionnez un écran, puis **Disposition**, et choisissez la disposition à un champ.
+  4. Sélectionnez **Modifier les champs de données**, touchez le champ, puis choisissez **Connect IQ** › **Walker**.
+  5. Si l'écran est désactivé, activez son interrupteur dans la liste **Écrans de données**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Depuis le cadran, sélectionnez l'icône de menu, puis **Paramètres** › **Applications et activités**.
+  2. Sélectionnez **Marche** (ou une autre activité), puis ses paramètres › **Champs de données**.
+  3. Sélectionnez un écran, puis **Disposition**, et choisissez la disposition à un champ.
+  4. Sélectionnez **Modifier les champs de données**, touchez le champ, puis choisissez **Connect IQ** › **Walker**.
+  5. Si l'écran est désactivé, activez son interrupteur.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Depuis le cadran, appuyez sur le bouton d'action, sélectionnez l'icône d'autres activités, puis **Marche**.
+  2. Sélectionnez **Paramètres** › **Écrans de données**.
+  3. Sélectionnez **Disposition** et choisissez la disposition à un champ.
+  4. Sélectionnez l'écran, puis **Modifier les champs de données**, touchez le champ, puis choisissez **Connect IQ** › **Walker**.
+  5. Si l'écran est désactivé, activez son interrupteur.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Depuis le cadran, appuyez sur le bouton d'action (en haut à droite), sélectionnez l'icône d'autres activités, puis **Marche**.
+  2. Sélectionnez l'icône des paramètres, puis **Paramètres Marche** › **Écrans de données**.
+  3. Balayez jusqu'à un écran et appuyez sur le bouton d'action. Sélectionnez **Disposition** et choisissez la disposition à un champ, ou **Ajouter nouveau** pour ajouter un écran.
+  4. Sélectionnez le champ, puis choisissez **Connect IQ** › **Walker**.
+  5. Pour voir Walker en premier au démarrage, choisissez **Réorganiser** et placez l'écran en haut.
+
+  <a name="install-phone-app"></a>
+  Sur de nombreuses montres récentes, vous pouvez aussi modifier les écrans de données depuis votre téléphone, dans l'application **Garmin Connect**, dans les paramètres d'activité de votre montre. Les options de l'application dépendent de votre montre ; les étapes ci-dessus fonctionnent à coup sûr.
+
+  > **Astuce :** ces étapes proviennent du manuel d'utilisation Garmin de chaque montre (*Personnalisation des écrans de données*), vérifié en décembre 2026. Les noms de menu peuvent légèrement changer avec les mises à jour de la montre. En cas de blocage, [contactez-moi](#contact).
+
 faq:
   - q: "J'ai installé Walker, mais je ne le trouve pas sur ma montre. Où est-il ?"
     a: "Walker est un **champ de données**, pas une appli autonome ni un cadran : il n'apparaît qu'une fois ajouté à une page de données à 1 champ dans une activité comme **Marche**. Voir le [guide d'installation](#installation) plus haut."

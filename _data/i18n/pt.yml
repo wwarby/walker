@@ -137,6 +137,130 @@ license: 'Código aberto sob a licença MIT em <a href="https://github.com/wwarb
 credits_code: 'Código e ideias inspirados no <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> de kpaumann e no <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> de rgergely.'
 credits_icons: 'Ícones de <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> e ícone de chama de <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, do <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 e 7, epix (Gen 2), Enduro e Enduro 2, Forerunner 745, 945 LTE, 955 e 965, MARQ (primeira geração e Gen 2), D2 Mach 1, Descent G2, Mk2 e Mk3, Instinct 3 AMOLED, quatix 6 e 7, tactix Delta e 7
+  1. No mostrador do relógio, mantenha pressionado **MENU**, o botão do meio à esquerda.
+  2. Selecione **Atividades e apps** e depois **Caminhada** (ou **Trilha**).
+  3. Selecione **Configurações de Caminhada** › **Telas de dados**.
+  4. Selecione uma tela para alterar, ou **Adicionar nova** para adicionar uma.
+  5. Selecione **Layout** e escolha o layout de um campo.
+  6. Selecione **Campos de dados**, selecione o campo e depois escolha **Connect IQ** › **Walker**.
+  7. Para ver o Walker primeiro ao iniciar, selecione a tela de novo, escolha **Reordenar** e mova-a para o topo.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus e Chronos, D2 Charlie e Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. No mostrador do relógio, mantenha pressionado **MENU**, o botão do meio à esquerda.
+  2. Selecione **Configurações** › **Atividades e apps** e depois **Caminhada** (ou **Trilha**).
+  3. Selecione **Configurações de Caminhada** › **Telas de dados**.
+  4. Selecione uma tela para alterar, ou **Adicionar nova** para adicionar uma.
+  5. Selecione **Layout** e escolha o layout de um campo.
+  6. Selecione o campo (em alguns relógios, primeiro **Campos de dados**) e depois escolha **Connect IQ** › **Walker**.
+  7. Para ver o Walker primeiro ao iniciar, selecione a tela de novo, escolha **Reordenar** e mova-a para o topo.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 e 265
+  1. No mostrador do relógio, mantenha pressionado **UP**, o botão do meio à esquerda.
+  2. Selecione **Atividades e apps** (no Forerunner 55, 245 e 245 Music, selecione primeiro **Configurações**) e depois **Caminhada**.
+  3. Selecione **Configurações de Caminhada** › **Telas de dados**.
+  4. Selecione uma tela para alterar, ou **Adicionar nova** para adicionar uma.
+  5. Selecione **Layout** e escolha o layout de um campo.
+  6. Selecione **Campos de dados**, selecione o campo e depois escolha **Connect IQ** › **Walker**.
+  7. Para ver o Walker primeiro ao iniciar, selecione a tela de novo, escolha **Reordenar** e mova-a para o topo.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 e 935
+  1. No mostrador do relógio, pressione **START**, o botão superior direito, e selecione **Caminhada**.
+  2. Mantenha pressionado **UP**, o botão do meio à esquerda, e selecione **Configurações de Caminhada** › **Telas de dados**.
+  3. Selecione uma tela para alterar, ou **Adicionar nova** para adicionar uma.
+  4. Selecione **Layout** e escolha o layout de um campo.
+  5. Selecione o campo (em alguns relógios, primeiro **Campos de dados**) e depois escolha **Connect IQ** › **Walker**.
+  6. Para ver o Walker primeiro ao iniciar, selecione a tela de novo, escolha **Reordenar** e mova-a para o topo.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 e 9, fēnix E, Enduro 3 e 4, Forerunner 70, 170, 570 e 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. No mostrador do relógio, pressione o botão superior direito.
+  2. Selecione **Atividades** e depois **Caminhada** (ou **Trilha**).
+  3. Role para baixo e selecione **Configurações de Caminhada** › **Telas de dados**.
+  4. Role até uma tela e selecione o ícone de edição (lápis), ou **Adicionar nova** para adicionar uma.
+  5. Selecione **Layout** e escolha o layout de um campo.
+  6. Selecione **Campos de dados**, selecione o campo e depois escolha **Connect IQ** › **Walker**.
+  7. Para ver o Walker primeiro ao iniciar, escolha **Reordenar** e mova a tela para o topo.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. No mostrador do relógio, deslize para a esquerda e selecione **Atividades** (no Approach S72, o ícone de mais atividades) e depois **Caminhada**.
+  2. Role para baixo e selecione **Configurações de Caminhada** › **Telas de dados**.
+  3. Role até uma tela e deslize para a esquerda. Selecione **Layout** e escolha o layout de um campo, ou **Adicionar nova** para adicionar uma tela.
+  4. Toque no campo de dados, escolha **Connect IQ** e selecione **Walker**.
+  5. Para ver o Walker primeiro ao iniciar, deslize a tela para a esquerda, escolha **Reordenar** e mova-a para o topo.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 e 3S, vívoactive 5
+  1. No mostrador do relógio, pressione **A**, o botão superior direito, e selecione **Caminhada**.
+  2. Selecione o ícone de menu e depois **Configurações de Caminhada** › **Telas de dados**.
+  3. Selecione uma tela, selecione **Layout** e escolha o layout de um campo.
+  4. Selecione **Editar campos de dados**, toque no campo e depois escolha **Connect IQ** › **Walker**.
+  5. Se a tela estiver desligada, ative o seu botão na lista **Telas de dados**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 e Venu Sq (todas as versões), vívoactive 4, D2 Air e Air X10, Legacy Hero e Legacy Saga
+  1. No mostrador do relógio, mantenha pressionado **B**, o botão inferior.
+  2. Selecione **Configurações** › **Atividades e apps** › **Caminhada** › **Configurações de Caminhada** › **Telas de dados**.
+  3. Selecione uma tela, selecione **Layout** e escolha o layout de um campo.
+  4. Selecione **Editar campos de dados**, toque no campo e depois escolha **Connect IQ** › **Walker**.
+  5. Se a tela estiver desligada, ative o seu botão na lista **Telas de dados**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. No mostrador do relógio, pressione o botão para abrir suas atividades e selecione **Caminhada**.
+  2. Selecione **Configurações** › **Telas de dados**.
+  3. Selecione **Layout** e escolha o layout de um campo.
+  4. Selecione a tela, selecione **Editar campos de dados**, toque no campo e depois escolha **Connect IQ** › **Walker**.
+  5. Se a tela estiver desligada, ative o seu botão na lista **Telas de dados**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. No mostrador do relógio, pressione o botão superior, selecione o ícone de mais atividades e depois **Caminhada**.
+  2. Selecione o ícone de configurações e depois **Configurações de Caminhada** › **Telas de dados**.
+  3. Selecione uma tela, selecione **Layout** e escolha o layout de um campo.
+  4. Selecione **Editar campos de dados**, toque no campo e depois escolha **Connect IQ** › **Walker**.
+  5. Se a tela estiver desligada, ative o seu botão na lista **Telas de dados**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. No mostrador do relógio, selecione o ícone de menu e depois **Configurações** › **Apps e atividades**.
+  2. Selecione **Caminhada** (ou outra atividade) e depois as configurações dela › **Campos de dados**.
+  3. Selecione uma tela, selecione **Layout** e escolha o layout de um campo.
+  4. Selecione **Editar campos de dados**, toque no campo e depois escolha **Connect IQ** › **Walker**.
+  5. Se a tela estiver desligada, ative o seu botão.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. No mostrador do relógio, pressione o botão de ação, selecione o ícone de mais atividades e depois **Caminhada**.
+  2. Selecione **Configurações** › **Telas de dados**.
+  3. Selecione **Layout** e escolha o layout de um campo.
+  4. Selecione a tela, selecione **Editar campos de dados**, toque no campo e depois escolha **Connect IQ** › **Walker**.
+  5. Se a tela estiver desligada, ative o seu botão.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. No mostrador do relógio, pressione o botão de ação (superior direito), selecione o ícone de mais atividades e depois **Caminhada**.
+  2. Selecione o ícone de configurações e depois **Configurações de Caminhada** › **Telas de dados**.
+  3. Deslize até uma tela e pressione o botão de ação. Selecione **Layout** e escolha o layout de um campo, ou **Adicionar nova** para adicionar uma tela.
+  4. Selecione o campo e depois escolha **Connect IQ** › **Walker**.
+  5. Para ver o Walker primeiro ao iniciar, escolha **Reordenar** e mova a tela para o topo.
+
+  <a name="install-phone-app"></a>
+  Em muitos relógios mais recentes, você também pode editar as telas de dados pelo celular, no app **Garmin Connect**, nas configurações de atividade do relógio. O que o app oferece depende do relógio, então os passos acima são o caminho garantido.
+
+  > **Dica:** estes passos vêm do manual do proprietário Garmin de cada relógio (*Personalizar as telas de dados*), verificado em dezembro de 2026. Os nomes dos menus podem mudar um pouco com as atualizações do relógio. Se tiver dificuldade, [fale comigo](#contact).
+
 faq:
   - q: "Instalei o Walker, mas não encontro no relógio. Onde ele está?"
     a: "O Walker é um **campo de dados**, não um app independente nem um mostrador: ele só aparece depois que você o adiciona a uma tela de dados de 1 campo dentro de uma atividade como **Caminhada**. Veja o [guia de instalação](#installation) acima."

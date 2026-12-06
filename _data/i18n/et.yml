@@ -137,6 +137,130 @@ license: 'Avatud lähtekood MIT litsentsiga: <a href="https://github.com/wwarby/
 credits_code: 'Kood ja ideed said innustust projektidest <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> (kpaumann) ja <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> (rgergely).'
 credits_icons: 'Ikoonid: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, leegi ikoon: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, saidilt <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 ja 7, epix (Gen 2), Enduro ja Enduro 2, Forerunner 745, 945 LTE, 955 ja 965, MARQ (esimene põlvkond ja Gen 2), D2 Mach 1, Descent G2, Mk2 ja Mk3, Instinct 3 AMOLED, quatix 6 ja 7, tactix Delta ja 7
+  1. Hoia kellaekraanil all nuppu **MENU**, vasakpoolset keskmist nuppu.
+  2. Vali **Tegevused ja rakendused**, seejärel **Kõndimine** (või **Matkamine**).
+  3. Vali **Kõndimise seaded** › **Andmeekraanid**.
+  4. Vali muudetav ekraan või **Lisa uus**, et ekraan lisada.
+  5. Vali **Paigutus** ja ühe väljaga paigutus.
+  6. Vali **Andmeväljad**, vali väli ja seejärel **Connect IQ** › **Walker**.
+  7. Kui soovid alustades näha Walkerit esimesena, vali ekraan uuesti, vali **Muuda järjekorda** ja liiguta see kõige üles.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus ja Chronos, D2 Charlie ja Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Hoia kellaekraanil all nuppu **MENU**, vasakpoolset keskmist nuppu.
+  2. Vali **Seaded** › **Tegevused ja rakendused**, seejärel **Kõndimine** (või **Matkamine**).
+  3. Vali **Kõndimise seaded** › **Andmeekraanid**.
+  4. Vali muudetav ekraan või **Lisa uus**, et ekraan lisada.
+  5. Vali **Paigutus** ja ühe väljaga paigutus.
+  6. Vali väli (mõnel kellal kõigepealt **Andmeväljad**), seejärel **Connect IQ** › **Walker**.
+  7. Kui soovid alustades näha Walkerit esimesena, vali ekraan uuesti, vali **Muuda järjekorda** ja liiguta see kõige üles.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 ja 265
+  1. Hoia kellaekraanil all nuppu **UP**, vasakpoolset keskmist nuppu.
+  2. Vali **Tegevused ja rakendused** (Forerunner 55, 245 ja 245 Music puhul vali kõigepealt **Seaded**), seejärel **Kõndimine**.
+  3. Vali **Kõndimise seaded** › **Andmeekraanid**.
+  4. Vali muudetav ekraan või **Lisa uus**, et ekraan lisada.
+  5. Vali **Paigutus** ja ühe väljaga paigutus.
+  6. Vali **Andmeväljad**, vali väli ja seejärel **Connect IQ** › **Walker**.
+  7. Kui soovid alustades näha Walkerit esimesena, vali ekraan uuesti, vali **Muuda järjekorda** ja liiguta see kõige üles.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 ja 935
+  1. Vajuta kellaekraanil nuppu **START**, paremat ülemist nuppu, ja vali **Kõndimine**.
+  2. Hoia all nuppu **UP**, vasakpoolset keskmist nuppu, ja vali **Kõndimise seaded** › **Andmeekraanid**.
+  3. Vali muudetav ekraan või **Lisa uus**, et ekraan lisada.
+  4. Vali **Paigutus** ja ühe väljaga paigutus.
+  5. Vali väli (mõnel kellal kõigepealt **Andmeväljad**), seejärel **Connect IQ** › **Walker**.
+  6. Kui soovid alustades näha Walkerit esimesena, vali ekraan uuesti, vali **Muuda järjekorda** ja liiguta see kõige üles.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 ja 9, fēnix E, Enduro 3 ja 4, Forerunner 70, 170, 570 ja 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Vajuta kellaekraanil paremat ülemist nuppu.
+  2. Vali **Tegevused**, seejärel **Kõndimine** (või **Matkamine**).
+  3. Keri alla ja vali **Kõndimise seaded** › **Andmeekraanid**.
+  4. Keri ekraanini ja vali muutmise ikoon (pliiats) või **Lisa uus**, et ekraan lisada.
+  5. Vali **Paigutus** ja ühe väljaga paigutus.
+  6. Vali **Andmeväljad**, vali väli ja seejärel **Connect IQ** › **Walker**.
+  7. Kui soovid alustades näha Walkerit esimesena, vali **Muuda järjekorda** ja liiguta ekraan kõige üles.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Pühi kellaekraanil vasakule ja vali **Tegevused** (Approach S72 puhul rohkemate tegevuste ikoon), seejärel **Kõndimine**.
+  2. Keri alla ja vali **Kõndimise seaded** › **Andmeekraanid**.
+  3. Keri ekraanini ja pühi vasakule. Vali **Paigutus** ja ühe väljaga paigutus või **Lisa uus**, et ekraan lisada.
+  4. Puuduta andmevälja, vali **Connect IQ** ja seejärel **Walker**.
+  5. Kui soovid alustades näha Walkerit esimesena, pühi ekraanil vasakule, vali **Muuda järjekorda** ja liiguta see kõige üles.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 ja 3S, vívoactive 5
+  1. Vajuta kellaekraanil nuppu **A**, paremat ülemist nuppu, ja vali **Kõndimine**.
+  2. Vali menüüikoon, seejärel **Kõndimise seaded** › **Andmeekraanid**.
+  3. Vali ekraan, vali **Paigutus** ja ühe väljaga paigutus.
+  4. Vali **Muuda andmevälju**, puuduta välja ja seejärel vali **Connect IQ** › **Walker**.
+  5. Kui ekraan on välja lülitatud, lülita selle lüliti sisse loendis **Andmeekraanid**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 ja Venu Sq (kõik versioonid), vívoactive 4, D2 Air ja Air X10, Legacy Hero ja Legacy Saga
+  1. Hoia kellaekraanil all nuppu **B**, alumist nuppu.
+  2. Vali **Seaded** › **Tegevused ja rakendused** › **Kõndimine** › **Kõndimise seaded** › **Andmeekraanid**.
+  3. Vali ekraan, vali **Paigutus** ja ühe väljaga paigutus.
+  4. Vali **Muuda andmevälju**, puuduta välja ja seejärel vali **Connect IQ** › **Walker**.
+  5. Kui ekraan on välja lülitatud, lülita selle lüliti sisse loendis **Andmeekraanid**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Vajuta kellaekraanil nuppu, et avada tegevused, ja vali **Kõndimine**.
+  2. Vali **Seaded** › **Andmeekraanid**.
+  3. Vali **Paigutus** ja ühe väljaga paigutus.
+  4. Vali ekraan, vali **Muuda andmevälju**, puuduta välja ja seejärel vali **Connect IQ** › **Walker**.
+  5. Kui ekraan on välja lülitatud, lülita selle lüliti sisse loendis **Andmeekraanid**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Vajuta kellaekraanil ülemist nuppu, vali rohkemate tegevuste ikoon, seejärel **Kõndimine**.
+  2. Vali seadete ikoon, seejärel **Kõndimise seaded** › **Andmeekraanid**.
+  3. Vali ekraan, vali **Paigutus** ja ühe väljaga paigutus.
+  4. Vali **Muuda andmevälju**, puuduta välja ja seejärel vali **Connect IQ** › **Walker**.
+  5. Kui ekraan on välja lülitatud, lülita selle lüliti sisse loendis **Andmeekraanid**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Vali kellaekraanil menüüikoon, seejärel **Seaded** › **Rakendused ja tegevused**.
+  2. Vali **Kõndimine** (või mõni muu tegevus), seejärel selle seaded › **Andmeväljad**.
+  3. Vali ekraan, vali **Paigutus** ja ühe väljaga paigutus.
+  4. Vali **Muuda andmevälju**, puuduta välja ja seejärel vali **Connect IQ** › **Walker**.
+  5. Kui ekraan on välja lülitatud, lülita selle lüliti sisse.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Vajuta kellaekraanil toimingunuppu, vali rohkemate tegevuste ikoon, seejärel **Kõndimine**.
+  2. Vali **Seaded** › **Andmeekraanid**.
+  3. Vali **Paigutus** ja ühe väljaga paigutus.
+  4. Vali ekraan, vali **Muuda andmevälju**, puuduta välja ja seejärel vali **Connect IQ** › **Walker**.
+  5. Kui ekraan on välja lülitatud, lülita selle lüliti sisse.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Vajuta kellaekraanil toimingunuppu (üleval paremal), vali rohkemate tegevuste ikoon, seejärel **Kõndimine**.
+  2. Vali seadete ikoon, seejärel **Kõndimise seaded** › **Andmeekraanid**.
+  3. Pühi ekraanini ja vajuta toimingunuppu. Vali **Paigutus** ja ühe väljaga paigutus või **Lisa uus**, et ekraan lisada.
+  4. Vali väli, seejärel **Connect IQ** › **Walker**.
+  5. Kui soovid alustades näha Walkerit esimesena, vali **Muuda järjekorda** ja liiguta ekraan kõige üles.
+
+  <a name="install-phone-app"></a>
+  Paljudel uuematel kelladel saad andmeekraane muuta ka telefonis, rakenduses **Garmin Connect** kella tegevuse seadetes. Mida rakendus pakub, sõltub kellast, seega ülaltoodud sammud on kindel viis.
+
+  > **Nõuanne:** need sammud pärinevad iga kella Garmini kasutusjuhendist (*Andmeekraanide kohandamine*), kontrollitud detsembris 2026. Menüüde nimed võivad kella värskendustega veidi muutuda. Kui jääd hätta, [võta ühendust](#contact).
+
 faq:
   - q: "Paigaldasin Walkeri, aga ei leia seda kellast. Kus see on?"
     a: "Walker on **andmeväli**, mitte eraldi rakendus ega sihverplaat. See ilmub alles siis, kui lisad selle 1 väljaga andmeekraanile näiteks tegevuses **Kõndimine**. Vaata ülal [paigaldusjuhendit](#installation)."

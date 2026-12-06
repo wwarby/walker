@@ -137,6 +137,130 @@ license: 'Código abierto con licencia MIT en <a href="https://github.com/wwarby
 credits_code: 'Código e ideas inspirados en <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> de kpaumann y <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> de rgergely.'
 credits_icons: 'Iconos de <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> e icono de llama de <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, de <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 y 7, epix (Gen 2), Enduro y Enduro 2, Forerunner 745, 945 LTE, 955 y 965, MARQ (primera generación y Gen 2), D2 Mach 1, Descent G2, Mk2 y Mk3, Instinct 3 AMOLED, quatix 6 y 7, tactix Delta y 7
+  1. Desde la esfera del reloj, mantén pulsado **MENU**, el botón central de la izquierda.
+  2. Selecciona **Actividades y aplicaciones** y, después, **Caminar** (o **Senderismo**).
+  3. Selecciona **Configuración de Caminar** › **Pantallas de datos**.
+  4. Selecciona una pantalla para cambiarla, o **Añadir nueva** para añadir una.
+  5. Selecciona **Diseño** y elige el diseño de un campo.
+  6. Selecciona **Campos de datos**, selecciona el campo y, después, elige **Connect IQ** › **Walker**.
+  7. Para ver Walker primero al empezar, vuelve a seleccionar la pantalla, elige **Reorganizar** y muévela arriba del todo.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus y Chronos, D2 Charlie y Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Desde la esfera del reloj, mantén pulsado **MENU**, el botón central de la izquierda.
+  2. Selecciona **Configuración** › **Actividades y aplicaciones** y, después, **Caminar** (o **Senderismo**).
+  3. Selecciona **Configuración de Caminar** › **Pantallas de datos**.
+  4. Selecciona una pantalla para cambiarla, o **Añadir nueva** para añadir una.
+  5. Selecciona **Diseño** y elige el diseño de un campo.
+  6. Selecciona el campo (en algunos relojes, primero **Campos de datos**) y, después, elige **Connect IQ** › **Walker**.
+  7. Para ver Walker primero al empezar, vuelve a seleccionar la pantalla, elige **Reorganizar** y muévela arriba del todo.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 y 265
+  1. Desde la esfera del reloj, mantén pulsado **UP**, el botón central de la izquierda.
+  2. Selecciona **Actividades y aplicaciones** (en el Forerunner 55, 245 y 245 Music, selecciona primero **Configuración**) y, después, **Caminar**.
+  3. Selecciona **Configuración de Caminar** › **Pantallas de datos**.
+  4. Selecciona una pantalla para cambiarla, o **Añadir nueva** para añadir una.
+  5. Selecciona **Diseño** y elige el diseño de un campo.
+  6. Selecciona **Campos de datos**, selecciona el campo y, después, elige **Connect IQ** › **Walker**.
+  7. Para ver Walker primero al empezar, vuelve a seleccionar la pantalla, elige **Reorganizar** y muévela arriba del todo.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 y 935
+  1. Desde la esfera del reloj, pulsa **START**, el botón superior derecho, y selecciona **Caminar**.
+  2. Mantén pulsado **UP**, el botón central de la izquierda, y selecciona **Configuración de Caminar** › **Pantallas de datos**.
+  3. Selecciona una pantalla para cambiarla, o **Añadir nueva** para añadir una.
+  4. Selecciona **Diseño** y elige el diseño de un campo.
+  5. Selecciona el campo (en algunos relojes, primero **Campos de datos**) y, después, elige **Connect IQ** › **Walker**.
+  6. Para ver Walker primero al empezar, vuelve a seleccionar la pantalla, elige **Reorganizar** y muévela arriba del todo.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 y 9, fēnix E, Enduro 3 y 4, Forerunner 70, 170, 570 y 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Desde la esfera del reloj, pulsa el botón superior derecho.
+  2. Selecciona **Actividades** y, después, **Caminar** (o **Senderismo**).
+  3. Desplázate hacia abajo y selecciona **Configuración de Caminar** › **Pantallas de datos**.
+  4. Desplázate hasta una pantalla y selecciona el icono de edición (lápiz), o **Añadir nueva** para añadir una.
+  5. Selecciona **Diseño** y elige el diseño de un campo.
+  6. Selecciona **Campos de datos**, selecciona el campo y, después, elige **Connect IQ** › **Walker**.
+  7. Para ver Walker primero al empezar, elige **Reorganizar** y mueve la pantalla arriba del todo.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Desde la esfera del reloj, desliza el dedo hacia la izquierda y selecciona **Actividades** (en el Approach S72, el icono de más actividades) y, después, **Caminar**.
+  2. Desplázate hacia abajo y selecciona **Configuración de Caminar** › **Pantallas de datos**.
+  3. Desplázate hasta una pantalla y desliza hacia la izquierda. Selecciona **Diseño** y elige el diseño de un campo, o **Añadir nueva** para añadir una pantalla.
+  4. Toca el campo de datos, elige **Connect IQ** y selecciona **Walker**.
+  5. Para ver Walker primero al empezar, desliza la pantalla hacia la izquierda, elige **Reorganizar** y muévela arriba del todo.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 y 3S, vívoactive 5
+  1. Desde la esfera del reloj, pulsa **A**, el botón superior derecho, y selecciona **Caminar**.
+  2. Selecciona el icono de menú y, después, **Configuración de Caminar** › **Pantallas de datos**.
+  3. Selecciona una pantalla, selecciona **Diseño** y elige el diseño de un campo.
+  4. Selecciona **Editar campos de datos**, toca el campo y, después, elige **Connect IQ** › **Walker**.
+  5. Si la pantalla está desactivada, activa su interruptor en la lista **Pantallas de datos**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 y Venu Sq (todas las versiones), vívoactive 4, D2 Air y Air X10, Legacy Hero y Legacy Saga
+  1. Desde la esfera del reloj, mantén pulsado **B**, el botón inferior.
+  2. Selecciona **Configuración** › **Actividades y aplicaciones** › **Caminar** › **Configuración de Caminar** › **Pantallas de datos**.
+  3. Selecciona una pantalla, selecciona **Diseño** y elige el diseño de un campo.
+  4. Selecciona **Editar campos de datos**, toca el campo y, después, elige **Connect IQ** › **Walker**.
+  5. Si la pantalla está desactivada, activa su interruptor en la lista **Pantallas de datos**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Desde la esfera del reloj, pulsa el botón para abrir tus actividades y selecciona **Caminar**.
+  2. Selecciona **Configuración** › **Pantallas de datos**.
+  3. Selecciona **Diseño** y elige el diseño de un campo.
+  4. Selecciona la pantalla, selecciona **Editar campos de datos**, toca el campo y, después, elige **Connect IQ** › **Walker**.
+  5. Si la pantalla está desactivada, activa su interruptor en la lista **Pantallas de datos**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Desde la esfera del reloj, pulsa el botón superior, selecciona el icono de más actividades y, después, **Caminar**.
+  2. Selecciona el icono de configuración y, después, **Configuración de Caminar** › **Pantallas de datos**.
+  3. Selecciona una pantalla, selecciona **Diseño** y elige el diseño de un campo.
+  4. Selecciona **Editar campos de datos**, toca el campo y, después, elige **Connect IQ** › **Walker**.
+  5. Si la pantalla está desactivada, activa su interruptor en la lista **Pantallas de datos**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Desde la esfera del reloj, selecciona el icono de menú y, después, **Configuración** › **Aplicaciones y actividades**.
+  2. Selecciona **Caminar** (u otra actividad) y, después, su configuración › **Campos de datos**.
+  3. Selecciona una pantalla, selecciona **Diseño** y elige el diseño de un campo.
+  4. Selecciona **Editar campos de datos**, toca el campo y, después, elige **Connect IQ** › **Walker**.
+  5. Si la pantalla está desactivada, activa su interruptor.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Desde la esfera del reloj, pulsa el botón de acción, selecciona el icono de más actividades y, después, **Caminar**.
+  2. Selecciona **Configuración** › **Pantallas de datos**.
+  3. Selecciona **Diseño** y elige el diseño de un campo.
+  4. Selecciona la pantalla, selecciona **Editar campos de datos**, toca el campo y, después, elige **Connect IQ** › **Walker**.
+  5. Si la pantalla está desactivada, activa su interruptor.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Desde la esfera del reloj, pulsa el botón de acción (arriba a la derecha), selecciona el icono de más actividades y, después, **Caminar**.
+  2. Selecciona el icono de configuración y, después, **Configuración de Caminar** › **Pantallas de datos**.
+  3. Desliza hasta una pantalla y pulsa el botón de acción. Selecciona **Diseño** y elige el diseño de un campo, o **Añadir nueva** para añadir una pantalla.
+  4. Selecciona el campo y, después, elige **Connect IQ** › **Walker**.
+  5. Para ver Walker primero al empezar, elige **Reorganizar** y mueve la pantalla arriba del todo.
+
+  <a name="install-phone-app"></a>
+  En muchos relojes recientes también puedes editar las pantallas de datos desde el teléfono, en la aplicación **Garmin Connect**, dentro de la configuración de actividades del reloj. Lo que ofrece la aplicación depende del reloj, así que los pasos de arriba son la forma segura.
+
+  > **Consejo:** estos pasos proceden del manual del usuario de Garmin de cada reloj (*Personalizar las pantallas de datos*), revisado en diciembre de 2026. Los nombres de los menús pueden cambiar un poco con las actualizaciones del reloj. Si te atascas, [escríbeme](#contact).
+
 faq:
   - q: "He instalado Walker, pero no lo encuentro en el reloj. ¿Dónde está?"
     a: "Walker es un **campo de datos**, no una aplicación independiente ni una esfera: solo aparece cuando lo añades a una pantalla de datos de 1 campo dentro de una actividad como **Caminar**. Consulta la [guía de instalación](#installation) de arriba."

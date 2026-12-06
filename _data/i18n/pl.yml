@@ -138,6 +138,130 @@ license: 'Otwarty kod na licencji MIT na <a href="https://github.com/wwarby/walk
 credits_code: 'Kod i pomysły inspirowane projektami <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> autorstwa kpaumann i <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> autorstwa rgergely.'
 credits_icons: 'Ikony: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, ikona płomienia: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, z <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 i 7, epix (Gen 2), Enduro i Enduro 2, Forerunner 745, 945 LTE, 955 i 965, MARQ (pierwsza generacja i Gen 2), D2 Mach 1, Descent G2, Mk2 i Mk3, Instinct 3 AMOLED, quatix 6 i 7, tactix Delta i 7
+  1. Na tarczy zegarka przytrzymaj **MENU**, środkowy przycisk po lewej.
+  2. Wybierz **Aktywności i aplikacje**, a następnie **Chód** (lub **Wędrówka**).
+  3. Wybierz **Ustawienia: Chód** › **Ekrany danych**.
+  4. Wybierz ekran do zmiany lub **Dodaj nowy**, aby dodać nowy.
+  5. Wybierz **Układ** i wybierz układ z jednym polem.
+  6. Wybierz **Pola danych**, wybierz pole, a następnie **Connect IQ** › **Walker**.
+  7. Aby Walker był widoczny jako pierwszy po starcie, wybierz ponownie ekran, wybierz **Zmień kolejność** i przesuń go na górę.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus i Chronos, D2 Charlie i Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Na tarczy zegarka przytrzymaj **MENU**, środkowy przycisk po lewej.
+  2. Wybierz **Ustawienia** › **Aktywności i aplikacje**, a następnie **Chód** (lub **Wędrówka**).
+  3. Wybierz **Ustawienia: Chód** › **Ekrany danych**.
+  4. Wybierz ekran do zmiany lub **Dodaj nowy**, aby dodać nowy.
+  5. Wybierz **Układ** i wybierz układ z jednym polem.
+  6. Wybierz pole (w niektórych zegarkach najpierw **Pola danych**), a następnie **Connect IQ** › **Walker**.
+  7. Aby Walker był widoczny jako pierwszy po starcie, wybierz ponownie ekran, wybierz **Zmień kolejność** i przesuń go na górę.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 i 265
+  1. Na tarczy zegarka przytrzymaj **UP**, środkowy przycisk po lewej.
+  2. Wybierz **Aktywności i aplikacje** (w Forerunner 55, 245 i 245 Music najpierw wybierz **Ustawienia**), a następnie **Chód**.
+  3. Wybierz **Ustawienia: Chód** › **Ekrany danych**.
+  4. Wybierz ekran do zmiany lub **Dodaj nowy**, aby dodać nowy.
+  5. Wybierz **Układ** i wybierz układ z jednym polem.
+  6. Wybierz **Pola danych**, wybierz pole, a następnie **Connect IQ** › **Walker**.
+  7. Aby Walker był widoczny jako pierwszy po starcie, wybierz ponownie ekran, wybierz **Zmień kolejność** i przesuń go na górę.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 i 935
+  1. Na tarczy zegarka naciśnij **START**, górny przycisk po prawej, i wybierz **Chód**.
+  2. Przytrzymaj **UP**, środkowy przycisk po lewej, i wybierz **Ustawienia: Chód** › **Ekrany danych**.
+  3. Wybierz ekran do zmiany lub **Dodaj nowy**, aby dodać nowy.
+  4. Wybierz **Układ** i wybierz układ z jednym polem.
+  5. Wybierz pole (w niektórych zegarkach najpierw **Pola danych**), a następnie **Connect IQ** › **Walker**.
+  6. Aby Walker był widoczny jako pierwszy po starcie, wybierz ponownie ekran, wybierz **Zmień kolejność** i przesuń go na górę.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 i 9, fēnix E, Enduro 3 i 4, Forerunner 70, 170, 570 i 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Na tarczy zegarka naciśnij górny przycisk po prawej.
+  2. Wybierz **Aktywności**, a następnie **Chód** (lub **Wędrówka**).
+  3. Przewiń w dół i wybierz **Ustawienia: Chód** › **Ekrany danych**.
+  4. Przewiń do ekranu i wybierz ikonę edycji (ołówek) lub **Dodaj nowy**, aby dodać nowy.
+  5. Wybierz **Układ** i wybierz układ z jednym polem.
+  6. Wybierz **Pola danych**, wybierz pole, a następnie **Connect IQ** › **Walker**.
+  7. Aby Walker był widoczny jako pierwszy po starcie, wybierz **Zmień kolejność** i przesuń ekran na górę.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Na tarczy zegarka przesuń palcem w lewo i wybierz **Aktywności** (w Approach S72 ikonę więcej aktywności), a następnie **Chód**.
+  2. Przewiń w dół i wybierz **Ustawienia: Chód** › **Ekrany danych**.
+  3. Przewiń do ekranu i przesuń palcem w lewo. Wybierz **Układ** i układ z jednym polem lub **Dodaj nowy**, aby dodać ekran.
+  4. Dotknij pola danych, wybierz **Connect IQ**, a następnie **Walker**.
+  5. Aby Walker był widoczny jako pierwszy po starcie, przesuń ekran w lewo, wybierz **Zmień kolejność** i przesuń go na górę.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 i 3S, vívoactive 5
+  1. Na tarczy zegarka naciśnij **A**, górny przycisk po prawej, i wybierz **Chód**.
+  2. Wybierz ikonę menu, a następnie **Ustawienia: Chód** › **Ekrany danych**.
+  3. Wybierz ekran, wybierz **Układ** i wybierz układ z jednym polem.
+  4. Wybierz **Edytuj pola danych**, dotknij pola, a następnie wybierz **Connect IQ** › **Walker**.
+  5. Jeśli ekran jest wyłączony, włącz jego przełącznik na liście **Ekrany danych**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 i Venu Sq (każda wersja), vívoactive 4, D2 Air i Air X10, Legacy Hero i Legacy Saga
+  1. Na tarczy zegarka przytrzymaj **B**, dolny przycisk.
+  2. Wybierz **Ustawienia** › **Aktywności i aplikacje** › **Chód** › **Ustawienia: Chód** › **Ekrany danych**.
+  3. Wybierz ekran, wybierz **Układ** i wybierz układ z jednym polem.
+  4. Wybierz **Edytuj pola danych**, dotknij pola, a następnie wybierz **Connect IQ** › **Walker**.
+  5. Jeśli ekran jest wyłączony, włącz jego przełącznik na liście **Ekrany danych**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Na tarczy zegarka naciśnij przycisk, aby otworzyć aktywności, i wybierz **Chód**.
+  2. Wybierz **Ustawienia** › **Ekrany danych**.
+  3. Wybierz **Układ** i wybierz układ z jednym polem.
+  4. Wybierz ekran, wybierz **Edytuj pola danych**, dotknij pola, a następnie wybierz **Connect IQ** › **Walker**.
+  5. Jeśli ekran jest wyłączony, włącz jego przełącznik na liście **Ekrany danych**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Na tarczy zegarka naciśnij górny przycisk, wybierz ikonę więcej aktywności, a następnie **Chód**.
+  2. Wybierz ikonę ustawień, a następnie **Ustawienia: Chód** › **Ekrany danych**.
+  3. Wybierz ekran, wybierz **Układ** i wybierz układ z jednym polem.
+  4. Wybierz **Edytuj pola danych**, dotknij pola, a następnie wybierz **Connect IQ** › **Walker**.
+  5. Jeśli ekran jest wyłączony, włącz jego przełącznik na liście **Ekrany danych**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Na tarczy zegarka wybierz ikonę menu, a następnie **Ustawienia** › **Aplikacje i aktywności**.
+  2. Wybierz **Chód** (lub inną aktywność), a następnie jej ustawienia › **Pola danych**.
+  3. Wybierz ekran, wybierz **Układ** i wybierz układ z jednym polem.
+  4. Wybierz **Edytuj pola danych**, dotknij pola, a następnie wybierz **Connect IQ** › **Walker**.
+  5. Jeśli ekran jest wyłączony, włącz jego przełącznik.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Na tarczy zegarka naciśnij przycisk akcji, wybierz ikonę więcej aktywności, a następnie **Chód**.
+  2. Wybierz **Ustawienia** › **Ekrany danych**.
+  3. Wybierz **Układ** i wybierz układ z jednym polem.
+  4. Wybierz ekran, wybierz **Edytuj pola danych**, dotknij pola, a następnie wybierz **Connect IQ** › **Walker**.
+  5. Jeśli ekran jest wyłączony, włącz jego przełącznik.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Na tarczy zegarka naciśnij przycisk akcji (w prawym górnym rogu), wybierz ikonę więcej aktywności, a następnie **Chód**.
+  2. Wybierz ikonę ustawień, a następnie **Ustawienia: Chód** › **Ekrany danych**.
+  3. Przesuń do ekranu i naciśnij przycisk akcji. Wybierz **Układ** i układ z jednym polem lub **Dodaj nowy**, aby dodać ekran.
+  4. Wybierz pole, a następnie **Connect IQ** › **Walker**.
+  5. Aby Walker był widoczny jako pierwszy po starcie, wybierz **Zmień kolejność** i przesuń ekran na górę.
+
+  <a name="install-phone-app"></a>
+  W wielu nowszych zegarkach ekrany danych można też edytować w telefonie, w aplikacji **Garmin Connect**, w ustawieniach aktywności zegarka. Możliwości aplikacji zależą od zegarka, więc powyższe kroki są pewnym sposobem.
+
+  > **Wskazówka:** te kroki pochodzą z podręcznika użytkownika Garmin dla każdego zegarka (*Dostosowywanie ekranów danych*), sprawdzone w grudniu 2026. Nazwy menu mogą się nieco zmieniać po aktualizacjach zegarka. Jeśli utkniesz, [napisz do mnie](#contact).
+
 faq:
   - q: "Zainstalowałem Walkera, ale nie mogę go znaleźć w zegarku. Gdzie jest?"
     a: "Walker to **pole danych**, a nie osobna aplikacja czy tarcza. Pojawia się dopiero po dodaniu go do ekranu danych z 1 polem w aktywności takiej jak **Chodzenie**. Zobacz [instrukcję instalacji](#installation) powyżej."

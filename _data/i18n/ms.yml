@@ -138,6 +138,130 @@ license: 'Sumber terbuka di bawah lesen MIT di <a href="https://github.com/wwarb
 credits_code: 'Kod dan idea diilhamkan oleh <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> oleh kpaumann dan <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> oleh rgergely.'
 credits_icons: 'Ikon oleh <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, ikon api oleh <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, dari <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 dan 7, epix (Gen 2), Enduro dan Enduro 2, Forerunner 745, 945 LTE, 955 dan 965, MARQ (generasi pertama dan Gen 2), D2 Mach 1, Descent G2, Mk2 dan Mk3, Instinct 3 AMOLED, quatix 6 dan 7, tactix Delta dan 7
+  1. Dari muka jam, tahan **MENU**, butang tengah di sebelah kiri.
+  2. Pilih **Aktiviti & Aplikasi**, kemudian **Berjalan** (atau **Mendaki**).
+  3. Pilih **Tetapan Berjalan** › **Skrin Data**.
+  4. Pilih skrin untuk diubah, atau **Tambah Baharu** untuk menambah skrin.
+  5. Pilih **Susun Atur** dan pilih susun atur dengan satu medan.
+  6. Pilih **Medan Data**, pilih medan, kemudian pilih **Connect IQ** › **Walker**.
+  7. Untuk melihat Walker dahulu apabila bermula, pilih skrin itu sekali lagi, pilih **Susun Semula** dan alihkannya ke atas sekali.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus dan Chronos, D2 Charlie dan Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Dari muka jam, tahan **MENU**, butang tengah di sebelah kiri.
+  2. Pilih **Tetapan** › **Aktiviti & Aplikasi**, kemudian **Berjalan** (atau **Mendaki**).
+  3. Pilih **Tetapan Berjalan** › **Skrin Data**.
+  4. Pilih skrin untuk diubah, atau **Tambah Baharu** untuk menambah skrin.
+  5. Pilih **Susun Atur** dan pilih susun atur dengan satu medan.
+  6. Pilih medan (pada sesetengah jam, **Medan Data** dahulu), kemudian pilih **Connect IQ** › **Walker**.
+  7. Untuk melihat Walker dahulu apabila bermula, pilih skrin itu sekali lagi, pilih **Susun Semula** dan alihkannya ke atas sekali.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 dan 265
+  1. Dari muka jam, tahan **UP**, butang tengah di sebelah kiri.
+  2. Pilih **Aktiviti & Aplikasi** (pada Forerunner 55, 245 dan 245 Music, pilih **Tetapan** dahulu), kemudian **Berjalan**.
+  3. Pilih **Tetapan Berjalan** › **Skrin Data**.
+  4. Pilih skrin untuk diubah, atau **Tambah Baharu** untuk menambah skrin.
+  5. Pilih **Susun Atur** dan pilih susun atur dengan satu medan.
+  6. Pilih **Medan Data**, pilih medan, kemudian pilih **Connect IQ** › **Walker**.
+  7. Untuk melihat Walker dahulu apabila bermula, pilih skrin itu sekali lagi, pilih **Susun Semula** dan alihkannya ke atas sekali.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 dan 935
+  1. Dari muka jam, tekan **START**, butang atas di sebelah kanan, dan pilih **Berjalan**.
+  2. Tahan **UP**, butang tengah di sebelah kiri, dan pilih **Tetapan Berjalan** › **Skrin Data**.
+  3. Pilih skrin untuk diubah, atau **Tambah Baharu** untuk menambah skrin.
+  4. Pilih **Susun Atur** dan pilih susun atur dengan satu medan.
+  5. Pilih medan (pada sesetengah jam, **Medan Data** dahulu), kemudian pilih **Connect IQ** › **Walker**.
+  6. Untuk melihat Walker dahulu apabila bermula, pilih skrin itu sekali lagi, pilih **Susun Semula** dan alihkannya ke atas sekali.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 dan 9, fēnix E, Enduro 3 dan 4, Forerunner 70, 170, 570 dan 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Dari muka jam, tekan butang atas di sebelah kanan.
+  2. Pilih **Aktiviti**, kemudian **Berjalan** (atau **Mendaki**).
+  3. Tatal ke bawah dan pilih **Tetapan Berjalan** › **Skrin Data**.
+  4. Tatal ke sesuatu skrin dan pilih ikon edit (pensel), atau pilih **Tambah Baharu** untuk menambah skrin.
+  5. Pilih **Susun Atur** dan pilih susun atur dengan satu medan.
+  6. Pilih **Medan Data**, pilih medan, kemudian pilih **Connect IQ** › **Walker**.
+  7. Untuk melihat Walker dahulu apabila bermula, pilih **Susun Semula** dan alihkan skrin ke atas sekali.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Dari muka jam, leret ke kiri dan pilih **Aktiviti** (pada Approach S72, ikon aktiviti lain), kemudian **Berjalan**.
+  2. Tatal ke bawah dan pilih **Tetapan Berjalan** › **Skrin Data**.
+  3. Tatal ke sesuatu skrin dan leret ke kiri. Pilih **Susun Atur** dan pilih susun atur dengan satu medan, atau **Tambah Baharu** untuk menambah skrin.
+  4. Ketik medan data, pilih **Connect IQ**, kemudian pilih **Walker**.
+  5. Untuk melihat Walker dahulu apabila bermula, leret ke kiri pada skrin, pilih **Susun Semula** dan alihkannya ke atas sekali.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 dan 3S, vívoactive 5
+  1. Dari muka jam, tekan **A**, butang atas di sebelah kanan, dan pilih **Berjalan**.
+  2. Pilih ikon menu, kemudian **Tetapan Berjalan** › **Skrin Data**.
+  3. Pilih skrin, pilih **Susun Atur**, dan pilih susun atur dengan satu medan.
+  4. Pilih **Edit Medan Data**, ketik medan, kemudian pilih **Connect IQ** › **Walker**.
+  5. Jika skrin dimatikan, hidupkan suisnya dalam senarai **Skrin Data**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 dan Venu Sq (semua versi), vívoactive 4, D2 Air dan Air X10, Legacy Hero dan Legacy Saga
+  1. Dari muka jam, tahan **B**, butang bawah.
+  2. Pilih **Tetapan** › **Aktiviti & Aplikasi** › **Berjalan** › **Tetapan Berjalan** › **Skrin Data**.
+  3. Pilih skrin, pilih **Susun Atur**, dan pilih susun atur dengan satu medan.
+  4. Pilih **Edit Medan Data**, ketik medan, kemudian pilih **Connect IQ** › **Walker**.
+  5. Jika skrin dimatikan, hidupkan suisnya dalam senarai **Skrin Data**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Dari muka jam, tekan butang untuk membuka aktiviti anda, dan pilih **Berjalan**.
+  2. Pilih **Tetapan** › **Skrin Data**.
+  3. Pilih **Susun Atur** dan pilih susun atur dengan satu medan.
+  4. Pilih skrin, pilih **Edit Medan Data**, ketik medan, kemudian pilih **Connect IQ** › **Walker**.
+  5. Jika skrin dimatikan, hidupkan suisnya dalam senarai **Skrin Data**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Dari muka jam, tekan butang atas, pilih ikon aktiviti lain, kemudian **Berjalan**.
+  2. Pilih ikon tetapan, kemudian **Tetapan Berjalan** › **Skrin Data**.
+  3. Pilih skrin, pilih **Susun Atur**, dan pilih susun atur dengan satu medan.
+  4. Pilih **Edit Medan Data**, ketik medan, kemudian pilih **Connect IQ** › **Walker**.
+  5. Jika skrin dimatikan, hidupkan suisnya dalam senarai **Skrin Data**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Dari muka jam, pilih ikon menu, kemudian **Tetapan** › **Aplikasi & Aktiviti**.
+  2. Pilih **Berjalan** (atau aktiviti lain), kemudian tetapannya › **Medan Data**.
+  3. Pilih skrin, pilih **Susun Atur**, dan pilih susun atur dengan satu medan.
+  4. Pilih **Edit Medan Data**, ketik medan, kemudian pilih **Connect IQ** › **Walker**.
+  5. Jika skrin dimatikan, hidupkan suisnya.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Dari muka jam, tekan butang tindakan, pilih ikon aktiviti lain, kemudian **Berjalan**.
+  2. Pilih **Tetapan** › **Skrin Data**.
+  3. Pilih **Susun Atur** dan pilih susun atur dengan satu medan.
+  4. Pilih skrin, pilih **Edit Medan Data**, ketik medan, kemudian pilih **Connect IQ** › **Walker**.
+  5. Jika skrin dimatikan, hidupkan suisnya.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Dari muka jam, tekan butang tindakan (kanan atas), pilih ikon aktiviti lain, kemudian **Berjalan**.
+  2. Pilih ikon tetapan, kemudian **Tetapan Berjalan** › **Skrin Data**.
+  3. Leret ke sesuatu skrin dan tekan butang tindakan. Pilih **Susun Atur** dan pilih susun atur dengan satu medan, atau **Tambah Baharu** untuk menambah skrin.
+  4. Pilih medan, kemudian pilih **Connect IQ** › **Walker**.
+  5. Untuk melihat Walker dahulu apabila bermula, pilih **Susun Semula** dan alihkan skrin ke atas sekali.
+
+  <a name="install-phone-app"></a>
+  Pada banyak jam yang lebih baharu, anda juga boleh mengedit skrin data dari telefon, dalam aplikasi **Garmin Connect** di bawah tetapan aktiviti jam anda. Pilihan aplikasi bergantung pada jam anda, jadi langkah di atas ialah cara yang pasti.
+
+  > **Petua:** langkah ini diambil daripada manual pemilik Garmin bagi setiap jam (*Menyesuaikan Skrin Data*), disemak pada Disember 2026. Nama menu mungkin berubah sedikit dengan kemas kini jam. Jika tersekat, [hubungi saya](#contact).
+
 faq:
   - q: "Saya sudah memasang Walker tetapi tidak menjumpainya pada jam. Di mana ia?"
     a: "Walker ialah **medan data**, bukan aplikasi atau muka jam berasingan. Ia hanya muncul selepas anda menambahkannya ke skrin data 1 medan dalam aktiviti seperti **Berjalan**. Lihat [arahan pemasangan](#installation) di atas."

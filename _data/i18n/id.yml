@@ -138,6 +138,130 @@ license: 'Sumber terbuka dengan lisensi MIT di <a href="https://github.com/wwarb
 credits_code: 'Kode dan ide terinspirasi oleh <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> karya kpaumann dan <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> karya rgergely.'
 credits_icons: 'Ikon oleh <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, ikon api oleh <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, dari <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 dan 7, epix (Gen 2), Enduro dan Enduro 2, Forerunner 745, 945 LTE, 955 dan 965, MARQ (generasi pertama dan Gen 2), D2 Mach 1, Descent G2, Mk2 dan Mk3, Instinct 3 AMOLED, quatix 6 dan 7, tactix Delta dan 7
+  1. Dari tampilan jam, tahan **MENU**, tombol tengah di kiri.
+  2. Pilih **Aktivitas & Aplikasi**, lalu **Jalan Kaki** (atau **Hiking**).
+  3. Pilih **Pengaturan Jalan Kaki** › **Layar Data**.
+  4. Pilih layar yang ingin diubah, atau **Tambah Baru** untuk menambahkan layar.
+  5. Pilih **Tata Letak** lalu pilih tata letak dengan satu bidang.
+  6. Pilih **Bidang Data**, pilih bidangnya, lalu pilih **Connect IQ** › **Walker**.
+  7. Agar Walker tampil pertama saat mulai, pilih layar itu lagi, pilih **Urutkan Ulang**, lalu pindahkan ke paling atas.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus dan Chronos, D2 Charlie dan Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Dari tampilan jam, tahan **MENU**, tombol tengah di kiri.
+  2. Pilih **Pengaturan** › **Aktivitas & Aplikasi**, lalu **Jalan Kaki** (atau **Hiking**).
+  3. Pilih **Pengaturan Jalan Kaki** › **Layar Data**.
+  4. Pilih layar yang ingin diubah, atau **Tambah Baru** untuk menambahkan layar.
+  5. Pilih **Tata Letak** lalu pilih tata letak dengan satu bidang.
+  6. Pilih bidangnya (di beberapa jam, **Bidang Data** dulu), lalu pilih **Connect IQ** › **Walker**.
+  7. Agar Walker tampil pertama saat mulai, pilih layar itu lagi, pilih **Urutkan Ulang**, lalu pindahkan ke paling atas.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 dan 265
+  1. Dari tampilan jam, tahan **UP**, tombol tengah di kiri.
+  2. Pilih **Aktivitas & Aplikasi** (di Forerunner 55, 245 dan 245 Music, pilih **Pengaturan** dulu), lalu **Jalan Kaki**.
+  3. Pilih **Pengaturan Jalan Kaki** › **Layar Data**.
+  4. Pilih layar yang ingin diubah, atau **Tambah Baru** untuk menambahkan layar.
+  5. Pilih **Tata Letak** lalu pilih tata letak dengan satu bidang.
+  6. Pilih **Bidang Data**, pilih bidangnya, lalu pilih **Connect IQ** › **Walker**.
+  7. Agar Walker tampil pertama saat mulai, pilih layar itu lagi, pilih **Urutkan Ulang**, lalu pindahkan ke paling atas.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 dan 935
+  1. Dari tampilan jam, tekan **START**, tombol atas di kanan, lalu pilih **Jalan Kaki**.
+  2. Tahan **UP**, tombol tengah di kiri, lalu pilih **Pengaturan Jalan Kaki** › **Layar Data**.
+  3. Pilih layar yang ingin diubah, atau **Tambah Baru** untuk menambahkan layar.
+  4. Pilih **Tata Letak** lalu pilih tata letak dengan satu bidang.
+  5. Pilih bidangnya (di beberapa jam, **Bidang Data** dulu), lalu pilih **Connect IQ** › **Walker**.
+  6. Agar Walker tampil pertama saat mulai, pilih layar itu lagi, pilih **Urutkan Ulang**, lalu pindahkan ke paling atas.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 dan 9, fēnix E, Enduro 3 dan 4, Forerunner 70, 170, 570 dan 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Dari tampilan jam, tekan tombol atas di kanan.
+  2. Pilih **Aktivitas**, lalu **Jalan Kaki** (atau **Hiking**).
+  3. Gulir ke bawah dan pilih **Pengaturan Jalan Kaki** › **Layar Data**.
+  4. Gulir ke sebuah layar dan pilih ikon edit (pensil), atau pilih **Tambah Baru** untuk menambahkan layar.
+  5. Pilih **Tata Letak** lalu pilih tata letak dengan satu bidang.
+  6. Pilih **Bidang Data**, pilih bidangnya, lalu pilih **Connect IQ** › **Walker**.
+  7. Agar Walker tampil pertama saat mulai, pilih **Urutkan Ulang** lalu pindahkan layar ke paling atas.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Dari tampilan jam, geser ke kiri dan pilih **Aktivitas** (di Approach S72, ikon aktivitas lainnya), lalu **Jalan Kaki**.
+  2. Gulir ke bawah dan pilih **Pengaturan Jalan Kaki** › **Layar Data**.
+  3. Gulir ke sebuah layar lalu geser ke kiri. Pilih **Tata Letak** dan pilih tata letak dengan satu bidang, atau **Tambah Baru** untuk menambahkan layar.
+  4. Ketuk bidang data, pilih **Connect IQ**, lalu pilih **Walker**.
+  5. Agar Walker tampil pertama saat mulai, geser layar ke kiri, pilih **Urutkan Ulang**, lalu pindahkan ke paling atas.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 dan 3S, vívoactive 5
+  1. Dari tampilan jam, tekan **A**, tombol atas di kanan, lalu pilih **Jalan Kaki**.
+  2. Pilih ikon menu, lalu **Pengaturan Jalan Kaki** › **Layar Data**.
+  3. Pilih sebuah layar, pilih **Tata Letak**, lalu pilih tata letak dengan satu bidang.
+  4. Pilih **Edit Bidang Data**, ketuk bidangnya, lalu pilih **Connect IQ** › **Walker**.
+  5. Jika layar nonaktif, aktifkan sakelarnya di daftar **Layar Data**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 dan Venu Sq (semua versi), vívoactive 4, D2 Air dan Air X10, Legacy Hero dan Legacy Saga
+  1. Dari tampilan jam, tahan **B**, tombol bawah.
+  2. Pilih **Pengaturan** › **Aktivitas & Aplikasi** › **Jalan Kaki** › **Pengaturan Jalan Kaki** › **Layar Data**.
+  3. Pilih sebuah layar, pilih **Tata Letak**, lalu pilih tata letak dengan satu bidang.
+  4. Pilih **Edit Bidang Data**, ketuk bidangnya, lalu pilih **Connect IQ** › **Walker**.
+  5. Jika layar nonaktif, aktifkan sakelarnya di daftar **Layar Data**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Dari tampilan jam, tekan tombol untuk membuka aktivitas, lalu pilih **Jalan Kaki**.
+  2. Pilih **Pengaturan** › **Layar Data**.
+  3. Pilih **Tata Letak** lalu pilih tata letak dengan satu bidang.
+  4. Pilih layarnya, pilih **Edit Bidang Data**, ketuk bidangnya, lalu pilih **Connect IQ** › **Walker**.
+  5. Jika layar nonaktif, aktifkan sakelarnya di daftar **Layar Data**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Dari tampilan jam, tekan tombol atas, pilih ikon aktivitas lainnya, lalu **Jalan Kaki**.
+  2. Pilih ikon pengaturan, lalu **Pengaturan Jalan Kaki** › **Layar Data**.
+  3. Pilih sebuah layar, pilih **Tata Letak**, lalu pilih tata letak dengan satu bidang.
+  4. Pilih **Edit Bidang Data**, ketuk bidangnya, lalu pilih **Connect IQ** › **Walker**.
+  5. Jika layar nonaktif, aktifkan sakelarnya di daftar **Layar Data**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Dari tampilan jam, pilih ikon menu, lalu **Pengaturan** › **Aplikasi & Aktivitas**.
+  2. Pilih **Jalan Kaki** (atau aktivitas lain), lalu pengaturannya › **Bidang Data**.
+  3. Pilih sebuah layar, pilih **Tata Letak**, lalu pilih tata letak dengan satu bidang.
+  4. Pilih **Edit Bidang Data**, ketuk bidangnya, lalu pilih **Connect IQ** › **Walker**.
+  5. Jika layar nonaktif, aktifkan sakelarnya.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Dari tampilan jam, tekan tombol aksi, pilih ikon aktivitas lainnya, lalu **Jalan Kaki**.
+  2. Pilih **Pengaturan** › **Layar Data**.
+  3. Pilih **Tata Letak** lalu pilih tata letak dengan satu bidang.
+  4. Pilih layarnya, pilih **Edit Bidang Data**, ketuk bidangnya, lalu pilih **Connect IQ** › **Walker**.
+  5. Jika layar nonaktif, aktifkan sakelarnya.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Dari tampilan jam, tekan tombol aksi (kanan atas), pilih ikon aktivitas lainnya, lalu **Jalan Kaki**.
+  2. Pilih ikon pengaturan, lalu **Pengaturan Jalan Kaki** › **Layar Data**.
+  3. Geser ke sebuah layar dan tekan tombol aksi. Pilih **Tata Letak** dan pilih tata letak dengan satu bidang, atau **Tambah Baru** untuk menambahkan layar.
+  4. Pilih bidangnya, lalu pilih **Connect IQ** › **Walker**.
+  5. Agar Walker tampil pertama saat mulai, pilih **Urutkan Ulang** lalu pindahkan layar ke paling atas.
+
+  <a name="install-phone-app"></a>
+  Di banyak jam yang lebih baru, layar data juga bisa diedit dari ponsel, di aplikasi **Garmin Connect** pada pengaturan aktivitas jam. Pilihan di aplikasi bergantung pada jamnya, jadi langkah di atas adalah cara yang pasti.
+
+  > **Tips:** langkah-langkah ini diambil dari buku panduan Garmin untuk setiap jam (*Menyesuaikan Layar Data*), diperiksa pada Desember 2026. Nama menu bisa sedikit berubah setelah pembaruan jam. Kalau bingung, [hubungi saya](#contact).
+
 faq:
   - q: "Saya sudah memasang Walker, tapi tidak menemukannya di jam. Di mana?"
     a: "Walker adalah **bidang data**, bukan aplikasi atau tampilan jam terpisah. Walker baru muncul setelah Anda menambahkannya ke layar data 1 bidang di aktivitas seperti **Jalan Kaki**. Lihat [petunjuk pemasangan](#installation) di atas."

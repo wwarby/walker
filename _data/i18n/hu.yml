@@ -138,6 +138,130 @@ license: 'Nyílt forráskód MIT licenccel: <a href="https://github.com/wwarby/w
 credits_code: 'A kódot és az ötleteket kpaumann <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> és rgergely <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> projektje ihlette.'
 credits_icons: 'Ikonok: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, láng ikon: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, forrás: <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 és 7, epix (Gen 2), Enduro és Enduro 2, Forerunner 745, 945 LTE, 955 és 965, MARQ (első generáció és Gen 2), D2 Mach 1, Descent G2, Mk2 és Mk3, Instinct 3 AMOLED, quatix 6 és 7, tactix Delta és 7
+  1. Az óralapon tartsd lenyomva a **MENU** gombot, a bal oldali középső gombot.
+  2. Válaszd a **Tevékenységek és alkalmazások**, majd a **Gyaloglás** (vagy **Túrázás**) lehetőséget.
+  3. Válaszd a **Gyaloglás beállításai** › **Adatképernyők** lehetőséget.
+  4. Válassz ki egy módosítandó képernyőt, vagy az **Új hozzáadása** lehetőséggel adj hozzá egyet.
+  5. Válaszd az **Elrendezés** lehetőséget, és az egymezős elrendezést.
+  6. Válaszd az **Adatmezők** lehetőséget, válaszd ki a mezőt, majd a **Connect IQ** › **Walker** lehetőséget.
+  7. Ha indításkor a Walkert szeretnéd először látni, válaszd ki újra a képernyőt, válaszd az **Átrendezés** lehetőséget, és helyezd legfelülre.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus és Chronos, D2 Charlie és Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Az óralapon tartsd lenyomva a **MENU** gombot, a bal oldali középső gombot.
+  2. Válaszd a **Beállítások** › **Tevékenységek és alkalmazások**, majd a **Gyaloglás** (vagy **Túrázás**) lehetőséget.
+  3. Válaszd a **Gyaloglás beállításai** › **Adatképernyők** lehetőséget.
+  4. Válassz ki egy módosítandó képernyőt, vagy az **Új hozzáadása** lehetőséggel adj hozzá egyet.
+  5. Válaszd az **Elrendezés** lehetőséget, és az egymezős elrendezést.
+  6. Válaszd ki a mezőt (egyes órákon előbb az **Adatmezők** lehetőséget), majd a **Connect IQ** › **Walker** lehetőséget.
+  7. Ha indításkor a Walkert szeretnéd először látni, válaszd ki újra a képernyőt, válaszd az **Átrendezés** lehetőséget, és helyezd legfelülre.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 és 265
+  1. Az óralapon tartsd lenyomva az **UP** gombot, a bal oldali középső gombot.
+  2. Válaszd a **Tevékenységek és alkalmazások** lehetőséget (Forerunner 55, 245 és 245 Music esetén előbb a **Beállítások** lehetőséget), majd a **Gyaloglás** lehetőséget.
+  3. Válaszd a **Gyaloglás beállításai** › **Adatképernyők** lehetőséget.
+  4. Válassz ki egy módosítandó képernyőt, vagy az **Új hozzáadása** lehetőséggel adj hozzá egyet.
+  5. Válaszd az **Elrendezés** lehetőséget, és az egymezős elrendezést.
+  6. Válaszd az **Adatmezők** lehetőséget, válaszd ki a mezőt, majd a **Connect IQ** › **Walker** lehetőséget.
+  7. Ha indításkor a Walkert szeretnéd először látni, válaszd ki újra a képernyőt, válaszd az **Átrendezés** lehetőséget, és helyezd legfelülre.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 és 935
+  1. Az óralapon nyomd meg a **START** gombot, a jobb felső gombot, és válaszd a **Gyaloglás** lehetőséget.
+  2. Tartsd lenyomva az **UP** gombot, a bal oldali középső gombot, és válaszd a **Gyaloglás beállításai** › **Adatképernyők** lehetőséget.
+  3. Válassz ki egy módosítandó képernyőt, vagy az **Új hozzáadása** lehetőséggel adj hozzá egyet.
+  4. Válaszd az **Elrendezés** lehetőséget, és az egymezős elrendezést.
+  5. Válaszd ki a mezőt (egyes órákon előbb az **Adatmezők** lehetőséget), majd a **Connect IQ** › **Walker** lehetőséget.
+  6. Ha indításkor a Walkert szeretnéd először látni, válaszd ki újra a képernyőt, válaszd az **Átrendezés** lehetőséget, és helyezd legfelülre.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 és 9, fēnix E, Enduro 3 és 4, Forerunner 70, 170, 570 és 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Az óralapon nyomd meg a jobb felső gombot.
+  2. Válaszd a **Tevékenységek**, majd a **Gyaloglás** (vagy **Túrázás**) lehetőséget.
+  3. Görgess lefelé, és válaszd a **Gyaloglás beállításai** › **Adatképernyők** lehetőséget.
+  4. Görgess egy képernyőhöz, és válaszd a szerkesztés (ceruza) ikont, vagy az **Új hozzáadása** lehetőséggel adj hozzá egyet.
+  5. Válaszd az **Elrendezés** lehetőséget, és az egymezős elrendezést.
+  6. Válaszd az **Adatmezők** lehetőséget, válaszd ki a mezőt, majd a **Connect IQ** › **Walker** lehetőséget.
+  7. Ha indításkor a Walkert szeretnéd először látni, válaszd az **Átrendezés** lehetőséget, és helyezd a képernyőt legfelülre.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Az óralapon csúsztass balra, és válaszd a **Tevékenységek** lehetőséget (Approach S72 esetén a további tevékenységek ikont), majd a **Gyaloglás** lehetőséget.
+  2. Görgess lefelé, és válaszd a **Gyaloglás beállításai** › **Adatképernyők** lehetőséget.
+  3. Görgess egy képernyőhöz, és csúsztass balra. Válaszd az **Elrendezés** lehetőséget és az egymezős elrendezést, vagy az **Új hozzáadása** lehetőséggel adj hozzá egy képernyőt.
+  4. Koppints az adatmezőre, válaszd a **Connect IQ**, majd a **Walker** lehetőséget.
+  5. Ha indításkor a Walkert szeretnéd először látni, csúsztass balra a képernyőn, válaszd az **Átrendezés** lehetőséget, és helyezd legfelülre.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 és 3S, vívoactive 5
+  1. Az óralapon nyomd meg az **A** gombot, a jobb felső gombot, és válaszd a **Gyaloglás** lehetőséget.
+  2. Válaszd a menü ikont, majd a **Gyaloglás beállításai** › **Adatképernyők** lehetőséget.
+  3. Válassz ki egy képernyőt, válaszd az **Elrendezés** lehetőséget, és az egymezős elrendezést.
+  4. Válaszd az **Adatmezők szerkesztése** lehetőséget, koppints a mezőre, majd válaszd a **Connect IQ** › **Walker** lehetőséget.
+  5. Ha a képernyő ki van kapcsolva, kapcsold be a kapcsolóját az **Adatképernyők** listában.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 és Venu Sq (minden változat), vívoactive 4, D2 Air és Air X10, Legacy Hero és Legacy Saga
+  1. Az óralapon tartsd lenyomva a **B** gombot, az alsó gombot.
+  2. Válaszd a **Beállítások** › **Tevékenységek és alkalmazások** › **Gyaloglás** › **Gyaloglás beállításai** › **Adatképernyők** lehetőséget.
+  3. Válassz ki egy képernyőt, válaszd az **Elrendezés** lehetőséget, és az egymezős elrendezést.
+  4. Válaszd az **Adatmezők szerkesztése** lehetőséget, koppints a mezőre, majd válaszd a **Connect IQ** › **Walker** lehetőséget.
+  5. Ha a képernyő ki van kapcsolva, kapcsold be a kapcsolóját az **Adatképernyők** listában.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Az óralapon nyomd meg a gombot a tevékenységek megnyitásához, és válaszd a **Gyaloglás** lehetőséget.
+  2. Válaszd a **Beállítások** › **Adatképernyők** lehetőséget.
+  3. Válaszd az **Elrendezés** lehetőséget, és az egymezős elrendezést.
+  4. Válaszd ki a képernyőt, válaszd az **Adatmezők szerkesztése** lehetőséget, koppints a mezőre, majd válaszd a **Connect IQ** › **Walker** lehetőséget.
+  5. Ha a képernyő ki van kapcsolva, kapcsold be a kapcsolóját az **Adatképernyők** listában.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Az óralapon nyomd meg a felső gombot, válaszd a további tevékenységek ikont, majd a **Gyaloglás** lehetőséget.
+  2. Válaszd a beállítások ikont, majd a **Gyaloglás beállításai** › **Adatképernyők** lehetőséget.
+  3. Válassz ki egy képernyőt, válaszd az **Elrendezés** lehetőséget, és az egymezős elrendezést.
+  4. Válaszd az **Adatmezők szerkesztése** lehetőséget, koppints a mezőre, majd válaszd a **Connect IQ** › **Walker** lehetőséget.
+  5. Ha a képernyő ki van kapcsolva, kapcsold be a kapcsolóját az **Adatképernyők** listában.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Az óralapon válaszd a menü ikont, majd a **Beállítások** › **Alkalmazások és tevékenységek** lehetőséget.
+  2. Válaszd a **Gyaloglás** (vagy más tevékenység) lehetőséget, majd annak beállításait › **Adatmezők**.
+  3. Válassz ki egy képernyőt, válaszd az **Elrendezés** lehetőséget, és az egymezős elrendezést.
+  4. Válaszd az **Adatmezők szerkesztése** lehetőséget, koppints a mezőre, majd válaszd a **Connect IQ** › **Walker** lehetőséget.
+  5. Ha a képernyő ki van kapcsolva, kapcsold be a kapcsolóját.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Az óralapon nyomd meg a műveletgombot, válaszd a további tevékenységek ikont, majd a **Gyaloglás** lehetőséget.
+  2. Válaszd a **Beállítások** › **Adatképernyők** lehetőséget.
+  3. Válaszd az **Elrendezés** lehetőséget, és az egymezős elrendezést.
+  4. Válaszd ki a képernyőt, válaszd az **Adatmezők szerkesztése** lehetőséget, koppints a mezőre, majd válaszd a **Connect IQ** › **Walker** lehetőséget.
+  5. Ha a képernyő ki van kapcsolva, kapcsold be a kapcsolóját.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Az óralapon nyomd meg a műveletgombot (jobb felső), válaszd a további tevékenységek ikont, majd a **Gyaloglás** lehetőséget.
+  2. Válaszd a beállítások ikont, majd a **Gyaloglás beállításai** › **Adatképernyők** lehetőséget.
+  3. Lapozz egy képernyőhöz, és nyomd meg a műveletgombot. Válaszd az **Elrendezés** lehetőséget és az egymezős elrendezést, vagy az **Új hozzáadása** lehetőséggel adj hozzá egy képernyőt.
+  4. Válaszd ki a mezőt, majd a **Connect IQ** › **Walker** lehetőséget.
+  5. Ha indításkor a Walkert szeretnéd először látni, válaszd az **Átrendezés** lehetőséget, és helyezd a képernyőt legfelülre.
+
+  <a name="install-phone-app"></a>
+  Sok újabb órán az adatképernyőket a telefonon is szerkesztheted, a **Garmin Connect** alkalmazásban, az óra tevékenységbeállításainál. Hogy az alkalmazás mit kínál, az órától függ, ezért a fenti lépések a biztos út.
+
+  > **Tipp:** ezek a lépések az egyes órák Garmin használati útmutatójából származnak (*Az adatképernyők testreszabása*), 2026 decemberében ellenőrizve. A menük neve az óra frissítéseivel kicsit változhat. Ha elakadsz, [írj nekem](#contact).
+
 faq:
   - q: "Telepítettem a Walkert, de nem találom az órán. Hol van?"
     a: "A Walker **adatmező**, nem önálló alkalmazás vagy számlap. Csak akkor jelenik meg, ha felveszed egy 1 mezős adatképernyőre egy tevékenységben, például a **Gyaloglásban**. Lásd a fenti [telepítési útmutatót](#installation)."

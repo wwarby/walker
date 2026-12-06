@@ -137,6 +137,130 @@ license: '以 MIT 授權開源：<a href="https://github.com/wwarby/walker" targ
 credits_code: '程式碼和構想受到 kpaumann 的 <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> 和 rgergely 的 <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> 啟發。'
 credits_icons: '圖示來自 <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>，火焰圖示來自 <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>，皆取自 <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>。'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 和 7, epix (Gen 2), Enduro 和 Enduro 2, Forerunner 745, 945 LTE, 955 和 965, MARQ (第一代 和 Gen 2), D2 Mach 1, Descent G2, Mk2 和 Mk3, Instinct 3 AMOLED, quatix 6 和 7, tactix Delta 和 7
+  1. 在錶面上，按住左側中間的 **MENU** 鍵。
+  2. 選擇**活動和應用程式**，然後選擇**步行**（或**健行**）。
+  3. 選擇**步行設定** › **資料頁面**。
+  4. 選擇要變更的頁面，或選擇**新增頁面**來新增頁面。
+  5. 選擇**版面配置**，然後選擇單欄位版面。
+  6. 選擇**資料欄位**，選擇欄位，然後選擇**Connect IQ** › **Walker**。
+  7. 如果想在開始時先看到 Walker，請再次選擇該頁面，選擇**重新排序**，將它移到最上面。
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus 和 Chronos, D2 Charlie 和 Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. 在錶面上，按住左側中間的 **MENU** 鍵。
+  2. 選擇**設定** › **活動和應用程式**，然後選擇**步行**（或**健行**）。
+  3. 選擇**步行設定** › **資料頁面**。
+  4. 選擇要變更的頁面，或選擇**新增頁面**來新增頁面。
+  5. 選擇**版面配置**，然後選擇單欄位版面。
+  6. 選擇欄位（部分手錶需先選擇**資料欄位**），然後選擇**Connect IQ** › **Walker**。
+  7. 如果想在開始時先看到 Walker，請再次選擇該頁面，選擇**重新排序**，將它移到最上面。
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 和 265
+  1. 在錶面上，按住左側中間的 **UP** 鍵。
+  2. 選擇**活動和應用程式**（Forerunner 55、245 和 245 Music 需先選擇**設定**），然後選擇**步行**。
+  3. 選擇**步行設定** › **資料頁面**。
+  4. 選擇要變更的頁面，或選擇**新增頁面**來新增頁面。
+  5. 選擇**版面配置**，然後選擇單欄位版面。
+  6. 選擇**資料欄位**，選擇欄位，然後選擇**Connect IQ** › **Walker**。
+  7. 如果想在開始時先看到 Walker，請再次選擇該頁面，選擇**重新排序**，將它移到最上面。
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 和 935
+  1. 在錶面上，按右上方的 **START** 鍵，然後選擇**步行**。
+  2. 按住左側中間的 **UP** 鍵，然後選擇**步行設定** › **資料頁面**。
+  3. 選擇要變更的頁面，或選擇**新增頁面**來新增頁面。
+  4. 選擇**版面配置**，然後選擇單欄位版面。
+  5. 選擇欄位（部分手錶需先選擇**資料欄位**），然後選擇**Connect IQ** › **Walker**。
+  6. 如果想在開始時先看到 Walker，請再次選擇該頁面，選擇**重新排序**，將它移到最上面。
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 和 9, fēnix E, Enduro 3 和 4, Forerunner 70, 170, 570 和 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. 在錶面上，按右上方的按鍵。
+  2. 選擇**活動**，然後選擇**步行**（或**健行**）。
+  3. 向下捲動並選擇**步行設定** › **資料頁面**。
+  4. 捲動到某個頁面並選擇編輯（鉛筆）圖示，或選擇**新增頁面**來新增頁面。
+  5. 選擇**版面配置**，然後選擇單欄位版面。
+  6. 選擇**資料欄位**，選擇欄位，然後選擇**Connect IQ** › **Walker**。
+  7. 如果想在開始時先看到 Walker，請選擇**重新排序**，將該頁面移到最上面。
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. 在錶面上向左滑動並選擇**活動**（Approach S72 上為更多活動圖示），然後選擇**步行**。
+  2. 向下捲動並選擇**步行設定** › **資料頁面**。
+  3. 捲動到某個頁面並向左滑動。選擇**版面配置**並選擇單欄位版面，或選擇**新增頁面**來新增頁面。
+  4. 點選資料欄位，選擇**Connect IQ**，然後選擇**Walker**。
+  5. 如果想在開始時先看到 Walker，請在頁面上向左滑動，選擇**重新排序**，將它移到最上面。
+
+  <a name="install-press-a"></a>
+  #### Venu 3 和 3S, vívoactive 5
+  1. 在錶面上，按右上方的 **A** 鍵，然後選擇**步行**。
+  2. 選擇選單圖示，然後選擇**步行設定** › **資料頁面**。
+  3. 選擇一個頁面，選擇**版面配置**，然後選擇單欄位版面。
+  4. 選擇**編輯資料欄位**，點選欄位，然後選擇**Connect IQ** › **Walker**。
+  5. 如果該頁面已關閉，請在**資料頁面**清單中開啟它的開關。
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 和 Venu Sq (所有版本), vívoactive 4, D2 Air 和 Air X10, Legacy Hero 和 Legacy Saga
+  1. 在錶面上，按住底部的 **B** 鍵。
+  2. 選擇**設定** › **活動和應用程式** › **步行** › **步行設定** › **資料頁面**。
+  3. 選擇一個頁面，選擇**版面配置**，然後選擇單欄位版面。
+  4. 選擇**編輯資料欄位**，點選欄位，然後選擇**Connect IQ** › **Walker**。
+  5. 如果該頁面已關閉，請在**資料頁面**清單中開啟它的開關。
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. 在錶面上，按按鍵開啟活動清單，然後選擇**步行**。
+  2. 選擇**設定** › **資料頁面**。
+  3. 選擇**版面配置**，然後選擇單欄位版面。
+  4. 選擇頁面，選擇**編輯資料欄位**，點選欄位，然後選擇**Connect IQ** › **Walker**。
+  5. 如果該頁面已關閉，請在**資料頁面**清單中開啟它的開關。
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. 在錶面上，按頂部按鍵，選擇更多活動圖示，然後選擇**步行**。
+  2. 選擇設定圖示，然後選擇**步行設定** › **資料頁面**。
+  3. 選擇一個頁面，選擇**版面配置**，然後選擇單欄位版面。
+  4. 選擇**編輯資料欄位**，點選欄位，然後選擇**Connect IQ** › **Walker**。
+  5. 如果該頁面已關閉，請在**資料頁面**清單中開啟它的開關。
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. 在錶面上，選擇選單圖示，然後選擇**設定** › **應用程式和活動**。
+  2. 選擇**步行**（或其他活動），然後選擇其設定 › **資料欄位**。
+  3. 選擇一個頁面，選擇**版面配置**，然後選擇單欄位版面。
+  4. 選擇**編輯資料欄位**，點選欄位，然後選擇**Connect IQ** › **Walker**。
+  5. 如果該頁面已關閉，請開啟它的開關。
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. 在錶面上，按動作鍵，選擇更多活動圖示，然後選擇**步行**。
+  2. 選擇**設定** › **資料頁面**。
+  3. 選擇**版面配置**，然後選擇單欄位版面。
+  4. 選擇頁面，選擇**編輯資料欄位**，點選欄位，然後選擇**Connect IQ** › **Walker**。
+  5. 如果該頁面已關閉，請開啟它的開關。
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. 在錶面上，按動作鍵（右上方），選擇更多活動圖示，然後選擇**步行**。
+  2. 選擇設定圖示，然後選擇**步行設定** › **資料頁面**。
+  3. 滑動到某個頁面並按動作鍵。選擇**版面配置**並選擇單欄位版面，或選擇**新增頁面**來新增頁面。
+  4. 選擇欄位，然後選擇**Connect IQ** › **Walker**。
+  5. 如果想在開始時先看到 Walker，請選擇**重新排序**，將該頁面移到最上面。
+
+  <a name="install-phone-app"></a>
+  在許多較新的手錶上，你也可以在手機上的 **Garmin Connect** App 中，從手錶的活動設定裡編輯資料頁面。App 提供的選項因手錶而異，因此上面的步驟是最可靠的方法。
+
+  > **提示：** 這些步驟來自每款手錶的 Garmin 使用手冊（*自訂資料頁面*），於 2026 年 12 月核對。選單名稱可能會隨手錶更新略有變化。如果遇到困難，請[聯絡我](#contact)。
+
 faq:
   - q: "我裝好 Walker 了，但在手錶上找不到。它在哪裡？"
     a: "Walker 是**資料欄位**，不是獨立的應用程式或錶面。要把它加到**步行**等活動的單欄位資料畫面後才會出現。請參閱上方的[設定步驟](#installation)。"

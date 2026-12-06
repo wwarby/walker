@@ -138,6 +138,130 @@ license: 'Open source con licenza MIT su <a href="https://github.com/wwarby/walk
 credits_code: 'Codice e idee ispirati a <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> di kpaumann e <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> di rgergely.'
 credits_icons: 'Icone di <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> e icona della fiamma di <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, da <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 e 7, epix (Gen 2), Enduro e Enduro 2, Forerunner 745, 945 LTE, 955 e 965, MARQ (prima generazione e Gen 2), D2 Mach 1, Descent G2, Mk2 e Mk3, Instinct 3 AMOLED, quatix 6 e 7, tactix Delta e 7
+  1. Dal quadrante, tieni premuto **MENU**, il tasto centrale a sinistra.
+  2. Seleziona **Attività e app**, poi **Camminata** (o **Escursionismo**).
+  3. Seleziona **Impostazioni Camminata** › **Pagine dati**.
+  4. Seleziona una pagina da modificare, oppure **Aggiungi nuova** per aggiungerne una.
+  5. Seleziona **Layout** e scegli il layout a un campo.
+  6. Seleziona **Campi dati**, seleziona il campo, poi scegli **Connect IQ** › **Walker**.
+  7. Per vedere Walker per primo all'avvio, seleziona di nuovo la pagina, scegli **Riordina** e spostala in cima.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus e Chronos, D2 Charlie e Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Dal quadrante, tieni premuto **MENU**, il tasto centrale a sinistra.
+  2. Seleziona **Impostazioni** › **Attività e app**, poi **Camminata** (o **Escursionismo**).
+  3. Seleziona **Impostazioni Camminata** › **Pagine dati**.
+  4. Seleziona una pagina da modificare, oppure **Aggiungi nuova** per aggiungerne una.
+  5. Seleziona **Layout** e scegli il layout a un campo.
+  6. Seleziona il campo (su alcuni orologi, prima **Campi dati**), poi scegli **Connect IQ** › **Walker**.
+  7. Per vedere Walker per primo all'avvio, seleziona di nuovo la pagina, scegli **Riordina** e spostala in cima.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 e 265
+  1. Dal quadrante, tieni premuto **UP**, il tasto centrale a sinistra.
+  2. Seleziona **Attività e app** (su Forerunner 55, 245 e 245 Music, seleziona prima **Impostazioni**), poi **Camminata**.
+  3. Seleziona **Impostazioni Camminata** › **Pagine dati**.
+  4. Seleziona una pagina da modificare, oppure **Aggiungi nuova** per aggiungerne una.
+  5. Seleziona **Layout** e scegli il layout a un campo.
+  6. Seleziona **Campi dati**, seleziona il campo, poi scegli **Connect IQ** › **Walker**.
+  7. Per vedere Walker per primo all'avvio, seleziona di nuovo la pagina, scegli **Riordina** e spostala in cima.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 e 935
+  1. Dal quadrante, premi **START**, il tasto in alto a destra, e seleziona **Camminata**.
+  2. Tieni premuto **UP**, il tasto centrale a sinistra, e seleziona **Impostazioni Camminata** › **Pagine dati**.
+  3. Seleziona una pagina da modificare, oppure **Aggiungi nuova** per aggiungerne una.
+  4. Seleziona **Layout** e scegli il layout a un campo.
+  5. Seleziona il campo (su alcuni orologi, prima **Campi dati**), poi scegli **Connect IQ** › **Walker**.
+  6. Per vedere Walker per primo all'avvio, seleziona di nuovo la pagina, scegli **Riordina** e spostala in cima.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 e 9, fēnix E, Enduro 3 e 4, Forerunner 70, 170, 570 e 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Dal quadrante, premi il tasto in alto a destra.
+  2. Seleziona **Attività**, poi **Camminata** (o **Escursionismo**).
+  3. Scorri verso il basso e seleziona **Impostazioni Camminata** › **Pagine dati**.
+  4. Scorri fino a una pagina e seleziona l'icona di modifica (matita), oppure **Aggiungi nuova** per aggiungerne una.
+  5. Seleziona **Layout** e scegli il layout a un campo.
+  6. Seleziona **Campi dati**, seleziona il campo, poi scegli **Connect IQ** › **Walker**.
+  7. Per vedere Walker per primo all'avvio, scegli **Riordina** e sposta la pagina in cima.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Dal quadrante, scorri verso sinistra e seleziona **Attività** (su Approach S72, l'icona altre attività), poi **Camminata**.
+  2. Scorri verso il basso e seleziona **Impostazioni Camminata** › **Pagine dati**.
+  3. Scorri fino a una pagina e scorri verso sinistra. Seleziona **Layout** e scegli il layout a un campo, oppure **Aggiungi nuova** per aggiungere una pagina.
+  4. Tocca il campo dati, scegli **Connect IQ** e seleziona **Walker**.
+  5. Per vedere Walker per primo all'avvio, scorri la pagina verso sinistra, scegli **Riordina** e spostala in cima.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 e 3S, vívoactive 5
+  1. Dal quadrante, premi **A**, il tasto in alto a destra, e seleziona **Camminata**.
+  2. Seleziona l'icona del menu, poi **Impostazioni Camminata** › **Pagine dati**.
+  3. Seleziona una pagina, seleziona **Layout** e scegli il layout a un campo.
+  4. Seleziona **Modifica campi dati**, tocca il campo, poi scegli **Connect IQ** › **Walker**.
+  5. Se la pagina è disattivata, attiva il suo interruttore nell'elenco **Pagine dati**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 e Venu Sq (tutte le versioni), vívoactive 4, D2 Air e Air X10, Legacy Hero e Legacy Saga
+  1. Dal quadrante, tieni premuto **B**, il tasto in basso.
+  2. Seleziona **Impostazioni** › **Attività e app** › **Camminata** › **Impostazioni Camminata** › **Pagine dati**.
+  3. Seleziona una pagina, seleziona **Layout** e scegli il layout a un campo.
+  4. Seleziona **Modifica campi dati**, tocca il campo, poi scegli **Connect IQ** › **Walker**.
+  5. Se la pagina è disattivata, attiva il suo interruttore nell'elenco **Pagine dati**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Dal quadrante, premi il tasto per aprire le attività e seleziona **Camminata**.
+  2. Seleziona **Impostazioni** › **Pagine dati**.
+  3. Seleziona **Layout** e scegli il layout a un campo.
+  4. Seleziona la pagina, seleziona **Modifica campi dati**, tocca il campo, poi scegli **Connect IQ** › **Walker**.
+  5. Se la pagina è disattivata, attiva il suo interruttore nell'elenco **Pagine dati**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Dal quadrante, premi il tasto in alto, seleziona l'icona altre attività, poi **Camminata**.
+  2. Seleziona l'icona delle impostazioni, poi **Impostazioni Camminata** › **Pagine dati**.
+  3. Seleziona una pagina, seleziona **Layout** e scegli il layout a un campo.
+  4. Seleziona **Modifica campi dati**, tocca il campo, poi scegli **Connect IQ** › **Walker**.
+  5. Se la pagina è disattivata, attiva il suo interruttore nell'elenco **Pagine dati**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Dal quadrante, seleziona l'icona del menu, poi **Impostazioni** › **App e attività**.
+  2. Seleziona **Camminata** (o un'altra attività), poi le sue impostazioni › **Campi dati**.
+  3. Seleziona una pagina, seleziona **Layout** e scegli il layout a un campo.
+  4. Seleziona **Modifica campi dati**, tocca il campo, poi scegli **Connect IQ** › **Walker**.
+  5. Se la pagina è disattivata, attiva il suo interruttore.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Dal quadrante, premi il tasto azione, seleziona l'icona altre attività, poi **Camminata**.
+  2. Seleziona **Impostazioni** › **Pagine dati**.
+  3. Seleziona **Layout** e scegli il layout a un campo.
+  4. Seleziona la pagina, seleziona **Modifica campi dati**, tocca il campo, poi scegli **Connect IQ** › **Walker**.
+  5. Se la pagina è disattivata, attiva il suo interruttore.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Dal quadrante, premi il tasto azione (in alto a destra), seleziona l'icona altre attività, poi **Camminata**.
+  2. Seleziona l'icona delle impostazioni, poi **Impostazioni Camminata** › **Pagine dati**.
+  3. Scorri fino a una pagina e premi il tasto azione. Seleziona **Layout** e scegli il layout a un campo, oppure **Aggiungi nuova** per aggiungere una pagina.
+  4. Seleziona il campo, poi scegli **Connect IQ** › **Walker**.
+  5. Per vedere Walker per primo all'avvio, scegli **Riordina** e sposta la pagina in cima.
+
+  <a name="install-phone-app"></a>
+  Su molti orologi recenti puoi modificare le pagine dati anche dal telefono, nell'app **Garmin Connect**, nelle impostazioni delle attività dell'orologio. Le opzioni dell'app dipendono dall'orologio, quindi i passaggi qui sopra sono il metodo sicuro.
+
+  > **Suggerimento:** questi passaggi provengono dal manuale utente Garmin di ciascun orologio (*Personalizzare le pagine dati*), verificato a dicembre 2026. I nomi dei menu possono cambiare leggermente con gli aggiornamenti dell'orologio. Se ti blocchi, [scrivimi](#contact).
+
 faq:
   - q: "Ho installato Walker, ma non lo trovo sull'orologio. Dov'è?"
     a: "Walker è un **campo dati**, non un'app autonoma né un quadrante: compare solo quando lo aggiungi a una pagina dati a 1 campo in un'attività come **Camminata**. Vedi la [guida all'installazione](#installation) qui sopra."

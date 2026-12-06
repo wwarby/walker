@@ -137,6 +137,130 @@ license: 'Åpen kildekode under MIT-lisensen på <a href="https://github.com/wwa
 credits_code: 'Kode og idéer inspirert av <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> av kpaumann og <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> av rgergely.'
 credits_icons: 'Ikoner av <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> og flammeikon av <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, fra <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 og 7, epix (Gen 2), Enduro og Enduro 2, Forerunner 745, 945 LTE, 955 og 965, MARQ (første generasjon og Gen 2), D2 Mach 1, Descent G2, Mk2 og Mk3, Instinct 3 AMOLED, quatix 6 og 7, tactix Delta og 7
+  1. Hold inne **MENU**, den midterste knappen til venstre, fra urskiven.
+  2. Velg **Aktiviteter og apper** og deretter **Gå** (eller **Fottur**).
+  3. Velg **Gå-innstillinger** › **Dataskjermer**.
+  4. Velg en skjerm du vil endre, eller **Legg til ny** for å legge til en.
+  5. Velg **Oppsett**, og velg oppsettet med ett felt.
+  6. Velg **Datafelt**, velg feltet, og velg deretter **Connect IQ** › **Walker**.
+  7. Vil du se Walker først når du starter, velger du skjermen på nytt, velger **Endre rekkefølge** og flytter den øverst.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus og Chronos, D2 Charlie og Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Hold inne **MENU**, den midterste knappen til venstre, fra urskiven.
+  2. Velg **Innstillinger** › **Aktiviteter og apper** og deretter **Gå** (eller **Fottur**).
+  3. Velg **Gå-innstillinger** › **Dataskjermer**.
+  4. Velg en skjerm du vil endre, eller **Legg til ny** for å legge til en.
+  5. Velg **Oppsett**, og velg oppsettet med ett felt.
+  6. Velg feltet (på noen klokker først **Datafelt**), og velg deretter **Connect IQ** › **Walker**.
+  7. Vil du se Walker først når du starter, velger du skjermen på nytt, velger **Endre rekkefølge** og flytter den øverst.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 og 265
+  1. Hold inne **UP**, den midterste knappen til venstre, fra urskiven.
+  2. Velg **Aktiviteter og apper** (på Forerunner 55, 245 og 245 Music velger du først **Innstillinger**) og deretter **Gå**.
+  3. Velg **Gå-innstillinger** › **Dataskjermer**.
+  4. Velg en skjerm du vil endre, eller **Legg til ny** for å legge til en.
+  5. Velg **Oppsett**, og velg oppsettet med ett felt.
+  6. Velg **Datafelt**, velg feltet, og velg deretter **Connect IQ** › **Walker**.
+  7. Vil du se Walker først når du starter, velger du skjermen på nytt, velger **Endre rekkefølge** og flytter den øverst.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 og 935
+  1. Trykk på **START**, den øverste knappen til høyre, fra urskiven, og velg **Gå**.
+  2. Hold inne **UP**, den midterste knappen til venstre, og velg **Gå-innstillinger** › **Dataskjermer**.
+  3. Velg en skjerm du vil endre, eller **Legg til ny** for å legge til en.
+  4. Velg **Oppsett**, og velg oppsettet med ett felt.
+  5. Velg feltet (på noen klokker først **Datafelt**), og velg deretter **Connect IQ** › **Walker**.
+  6. Vil du se Walker først når du starter, velger du skjermen på nytt, velger **Endre rekkefølge** og flytter den øverst.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 og 9, fēnix E, Enduro 3 og 4, Forerunner 70, 170, 570 og 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Trykk på den øverste knappen til høyre fra urskiven.
+  2. Velg **Aktiviteter** og deretter **Gå** (eller **Fottur**).
+  3. Bla ned og velg **Gå-innstillinger** › **Dataskjermer**.
+  4. Bla til en skjerm og velg redigeringsikonet (blyant), eller **Legg til ny** for å legge til en.
+  5. Velg **Oppsett**, og velg oppsettet med ett felt.
+  6. Velg **Datafelt**, velg feltet, og velg deretter **Connect IQ** › **Walker**.
+  7. Vil du se Walker først når du starter, velger du **Endre rekkefølge** og flytter skjermen øverst.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Sveip til venstre fra urskiven og velg **Aktiviteter** (på Approach S72 ikonet for flere aktiviteter) og deretter **Gå**.
+  2. Bla ned og velg **Gå-innstillinger** › **Dataskjermer**.
+  3. Bla til en skjerm og sveip til venstre. Velg **Oppsett** og velg oppsettet med ett felt, eller **Legg til ny** for å legge til en skjerm.
+  4. Trykk på datafeltet, velg **Connect IQ** og velg **Walker**.
+  5. Vil du se Walker først når du starter, sveiper du til venstre på skjermen, velger **Endre rekkefølge** og flytter den øverst.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 og 3S, vívoactive 5
+  1. Trykk på **A**, den øverste knappen til høyre, fra urskiven, og velg **Gå**.
+  2. Velg menyikonet og deretter **Gå-innstillinger** › **Dataskjermer**.
+  3. Velg en skjerm, velg **Oppsett**, og velg oppsettet med ett felt.
+  4. Velg **Rediger datafelt**, trykk på feltet, og velg deretter **Connect IQ** › **Walker**.
+  5. Hvis skjermen er slått av, slår du på bryteren i listen **Dataskjermer**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 og Venu Sq (alle versjoner), vívoactive 4, D2 Air og Air X10, Legacy Hero og Legacy Saga
+  1. Hold inne **B**, den nederste knappen, fra urskiven.
+  2. Velg **Innstillinger** › **Aktiviteter og apper** › **Gå** › **Gå-innstillinger** › **Dataskjermer**.
+  3. Velg en skjerm, velg **Oppsett**, og velg oppsettet med ett felt.
+  4. Velg **Rediger datafelt**, trykk på feltet, og velg deretter **Connect IQ** › **Walker**.
+  5. Hvis skjermen er slått av, slår du på bryteren i listen **Dataskjermer**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Trykk på knappen fra urskiven for å åpne aktivitetene dine, og velg **Gå**.
+  2. Velg **Innstillinger** › **Dataskjermer**.
+  3. Velg **Oppsett**, og velg oppsettet med ett felt.
+  4. Velg skjermen, velg **Rediger datafelt**, trykk på feltet, og velg deretter **Connect IQ** › **Walker**.
+  5. Hvis skjermen er slått av, slår du på bryteren i listen **Dataskjermer**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Trykk på den øverste knappen fra urskiven, velg ikonet for flere aktiviteter og deretter **Gå**.
+  2. Velg innstillingsikonet og deretter **Gå-innstillinger** › **Dataskjermer**.
+  3. Velg en skjerm, velg **Oppsett**, og velg oppsettet med ett felt.
+  4. Velg **Rediger datafelt**, trykk på feltet, og velg deretter **Connect IQ** › **Walker**.
+  5. Hvis skjermen er slått av, slår du på bryteren i listen **Dataskjermer**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Velg menyikonet fra urskiven og deretter **Innstillinger** › **Apper og aktiviteter**.
+  2. Velg **Gå** (eller en annen aktivitet) og deretter innstillingene for den › **Datafelt**.
+  3. Velg en skjerm, velg **Oppsett**, og velg oppsettet med ett felt.
+  4. Velg **Rediger datafelt**, trykk på feltet, og velg deretter **Connect IQ** › **Walker**.
+  5. Hvis skjermen er slått av, slår du på bryteren.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Trykk på handlingsknappen fra urskiven, velg ikonet for flere aktiviteter og deretter **Gå**.
+  2. Velg **Innstillinger** › **Dataskjermer**.
+  3. Velg **Oppsett**, og velg oppsettet med ett felt.
+  4. Velg skjermen, velg **Rediger datafelt**, trykk på feltet, og velg deretter **Connect IQ** › **Walker**.
+  5. Hvis skjermen er slått av, slår du på bryteren.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Trykk på handlingsknappen (øverst til høyre) fra urskiven, velg ikonet for flere aktiviteter og deretter **Gå**.
+  2. Velg innstillingsikonet og deretter **Gå-innstillinger** › **Dataskjermer**.
+  3. Sveip til en skjerm og trykk på handlingsknappen. Velg **Oppsett** og velg oppsettet med ett felt, eller **Legg til ny** for å legge til en skjerm.
+  4. Velg feltet, og velg deretter **Connect IQ** › **Walker**.
+  5. Vil du se Walker først når du starter, velger du **Endre rekkefølge** og flytter skjermen øverst.
+
+  <a name="install-phone-app"></a>
+  På mange nyere klokker kan du også redigere dataskjermer fra telefonen, i **Garmin Connect**-appen under klokkens aktivitetsinnstillinger. Hva appen tilbyr, avhenger av klokken, så trinnene over er den sikre måten.
+
+  > **Tips:** trinnene kommer fra Garmins brukerveiledning for hver klokke (*Tilpasse dataskjermene*), sjekket i desember 2026. Menynavn kan endre seg litt med klokkeoppdateringer. Står du fast, [ta kontakt](#contact).
+
 faq:
   - q: "Jeg har installert Walker, men finner det ikke på klokken. Hvor er det?"
     a: "Walker er et **datafelt**, ikke en egen app eller urskive. Det dukker først opp når du legger det til på en dataskjerm med 1 felt i en aktivitet som **Gå**. Se [oppsettsveiledningen](#installation) over."

@@ -138,6 +138,130 @@ license: 'Open Source unter der MIT-Lizenz auf <a href="https://github.com/wwarb
 credits_code: 'Code und Ideen inspiriert von <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> von kpaumann und <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> von rgergely.'
 credits_icons: 'Symbole von <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> und Flammensymbol von <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, von <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 und 7, epix (Gen 2), Enduro und Enduro 2, Forerunner 745, 945 LTE, 955 und 965, MARQ (erste Generation und Gen 2), D2 Mach 1, Descent G2, Mk2 und Mk3, Instinct 3 AMOLED, quatix 6 und 7, tactix Delta und 7
+  1. Halte auf dem Zifferblatt **MENU** gedrückt, die mittlere Taste links.
+  2. Wähle **Aktivitäten & Apps** und dann **Gehen** (oder **Wandern**).
+  3. Wähle **Gehen-Einstellungen** › **Datenseiten**.
+  4. Wähle eine Seite zum Ändern oder **Neu hinzufügen**, um eine hinzuzufügen.
+  5. Wähle **Layout** und das Layout mit einem Feld.
+  6. Wähle **Datenfelder**, wähle das Feld und dann **Connect IQ** › **Walker**.
+  7. Damit Walker beim Start zuerst erscheint, wähle die Seite erneut, wähle **Neu anordnen** und verschiebe sie ganz nach oben.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus und Chronos, D2 Charlie und Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Halte auf dem Zifferblatt **MENU** gedrückt, die mittlere Taste links.
+  2. Wähle **Einstellungen** › **Aktivitäten & Apps** und dann **Gehen** (oder **Wandern**).
+  3. Wähle **Gehen-Einstellungen** › **Datenseiten**.
+  4. Wähle eine Seite zum Ändern oder **Neu hinzufügen**, um eine hinzuzufügen.
+  5. Wähle **Layout** und das Layout mit einem Feld.
+  6. Wähle das Feld (bei manchen Uhren zuerst **Datenfelder**) und dann **Connect IQ** › **Walker**.
+  7. Damit Walker beim Start zuerst erscheint, wähle die Seite erneut, wähle **Neu anordnen** und verschiebe sie ganz nach oben.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 und 265
+  1. Halte auf dem Zifferblatt **UP** gedrückt, die mittlere Taste links.
+  2. Wähle **Aktivitäten & Apps** (beim Forerunner 55, 245 und 245 Music zuerst **Einstellungen**) und dann **Gehen**.
+  3. Wähle **Gehen-Einstellungen** › **Datenseiten**.
+  4. Wähle eine Seite zum Ändern oder **Neu hinzufügen**, um eine hinzuzufügen.
+  5. Wähle **Layout** und das Layout mit einem Feld.
+  6. Wähle **Datenfelder**, wähle das Feld und dann **Connect IQ** › **Walker**.
+  7. Damit Walker beim Start zuerst erscheint, wähle die Seite erneut, wähle **Neu anordnen** und verschiebe sie ganz nach oben.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 und 935
+  1. Drücke auf dem Zifferblatt **START**, die obere Taste rechts, und wähle **Gehen**.
+  2. Halte **UP** gedrückt, die mittlere Taste links, und wähle **Gehen-Einstellungen** › **Datenseiten**.
+  3. Wähle eine Seite zum Ändern oder **Neu hinzufügen**, um eine hinzuzufügen.
+  4. Wähle **Layout** und das Layout mit einem Feld.
+  5. Wähle das Feld (bei manchen Uhren zuerst **Datenfelder**) und dann **Connect IQ** › **Walker**.
+  6. Damit Walker beim Start zuerst erscheint, wähle die Seite erneut, wähle **Neu anordnen** und verschiebe sie ganz nach oben.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 und 9, fēnix E, Enduro 3 und 4, Forerunner 70, 170, 570 und 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Drücke auf dem Zifferblatt die obere Taste rechts.
+  2. Wähle **Aktivitäten** und dann **Gehen** (oder **Wandern**).
+  3. Scrolle nach unten und wähle **Gehen-Einstellungen** › **Datenseiten**.
+  4. Scrolle zu einer Seite und wähle das Bearbeiten-Symbol (Stift) oder **Neu hinzufügen**, um eine hinzuzufügen.
+  5. Wähle **Layout** und das Layout mit einem Feld.
+  6. Wähle **Datenfelder**, wähle das Feld und dann **Connect IQ** › **Walker**.
+  7. Damit Walker beim Start zuerst erscheint, wähle **Neu anordnen** und verschiebe die Seite ganz nach oben.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Wische auf dem Zifferblatt nach links und wähle **Aktivitäten** (beim Approach S72 das Symbol für weitere Aktivitäten) und dann **Gehen**.
+  2. Scrolle nach unten und wähle **Gehen-Einstellungen** › **Datenseiten**.
+  3. Scrolle zu einer Seite und wische nach links. Wähle **Layout** und das Layout mit einem Feld, oder **Neu hinzufügen**, um eine Seite hinzuzufügen.
+  4. Tippe auf das Datenfeld, wähle **Connect IQ** und dann **Walker**.
+  5. Damit Walker beim Start zuerst erscheint, wische auf der Seite nach links, wähle **Neu anordnen** und verschiebe sie ganz nach oben.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 und 3S, vívoactive 5
+  1. Drücke auf dem Zifferblatt **A**, die obere Taste rechts, und wähle **Gehen**.
+  2. Wähle das Menüsymbol und dann **Gehen-Einstellungen** › **Datenseiten**.
+  3. Wähle eine Seite, dann **Layout** und das Layout mit einem Feld.
+  4. Wähle **Datenfelder bearbeiten**, tippe auf das Feld und wähle dann **Connect IQ** › **Walker**.
+  5. Ist die Seite ausgeschaltet, aktiviere ihren Schalter in der Liste **Datenseiten**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 und Venu Sq (alle Versionen), vívoactive 4, D2 Air und Air X10, Legacy Hero und Legacy Saga
+  1. Halte auf dem Zifferblatt **B** gedrückt, die untere Taste.
+  2. Wähle **Einstellungen** › **Aktivitäten & Apps** › **Gehen** › **Gehen-Einstellungen** › **Datenseiten**.
+  3. Wähle eine Seite, dann **Layout** und das Layout mit einem Feld.
+  4. Wähle **Datenfelder bearbeiten**, tippe auf das Feld und wähle dann **Connect IQ** › **Walker**.
+  5. Ist die Seite ausgeschaltet, aktiviere ihren Schalter in der Liste **Datenseiten**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Drücke auf dem Zifferblatt die Taste, um deine Aktivitäten zu öffnen, und wähle **Gehen**.
+  2. Wähle **Einstellungen** › **Datenseiten**.
+  3. Wähle **Layout** und das Layout mit einem Feld.
+  4. Wähle die Seite, dann **Datenfelder bearbeiten**, tippe auf das Feld und wähle **Connect IQ** › **Walker**.
+  5. Ist die Seite ausgeschaltet, aktiviere ihren Schalter in der Liste **Datenseiten**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Drücke auf dem Zifferblatt die obere Taste, wähle das Symbol für weitere Aktivitäten und dann **Gehen**.
+  2. Wähle das Einstellungssymbol und dann **Gehen-Einstellungen** › **Datenseiten**.
+  3. Wähle eine Seite, dann **Layout** und das Layout mit einem Feld.
+  4. Wähle **Datenfelder bearbeiten**, tippe auf das Feld und wähle dann **Connect IQ** › **Walker**.
+  5. Ist die Seite ausgeschaltet, aktiviere ihren Schalter in der Liste **Datenseiten**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Wähle auf dem Zifferblatt das Menüsymbol und dann **Einstellungen** › **Apps & Aktivitäten**.
+  2. Wähle **Gehen** (oder eine andere Aktivität), dann deren Einstellungen › **Datenfelder**.
+  3. Wähle eine Seite, dann **Layout** und das Layout mit einem Feld.
+  4. Wähle **Datenfelder bearbeiten**, tippe auf das Feld und wähle dann **Connect IQ** › **Walker**.
+  5. Ist die Seite ausgeschaltet, aktiviere ihren Schalter.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Drücke auf dem Zifferblatt die Aktionstaste, wähle das Symbol für weitere Aktivitäten und dann **Gehen**.
+  2. Wähle **Einstellungen** › **Datenseiten**.
+  3. Wähle **Layout** und das Layout mit einem Feld.
+  4. Wähle die Seite, dann **Datenfelder bearbeiten**, tippe auf das Feld und wähle **Connect IQ** › **Walker**.
+  5. Ist die Seite ausgeschaltet, aktiviere ihren Schalter.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Drücke auf dem Zifferblatt die Aktionstaste (oben rechts), wähle das Symbol für weitere Aktivitäten und dann **Gehen**.
+  2. Wähle das Einstellungssymbol und dann **Gehen-Einstellungen** › **Datenseiten**.
+  3. Wische zu einer Seite und drücke die Aktionstaste. Wähle **Layout** und das Layout mit einem Feld, oder **Neu hinzufügen**, um eine Seite hinzuzufügen.
+  4. Wähle das Feld und dann **Connect IQ** › **Walker**.
+  5. Damit Walker beim Start zuerst erscheint, wähle **Neu anordnen** und verschiebe die Seite ganz nach oben.
+
+  <a name="install-phone-app"></a>
+  Bei vielen neueren Uhren kannst du Datenseiten auch auf dem Smartphone bearbeiten, in der **Garmin Connect**-App unter den Aktivitätseinstellungen deiner Uhr. Was die App anbietet, hängt von der Uhr ab; die Schritte oben funktionieren immer.
+
+  > **Tipp:** Diese Schritte stammen aus dem Garmin-Benutzerhandbuch der jeweiligen Uhr (*Anpassen der Datenseiten*), geprüft im Dezember 2026. Menünamen können sich mit Uhren-Updates leicht ändern. Wenn du nicht weiterkommst, [melde dich](#contact).
+
 faq:
   - q: "Ich habe Walker installiert, finde es aber nicht auf meiner Uhr. Wo ist es?"
     a: "Walker ist ein **Datenfeld**, keine eigenständige App und kein Zifferblatt. Es erscheint erst, wenn du es einer Datenseite mit 1 Feld in einer Aktivität wie **Gehen** hinzufügst. Siehe die [Anleitung zur Einrichtung](#installation) oben."

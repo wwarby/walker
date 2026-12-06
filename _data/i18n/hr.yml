@@ -138,6 +138,130 @@ license: 'Otvoreni kod pod MIT licencom na <a href="https://github.com/wwarby/wa
 credits_code: 'Kod i ideje nadahnuti projektima <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> autora kpaumann i <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> autora rgergely.'
 credits_icons: 'Ikone: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, ikona plamena: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, s <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 i 7, epix (Gen 2), Enduro i Enduro 2, Forerunner 745, 945 LTE, 955 i 965, MARQ (prva generacija i Gen 2), D2 Mach 1, Descent G2, Mk2 i Mk3, Instinct 3 AMOLED, quatix 6 i 7, tactix Delta i 7
+  1. Na brojčaniku držite **MENU**, srednji gumb s lijeve strane.
+  2. Odaberite **Aktivnosti i aplikacije**, zatim **Hodanje** (ili **Planinarenje**).
+  3. Odaberite **Postavke hodanja** › **Zasloni s podacima**.
+  4. Odaberite zaslon koji želite promijeniti ili **Dodaj novi** da biste dodali novi.
+  5. Odaberite **Izgled** i izgled s jednim poljem.
+  6. Odaberite **Podatkovna polja**, odaberite polje, zatim **Connect IQ** › **Walker**.
+  7. Da bi se Walker prikazivao prvi kad krenete, ponovno odaberite zaslon, odaberite **Promijeni redoslijed** i premjestite ga na vrh.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus i Chronos, D2 Charlie i Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Na brojčaniku držite **MENU**, srednji gumb s lijeve strane.
+  2. Odaberite **Postavke** › **Aktivnosti i aplikacije**, zatim **Hodanje** (ili **Planinarenje**).
+  3. Odaberite **Postavke hodanja** › **Zasloni s podacima**.
+  4. Odaberite zaslon koji želite promijeniti ili **Dodaj novi** da biste dodali novi.
+  5. Odaberite **Izgled** i izgled s jednim poljem.
+  6. Odaberite polje (na nekim satovima najprije **Podatkovna polja**), zatim **Connect IQ** › **Walker**.
+  7. Da bi se Walker prikazivao prvi kad krenete, ponovno odaberite zaslon, odaberite **Promijeni redoslijed** i premjestite ga na vrh.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 i 265
+  1. Na brojčaniku držite **UP**, srednji gumb s lijeve strane.
+  2. Odaberite **Aktivnosti i aplikacije** (na Forerunner 55, 245 i 245 Music najprije odaberite **Postavke**), zatim **Hodanje**.
+  3. Odaberite **Postavke hodanja** › **Zasloni s podacima**.
+  4. Odaberite zaslon koji želite promijeniti ili **Dodaj novi** da biste dodali novi.
+  5. Odaberite **Izgled** i izgled s jednim poljem.
+  6. Odaberite **Podatkovna polja**, odaberite polje, zatim **Connect IQ** › **Walker**.
+  7. Da bi se Walker prikazivao prvi kad krenete, ponovno odaberite zaslon, odaberite **Promijeni redoslijed** i premjestite ga na vrh.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 i 935
+  1. Na brojčaniku pritisnite **START**, gornji gumb s desne strane, i odaberite **Hodanje**.
+  2. Držite **UP**, srednji gumb s lijeve strane, i odaberite **Postavke hodanja** › **Zasloni s podacima**.
+  3. Odaberite zaslon koji želite promijeniti ili **Dodaj novi** da biste dodali novi.
+  4. Odaberite **Izgled** i izgled s jednim poljem.
+  5. Odaberite polje (na nekim satovima najprije **Podatkovna polja**), zatim **Connect IQ** › **Walker**.
+  6. Da bi se Walker prikazivao prvi kad krenete, ponovno odaberite zaslon, odaberite **Promijeni redoslijed** i premjestite ga na vrh.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 i 9, fēnix E, Enduro 3 i 4, Forerunner 70, 170, 570 i 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Na brojčaniku pritisnite gornji gumb s desne strane.
+  2. Odaberite **Aktivnosti**, zatim **Hodanje** (ili **Planinarenje**).
+  3. Pomaknite se prema dolje i odaberite **Postavke hodanja** › **Zasloni s podacima**.
+  4. Pomaknite se do zaslona i odaberite ikonu za uređivanje (olovka) ili **Dodaj novi** da biste dodali novi.
+  5. Odaberite **Izgled** i izgled s jednim poljem.
+  6. Odaberite **Podatkovna polja**, odaberite polje, zatim **Connect IQ** › **Walker**.
+  7. Da bi se Walker prikazivao prvi kad krenete, odaberite **Promijeni redoslijed** i premjestite zaslon na vrh.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Na brojčaniku povucite prstom ulijevo i odaberite **Aktivnosti** (na Approach S72 ikonu više aktivnosti), zatim **Hodanje**.
+  2. Pomaknite se prema dolje i odaberite **Postavke hodanja** › **Zasloni s podacima**.
+  3. Pomaknite se do zaslona i povucite ulijevo. Odaberite **Izgled** i izgled s jednim poljem ili **Dodaj novi** da biste dodali zaslon.
+  4. Dodirnite podatkovno polje, odaberite **Connect IQ**, zatim **Walker**.
+  5. Da bi se Walker prikazivao prvi kad krenete, povucite zaslon ulijevo, odaberite **Promijeni redoslijed** i premjestite ga na vrh.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 i 3S, vívoactive 5
+  1. Na brojčaniku pritisnite **A**, gornji gumb s desne strane, i odaberite **Hodanje**.
+  2. Odaberite ikonu izbornika, zatim **Postavke hodanja** › **Zasloni s podacima**.
+  3. Odaberite zaslon, odaberite **Izgled** i izgled s jednim poljem.
+  4. Odaberite **Uredi podatkovna polja**, dodirnite polje, zatim odaberite **Connect IQ** › **Walker**.
+  5. Ako je zaslon isključen, uključite njegov prekidač na popisu **Zasloni s podacima**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 i Venu Sq (sve verzije), vívoactive 4, D2 Air i Air X10, Legacy Hero i Legacy Saga
+  1. Na brojčaniku držite **B**, donji gumb.
+  2. Odaberite **Postavke** › **Aktivnosti i aplikacije** › **Hodanje** › **Postavke hodanja** › **Zasloni s podacima**.
+  3. Odaberite zaslon, odaberite **Izgled** i izgled s jednim poljem.
+  4. Odaberite **Uredi podatkovna polja**, dodirnite polje, zatim odaberite **Connect IQ** › **Walker**.
+  5. Ako je zaslon isključen, uključite njegov prekidač na popisu **Zasloni s podacima**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Na brojčaniku pritisnite gumb da biste otvorili aktivnosti i odaberite **Hodanje**.
+  2. Odaberite **Postavke** › **Zasloni s podacima**.
+  3. Odaberite **Izgled** i izgled s jednim poljem.
+  4. Odaberite zaslon, odaberite **Uredi podatkovna polja**, dodirnite polje, zatim odaberite **Connect IQ** › **Walker**.
+  5. Ako je zaslon isključen, uključite njegov prekidač na popisu **Zasloni s podacima**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Na brojčaniku pritisnite gornji gumb, odaberite ikonu više aktivnosti, zatim **Hodanje**.
+  2. Odaberite ikonu postavki, zatim **Postavke hodanja** › **Zasloni s podacima**.
+  3. Odaberite zaslon, odaberite **Izgled** i izgled s jednim poljem.
+  4. Odaberite **Uredi podatkovna polja**, dodirnite polje, zatim odaberite **Connect IQ** › **Walker**.
+  5. Ako je zaslon isključen, uključite njegov prekidač na popisu **Zasloni s podacima**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Na brojčaniku odaberite ikonu izbornika, zatim **Postavke** › **Aplikacije i aktivnosti**.
+  2. Odaberite **Hodanje** (ili drugu aktivnost), zatim njezine postavke › **Podatkovna polja**.
+  3. Odaberite zaslon, odaberite **Izgled** i izgled s jednim poljem.
+  4. Odaberite **Uredi podatkovna polja**, dodirnite polje, zatim odaberite **Connect IQ** › **Walker**.
+  5. Ako je zaslon isključen, uključite njegov prekidač.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Na brojčaniku pritisnite gumb za radnju, odaberite ikonu više aktivnosti, zatim **Hodanje**.
+  2. Odaberite **Postavke** › **Zasloni s podacima**.
+  3. Odaberite **Izgled** i izgled s jednim poljem.
+  4. Odaberite zaslon, odaberite **Uredi podatkovna polja**, dodirnite polje, zatim odaberite **Connect IQ** › **Walker**.
+  5. Ako je zaslon isključen, uključite njegov prekidač.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Na brojčaniku pritisnite gumb za radnju (gore desno), odaberite ikonu više aktivnosti, zatim **Hodanje**.
+  2. Odaberite ikonu postavki, zatim **Postavke hodanja** › **Zasloni s podacima**.
+  3. Povucite do zaslona i pritisnite gumb za radnju. Odaberite **Izgled** i izgled s jednim poljem ili **Dodaj novi** da biste dodali zaslon.
+  4. Odaberite polje, zatim **Connect IQ** › **Walker**.
+  5. Da bi se Walker prikazivao prvi kad krenete, odaberite **Promijeni redoslijed** i premjestite zaslon na vrh.
+
+  <a name="install-phone-app"></a>
+  Na mnogim novijim satovima zaslone s podacima možete urediti i na telefonu, u aplikaciji **Garmin Connect** pod postavkama aktivnosti sata. Ponuda aplikacije ovisi o satu, pa su gornji koraci siguran put.
+
+  > **Savjet:** ovi koraci potječu iz Garminova korisničkog priručnika za svaki sat (*Prilagođavanje zaslona s podacima*), provjereno u prosincu 2026. Nazivi izbornika mogu se malo promijeniti s ažuriranjima sata. Ako zapnete, [javite mi se](#contact).
+
 faq:
   - q: "Instalirao sam Walker, ali ga ne mogu pronaći na satu. Gdje je?"
     a: "Walker je **podatkovno polje**, a ne zasebna aplikacija ili brojčanik. Pojavljuje se tek kad ga dodate na podatkovni zaslon s 1 poljem u aktivnosti poput **Hodanja**. Pogledajte [upute za instalaciju](#installation) iznad."

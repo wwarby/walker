@@ -138,6 +138,130 @@ license: 'Otevřený kód pod licencí MIT na <a href="https://github.com/wwarby
 credits_code: 'Kód a nápady inspirované projekty <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> od kpaumann a <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> od rgergely.'
 credits_icons: 'Ikony od <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, ikona plamene od <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, z <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 a 7, epix (Gen 2), Enduro a Enduro 2, Forerunner 745, 945 LTE, 955 a 965, MARQ (první generace a Gen 2), D2 Mach 1, Descent G2, Mk2 a Mk3, Instinct 3 AMOLED, quatix 6 a 7, tactix Delta a 7
+  1. Na ciferníku podržte **MENU**, prostřední tlačítko vlevo.
+  2. Vyberte **Aktivity a aplikace** a poté **Chůze** (nebo **Turistika**).
+  3. Vyberte **Nastavení chůze** › **Datové obrazovky**.
+  4. Vyberte obrazovku, kterou chcete změnit, nebo **Přidat novou** pro přidání nové.
+  5. Vyberte **Rozvržení** a zvolte rozvržení s jedním polem.
+  6. Vyberte **Datová pole**, vyberte pole a poté zvolte **Connect IQ** › **Walker**.
+  7. Chcete-li po startu vidět Walker jako první, vyberte obrazovku znovu, zvolte **Změnit pořadí** a přesuňte ji nahoru.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus a Chronos, D2 Charlie a Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Na ciferníku podržte **MENU**, prostřední tlačítko vlevo.
+  2. Vyberte **Nastavení** › **Aktivity a aplikace** a poté **Chůze** (nebo **Turistika**).
+  3. Vyberte **Nastavení chůze** › **Datové obrazovky**.
+  4. Vyberte obrazovku, kterou chcete změnit, nebo **Přidat novou** pro přidání nové.
+  5. Vyberte **Rozvržení** a zvolte rozvržení s jedním polem.
+  6. Vyberte pole (u některých hodinek nejprve **Datová pole**) a poté zvolte **Connect IQ** › **Walker**.
+  7. Chcete-li po startu vidět Walker jako první, vyberte obrazovku znovu, zvolte **Změnit pořadí** a přesuňte ji nahoru.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 a 265
+  1. Na ciferníku podržte **UP**, prostřední tlačítko vlevo.
+  2. Vyberte **Aktivity a aplikace** (u Forerunner 55, 245 a 245 Music nejprve vyberte **Nastavení**) a poté **Chůze**.
+  3. Vyberte **Nastavení chůze** › **Datové obrazovky**.
+  4. Vyberte obrazovku, kterou chcete změnit, nebo **Přidat novou** pro přidání nové.
+  5. Vyberte **Rozvržení** a zvolte rozvržení s jedním polem.
+  6. Vyberte **Datová pole**, vyberte pole a poté zvolte **Connect IQ** › **Walker**.
+  7. Chcete-li po startu vidět Walker jako první, vyberte obrazovku znovu, zvolte **Změnit pořadí** a přesuňte ji nahoru.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 a 935
+  1. Na ciferníku stiskněte **START**, horní tlačítko vpravo, a vyberte **Chůze**.
+  2. Podržte **UP**, prostřední tlačítko vlevo, a vyberte **Nastavení chůze** › **Datové obrazovky**.
+  3. Vyberte obrazovku, kterou chcete změnit, nebo **Přidat novou** pro přidání nové.
+  4. Vyberte **Rozvržení** a zvolte rozvržení s jedním polem.
+  5. Vyberte pole (u některých hodinek nejprve **Datová pole**) a poté zvolte **Connect IQ** › **Walker**.
+  6. Chcete-li po startu vidět Walker jako první, vyberte obrazovku znovu, zvolte **Změnit pořadí** a přesuňte ji nahoru.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 a 9, fēnix E, Enduro 3 a 4, Forerunner 70, 170, 570 a 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Na ciferníku stiskněte horní tlačítko vpravo.
+  2. Vyberte **Aktivity** a poté **Chůze** (nebo **Turistika**).
+  3. Posuňte se dolů a vyberte **Nastavení chůze** › **Datové obrazovky**.
+  4. Posuňte se na obrazovku a vyberte ikonu úprav (tužka), nebo **Přidat novou** pro přidání nové.
+  5. Vyberte **Rozvržení** a zvolte rozvržení s jedním polem.
+  6. Vyberte **Datová pole**, vyberte pole a poté zvolte **Connect IQ** › **Walker**.
+  7. Chcete-li po startu vidět Walker jako první, zvolte **Změnit pořadí** a přesuňte obrazovku nahoru.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Na ciferníku přejeďte doleva a vyberte **Aktivity** (u Approach S72 ikonu dalších aktivit) a poté **Chůze**.
+  2. Posuňte se dolů a vyberte **Nastavení chůze** › **Datové obrazovky**.
+  3. Posuňte se na obrazovku a přejeďte doleva. Vyberte **Rozvržení** a zvolte rozvržení s jedním polem, nebo **Přidat novou** pro přidání obrazovky.
+  4. Klepněte na datové pole, zvolte **Connect IQ** a vyberte **Walker**.
+  5. Chcete-li po startu vidět Walker jako první, přejeďte na obrazovce doleva, zvolte **Změnit pořadí** a přesuňte ji nahoru.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 a 3S, vívoactive 5
+  1. Na ciferníku stiskněte **A**, horní tlačítko vpravo, a vyberte **Chůze**.
+  2. Vyberte ikonu nabídky a poté **Nastavení chůze** › **Datové obrazovky**.
+  3. Vyberte obrazovku, vyberte **Rozvržení** a zvolte rozvržení s jedním polem.
+  4. Vyberte **Upravit datová pole**, klepněte na pole a poté zvolte **Connect IQ** › **Walker**.
+  5. Pokud je obrazovka vypnutá, zapněte její přepínač v seznamu **Datové obrazovky**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 a Venu Sq (všechny verze), vívoactive 4, D2 Air a Air X10, Legacy Hero a Legacy Saga
+  1. Na ciferníku podržte **B**, spodní tlačítko.
+  2. Vyberte **Nastavení** › **Aktivity a aplikace** › **Chůze** › **Nastavení chůze** › **Datové obrazovky**.
+  3. Vyberte obrazovku, vyberte **Rozvržení** a zvolte rozvržení s jedním polem.
+  4. Vyberte **Upravit datová pole**, klepněte na pole a poté zvolte **Connect IQ** › **Walker**.
+  5. Pokud je obrazovka vypnutá, zapněte její přepínač v seznamu **Datové obrazovky**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Na ciferníku stiskněte tlačítko pro otevření aktivit a vyberte **Chůze**.
+  2. Vyberte **Nastavení** › **Datové obrazovky**.
+  3. Vyberte **Rozvržení** a zvolte rozvržení s jedním polem.
+  4. Vyberte obrazovku, vyberte **Upravit datová pole**, klepněte na pole a poté zvolte **Connect IQ** › **Walker**.
+  5. Pokud je obrazovka vypnutá, zapněte její přepínač v seznamu **Datové obrazovky**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Na ciferníku stiskněte horní tlačítko, vyberte ikonu dalších aktivit a poté **Chůze**.
+  2. Vyberte ikonu nastavení a poté **Nastavení chůze** › **Datové obrazovky**.
+  3. Vyberte obrazovku, vyberte **Rozvržení** a zvolte rozvržení s jedním polem.
+  4. Vyberte **Upravit datová pole**, klepněte na pole a poté zvolte **Connect IQ** › **Walker**.
+  5. Pokud je obrazovka vypnutá, zapněte její přepínač v seznamu **Datové obrazovky**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Na ciferníku vyberte ikonu nabídky a poté **Nastavení** › **Aplikace a aktivity**.
+  2. Vyberte **Chůze** (nebo jinou aktivitu) a poté její nastavení › **Datová pole**.
+  3. Vyberte obrazovku, vyberte **Rozvržení** a zvolte rozvržení s jedním polem.
+  4. Vyberte **Upravit datová pole**, klepněte na pole a poté zvolte **Connect IQ** › **Walker**.
+  5. Pokud je obrazovka vypnutá, zapněte její přepínač.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Na ciferníku stiskněte akční tlačítko, vyberte ikonu dalších aktivit a poté **Chůze**.
+  2. Vyberte **Nastavení** › **Datové obrazovky**.
+  3. Vyberte **Rozvržení** a zvolte rozvržení s jedním polem.
+  4. Vyberte obrazovku, vyberte **Upravit datová pole**, klepněte na pole a poté zvolte **Connect IQ** › **Walker**.
+  5. Pokud je obrazovka vypnutá, zapněte její přepínač.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Na ciferníku stiskněte akční tlačítko (vpravo nahoře), vyberte ikonu dalších aktivit a poté **Chůze**.
+  2. Vyberte ikonu nastavení a poté **Nastavení chůze** › **Datové obrazovky**.
+  3. Přejeďte na obrazovku a stiskněte akční tlačítko. Vyberte **Rozvržení** a zvolte rozvržení s jedním polem, nebo **Přidat novou** pro přidání obrazovky.
+  4. Vyberte pole a poté zvolte **Connect IQ** › **Walker**.
+  5. Chcete-li po startu vidět Walker jako první, zvolte **Změnit pořadí** a přesuňte obrazovku nahoru.
+
+  <a name="install-phone-app"></a>
+  U mnoha novějších hodinek můžete datové obrazovky upravit i v telefonu, v aplikaci **Garmin Connect** v nastavení aktivit hodinek. Co aplikace nabízí, závisí na hodinkách, takže výše uvedené kroky jsou jistá cesta.
+
+  > **Tip:** tyto kroky pocházejí z uživatelské příručky Garmin pro jednotlivé hodinky (*Přizpůsobení datových obrazovek*), ověřeno v prosinci 2026. Názvy nabídek se mohou s aktualizacemi hodinek mírně měnit. Pokud si nevíte rady, [napište mi](#contact).
+
 faq:
   - q: "Walker jsem nainstaloval, ale v hodinkách ho nemůžu najít. Kde je?"
     a: "Walker je **datové pole**, ne samostatná aplikace ani ciferník. Objeví se, až ho přidáte na datovou obrazovku s 1 polem v aktivitě, jako je **Chůze**. Viz [návod k instalaci](#installation) výše."

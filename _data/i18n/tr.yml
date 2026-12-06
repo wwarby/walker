@@ -137,6 +137,130 @@ license: 'MIT lisanslı açık kaynak: <a href="https://github.com/wwarby/walker
 credits_code: 'Kod ve fikirler kpaumann’ın <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> ve rgergely’nin <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> projelerinden esinlendi.'
 credits_icons: 'Simgeler <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, alev simgesi <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a> tarafından, <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a> üzerinden.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 ve 7, epix (Gen 2), Enduro ve Enduro 2, Forerunner 745, 945 LTE, 955 ve 965, MARQ (ilk nesil ve Gen 2), D2 Mach 1, Descent G2, Mk2 ve Mk3, Instinct 3 AMOLED, quatix 6 ve 7, tactix Delta ve 7
+  1. Saat ekranında soldaki orta tuş olan **MENU** tuşunu basılı tutun.
+  2. **Aktiviteler ve uygulamalar**, ardından **Yürüyüş** (veya **Doğa yürüyüşü**) seçeneğini belirleyin.
+  3. **Yürüyüş ayarları** › **Veri ekranları** seçeneğini belirleyin.
+  4. Değiştirmek istediğiniz ekranı seçin veya yeni ekran eklemek için **Yeni ekle** seçeneğini belirleyin.
+  5. **Düzen** seçeneğini belirleyin ve tek alanlı düzeni seçin.
+  6. **Veri alanları** seçeneğini belirleyin, alanı seçin, ardından **Connect IQ** › **Walker** seçeneğini belirleyin.
+  7. Başlarken Walker'ı ilk görmek için ekranı yeniden seçin, **Yeniden sırala** seçeneğini belirleyin ve en üste taşıyın.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus ve Chronos, D2 Charlie ve Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Saat ekranında soldaki orta tuş olan **MENU** tuşunu basılı tutun.
+  2. **Ayarlar** › **Aktiviteler ve uygulamalar**, ardından **Yürüyüş** (veya **Doğa yürüyüşü**) seçeneğini belirleyin.
+  3. **Yürüyüş ayarları** › **Veri ekranları** seçeneğini belirleyin.
+  4. Değiştirmek istediğiniz ekranı seçin veya yeni ekran eklemek için **Yeni ekle** seçeneğini belirleyin.
+  5. **Düzen** seçeneğini belirleyin ve tek alanlı düzeni seçin.
+  6. Alanı seçin (bazı saatlerde önce **Veri alanları**), ardından **Connect IQ** › **Walker** seçeneğini belirleyin.
+  7. Başlarken Walker'ı ilk görmek için ekranı yeniden seçin, **Yeniden sırala** seçeneğini belirleyin ve en üste taşıyın.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 ve 265
+  1. Saat ekranında soldaki orta tuş olan **UP** tuşunu basılı tutun.
+  2. **Aktiviteler ve uygulamalar** (Forerunner 55, 245 ve 245 Music'te önce **Ayarlar**), ardından **Yürüyüş** seçeneğini belirleyin.
+  3. **Yürüyüş ayarları** › **Veri ekranları** seçeneğini belirleyin.
+  4. Değiştirmek istediğiniz ekranı seçin veya yeni ekran eklemek için **Yeni ekle** seçeneğini belirleyin.
+  5. **Düzen** seçeneğini belirleyin ve tek alanlı düzeni seçin.
+  6. **Veri alanları** seçeneğini belirleyin, alanı seçin, ardından **Connect IQ** › **Walker** seçeneğini belirleyin.
+  7. Başlarken Walker'ı ilk görmek için ekranı yeniden seçin, **Yeniden sırala** seçeneğini belirleyin ve en üste taşıyın.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 ve 935
+  1. Saat ekranında sağ üst tuş olan **START** tuşuna basın ve **Yürüyüş** seçeneğini belirleyin.
+  2. Soldaki orta tuş olan **UP** tuşunu basılı tutun ve **Yürüyüş ayarları** › **Veri ekranları** seçeneğini belirleyin.
+  3. Değiştirmek istediğiniz ekranı seçin veya yeni ekran eklemek için **Yeni ekle** seçeneğini belirleyin.
+  4. **Düzen** seçeneğini belirleyin ve tek alanlı düzeni seçin.
+  5. Alanı seçin (bazı saatlerde önce **Veri alanları**), ardından **Connect IQ** › **Walker** seçeneğini belirleyin.
+  6. Başlarken Walker'ı ilk görmek için ekranı yeniden seçin, **Yeniden sırala** seçeneğini belirleyin ve en üste taşıyın.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 ve 9, fēnix E, Enduro 3 ve 4, Forerunner 70, 170, 570 ve 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Saat ekranında sağ üst tuşa basın.
+  2. **Aktiviteler**, ardından **Yürüyüş** (veya **Doğa yürüyüşü**) seçeneğini belirleyin.
+  3. Aşağı kaydırın ve **Yürüyüş ayarları** › **Veri ekranları** seçeneğini belirleyin.
+  4. Bir ekrana kaydırın ve düzenleme (kalem) simgesini seçin veya yeni ekran eklemek için **Yeni ekle** seçeneğini belirleyin.
+  5. **Düzen** seçeneğini belirleyin ve tek alanlı düzeni seçin.
+  6. **Veri alanları** seçeneğini belirleyin, alanı seçin, ardından **Connect IQ** › **Walker** seçeneğini belirleyin.
+  7. Başlarken Walker'ı ilk görmek için **Yeniden sırala** seçeneğini belirleyin ve ekranı en üste taşıyın.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Saat ekranında sola kaydırın ve **Aktiviteler** (Approach S72'de diğer aktiviteler simgesi), ardından **Yürüyüş** seçeneğini belirleyin.
+  2. Aşağı kaydırın ve **Yürüyüş ayarları** › **Veri ekranları** seçeneğini belirleyin.
+  3. Bir ekrana gidin ve sola kaydırın. **Düzen** seçeneğini belirleyip tek alanlı düzeni seçin veya ekran eklemek için **Yeni ekle** seçeneğini belirleyin.
+  4. Veri alanına dokunun, **Connect IQ** seçeneğini ve ardından **Walker** seçeneğini belirleyin.
+  5. Başlarken Walker'ı ilk görmek için ekranda sola kaydırın, **Yeniden sırala** seçeneğini belirleyin ve en üste taşıyın.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 ve 3S, vívoactive 5
+  1. Saat ekranında sağ üst tuş olan **A** tuşuna basın ve **Yürüyüş** seçeneğini belirleyin.
+  2. Menü simgesini, ardından **Yürüyüş ayarları** › **Veri ekranları** seçeneğini belirleyin.
+  3. Bir ekran seçin, **Düzen** seçeneğini belirleyin ve tek alanlı düzeni seçin.
+  4. **Veri alanlarını düzenle** seçeneğini belirleyin, alana dokunun, ardından **Connect IQ** › **Walker** seçeneğini belirleyin.
+  5. Ekran kapalıysa **Veri ekranları** listesinde anahtarını açın.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 ve Venu Sq (tüm sürümler), vívoactive 4, D2 Air ve Air X10, Legacy Hero ve Legacy Saga
+  1. Saat ekranında alt tuş olan **B** tuşunu basılı tutun.
+  2. **Ayarlar** › **Aktiviteler ve uygulamalar** › **Yürüyüş** › **Yürüyüş ayarları** › **Veri ekranları** seçeneğini belirleyin.
+  3. Bir ekran seçin, **Düzen** seçeneğini belirleyin ve tek alanlı düzeni seçin.
+  4. **Veri alanlarını düzenle** seçeneğini belirleyin, alana dokunun, ardından **Connect IQ** › **Walker** seçeneğini belirleyin.
+  5. Ekran kapalıysa **Veri ekranları** listesinde anahtarını açın.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Saat ekranında aktivitelerinizi açmak için tuşa basın ve **Yürüyüş** seçeneğini belirleyin.
+  2. **Ayarlar** › **Veri ekranları** seçeneğini belirleyin.
+  3. **Düzen** seçeneğini belirleyin ve tek alanlı düzeni seçin.
+  4. Ekranı seçin, **Veri alanlarını düzenle** seçeneğini belirleyin, alana dokunun, ardından **Connect IQ** › **Walker** seçeneğini belirleyin.
+  5. Ekran kapalıysa **Veri ekranları** listesinde anahtarını açın.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Saat ekranında üst tuşa basın, diğer aktiviteler simgesini seçin, ardından **Yürüyüş** seçeneğini belirleyin.
+  2. Ayarlar simgesini, ardından **Yürüyüş ayarları** › **Veri ekranları** seçeneğini belirleyin.
+  3. Bir ekran seçin, **Düzen** seçeneğini belirleyin ve tek alanlı düzeni seçin.
+  4. **Veri alanlarını düzenle** seçeneğini belirleyin, alana dokunun, ardından **Connect IQ** › **Walker** seçeneğini belirleyin.
+  5. Ekran kapalıysa **Veri ekranları** listesinde anahtarını açın.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Saat ekranında menü simgesini, ardından **Ayarlar** › **Uygulamalar ve aktiviteler** seçeneğini belirleyin.
+  2. **Yürüyüş** (veya başka bir aktivite), ardından ayarları › **Veri alanları** seçeneğini belirleyin.
+  3. Bir ekran seçin, **Düzen** seçeneğini belirleyin ve tek alanlı düzeni seçin.
+  4. **Veri alanlarını düzenle** seçeneğini belirleyin, alana dokunun, ardından **Connect IQ** › **Walker** seçeneğini belirleyin.
+  5. Ekran kapalıysa anahtarını açın.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Saat ekranında eylem tuşuna basın, diğer aktiviteler simgesini seçin, ardından **Yürüyüş** seçeneğini belirleyin.
+  2. **Ayarlar** › **Veri ekranları** seçeneğini belirleyin.
+  3. **Düzen** seçeneğini belirleyin ve tek alanlı düzeni seçin.
+  4. Ekranı seçin, **Veri alanlarını düzenle** seçeneğini belirleyin, alana dokunun, ardından **Connect IQ** › **Walker** seçeneğini belirleyin.
+  5. Ekran kapalıysa anahtarını açın.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Saat ekranında eylem tuşuna (sağ üst) basın, diğer aktiviteler simgesini seçin, ardından **Yürüyüş** seçeneğini belirleyin.
+  2. Ayarlar simgesini, ardından **Yürüyüş ayarları** › **Veri ekranları** seçeneğini belirleyin.
+  3. Bir ekrana kaydırın ve eylem tuşuna basın. **Düzen** seçeneğini belirleyip tek alanlı düzeni seçin veya ekran eklemek için **Yeni ekle** seçeneğini belirleyin.
+  4. Alanı seçin, ardından **Connect IQ** › **Walker** seçeneğini belirleyin.
+  5. Başlarken Walker'ı ilk görmek için **Yeniden sırala** seçeneğini belirleyin ve ekranı en üste taşıyın.
+
+  <a name="install-phone-app"></a>
+  Birçok yeni saatte veri ekranlarını telefonunuzdan, **Garmin Connect** uygulamasında saatinizin aktivite ayarlarından da düzenleyebilirsiniz. Uygulamanın sunduğu seçenekler saate göre değişir; yukarıdaki adımlar her zaman işe yarar.
+
+  > **İpucu:** bu adımlar her saatin Garmin kullanım kılavuzundan (*Veri ekranlarını özelleştirme*) alınmıştır ve Aralık 2026'da kontrol edilmiştir. Menü adları saat güncellemeleriyle biraz değişebilir. Takılırsanız [bana yazın](#contact).
+
 faq:
   - q: "Walker’ı yükledim ama saatimde bulamıyorum. Nerede?"
     a: "Walker bir **veri alanıdır**; ayrı bir uygulama ya da saat yüzü değildir. Yalnızca **Yürüyüş** gibi bir aktivitede 1 alanlı bir veri ekranına eklediğinizde görünür. Yukarıdaki [kurulum talimatlarına](#installation) bakın."

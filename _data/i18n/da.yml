@@ -137,6 +137,130 @@ license: 'Åben kildekode under MIT-licensen på <a href="https://github.com/wwa
 credits_code: 'Kode og idéer inspireret af <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> af kpaumann og <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> af rgergely.'
 credits_icons: 'Ikoner af <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> og flammeikon af <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, fra <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 og 7, epix (Gen 2), Enduro og Enduro 2, Forerunner 745, 945 LTE, 955 og 965, MARQ (første generation og Gen 2), D2 Mach 1, Descent G2, Mk2 og Mk3, Instinct 3 AMOLED, quatix 6 og 7, tactix Delta og 7
+  1. Hold **MENU**, den midterste knap til venstre, inde fra urskiven.
+  2. Vælg **Aktiviteter og apps** og derefter **Gang** (eller **Vandring**).
+  3. Vælg **Gang-indstillinger** › **Dataskærme**.
+  4. Vælg en skærm, der skal ændres, eller **Tilføj ny** for at tilføje en.
+  5. Vælg **Layout**, og vælg layoutet med ét felt.
+  6. Vælg **Datafelter**, vælg feltet, og vælg derefter **Connect IQ** › **Walker**.
+  7. Vil du se Walker først, når du starter, så vælg skærmen igen, vælg **Omarranger**, og flyt den øverst.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus og Chronos, D2 Charlie og Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Hold **MENU**, den midterste knap til venstre, inde fra urskiven.
+  2. Vælg **Indstillinger** › **Aktiviteter og apps** og derefter **Gang** (eller **Vandring**).
+  3. Vælg **Gang-indstillinger** › **Dataskærme**.
+  4. Vælg en skærm, der skal ændres, eller **Tilføj ny** for at tilføje en.
+  5. Vælg **Layout**, og vælg layoutet med ét felt.
+  6. Vælg feltet (på nogle ure først **Datafelter**), og vælg derefter **Connect IQ** › **Walker**.
+  7. Vil du se Walker først, når du starter, så vælg skærmen igen, vælg **Omarranger**, og flyt den øverst.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 og 265
+  1. Hold **UP**, den midterste knap til venstre, inde fra urskiven.
+  2. Vælg **Aktiviteter og apps** (på Forerunner 55, 245 og 245 Music skal du først vælge **Indstillinger**) og derefter **Gang**.
+  3. Vælg **Gang-indstillinger** › **Dataskærme**.
+  4. Vælg en skærm, der skal ændres, eller **Tilføj ny** for at tilføje en.
+  5. Vælg **Layout**, og vælg layoutet med ét felt.
+  6. Vælg **Datafelter**, vælg feltet, og vælg derefter **Connect IQ** › **Walker**.
+  7. Vil du se Walker først, når du starter, så vælg skærmen igen, vælg **Omarranger**, og flyt den øverst.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 og 935
+  1. Tryk på **START**, den øverste knap til højre, fra urskiven, og vælg **Gang**.
+  2. Hold **UP**, den midterste knap til venstre, inde, og vælg **Gang-indstillinger** › **Dataskærme**.
+  3. Vælg en skærm, der skal ændres, eller **Tilføj ny** for at tilføje en.
+  4. Vælg **Layout**, og vælg layoutet med ét felt.
+  5. Vælg feltet (på nogle ure først **Datafelter**), og vælg derefter **Connect IQ** › **Walker**.
+  6. Vil du se Walker først, når du starter, så vælg skærmen igen, vælg **Omarranger**, og flyt den øverst.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 og 9, fēnix E, Enduro 3 og 4, Forerunner 70, 170, 570 og 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Tryk på den øverste knap til højre fra urskiven.
+  2. Vælg **Aktiviteter** og derefter **Gang** (eller **Vandring**).
+  3. Rul ned, og vælg **Gang-indstillinger** › **Dataskærme**.
+  4. Rul til en skærm, og vælg redigeringsikonet (blyant), eller **Tilføj ny** for at tilføje en.
+  5. Vælg **Layout**, og vælg layoutet med ét felt.
+  6. Vælg **Datafelter**, vælg feltet, og vælg derefter **Connect IQ** › **Walker**.
+  7. Vil du se Walker først, når du starter, så vælg **Omarranger**, og flyt skærmen øverst.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Stryg til venstre fra urskiven, og vælg **Aktiviteter** (på Approach S72 ikonet for flere aktiviteter) og derefter **Gang**.
+  2. Rul ned, og vælg **Gang-indstillinger** › **Dataskærme**.
+  3. Rul til en skærm, og stryg til venstre. Vælg **Layout**, og vælg layoutet med ét felt, eller **Tilføj ny** for at tilføje en skærm.
+  4. Tryk på datafeltet, vælg **Connect IQ**, og vælg **Walker**.
+  5. Vil du se Walker først, når du starter, så stryg til venstre på skærmen, vælg **Omarranger**, og flyt den øverst.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 og 3S, vívoactive 5
+  1. Tryk på **A**, den øverste knap til højre, fra urskiven, og vælg **Gang**.
+  2. Vælg menuikonet og derefter **Gang-indstillinger** › **Dataskærme**.
+  3. Vælg en skærm, vælg **Layout**, og vælg layoutet med ét felt.
+  4. Vælg **Rediger datafelter**, tryk på feltet, og vælg derefter **Connect IQ** › **Walker**.
+  5. Hvis skærmen er slået fra, så slå dens kontakt til på listen **Dataskærme**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 og Venu Sq (alle versioner), vívoactive 4, D2 Air og Air X10, Legacy Hero og Legacy Saga
+  1. Hold **B**, den nederste knap, inde fra urskiven.
+  2. Vælg **Indstillinger** › **Aktiviteter og apps** › **Gang** › **Gang-indstillinger** › **Dataskærme**.
+  3. Vælg en skærm, vælg **Layout**, og vælg layoutet med ét felt.
+  4. Vælg **Rediger datafelter**, tryk på feltet, og vælg derefter **Connect IQ** › **Walker**.
+  5. Hvis skærmen er slået fra, så slå dens kontakt til på listen **Dataskærme**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Tryk på knappen fra urskiven for at åbne dine aktiviteter, og vælg **Gang**.
+  2. Vælg **Indstillinger** › **Dataskærme**.
+  3. Vælg **Layout**, og vælg layoutet med ét felt.
+  4. Vælg skærmen, vælg **Rediger datafelter**, tryk på feltet, og vælg derefter **Connect IQ** › **Walker**.
+  5. Hvis skærmen er slået fra, så slå dens kontakt til på listen **Dataskærme**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Tryk på den øverste knap fra urskiven, vælg ikonet for flere aktiviteter og derefter **Gang**.
+  2. Vælg indstillingsikonet og derefter **Gang-indstillinger** › **Dataskærme**.
+  3. Vælg en skærm, vælg **Layout**, og vælg layoutet med ét felt.
+  4. Vælg **Rediger datafelter**, tryk på feltet, og vælg derefter **Connect IQ** › **Walker**.
+  5. Hvis skærmen er slået fra, så slå dens kontakt til på listen **Dataskærme**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Vælg menuikonet fra urskiven og derefter **Indstillinger** › **Apps og aktiviteter**.
+  2. Vælg **Gang** (eller en anden aktivitet) og derefter dens indstillinger › **Datafelter**.
+  3. Vælg en skærm, vælg **Layout**, og vælg layoutet med ét felt.
+  4. Vælg **Rediger datafelter**, tryk på feltet, og vælg derefter **Connect IQ** › **Walker**.
+  5. Hvis skærmen er slået fra, så slå dens kontakt til.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Tryk på handlingsknappen fra urskiven, vælg ikonet for flere aktiviteter og derefter **Gang**.
+  2. Vælg **Indstillinger** › **Dataskærme**.
+  3. Vælg **Layout**, og vælg layoutet med ét felt.
+  4. Vælg skærmen, vælg **Rediger datafelter**, tryk på feltet, og vælg derefter **Connect IQ** › **Walker**.
+  5. Hvis skærmen er slået fra, så slå dens kontakt til.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Tryk på handlingsknappen (øverst til højre) fra urskiven, vælg ikonet for flere aktiviteter og derefter **Gang**.
+  2. Vælg indstillingsikonet og derefter **Gang-indstillinger** › **Dataskærme**.
+  3. Stryg til en skærm, og tryk på handlingsknappen. Vælg **Layout**, og vælg layoutet med ét felt, eller **Tilføj ny** for at tilføje en skærm.
+  4. Vælg feltet, og vælg derefter **Connect IQ** › **Walker**.
+  5. Vil du se Walker først, når du starter, så vælg **Omarranger**, og flyt skærmen øverst.
+
+  <a name="install-phone-app"></a>
+  På mange nyere ure kan du også redigere dataskærme fra telefonen i **Garmin Connect**-appen under urets aktivitetsindstillinger. Hvad appen tilbyder, afhænger af uret, så trinnene ovenfor er den sikre vej.
+
+  > **Tip:** trinnene stammer fra Garmins brugervejledning til hvert ur (*Tilpasning af dataskærmene*), kontrolleret i december 2026. Menunavne kan ændre sig lidt med opdateringer til uret. Hvis du går i stå, så [skriv til mig](#contact).
+
 faq:
   - q: "Jeg har installeret Walker, men kan ikke finde det på uret. Hvor er det?"
     a: "Walker er et **datafelt**, ikke en selvstændig app eller urskive. Det vises først, når du tilføjer det til en dataskærm med 1 felt i en aktivitet som **Gå**. Se [opsætningsguiden](#installation) ovenfor."

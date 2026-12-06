@@ -137,6 +137,130 @@ license: 'Öppen källkod under MIT-licensen på <a href="https://github.com/wwa
 credits_code: 'Kod och idéer inspirerade av <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> av kpaumann och <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> av rgergely.'
 credits_icons: 'Ikoner av <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> och flamikon av <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, från <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
 
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 och 7, epix (Gen 2), Enduro och Enduro 2, Forerunner 745, 945 LTE, 955 och 965, MARQ (första generationen och Gen 2), D2 Mach 1, Descent G2, Mk2 och Mk3, Instinct 3 AMOLED, quatix 6 och 7, tactix Delta och 7
+  1. Håll **MENU**, den mittersta knappen till vänster, intryckt från urtavlan.
+  2. Välj **Aktiviteter och appar** och sedan **Promenad** (eller **Vandring**).
+  3. Välj **Promenadinställningar** › **Datasidor**.
+  4. Välj en sida att ändra, eller **Lägg till ny** för att lägga till en.
+  5. Välj **Layout** och välj layouten med ett fält.
+  6. Välj **Datafält**, välj fältet och välj sedan **Connect IQ** › **Walker**.
+  7. Vill du se Walker först när du startar väljer du sidan igen, väljer **Ändra ordning** och flyttar den överst.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus och Chronos, D2 Charlie och Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Håll **MENU**, den mittersta knappen till vänster, intryckt från urtavlan.
+  2. Välj **Inställningar** › **Aktiviteter och appar** och sedan **Promenad** (eller **Vandring**).
+  3. Välj **Promenadinställningar** › **Datasidor**.
+  4. Välj en sida att ändra, eller **Lägg till ny** för att lägga till en.
+  5. Välj **Layout** och välj layouten med ett fält.
+  6. Välj fältet (på vissa klockor först **Datafält**) och välj sedan **Connect IQ** › **Walker**.
+  7. Vill du se Walker först när du startar väljer du sidan igen, väljer **Ändra ordning** och flyttar den överst.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 och 265
+  1. Håll **UP**, den mittersta knappen till vänster, intryckt från urtavlan.
+  2. Välj **Aktiviteter och appar** (på Forerunner 55, 245 och 245 Music väljer du först **Inställningar**) och sedan **Promenad**.
+  3. Välj **Promenadinställningar** › **Datasidor**.
+  4. Välj en sida att ändra, eller **Lägg till ny** för att lägga till en.
+  5. Välj **Layout** och välj layouten med ett fält.
+  6. Välj **Datafält**, välj fältet och välj sedan **Connect IQ** › **Walker**.
+  7. Vill du se Walker först när du startar väljer du sidan igen, väljer **Ändra ordning** och flyttar den överst.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 och 935
+  1. Tryck på **START**, den övre knappen till höger, från urtavlan och välj **Promenad**.
+  2. Håll **UP**, den mittersta knappen till vänster, intryckt och välj **Promenadinställningar** › **Datasidor**.
+  3. Välj en sida att ändra, eller **Lägg till ny** för att lägga till en.
+  4. Välj **Layout** och välj layouten med ett fält.
+  5. Välj fältet (på vissa klockor först **Datafält**) och välj sedan **Connect IQ** › **Walker**.
+  6. Vill du se Walker först när du startar väljer du sidan igen, väljer **Ändra ordning** och flyttar den överst.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 och 9, fēnix E, Enduro 3 och 4, Forerunner 70, 170, 570 och 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Tryck på den övre knappen till höger från urtavlan.
+  2. Välj **Aktiviteter** och sedan **Promenad** (eller **Vandring**).
+  3. Bläddra nedåt och välj **Promenadinställningar** › **Datasidor**.
+  4. Bläddra till en sida och välj redigeringsikonen (penna), eller **Lägg till ny** för att lägga till en.
+  5. Välj **Layout** och välj layouten med ett fält.
+  6. Välj **Datafält**, välj fältet och välj sedan **Connect IQ** › **Walker**.
+  7. Vill du se Walker först när du startar väljer du **Ändra ordning** och flyttar sidan överst.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Svep åt vänster från urtavlan och välj **Aktiviteter** (på Approach S72 ikonen för fler aktiviteter) och sedan **Promenad**.
+  2. Bläddra nedåt och välj **Promenadinställningar** › **Datasidor**.
+  3. Bläddra till en sida och svep åt vänster. Välj **Layout** och välj layouten med ett fält, eller **Lägg till ny** för att lägga till en sida.
+  4. Tryck på datafältet, välj **Connect IQ** och välj **Walker**.
+  5. Vill du se Walker först när du startar sveper du åt vänster på sidan, väljer **Ändra ordning** och flyttar den överst.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 och 3S, vívoactive 5
+  1. Tryck på **A**, den övre knappen till höger, från urtavlan och välj **Promenad**.
+  2. Välj menyikonen och sedan **Promenadinställningar** › **Datasidor**.
+  3. Välj en sida, välj **Layout** och välj layouten med ett fält.
+  4. Välj **Redigera datafält**, tryck på fältet och välj sedan **Connect IQ** › **Walker**.
+  5. Om sidan är avstängd slår du på dess reglage i listan **Datasidor**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 och Venu Sq (alla versioner), vívoactive 4, D2 Air och Air X10, Legacy Hero och Legacy Saga
+  1. Håll **B**, den nedre knappen, intryckt från urtavlan.
+  2. Välj **Inställningar** › **Aktiviteter och appar** › **Promenad** › **Promenadinställningar** › **Datasidor**.
+  3. Välj en sida, välj **Layout** och välj layouten med ett fält.
+  4. Välj **Redigera datafält**, tryck på fältet och välj sedan **Connect IQ** › **Walker**.
+  5. Om sidan är avstängd slår du på dess reglage i listan **Datasidor**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Tryck på knappen från urtavlan för att öppna dina aktiviteter och välj **Promenad**.
+  2. Välj **Inställningar** › **Datasidor**.
+  3. Välj **Layout** och välj layouten med ett fält.
+  4. Välj sidan, välj **Redigera datafält**, tryck på fältet och välj sedan **Connect IQ** › **Walker**.
+  5. Om sidan är avstängd slår du på dess reglage i listan **Datasidor**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Tryck på den övre knappen från urtavlan, välj ikonen för fler aktiviteter och sedan **Promenad**.
+  2. Välj inställningsikonen och sedan **Promenadinställningar** › **Datasidor**.
+  3. Välj en sida, välj **Layout** och välj layouten med ett fält.
+  4. Välj **Redigera datafält**, tryck på fältet och välj sedan **Connect IQ** › **Walker**.
+  5. Om sidan är avstängd slår du på dess reglage i listan **Datasidor**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Välj menyikonen från urtavlan och sedan **Inställningar** › **Appar och aktiviteter**.
+  2. Välj **Promenad** (eller en annan aktivitet) och sedan dess inställningar › **Datafält**.
+  3. Välj en sida, välj **Layout** och välj layouten med ett fält.
+  4. Välj **Redigera datafält**, tryck på fältet och välj sedan **Connect IQ** › **Walker**.
+  5. Om sidan är avstängd slår du på dess reglage.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Tryck på åtgärdsknappen från urtavlan, välj ikonen för fler aktiviteter och sedan **Promenad**.
+  2. Välj **Inställningar** › **Datasidor**.
+  3. Välj **Layout** och välj layouten med ett fält.
+  4. Välj sidan, välj **Redigera datafält**, tryck på fältet och välj sedan **Connect IQ** › **Walker**.
+  5. Om sidan är avstängd slår du på dess reglage.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Tryck på åtgärdsknappen (uppe till höger) från urtavlan, välj ikonen för fler aktiviteter och sedan **Promenad**.
+  2. Välj inställningsikonen och sedan **Promenadinställningar** › **Datasidor**.
+  3. Svep till en sida och tryck på åtgärdsknappen. Välj **Layout** och välj layouten med ett fält, eller **Lägg till ny** för att lägga till en sida.
+  4. Välj fältet och välj sedan **Connect IQ** › **Walker**.
+  5. Vill du se Walker först när du startar väljer du **Ändra ordning** och flyttar sidan överst.
+
+  <a name="install-phone-app"></a>
+  På många nyare klockor kan du också redigera datasidor i telefonen, i **Garmin Connect**-appen under klockans aktivitetsinställningar. Vad appen erbjuder beror på klockan, så stegen ovan är det säkra sättet.
+
+  > **Tips:** stegen kommer från Garmins användarhandbok för varje klocka (*Anpassa datasidorna*) och kontrollerades i december 2026. Menynamnen kan ändras lite med klockuppdateringar. Om du kör fast, [hör av dig](#contact).
+
 faq:
   - q: "Jag har installerat Walker men hittar det inte på klockan. Var är det?"
     a: "Walker är ett **datafält**, inte en fristående app eller urtavla. Det syns först när du lägger till det på en dataskärm med 1 fält i en aktivitet som **Promenad**. Se [installationsguiden](#installation) ovan."
