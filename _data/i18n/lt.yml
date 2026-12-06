@@ -1,0 +1,265 @@
+# Lithuanian website text. Keys and %placeholders% match en.yml.
+title: "Walker · Nemokamas Garmin duomenų laukas vaikščiojimui Connect IQ"
+description: "Walker – nemokamas atvirojo kodo Garmin duomenų laukas kasdieniams pasivaikščiojimams. Žingsniai, atstumas, tempas, pulsas ir kalorijos viename aiškiame ekrane."
+og_description: "Žingsniai, atstumas, tempas, pulsas ir kalorijos viename aiškiame ekrane. Nemokamas ir atvirojo kodo."
+og_image_alt: "Walker duomenų laukas Garmin laikrodyje virš dviejų žmonių miško takelyje"
+
+skip: "Pereiti prie turinio"
+home_label: "Walker pradžia"
+nav_label: "Skyriai"
+nav_features: "Funkcijos"
+nav_screens: "Ekranai"
+nav_setup: "Diegimas"
+nav_faq: "DUK"
+nav_devices: "Laikrodžiai"
+nav_changelog: "Naujienos"
+get_free: "Nemokamai"
+menu: "Meniu"
+language: "Kalba"
+
+pill: "Išleista versija %version% · kas naujo"
+hero_title_1: "Visi žingsniai."
+hero_title_2: "Vienu žvilgsniu."
+hero_scale: 0.8
+hero_lede: "Walker – nemokamas Garmin duomenų laukas kasdieniams pasivaikščiojimams. Žingsniai, atstumas, tempas, pulsas ir kalorijos viename aiškiame ekrane."
+badge_alt: "Galima rasti Garmin Connect IQ"
+how_to: "Kaip nustatyti"
+rating: '<strong>%rating%</strong>/5 iš %reviews% atsiliepimų <span aria-hidden="true">·</span> daugiau nei %downloads% tūkst. atsisiuntimų Connect IQ'
+decimal: ","
+bga_alt: "Pristatyta Best Garmin Apps"
+watch_aria: "Walker duomenų laukas rodo laiką, vidutinį tempą, atstumą, dabartinį tempą, pulsą, laikmatį, žingsnius, kalorijas ir bateriją"
+watch_pace: "TEMPAS"
+watch_timer: "LAIKAS"
+
+stats_label: "Walker trumpai"
+stat_free: "Nemokamai"
+stat_free_l: "Be reklamų ir gudrybių"
+stat_watches_l: "Garmin laikrodžių"
+stat_langs_l: "Kalbų"
+stat_mit_l: "Atviras kodas"
+
+feat_eyebrow: "Vienas ekranas"
+feat_title: "Viskas, ko reikia pasivaikščiojimui.<br>Nieko daugiau."
+feat_lede: "Walker praleidžia kalnų duomenis, tokius kaip aukštis ir kursas, ir viename ekrane surenka skaičius, į kuriuos eidami tikrai žiūrite."
+toggles_label: "Išbandykite Walker nustatymus"
+tg_bg: "Fonas"
+tg_bg_on: "Baltas"
+tg_bg_off: "Juodas"
+tg_units: "Vienetai"
+tg_units_on: "Mylios"
+tg_units_off: "km"
+tg_zone: "Pulso zona"
+tg_zone_on: "Įj."
+tg_zone_off: "Išj."
+tg_demo: "Demo"
+tg_demo_on: "Pauzė"
+tg_demo_off: "Gyvai"
+explore:
+  - { t: "Laikas", d: "12 arba 24 valandų formatas, kaip nustatyta laikrodyje." }
+  - { t: "Vidutinis tempas ir atstumas", d: "Vidutinis tempas arba greitis ir visas pasivaikščiojimo atstumas, km arba myliomis." }
+  - { t: "Dabartinis tempas ar greitis", d: "Akimirkinis arba išlygintas per paskutines 5, 10, 30 ar 60 sekundžių." }
+  - { t: "Pulsas", d: "Akimirkinis arba slankusis vidurkis, pasirinktinai su spalvota zona širdyje." }
+  - { t: "Veiklos laikmatis", d: "Kiek laiko jau einate, ekrano viduryje." }
+  - { t: "Žingsnių tikslo pažanga", d: "Juosta, kuri pildosi artėjant prie dienos žingsnių tikslo." }
+  - { t: "Žingsniai: pasivaikščiojimas ir diena", d: "Viršuje veiklos žingsniai, apačioje visos dienos suma." }
+  - { t: "Kalorijos: pasivaikščiojimas ir diena", d: "Viršuje veiklos kalorijos, apačioje visos dienos suma." }
+  - { t: "Baterija", d: "Įkrovos lygis ir piktograma, kuri keičia spalvą senkant baterijai." }
+card_watch_h: "Seka jūsų laikrodį"
+card_watch_p: "Vienetai, laiko formatas ir fono spalva automatiškai seka laikrodžio nustatymus."
+card_way_h: "Arba savaip"
+card_way_p: "Nustatykite km ar mylias, juodą foną, rodykite greitį vietoj tempo ir pasirinkite, kiek išlyginti tempą ir pulsą."
+card_connect_h: "Įrašoma į Garmin Connect"
+card_connect_p: "Visi žingsniai, žingsniai per ratą ir vidutiniai žingsniai per km, mylią ir valandą patenka į veiklos santrauką."
+card_langs_h: "Kalba %count% kalbomis"
+card_langs_p: "Laikrodžio užrašai ir nustatymai išversti, nuo arabų iki vietnamiečių kalbos."
+
+band_alt: "Du žmonės eina miško takeliu"
+band_eyebrow: "Sukurtas vaikščiojimui"
+band_title: "Ne viršūnėms."
+band_text: "Walker skirtas kasdieniams pasivaikščiojimams: ratui po pietų, ilgesniam keliui namo, dešimties tūkstančių žingsnių medžioklei. Naudokite jį veikloje Ėjimas, taip pat Žygyje, ant Bėgimo takelio ar kur tik norite."
+
+scr_eyebrow: "Ekranai"
+scr_title: "Kaip namie bet kuriame Garmin."
+scr_lede: "Apvalus ar stačiakampis, AMOLED ar MIP, šviesus ar tamsus. Išdėstymas pritaikytas kiekvienam ekrano dydžiui."
+gallery_label: "Walker ekrano kopijos Garmin laikrodžiuose"
+shot_alt: "Walker laikrodyje %model% (%mode%)"
+mode_dark: "Tamsus režimas"
+mode_light: "Šviesus režimas"
+mode_speed_zone: "Greitis ir pulso zona"
+mode_mip_light: "MIP, šviesus režimas"
+
+setup_eyebrow: "Diegimas"
+setup_title: "Ant riešo per tris žingsnius."
+setup_lede: "Walker yra <strong>duomenų laukas</strong>, o ne programėlė ar ciferblatas. Įdiegę jį pridedate prie duomenų ekrano su 1 lauku veikloje, pavyzdžiui, Ėjimas."
+step1_h: "Įdiekite"
+step1_p: 'Telefone atidarykite programėlę Connect IQ Store (arba <a href="%store%" target="_blank" rel="noopener">Walker puslapį parduotuvėje</a>), pasirinkite laikrodį ir bakstelėkite <strong>Įdiegti</strong>.'
+step2_h: "Sinchronizuokite"
+step2_p: "Atidarykite programėlę Garmin Connect ir sinchronizuokite laikrodį, kad Walker atsirastų jame."
+step3_h: "Pridėkite prie Ėjimo"
+step3_p: "Pridėkite prie veiklos Ėjimas duomenų ekraną su <strong>1 lauku</strong> ir tarp Connect IQ laukų pasirinkite <strong>Walker</strong>."
+guide_h: "Žingsnis po žingsnio jūsų laikrodžiui"
+guide_p: "Pasirinkite modelį ir pamatysite tikslius meniu."
+guide_pick: "Jūsų laikrodis"
+guide_easiest: "Paprasčiausia"
+
+faq_eyebrow: "DUK"
+faq_title: "Klausimai ir atsakymai."
+faq_lede: 'Neradote savo klausimo? <a href="#contact">Parašykite man</a>.'
+
+dev_eyebrow: "Palaikomi laikrodžiai"
+dev_title: "Ar mano laikrodis palaikomas?"
+dev_search_label: "Ieškokite savo laikrodžio"
+dev_search_placeholder: "Ieškoti, pvz., fenix 7 ar Venu 3"
+dev_empty: 'Nieko nerasta. Patikrinkite, ar laikrodžio programinė įranga atnaujinta, arba <a href="#contact">parašykite man</a>, jei tai visai naujas modelis.'
+dev_note: 'Labai seni laikrodžiai, kuriuose duomenų laukams skirta tik 16 KB atminties, ir vienspalviai Instinct modeliai nepalaikomi. Daugiau <a href="#faq">DUK</a>.'
+dev_show_all: "Rodyti visus laikrodžius (%count%)"
+
+langs_label: "Palaikomos kalbos"
+langs_pause: "Pauzė"
+langs_play: "Leisti"
+
+cl_eyebrow: "Naujienos"
+cl_title: "Kas naujo."
+cl_latest: "Naujausia"
+cl_earlier: "Rodyti ankstesnes versijas"
+
+cta_title: "Avėkitės batus."
+cta_lede: "Walker nemokamas ir toks liks."
+help_h: "Pagalba"
+help_p: 'Pagalbos ir atsiliepimų reikalais atidarykite <a href="%store%" target="_blank" rel="noopener">Walker puslapį parduotuvėje</a> ir pasirinkite <strong>Susisiekti su kūrėju</strong>.'
+bug_h: "Praneškite apie klaidą ar padėkite"
+bug_p: 'Sukurkite issue arba pull request <a href="https://github.com/wwarby/walker/issues" target="_blank" rel="noopener">GitHub</a>. Gimtakalbių vertimo pataisos labai laukiamos.'
+coffee_h: "Nupirkite man kavos"
+coffee_p: 'Jei Walker jums naudingas, nedidelė parama priežiūrai laukiama <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>. Tai niekada nėra privaloma.'
+
+byline: 'Sukūrė <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+license: 'Atvirasis kodas pagal MIT licenciją: <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
+credits_code: 'Kodą ir idėjas įkvėpė <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> (kpaumann) ir <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> (rgergely).'
+credits_icons: 'Piktogramos: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, liepsnos piktograma: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, iš <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+
+faq:
+  - q: "Įdiegiau Walker, bet nerandu jo laikrodyje. Kur jis?"
+    a: "Walker yra **duomenų laukas**, o ne atskira programėlė ar ciferblatas. Jis atsiranda tik pridėjus jį prie duomenų ekrano su 1 lauku veikloje, pavyzdžiui, **Ėjimas**. Žr. [diegimo instrukcijas](#installation) aukščiau."
+  - q: "Laikrodis nustatytas km, o Walker rodo mylias (arba atvirkščiai)."
+    a: |
+      - Paprasčiausia telefone programėlėje **Connect IQ Store** atidaryti Walker nustatymus ir **Vienetus** nustatyti tiesiai į **Kilometrai (km)** arba **Mylios (mi)**.
+      - Kai **Vienetai** yra **Laikrodžio nustatymas** (numatytasis), Walker naudoja atskirus laikrodžio nustatymus **Atstumo vienetai** ir **Tempo/greičio vienetai** (laikrodyje **Nustatymai → Sistema → Vienetai**), kurie turi pirmenybę prieš bendrą Garmin Connect metrinį/imperinį nustatymą. Įsitikinkite, kad abu yra km arba abu mylios.
+  - q: "Kaip įjungti juodą foną?"
+    a: "Telefone programėlėje **Connect IQ Store** atidarykite Walker nustatymus ir įjunkite **Juodas fonas** (visada tamsus režimas) arba palikite išjungtą, kad galiotų kiekvienos veiklos **Fono spalvos** nustatymas laikrodyje."
+  - q: "Kodėl naujausias atnaujinimas dar nerodomas?"
+    a: "Garmin Connect IQ atnaujinimus išleidžia palaipsniui, todėl nauja versija gali pasirodyti tik po kelių valandų. Atidarykite programėlę Connect IQ Store, patikrinkite atnaujinimus ir sinchronizuokite laikrodį."
+  - q: "Mano laikrodis nenurodytas kaip suderinamas."
+    a: |
+      - Pirmiausia patikrinkite [palaikomų laikrodžių](#devices) sąrašą žemiau. Jei jūsų laikrodis ten yra, įsitikinkite, kad programinė įranga atnaujinta (pasenusi programinė įranga blokuoja Connect IQ diegimus). Jei turite visai naują laikrodį, kurio sąraše dar nėra, [parašykite man](#contact).
+      - *Pastaba: labai seni laikrodžiai, kuriuose duomenų laukams skirta tik 16 KB atminties (pvz., Forerunner 230/235/630/920XT, fēnix 3, pirmasis vívoactive, D2 Bravo), ir vienspalviai Instinct modeliai nepalaikomi. Paskutinė versija 16 KB įrenginiams buvo v1.6.1.*
+  - q: "Ar galite pridėti aukštį, kadenciją ar navigaciją?"
+    a: "Pasiūlymai visada laukiami, bet Walker sąmoningai skirtas kasdieniams pasivaikščiojimams, o ne techniniams žygiams ar bėgimui."
+  - q: "Vertimas į mano kalbą galėtų būti geresnis arba mano kalbos nėra."
+    a: "Gimtakalbių pataisos ir patobulinimai labai laukiami: [parašykite man](#contact) arba sukurkite pull request GitHub."
+  - q: "Atrodo, radau klaidą."
+    a: "Programėlėje Connect IQ patikrinkite, ar Walker ir laikrodžio programinė įranga atnaujinti, tada [parašykite man](#contact) arba sukurkite [issue GitHub](https://github.com/wwarby/walker/issues), nurodę laikrodžio modelį ir kas nutiko."
+  - q: "Ar galiu prisidėti prie Walker ar sukurti fork?"
+    a: "Taip! Walker yra atvirojo kodo pagal MIT licenciją. Pull request, atitinkantys Walker kasdienio ėjimo idėją (ir išlaikantys suderinamumą su visais palaikomais laikrodžiais), laukiami. Jei skelbiate fork, palikite jį atvirojo kodo ir nevadinkite jo *Walker 2* ar *Walker Pro*."
+
+changelog:
+  "1.9.0": |
+    - 30 naujų Garmin laikrodžių palaikymas, tarp jų fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 ir 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 ir S72 bei Descent Mk3 ir G2
+    - Naujas nustatymas Vienetai: programėlės nustatymuose tiesiai pasirinkite Laikrodžio nustatymas, Kilometrai (km) arba Mylios (mi)
+    - Ištaisytas strigimas laikrodžiuose su tajų kalba ir patobulinti tajų vertimai
+    - Ištaisytas galimas strigimas įrašant ratą
+    - Geresnis teksto dydis ir paraštės Forerunner 165 bei ilgesniuose nei valanda pasivaikščiojimuose didelės raiškos laikrodžiuose
+  "1.8.0": |
+    - Ištaisyti galimi strigimai rodant žingsnius, tikslus ar kalorijas
+    - Ištaisyti galimi strigimai įrašant veiklas
+    - Nutrauktas labai senų modelių palaikymas, kad liktų vietos naujoms funkcijoms
+    - Patobulinti indoneziečių vertimai
+  "1.7.1": |
+    - Ištaisytas strigimas pristabdant/tęsiant
+    - Ištaisyti trūkstami FIT laukai
+  "1.7.0": |
+    - Naujų įrenginių palaikymas
+    - Apsauga nuo strigimo, kai nepavyksta įrašyti FIT duomenų
+    - Nutrauktas labai senų įrenginių palaikymas
+  "1.6.1": |
+    - Ištaisyta 1.6.0 versijoje atsiradusi klaida
+  "1.6.0": |
+    - Naujų įrenginių palaikymas, atnaujinti vertimai
+  "1.5.1": |
+    - Greičio/tempo vienetus galima versti, įskaitant hebrajų vertimą
+  "1.5.0": |
+    - D2 Mach 1, Forerunner 55, 255, 255S ir 955 palaikymas
+    - Vidinis darbas, kad būtų užšaldytas kodas senesniems mažos atminties įrenginiams, pvz., Forerunner 235, ir atsirastų naujų funkcijų naujesniuose
+    - Ištaisyta sena klaida, dėl kurios žingsniai po „Tęsti vėliau“ elgdavosi keistai
+    - Patobulinti vengrų ir hebrajų vertimai (ačiū [flocsy](https://github.com/flocsy))
+    - Angliški camelCase pavadinimai savo FIT laukams
+  "1.4.0": |
+    - Naujų įrenginių palaikymas
+  "1.3.1": |
+    - Naujų įrenginių palaikymas, atnaujintas kinų vertimas (ačiū [Chuanyi](https://github.com/Likenttt))
+  "1.3.0": |
+    - Venu 2 ir Venu 2S palaikymas
+  "1.2.0": |
+    - Naujų įrenginių palaikymas
+  "1.1.2": |
+    - Atnaujintas lenkų vertimas
+  "1.1.1": |
+    - Ištaisytas šrifto mažėjimas ilgesniuose nei valanda pasivaikščiojimuose
+  "1.1.0": |
+    - Juodo fono nustatymas
+    - Atminties optimizavimas
+  "1.0.8": |
+    - Ištaisyta skaičiavimo klaida rodant greitį myliomis
+  "1.0.7": |
+    - Juodas baterijos procentų tekstas, kai baterija geltona (10–20 %)
+  "1.0.6": |
+    - Pridėta „English“ kaip atskira kalba šalia numatytosios
+  "1.0.5": |
+    - Iš programėlės pavadinimo pašalintas „BETA“
+  "1.0.4": |
+    - Pašalintos per klaidą leidime paliktos ekrano kopijų reikšmės
+  "1.0.3": |
+    - Didesni šriftai Forerunner 230, 235, 630 ir 735XT
+  "1.0.2": |
+    - Ištaisyta skaičiavimo klaida pasirinkus greičio rodymą
+  "1.0.1": |
+    - Pridėti arabų, hebrajų ir tajų vertimai
+  "1.0.0": |
+    - FIT laukai su vidutiniais žingsniais per km/mylią/valandą
+    - Mažesnė širdies piktograma, kai pulso zonos išjungtos
+    - + arba − rodymas, kai pulsas už zonų ribų
+    - Atminties optimizavimas
+    - Visų likusių Garmin palaikomų kalbų palaikymas
+  "0.6.3": |
+    - Ištaisytas neteisingos pulso zonos rodymas
+    - Ištaisytas neteisingas greičio myliomis skaičiavimas, kai įjungtas greičio rodymas
+    - Ištaisytas laikrodžio tempo vieneto ignoravimas (buvo naudojamas atstumo vienetas)
+  "0.6.2": |
+    - Ištaisytas pasikartojantis užrašas nustatymuose
+  "0.6.1": |
+    - Pataisyti prancūzų ir rusų vertimai
+  "0.6.0": |
+    - Ištaisyti trūkstami nustatymai
+    - Nustatymas rodyti greitį vietoj tempo
+    - Dar kelių kalbų palaikymas
+  "0.5.0": |
+    - Didesni šriftai, kur įmanoma, visuose įrenginiuose
+    - Tamsesni dienos žingsniai ir kalorijos ant balto fono
+    - Naujų laikrodžių modelių palaikymas
+  "0.4.1": |
+    - Ištaisyta baterijos piktogramos padėtis 240×240 ekranuose
+  "0.4.0": |
+    - Pulso zona širdies piktogramoje (įjungiama nustatymuose, pagal nutylėjimą išjungta)
+    - Širdies piktogramos spalva pagal pulso zoną
+  "0.3.0": |
+    - Žingsnių FIT laukas
+    - „Tęsti vėliau“ palaikymas veiklose
+    - Vertimai į kelias Europos kalbas
+    - Ištaisytas veiklos žingsnių nunulinimas po „sustabdymo“ (o ne „atstatymo“)
+    - Atminties naudojimo optimizavimas
+  "0.2.0": |
+    - Žingsnių tikslo pažangos juosta
+    - Tikimės, patikimas žingsnių skaitiklio perėjimas per vidurnaktį
+    - Suspaudimui optimizuoti vaizdai
+    - Ekrano kopijos Garmin Store
+  "0.1.0": |
+    - Pirmoji alfa versija
