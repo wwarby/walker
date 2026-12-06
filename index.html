@@ -8,8 +8,7 @@ layout: null
   Keep those markers in place and the site stays in sync with every release.
 {%- endcomment -%}
 {%- capture readme -%}{% include_relative README.md %}{%- endcapture -%}
-{%- assign install_md = readme | split: '<a name="install-phone-app"></a>' | last | split: '<a name="faq"></a>' | first -%}
-{%- assign install_md = install_md | prepend: '<a name="install-phone-app"></a>' -%}
+{%- assign install_md = readme | split: '<a name="install-watches"></a>' | last | split: '<a name="faq"></a>' | first -%}
 {%- assign faq_md = readme | split: '<a name="faq"></a>' | last | split: '<a name="contact"></a>' | first -%}
 {%- assign faq_items = faq_md | split: '
 - **' -%}
@@ -245,11 +244,12 @@ layout: null
           </li>
         </ol>
 
-        <div class="guide" data-guide>
+        <div class="guide" data-guide data-pick-label="Your watch" data-pick-prompt="Choose your watch" data-pick-result="These are the steps for your %watch%.">
           <div class="guide-head">
             <h3>Step-by-step for your watch</h3>
             <p>Pick your model for the exact menus to tap through.</p>
           </div>
+          <script type="application/json" data-guide-watches>{{ site.data.install_watches | jsonify }}</script>
           <div class="guide-body" data-guide-source>
             {{ install_md | markdownify }}
           </div>
