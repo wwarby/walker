@@ -748,6 +748,7 @@ strong { font-weight: 650; }
 [dir="rtl"] .step:not(:last-child)::after { right: auto; left: -14px; transform: rotate(-135deg); }
 [dir="rtl"] .guide-body ol { padding-left: 0; padding-right: 1.3em; }
 [dir="rtl"] .guide-body blockquote { border-left: 0; border-right: 3px solid var(--lime); border-radius: 12px 0 0 12px; }
+[dir="rtl"] .guide-family ol { padding: 4px 0 8px; }
 [dir="rtl"] .guide-family ol > li { padding: 0 48px 0 0; }
 [dir="rtl"] .guide-family ol > li::before { left: auto; right: 0; }
 [dir="rtl"] .faq-a { padding: 0 0 24px 54px; }

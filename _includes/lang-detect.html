@@ -28,7 +28,7 @@
       };
       var want = alias[tag] || alias[base];
       if (!want) {
-        if (base === 'zh') want = /hant|tw|hk|mo/.test(tag) ? 'zh-hant' : 'zh-hans';
+        if (base === 'zh') want = /-hans\b/.test(tag) ? 'zh-hans' : /-hant\b|-(tw|hk|mo)\b/.test(tag) ? 'zh-hant' : 'zh-hans';
         else want = base;
       }
       return langs.indexOf(want) >= 0 ? want : null;
