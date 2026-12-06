@@ -1,0 +1,264 @@
+# Turkish website text. Keys and %placeholders% match en.yml.
+title: "Walker · Connect IQ için ücretsiz Garmin yürüyüş veri alanı"
+description: "Walker, günlük yürüyüşler için tasarlanmış ücretsiz ve açık kaynaklı bir Garmin veri alanıdır. Adım, mesafe, tempo, nabız ve kalori tek bir net ekranda."
+og_description: "Adım, mesafe, tempo, nabız ve kalori tek bir net ekranda. Ücretsiz ve açık kaynak."
+og_image_alt: "Bir Garmin saatte Walker veri alanı, orman patikasında yürüyen iki kişinin üzerinde"
+
+skip: "İçeriğe geç"
+home_label: "Walker ana sayfa"
+nav_label: "Bölümler"
+nav_features: "Özellikler"
+nav_screens: "Ekranlar"
+nav_setup: "Kurulum"
+nav_faq: "SSS"
+nav_devices: "Saatler"
+nav_changelog: "Yenilikler"
+get_free: "Ücretsiz"
+menu: "Menü"
+language: "Dil"
+
+pill: "%version% sürümü çıktı · yenilikler"
+hero_title_1: "Her adım."
+hero_title_2: "Tek bakışta."
+hero_lede: "Walker, günlük yürüyüşler için tasarlanmış ücretsiz bir Garmin veri alanıdır. Adım, mesafe, tempo, nabız ve kalori tek bir net ekranda."
+badge_alt: "Garmin Connect IQ’da mevcut"
+how_to: "Nasıl kurulur"
+rating: '%reviews% yorumdan <strong>%rating%</strong>/5 <span aria-hidden="true">·</span> Connect IQ’da %downloads% binden fazla indirme'
+decimal: ","
+bga_alt: "Best Garmin Apps’te yer aldı"
+watch_aria: "Walker veri alanı saati, ortalama tempoyu, mesafeyi, anlık tempoyu, nabzı, süreyi, adımları, kaloriyi ve pili gösteriyor"
+watch_pace: "TEMPO"
+watch_timer: "SÜRE"
+
+stats_label: "Bir bakışta Walker"
+stat_free: "Ücretsiz"
+stat_free_l: "Reklamsız, tuzaksız"
+stat_watches_l: "Garmin saat"
+stat_langs_l: "Dil"
+stat_mit_l: "Açık kaynak"
+
+feat_eyebrow: "Tek ekran"
+feat_title: "Yürüyüş için gereken her şey.<br>Fazlası değil."
+feat_lede: "Walker, rakım ve yön gibi dağ verilerini bir kenara bırakır ve yürürken gerçekten baktığınız sayıları tek ekranda toplar."
+toggles_label: "Walker ayarlarını deneyin"
+tg_bg: "Arka plan"
+tg_bg_on: "Beyaz"
+tg_bg_off: "Siyah"
+tg_units: "Birim"
+tg_units_on: "Mil"
+tg_units_off: "km"
+tg_zone: "Nabız bölgesi"
+tg_zone_on: "Açık"
+tg_zone_off: "Kapalı"
+tg_demo: "Demo"
+tg_demo_on: "Duraklat"
+tg_demo_off: "Canlı"
+explore:
+  - { t: "Saat", d: "Saatinizdeki gibi 12 veya 24 saat biçimi." }
+  - { t: "Ortalama tempo ve mesafe", d: "Ortalama tempo veya hız ile yürüyüşün toplam mesafesi, km ya da mil olarak." }
+  - { t: "Anlık tempo veya hız", d: "Anlık ya da son 5, 10, 30 veya 60 saniyeye göre yumuşatılmış." }
+  - { t: "Nabız", d: "Anlık ya da hareketli ortalama, isteğe bağlı renkli bölge kalbin içinde." }
+  - { t: "Aktivite süresi", d: "Ne kadar süredir yoldasınız, ekranın ortasında." }
+  - { t: "Adım hedefi ilerlemesi", d: "Günlük adım hedefinize yaklaştıkça dolan bir çubuk." }
+  - { t: "Adım: yürüyüş ve gün", d: "Üstte aktivite adımları, altında tüm günün toplamı." }
+  - { t: "Kalori: yürüyüş ve gün", d: "Üstte aktivite kalorisi, altında tüm günün toplamı." }
+  - { t: "Pil", d: "Şarj seviyesi ve pil azaldıkça renk değiştiren bir simge." }
+card_watch_h: "Saatinize uyar"
+card_watch_p: "Birimler, saat biçimi ve arka plan rengi otomatik olarak saat ayarlarınızı izler."
+card_way_h: "Ya da sizin istediğiniz gibi"
+card_way_p: "km veya mili zorlayın, siyah arka planı zorlayın, tempo yerine hız gösterin ve tempo ile nabzın ne kadar yumuşatılacağını seçin."
+card_connect_h: "Garmin Connect’e kaydedilir"
+card_connect_p: "Toplam adım, tur başına adım ve km, mil ve saat başına ortalama adım aktivite özetine eklenir."
+card_langs_h: "%count% dil konuşur"
+card_langs_p: "Saatteki etiketler ve ayarlar Arapçadan Vietnamcaya kadar çevrildi."
+
+band_alt: "Orman patikasında yürüyen iki kişi"
+band_eyebrow: "Yürümek için yapıldı"
+band_title: "Zirveler için değil."
+band_text: "Walker günlük yürüyüşler içindir: öğle yemeği sonrası tur, eve giden uzun yol, on bin adım avı. Yürüyüş aktivitesinde kullanın; Doğa Yürüyüşü’nde, Koşu Bandı’nda ya da istediğiniz her yerde de olur."
+
+scr_eyebrow: "Ekranlar"
+scr_title: "Her Garmin’de evinde gibi."
+scr_lede: "Yuvarlak ya da dikdörtgen, AMOLED ya da MIP, açık ya da koyu. Yerleşim her ekran boyutuna göre ayarlandı."
+gallery_label: "Garmin saatlerde Walker ekran görüntüleri"
+shot_alt: "%model% üzerinde Walker (%mode%)"
+mode_dark: "Koyu mod"
+mode_light: "Açık mod"
+mode_speed_zone: "Hız ve nabız bölgesi"
+mode_mip_light: "MIP, açık mod"
+
+setup_eyebrow: "Kurulum"
+setup_title: "Üç adımda bileğinizde."
+setup_lede: "Walker bir <strong>veri alanıdır</strong>; uygulama ya da saat yüzü değildir. Kurduktan sonra Yürüyüş gibi bir aktivitede 1 alanlı bir veri ekranına eklersiniz."
+step1_h: "Yükleyin"
+step1_p: 'Telefonunuzda Connect IQ Store uygulamasını (veya <a href="%store%" target="_blank" rel="noopener">Walker’ın mağaza sayfasını</a>) açın, saatinizi seçin ve <strong>Yükle</strong>’ye dokunun.'
+step2_h: "Eşitleyin"
+step2_p: "Walker’ın saatinize gelmesi için Garmin Connect uygulamasını açıp saatinizi eşitleyin."
+step3_h: "Yürüyüş’e ekleyin"
+step3_p: "Yürüyüş aktivitesine <strong>1 alanlı</strong> bir veri ekranı ekleyin ve Connect IQ alanlarından <strong>Walker</strong>’ı seçin."
+guide_h: "Saatiniz için adım adım"
+guide_p: "Tam menüleri görmek için modelinizi seçin."
+guide_pick: "Saatiniz"
+guide_easiest: "En kolay"
+
+faq_eyebrow: "SSS"
+faq_title: "Soru ve cevaplar."
+faq_lede: 'Sorunuz burada yok mu? <a href="#contact">Bana yazın</a>.'
+
+dev_eyebrow: "Desteklenen saatler"
+dev_title: "Saatim destekleniyor mu?"
+dev_search_label: "Saatinizi arayın"
+dev_search_placeholder: "Ara, ör. fenix 7 veya Venu 3"
+dev_empty: 'Sonuç yok. Saatinizin yazılımının güncel olduğunu kontrol edin ya da yepyeni bir modelse <a href="#contact">bana yazın</a>.'
+dev_note: 'Veri alanları için yalnızca 16 KB belleği olan çok eski saatler ve tek renkli Instinct modelleri desteklenmez. Ayrıntılar <a href="#faq">SSS</a>’de.'
+dev_show_all: "Tüm saatleri göster (%count%)"
+
+langs_label: "Desteklenen diller"
+langs_pause: "Duraklat"
+langs_play: "Oynat"
+
+cl_eyebrow: "Yenilikler"
+cl_title: "Neler yeni."
+cl_latest: "En yeni"
+cl_earlier: "Önceki sürümleri göster"
+
+cta_title: "Bağcıkları bağlayın."
+cta_lede: "Walker ücretsiz ve hep öyle kalacak."
+help_h: "Yardım alın"
+help_p: 'Yardım ve geri bildirim için <a href="%store%" target="_blank" rel="noopener">Walker’ın mağaza sayfasını</a> açın ve <strong>Geliştiriciyle iletişime geç</strong>’i seçin.'
+bug_h: "Hata bildirin veya katkı verin"
+bug_p: '<a href="https://github.com/wwarby/walker/issues" target="_blank" rel="noopener">GitHub</a>’da issue veya pull request açın. Ana dili konuşanlardan çeviri düzeltmeleri çok makbule geçer.'
+coffee_h: "Bana bir kahve ısmarlayın"
+coffee_p: 'Walker işinize yarıyorsa, bakım için küçük bir destek <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a> üzerinden memnuniyetle karşılanır. Asla zorunlu değildir.'
+
+byline: '<a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a> tarafından tasarlandı ve geliştirildi.'
+license: 'MIT lisanslı açık kaynak: <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
+credits_code: 'Kod ve fikirler kpaumann’ın <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> ve rgergely’nin <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> projelerinden esinlendi.'
+credits_icons: 'Simgeler <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, alev simgesi <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a> tarafından, <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a> üzerinden.'
+
+faq:
+  - q: "Walker’ı yükledim ama saatimde bulamıyorum. Nerede?"
+    a: "Walker bir **veri alanıdır**; ayrı bir uygulama ya da saat yüzü değildir. Yalnızca **Yürüyüş** gibi bir aktivitede 1 alanlı bir veri ekranına eklediğinizde görünür. Yukarıdaki [kurulum talimatlarına](#installation) bakın."
+  - q: "Saatim km’ye ayarlı ama Walker mil gösteriyor (ya da tersi)."
+    a: |
+      - En kolayı, telefonunuzdaki **Connect IQ Store** uygulamasında Walker ayarlarını açıp **Birim**’i doğrudan **Kilometre (km)** veya **Mil (mi)** olarak ayarlamaktır.
+      - **Birim** **Saat ayarı** olduğunda (varsayılan), Walker saatin ayrı **Mesafe birimi** ve **Tempo/hız birimi** ayarlarını kullanır (saatte **Ayarlar → Sistem → Birimler**); bunlar Garmin Connect’teki genel metrik/İngiliz ayarından önceliklidir. İkisinin de km ya da ikisinin de mil olduğundan emin olun.
+  - q: "Siyah arka planı nasıl açarım?"
+    a: "Telefonunuzdaki **Connect IQ Store** uygulamasında Walker ayarlarını açın ve **Siyah arka plan**’ı (her zaman koyu mod) açın ya da kapalı bırakıp saatteki her aktivitenin **Arka plan rengi** ayarını kullanın."
+  - q: "En son güncelleme neden henüz görünmüyor?"
+    a: "Garmin, Connect IQ güncellemelerini kademeli olarak yayınlar; yeni bir sürüm birkaç saat sonra görünebilir. Connect IQ Store uygulamasını açın, güncellemeleri denetleyin ve saatinizi eşitleyin."
+  - q: "Saatim uyumlu olarak listelenmiyor."
+    a: |
+      - Önce aşağıdaki [desteklenen saatler](#devices) listesine bakın. Saatiniz oradaysa yazılımının güncel olduğundan emin olun (eski yazılım Connect IQ kurulumlarını engeller). Listede henüz olmayan yepyeni bir saatiniz varsa [bana yazın](#contact).
+      - *Not: veri alanları için yalnızca 16 KB belleği olan çok eski saatler (ör. Forerunner 230/235/630/920XT, fēnix 3, ilk vívoactive, D2 Bravo) ve tek renkli Instinct modelleri desteklenmez. 16 KB cihazlar için son sürüm v1.6.1 idi.*
+  - q: "Rakım, kadans veya navigasyon ekleyebilir misiniz?"
+    a: "Öneriler her zaman memnuniyetle karşılanır, ancak Walker bilinçli olarak teknik doğa yürüyüşü ya da koşuya değil, günlük yürüyüşlere odaklanır."
+  - q: "Dilimdeki çeviri daha iyi olabilir ya da dilim yok."
+    a: "Ana dili konuşanlardan düzeltme ve iyileştirmeler çok makbule geçer: [bana yazın](#contact) ya da GitHub’da pull request açın."
+  - q: "Sanırım bir hata buldum."
+    a: "Connect IQ uygulamasında Walker’ın ve saat yazılımının güncel olduğunu kontrol edin, sonra [bana yazın](#contact) ya da saat modelinizi ve ne olduğunu yazarak [GitHub’da issue](https://github.com/wwarby/walker/issues) açın."
+  - q: "Walker’a katkıda bulunabilir ya da fork yapabilir miyim?"
+    a: "Evet! Walker MIT lisanslı açık kaynaktır. Walker’ın günlük yürüyüş odağına uyan (ve desteklenen tüm saatlerle uyumluluğu koruyan) pull request’ler memnuniyetle karşılanır. Bir fork yayınlarsanız açık kaynak tutun ve adını *Walker 2* ya da *Walker Pro* koymayın."
+
+changelog:
+  "1.9.0": |
+    - Aralarında fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 ve 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 ve S72 ile Descent Mk3 ve G2’nin de olduğu 30 yeni Garmin saat desteği
+    - Uygulama ayarlarından doğrudan Saat ayarı, Kilometre (km) veya Mil (mi) seçmek için yeni Birim ayarı
+    - Taycaya ayarlı saatlerde bir çökme düzeltildi ve Tayca çeviriler iyileştirildi
+    - Tur kaydederken olası bir çökme düzeltildi
+    - Forerunner 165’te ve yüksek çözünürlüklü saatlerde bir saatten uzun yürüyüşlerde daha iyi yazı boyutu ve kenar boşlukları
+  "1.8.0": |
+    - Adım, hedef veya kalori gösterilirken olası çökmeler düzeltildi
+    - Aktiviteler kaydedilirken olası çökmeler düzeltildi
+    - Yeni özelliklere yer açmak için çok eski modellerin desteği kaldırıldı
+    - Endonezce çeviriler iyileştirildi
+  "1.7.1": |
+    - Duraklatma/devam etme sırasında çökme düzeltildi
+    - Eksik FIT alanları düzeltildi
+  "1.7.0": |
+    - Yeni cihaz desteği
+    - FIT verisi yazılamadığında çökmenin önlenmesi
+    - Çok eski cihazların desteği kaldırıldı
+  "1.6.1": |
+    - 1.6.0’da ortaya çıkan bir hata düzeltildi
+  "1.6.0": |
+    - Yeni cihaz desteği, güncellenmiş çeviriler
+  "1.5.1": |
+    - Hız/tempo birimleri çevrilebilir, İbranice çeviri dahil
+  "1.5.0": |
+    - D2 Mach 1, Forerunner 55, 255, 255S ve 955 desteği
+    - Forerunner 235 gibi az bellekli eski cihazların kodunu dondurmak ve yenilerinde yeni özelliklere yer açmak için iç çalışma
+    - „Sonra devam et” sonrası adımların karışmasına yol açan eski bir hata düzeltildi
+    - Macarca ve İbranice çeviriler iyileştirildi (teşekkürler [flocsy](https://github.com/flocsy))
+    - Özel FIT alanları için camelCase biçiminde İngilizce adlar
+  "1.4.0": |
+    - Yeni cihaz desteği
+  "1.3.1": |
+    - Yeni cihaz desteği, güncellenmiş Çince çeviri (teşekkürler [Chuanyi](https://github.com/Likenttt))
+  "1.3.0": |
+    - Venu 2 ve Venu 2S desteği
+  "1.2.0": |
+    - Yeni cihaz desteği
+  "1.1.2": |
+    - Güncellenmiş Lehçe çeviri
+  "1.1.1": |
+    - Bir saatten uzun yürüyüşlerde yazının küçülmesi düzeltildi
+  "1.1.0": |
+    - Siyah arka plan ayarı
+    - Bellek optimizasyonu
+  "1.0.8": |
+    - Hız mil olarak gösterilirken bir hesaplama hatası düzeltildi
+  "1.0.7": |
+    - Pil sarıyken (%10–20) siyah pil yüzdesi yazısı
+  "1.0.6": |
+    - Varsayılanın yanında ayrı bir dil olarak „English” eklendi
+  "1.0.5": |
+    - Uygulama adından „BETA” kaldırıldı
+  "1.0.4": |
+    - Sürümde yanlışlıkla kalan ekran görüntüsü değerleri kaldırıldı
+  "1.0.3": |
+    - Forerunner 230, 235, 630 ve 735XT’de daha büyük yazılar
+  "1.0.2": |
+    - Hız gösterimi seçiliyken bir hesaplama hatası düzeltildi
+  "1.0.1": |
+    - Arapça, İbranice ve Tayca çeviriler eklendi
+  "1.0.0": |
+    - km/mil/saat başına ortalama adım FIT alanları
+    - Nabız bölgeleri kapalıyken daha küçük kalp simgesi
+    - Nabız bölgelerin dışındayken + veya − gösterimi
+    - Bellek optimizasyonu
+    - Garmin’in desteklediği diğer tüm dillerin desteği
+  "0.6.3": |
+    - Yanlış nabız bölgesinin gösterilmesi düzeltildi
+    - Hız gösterimi açıkken mil cinsinden hızın yanlış hesaplanması düzeltildi
+    - Saatin tempo biriminin yok sayılması düzeltildi (mesafe birimi kullanılıyordu)
+  "0.6.2": |
+    - Ayarlardaki yinelenen etiket düzeltildi
+  "0.6.1": |
+    - Fransızca ve Rusça çeviriler düzeltildi
+  "0.6.0": |
+    - Eksik ayarlar düzeltildi
+    - Tempo yerine hız gösterme ayarı
+    - Birkaç dil daha desteği
+  "0.5.0": |
+    - Tüm cihazlarda mümkün olan yerde daha büyük yazılar
+    - Beyaz arka planda daha koyu günlük adım ve kalori
+    - Yeni saat modelleri desteği
+  "0.4.1": |
+    - 240×240 ekranlarda pil simgesinin konumu düzeltildi
+  "0.4.0": |
+    - Kalp simgesinde nabız bölgesi (ayarlardan açılır, varsayılan olarak kapalı)
+    - Nabız bölgesine göre kalp simgesi rengi
+  "0.3.0": |
+    - Adım FIT alanı
+    - Aktivitelerde „Sonra devam et” desteği
+    - Birkaç Avrupa diline çeviri
+    - „Durdur” (değil „sıfırla”) sonrası aktivite adımlarının sıfırlanması düzeltildi
+    - Bellek kullanımı optimizasyonu
+  "0.2.0": |
+    - Adım hedefi ilerleme çubuğu
+    - Umarız güvenilir gece yarısı adım sayacı geçişi
+    - Sıkıştırma için optimize edilmiş görseller
+    - Garmin Store için ekran görüntüleri
+  "0.1.0": |
+    - İlk alfa sürümü
