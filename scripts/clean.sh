@@ -163,7 +163,10 @@ if [ "$BUILD_RUNNING" -eq 0 ]; then
   if [ -n "$newest" ]; then
     KEEP="${newest%.prg}"
   fi
-  echo "  Build output in bin/ (rebuilt by monkeyc; keeping ${KEEP:+$KEEP.prg and }bin/walker.iq):"
+  kept=""
+  [ -n "$KEEP" ] && kept="$KEEP.prg"
+  [ -e bin/walker.iq ] && kept="${kept:+$kept and }bin/walker.iq"
+  echo "  Build output in bin/ (rebuilt by monkeyc; keeping ${kept:-nothing}):"
   for item in bin/*.prg bin/*.prg.debug.xml bin/*-settings.json bin/*-fit_contributions.json; do
     if [ -n "$KEEP" ]; then
       case "$item" in
@@ -217,7 +220,9 @@ shopt -u nullglob
 echo
 echo "Left alone (not certain to be regenerable, or shared with other projects):"
 note "$REPO_ROOT/bin/walker.iq" "newest release package"
-[ -n "${KEEP:-}" ] && note "$REPO_ROOT/$KEEP.prg" "newest device build"
+if [ -n "${KEEP:-}" ]; then
+  note "$REPO_ROOT/$KEEP.prg" "newest device build"
+fi
 note "$REPO_ROOT/bin/store" "Store screenshots"
 note "$REPO_ROOT/bin/store_upload.json" "Store listing text"
 for f in "$REPO_ROOT"/*crashes.json; do
