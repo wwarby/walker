@@ -1,0 +1,264 @@
+# Estonian website text. Keys and %placeholders% match en.yml.
+title: "Walker · Tasuta Garmini andmeväli kõndimiseks Connect IQ-s"
+description: "Walker on tasuta avatud lähtekoodiga Garmini andmeväli igapäevasteks jalutuskäikudeks. Sammud, vahemaa, tempo, pulss ja kalorid ühel selgel ekraanil."
+og_description: "Sammud, vahemaa, tempo, pulss ja kalorid ühel selgel ekraanil. Tasuta ja avatud lähtekoodiga."
+og_image_alt: "Walkeri andmeväli Garmini kellal, all kaks inimest metsarajal"
+
+skip: "Liigu sisu juurde"
+home_label: "Walkeri avaleht"
+nav_label: "Jaotised"
+nav_features: "Funktsioonid"
+nav_screens: "Ekraanid"
+nav_setup: "Paigaldus"
+nav_faq: "KKK"
+nav_devices: "Kellad"
+nav_changelog: "Muudatused"
+get_free: "Tasuta"
+menu: "Menüü"
+language: "Keel"
+
+pill: "Versioon %version% on väljas · mis on uut"
+hero_title_1: "Iga samm."
+hero_title_2: "Ühe pilguga."
+hero_lede: "Walker on tasuta Garmini andmeväli igapäevasteks jalutuskäikudeks. Sammud, vahemaa, tempo, pulss ja kalorid ühel selgel ekraanil."
+badge_alt: "Saadaval Garmin Connect IQ-s"
+how_to: "Kuidas seadistada"
+rating: '<strong>%rating%</strong>/5 %reviews% arvustuse põhjal <span aria-hidden="true">·</span> üle %downloads% tuhande allalaadimise Connect IQ-s'
+decimal: ","
+bga_alt: "Esitletud Best Garmin Appsis"
+watch_aria: "Walkeri andmeväli näitab kellaaega, keskmist tempot, vahemaad, praegust tempot, pulssi, taimerit, samme, kaloreid ja akut"
+watch_pace: "TEMPO"
+watch_timer: "TAIMER"
+
+stats_label: "Walker lühidalt"
+stat_free: "Tasuta"
+stat_free_l: "Reklaamideta, konksudeta"
+stat_watches_l: "Garmini kella"
+stat_langs_l: "Keelt"
+stat_mit_l: "Avatud kood"
+
+feat_eyebrow: "Üks ekraan"
+feat_title: "Kõik, mida jalutuskäiguks vaja.<br>Mitte midagi enamat."
+feat_lede: "Walker jätab välja mägiandmed nagu kõrgus ja kurss ning koondab ühele ekraanile numbrid, mida kõndides päriselt vaatad."
+toggles_label: "Proovi Walkeri seadeid"
+tg_bg: "Taust"
+tg_bg_on: "Valge"
+tg_bg_off: "Must"
+tg_units: "Ühikud"
+tg_units_on: "Miilid"
+tg_units_off: "km"
+tg_zone: "Pulsitsoon"
+tg_zone_on: "Sees"
+tg_zone_off: "Väljas"
+tg_demo: "Demo"
+tg_demo_on: "Paus"
+tg_demo_off: "Otse"
+explore:
+  - { t: "Kellaaeg", d: "12- või 24-tunnine vorming, nagu su kellas." }
+  - { t: "Keskmine tempo ja vahemaa", d: "Keskmine tempo või kiirus ja jalutuskäigu kogu vahemaa, km või miilides." }
+  - { t: "Praegune tempo või kiirus", d: "Hetkeline või silutud viimase 5, 10, 30 või 60 sekundi jooksul." }
+  - { t: "Pulss", d: "Hetkeline või libisev keskmine, soovi korral värvilise tsooniga südames." }
+  - { t: "Tegevuse taimer", d: "Kui kaua oled teel olnud, ekraani keskel." }
+  - { t: "Sammueesmärgi edenemine", d: "Riba, mis täitub, kui lähened päeva sammueesmärgile." }
+  - { t: "Sammud: jalutuskäik ja päev", d: "Üleval tegevuse sammud, all kogu päeva summa." }
+  - { t: "Kalorid: jalutuskäik ja päev", d: "Üleval tegevuse kalorid, all kogu päeva summa." }
+  - { t: "Aku", d: "Laetuse tase ja ikoon, mis muudab aku tühjenedes värvi." }
+card_watch_h: "Järgib su kella"
+card_watch_p: "Ühikud, kellaaja vorming ja taustavärv järgivad automaatselt kella seadeid."
+card_way_h: "Või omal moel"
+card_way_p: "Määra km või miilid, määra must taust, näita tempo asemel kiirust ja vali, kui palju tempot ja pulssi siluda."
+card_connect_h: "Salvestub Garmin Connecti"
+card_connect_p: "Sammud kokku, sammud ringi kohta ning keskmised sammud km, miili ja tunni kohta jõuavad tegevuse kokkuvõttesse."
+card_langs_h: "Räägib %count% keelt"
+card_langs_p: "Kella sildid ja seaded on tõlgitud, araabia keelest vietnami keeleni."
+
+band_alt: "Kaks inimest kõnnivad metsarajal"
+band_eyebrow: "Loodud kõndimiseks"
+band_title: "Mitte tippudele."
+band_text: "Walker on igapäevasteks jalutuskäikudeks: lõunajärgne ring, pikem tee koju, kümne tuhande sammu jaht. Kasuta seda tegevuses Kõndimine, aga ka Matkamises, Jooksulindil või kus iganes soovid."
+
+scr_eyebrow: "Ekraanid"
+scr_title: "Nagu kodus igal Garminil."
+scr_lede: "Ümmargune või nelinurkne, AMOLED või MIP, hele või tume. Paigutus on häälestatud igale ekraanisuurusele."
+gallery_label: "Walkeri ekraanipildid Garmini kelladel"
+shot_alt: "Walker kellal %model% (%mode%)"
+mode_dark: "Tume režiim"
+mode_light: "Hele režiim"
+mode_speed_zone: "Kiirus ja pulsitsoon"
+mode_mip_light: "MIP, hele režiim"
+
+setup_eyebrow: "Paigaldus"
+setup_title: "Randmel kolme sammuga."
+setup_lede: "Walker on <strong>andmeväli</strong>, mitte rakendus ega kellasihverplaat. Pärast paigaldust lisad selle 1 väljaga andmeekraanile näiteks tegevuses Kõndimine."
+step1_h: "Paigalda"
+step1_p: 'Ava telefonis rakendus Connect IQ Store (või <a href="%store%" target="_blank" rel="noopener">Walkeri poeleht</a>), vali oma kell ja puuduta <strong>Installi</strong>.'
+step2_h: "Sünkrooni"
+step2_p: "Ava rakendus Garmin Connect ja sünkrooni kell, et Walker sinna jõuaks."
+step3_h: "Lisa Kõndimisele"
+step3_p: "Lisa tegevusele Kõndimine <strong>1 väljaga</strong> andmeekraan ja vali Connect IQ väljade seast <strong>Walker</strong>."
+guide_h: "Samm-sammult sinu kellale"
+guide_p: "Vali mudel, et näha täpseid menüüsid."
+guide_pick: "Sinu kell"
+guide_easiest: "Lihtsaim"
+
+faq_eyebrow: "KKK"
+faq_title: "Küsimused ja vastused."
+faq_lede: 'Sinu küsimust pole siin? <a href="#contact">Kirjuta mulle</a>.'
+
+dev_eyebrow: "Toetatud kellad"
+dev_title: "Kas mu kella toetatakse?"
+dev_search_label: "Otsi oma kella"
+dev_search_placeholder: "Otsi, nt fenix 7 või Venu 3"
+dev_empty: 'Vasteid pole. Kontrolli, kas kella tarkvara on ajakohane, või <a href="#contact">kirjuta mulle</a>, kui tegu on päris uue mudeliga.'
+dev_note: 'Väga vanu kellasid, kus andmeväljadele on vaid 16 KB mälu, ja ühevärvilisi Instincti mudeleid ei toetata. Üksikasjad on <a href="#faq">KKK-s</a>.'
+dev_show_all: "Näita kõiki kellasid (%count%)"
+
+langs_label: "Toetatud keeled"
+langs_pause: "Paus"
+langs_play: "Esita"
+
+cl_eyebrow: "Muudatused"
+cl_title: "Mis on uut."
+cl_latest: "Uusim"
+cl_earlier: "Näita varasemaid versioone"
+
+cta_title: "Jalanõud jalga."
+cta_lede: "Walker on tasuta ja jääbki selleks."
+help_h: "Abi"
+help_p: 'Abi ja tagasiside jaoks ava <a href="%store%" target="_blank" rel="noopener">Walkeri poeleht</a> ja vali <strong>Võta arendajaga ühendust</strong>.'
+bug_h: "Teata veast või aita"
+bug_p: 'Ava issue või pull request <a href="https://github.com/wwarby/walker/issues" target="_blank" rel="noopener">GitHubis</a>. Emakeelsete kõnelejate tõlkeparandused on väga oodatud.'
+coffee_h: "Osta mulle kohvi"
+coffee_p: 'Kui Walker on sulle kasulik, on väike toetus hoolduseks teretulnud aadressil <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>. See pole kunagi kohustuslik.'
+
+byline: 'Kujundanud ja loonud <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+license: 'Avatud lähtekood MIT litsentsiga: <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
+credits_code: 'Kood ja ideed said innustust projektidest <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> (kpaumann) ja <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> (rgergely).'
+credits_icons: 'Ikoonid: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, leegi ikoon: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, saidilt <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+
+faq:
+  - q: "Paigaldasin Walkeri, aga ei leia seda kellast. Kus see on?"
+    a: "Walker on **andmeväli**, mitte eraldi rakendus ega sihverplaat. See ilmub alles siis, kui lisad selle 1 väljaga andmeekraanile näiteks tegevuses **Kõndimine**. Vaata ülal [paigaldusjuhendit](#installation)."
+  - q: "Mu kell on km peal, aga Walker näitab miile (või vastupidi)."
+    a: |
+      - Kõige lihtsam on avada telefonis rakenduses **Connect IQ Store** Walkeri seaded ja määrata **Ühikud** otse väärtuseks **Kilomeetrid (km)** või **Miilid (mi)**.
+      - Kui **Ühikud** on **Kella seade** (vaikimisi), kasutab Walker kella eraldi seadeid **Vahemaa ühikud** ja **Tempo/kiiruse ühikud** (kellas **Seaded → Süsteem → Ühikud**), mis on olulisemad kui Garmin Connecti üldine meetriline/imperiaalne seade. Veendu, et mõlemad on km või mõlemad miilid.
+  - q: "Kuidas lülitada sisse must taust?"
+    a: "Ava telefonis rakenduses **Connect IQ Store** Walkeri seaded ja lülita sisse **Must taust** (alati tume režiim) või jäta see välja, et kehtiks iga tegevuse **Taustavärvi** seade kellas."
+  - q: "Miks uusim uuendus veel ei paista?"
+    a: "Garmin avaldab Connect IQ uuendused järk-järgult, nii et uus versioon võib ilmuda alles mõne tunni pärast. Ava rakendus Connect IQ Store, otsi uuendusi ja sünkrooni kell."
+  - q: "Mu kella pole ühilduvate seas."
+    a: |
+      - Esmalt vaata allpool [toetatud kellade](#devices) loendit. Kui su kell on seal, veendu, et tarkvara on ajakohane (vana tarkvara blokeerib Connect IQ paigaldused). Kui sul on päris uus kell, mida loendis veel pole, [kirjuta mulle](#contact).
+      - *Märkus: väga vanu kellasid, kus andmeväljadele on vaid 16 KB mälu (nt Forerunner 230/235/630/920XT, fēnix 3, esimene vívoactive, D2 Bravo), ja ühevärvilisi Instincti mudeleid ei toetata. Viimane versioon 16 KB seadmetele oli v1.6.1.*
+  - q: "Kas saad lisada kõrguse, kadentsi või navigeerimise?"
+    a: "Ettepanekud on alati oodatud, kuid Walker keskendub teadlikult igapäevastele jalutuskäikudele, mitte tehnilisele matkamisele ega jooksule."
+  - q: "Tõlge minu keelde võiks olla parem või mu keel puudub."
+    a: "Emakeelsete kõnelejate parandused ja täiendused on väga oodatud: [kirjuta mulle](#contact) või ava GitHubis pull request."
+  - q: "Arvan, et leidsin vea."
+    a: "Kontrolli rakenduses Connect IQ, et Walker ja kella tarkvara on ajakohased, seejärel [kirjuta mulle](#contact) või ava [GitHubis issue](https://github.com/wwarby/walker/issues), lisades kella mudeli ja kirjelduse juhtunust."
+  - q: "Kas saan Walkerisse panustada või sellest forki teha?"
+    a: "Jah! Walker on avatud lähtekoodiga MIT litsentsi all. Pull requestid, mis sobivad Walkeri igapäevase kõndimise ideega (ja säilitavad ühilduvuse kõigi toetatud kelladega), on oodatud. Kui avaldad forki, hoia see avatud lähtekoodiga ja ära nimeta seda *Walker 2* ega *Walker Pro*."
+
+changelog:
+  "1.9.0": |
+    - Tugi 30 uuele Garmini kellale, sealhulgas fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 ja 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 ja S72 ning Descent Mk3 ja G2
+    - Uus seade Ühikud, et valida rakenduse seadetes otse Kella seade, Kilomeetrid (km) või Miilid (mi)
+    - Parandatud krahh tai keelele seatud kelladel ja täiustatud tai tõlkeid
+    - Parandatud võimalik krahh ringi salvestamisel
+    - Parem tekstisuurus ja veerised Forerunner 165-l ning üle tunni kestvatel jalutuskäikudel kõrge eraldusvõimega kelladel
+  "1.8.0": |
+    - Parandatud võimalikud krahhid sammude, eesmärkide või kalorite kuvamisel
+    - Parandatud võimalikud krahhid tegevuste salvestamisel
+    - Lõpetatud väga vanade mudelite tugi, et teha ruumi uutele funktsioonidele
+    - Täiustatud indoneesia tõlkeid
+  "1.7.1": |
+    - Parandatud krahh pausil/jätkamisel
+    - Parandatud puuduvad FIT-väljad
+  "1.7.0": |
+    - Uute seadmete tugi
+    - Krahhi vältimine, kui FIT-andmeid ei saa kirjutada
+    - Lõpetatud väga vanade seadmete tugi
+  "1.6.1": |
+    - Parandatud versioonis 1.6.0 tekkinud viga
+  "1.6.0": |
+    - Uute seadmete tugi, uuendatud tõlked
+  "1.5.1": |
+    - Kiiruse/tempo ühikuid saab tõlkida, sh heebrea tõlge
+  "1.5.0": |
+    - D2 Mach 1, Forerunner 55, 255, 255S ja 955 tugi
+    - Sisemine töö, et külmutada vähese mäluga vanemate seadmete (nt Forerunner 235) kood ja võimaldada uutel kelladel uusi funktsioone
+    - Parandatud vana viga, mille tõttu sammud pärast „Jätka hiljem” sassi läksid
+    - Täiustatud ungari ja heebrea tõlkeid (aitäh, [flocsy](https://github.com/flocsy))
+    - Ingliskeelsed camelCase-nimed kohandatud FIT-väljadele
+  "1.4.0": |
+    - Uute seadmete tugi
+  "1.3.1": |
+    - Uute seadmete tugi, uuendatud hiina tõlge (aitäh, [Chuanyi](https://github.com/Likenttt))
+  "1.3.0": |
+    - Venu 2 ja Venu 2S tugi
+  "1.2.0": |
+    - Uute seadmete tugi
+  "1.1.2": |
+    - Uuendatud poola tõlge
+  "1.1.1": |
+    - Parandatud fondi kahanemine üle tunni kestvatel jalutuskäikudel
+  "1.1.0": |
+    - Musta tausta seade
+    - Mälu optimeerimine
+  "1.0.8": |
+    - Parandatud arvutusviga kiiruse kuvamisel miilides
+  "1.0.7": |
+    - Must aku protsendi tekst, kui aku on kollane (10–20%)
+  "1.0.6": |
+    - Lisatud „English” eraldi keelena vaikimisi keele kõrvale
+  "1.0.5": |
+    - Rakenduse nimest eemaldatud „BETA”
+  "1.0.4": |
+    - Eemaldatud väljalaskesse ekslikult jäänud ekraanipiltide väärtused
+  "1.0.3": |
+    - Suuremad fondid Forerunner 230, 235, 630 ja 735XT kelladel
+  "1.0.2": |
+    - Parandatud arvutusviga, kui on valitud kiiruse kuvamine
+  "1.0.1": |
+    - Lisatud araabia, heebrea ja tai tõlked
+  "1.0.0": |
+    - FIT-väljad keskmiste sammudega km/miili/tunni kohta
+    - Väiksem südameikoon, kui pulsitsoonid on välja lülitatud
+    - + või − kuvamine, kui pulss on tsoonidest väljas
+    - Mälu optimeerimine
+    - Kõigi ülejäänud Garmini toetatud keelte tugi
+  "0.6.3": |
+    - Parandatud vale pulsitsooni kuvamine
+    - Parandatud kiiruse vale arvutus miilides, kui kiiruse kuvamine on sees
+    - Parandatud kella tempoühiku eiramine (kasutati vahemaa ühikut)
+  "0.6.2": |
+    - Parandatud topelt silt seadetes
+  "0.6.1": |
+    - Parandatud prantsuse ja vene tõlked
+  "0.6.0": |
+    - Parandatud puuduvad seaded
+    - Seade kiiruse näitamiseks tempo asemel
+    - Veel mõne keele tugi
+  "0.5.0": |
+    - Suuremad fondid, kus võimalik, kõigil seadmetel
+    - Tumedamad päeva sammud ja kalorid valgel taustal
+    - Uute kellamudelite tugi
+  "0.4.1": |
+    - Parandatud akuikooni asukoht 240×240 ekraanidel
+  "0.4.0": |
+    - Pulsitsoon südameikoonis (lülitatav seadetes, vaikimisi väljas)
+    - Südameikooni värv pulsitsooni järgi
+  "0.3.0": |
+    - Sammude FIT-väli
+    - „Jätka hiljem” tugi tegevustes
+    - Tõlked mitmesse Euroopa keelde
+    - Parandatud tegevuse sammude nullimine pärast „stoppi” (mitte „lähtestamist”)
+    - Mälukasutuse optimeerimine
+  "0.2.0": |
+    - Sammueesmärgi edenemisriba
+    - Loodetavasti töökindel sammuloenduri üleminek keskööl
+    - Tihendamiseks optimeeritud pildid
+    - Ekraanipildid Garmin Store’i jaoks
+  "0.1.0": |
+    - Esimene alfaversioon

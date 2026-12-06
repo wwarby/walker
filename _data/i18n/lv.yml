@@ -1,0 +1,265 @@
+# Latvian website text. Keys and %placeholders% match en.yml.
+title: "Walker · Bezmaksas Garmin datu lauks iešanai Connect IQ"
+description: "Walker ir bezmaksas atvērtā koda Garmin datu lauks ikdienas pastaigām. Soļi, attālums, temps, pulss un kalorijas vienā skaidrā ekrānā."
+og_description: "Soļi, attālums, temps, pulss un kalorijas vienā skaidrā ekrānā. Bezmaksas un atvērtā koda."
+og_image_alt: "Walker datu lauks Garmin pulkstenī virs diviem cilvēkiem uz meža takas"
+
+skip: "Pāriet uz saturu"
+home_label: "Walker sākumlapa"
+nav_label: "Sadaļas"
+nav_features: "Iespējas"
+nav_screens: "Ekrāni"
+nav_setup: "Uzstādīšana"
+nav_faq: "BUJ"
+nav_devices: "Pulksteņi"
+nav_changelog: "Izmaiņas"
+get_free: "Bez maksas"
+menu: "Izvēlne"
+language: "Valoda"
+
+pill: "Iznākusi versija %version% · kas jauns"
+hero_title_1: "Katrs solis."
+hero_title_2: "Vienā skatienā."
+hero_scale: 0.8
+hero_lede: "Walker ir bezmaksas Garmin datu lauks ikdienas pastaigām. Soļi, attālums, temps, pulss un kalorijas vienā skaidrā ekrānā."
+badge_alt: "Pieejams Garmin Connect IQ"
+how_to: "Kā iestatīt"
+rating: '<strong>%rating%</strong>/5 no %reviews% atsauksmēm <span aria-hidden="true">·</span> vairāk nekā %downloads% tūkst. lejupielāžu Connect IQ'
+decimal: ","
+bga_alt: "Iekļauts Best Garmin Apps"
+watch_aria: "Walker datu lauks rāda laiku, vidējo tempu, attālumu, pašreizējo tempu, pulsu, taimeri, soļus, kalorijas un akumulatoru"
+watch_pace: "TEMPS"
+watch_timer: "TAIMERIS"
+
+stats_label: "Walker īsumā"
+stat_free: "Bez maksas"
+stat_free_l: "Bez reklāmām un āķiem"
+stat_watches_l: "Garmin pulksteņi"
+stat_langs_l: "Valodas"
+stat_mit_l: "Atvērts kods"
+
+feat_eyebrow: "Viens ekrāns"
+feat_title: "Viss pastaigai vajadzīgais.<br>Nekā lieka."
+feat_lede: "Walker izlaiž kalnu datus, piemēram, augstumu un kursu, un vienā ekrānā apvieno skaitļus, uz kuriem ejot tiešām skaties."
+toggles_label: "Izmēģini Walker iestatījumus"
+tg_bg: "Fons"
+tg_bg_on: "Balts"
+tg_bg_off: "Melns"
+tg_units: "Vienības"
+tg_units_on: "Jūdzes"
+tg_units_off: "km"
+tg_zone: "Pulsa zona"
+tg_zone_on: "Iesl."
+tg_zone_off: "Izsl."
+tg_demo: "Demo"
+tg_demo_on: "Pauze"
+tg_demo_off: "Tiešraide"
+explore:
+  - { t: "Laiks", d: "12 vai 24 stundu formāts, kā iestatīts pulkstenī." }
+  - { t: "Vidējais temps un attālums", d: "Vidējais temps vai ātrums un kopējais pastaigas attālums, km vai jūdzēs." }
+  - { t: "Pašreizējais temps vai ātrums", d: "Momentāns vai izlīdzināts pēdējo 5, 10, 30 vai 60 sekunžu laikā." }
+  - { t: "Pulss", d: "Momentāns vai slīdošais vidējais, pēc izvēles ar krāsainu zonu sirdī." }
+  - { t: "Aktivitātes taimeris", d: "Cik ilgi esi ceļā, ekrāna centrā." }
+  - { t: "Soļu mērķa progress", d: "Josla, kas piepildās, tuvojoties dienas soļu mērķim." }
+  - { t: "Soļi: pastaiga un diena", d: "Augšā aktivitātes soļi, zem tiem visas dienas kopsumma." }
+  - { t: "Kalorijas: pastaiga un diena", d: "Augšā aktivitātes kalorijas, zem tām visas dienas kopsumma." }
+  - { t: "Akumulators", d: "Uzlādes līmenis un ikona, kas maina krāsu, akumulatoram izlādējoties." }
+card_watch_h: "Seko pulkstenim"
+card_watch_p: "Vienības, laika formāts un fona krāsa automātiski seko pulksteņa iestatījumiem."
+card_way_h: "Vai pa savam"
+card_way_p: "Nosaki km vai jūdzes, nosaki melnu fonu, rādi ātrumu tempa vietā un izvēlies, cik izlīdzināt tempu un pulsu."
+card_connect_h: "Saglabājas Garmin Connect"
+card_connect_p: "Kopējie soļi, soļi aplī un vidējie soļi uz km, jūdzi un stundu nonāk aktivitātes kopsavilkumā."
+card_langs_h: "Runā %count% valodās"
+card_langs_p: "Pulksteņa uzraksti un iestatījumi ir tulkoti, no arābu līdz vjetnamiešu valodai."
+
+band_alt: "Divi cilvēki iet pa meža taku"
+band_eyebrow: "Radīts iešanai"
+band_title: "Ne virsotnēm."
+band_text: "Walker ir ikdienas pastaigām: aplim pēc pusdienām, garākam ceļam uz mājām, desmit tūkstošu soļu medībām. Izmanto to aktivitātē Iešana, bet arī Pārgājienā, uz Skrejceliņa vai kur vien vēlies."
+
+scr_eyebrow: "Ekrāni"
+scr_title: "Kā mājās jebkurā Garmin."
+scr_lede: "Apaļš vai taisnstūrains, AMOLED vai MIP, gaišs vai tumšs. Izkārtojums pielāgots katram ekrāna izmēram."
+gallery_label: "Walker ekrānuzņēmumi Garmin pulksteņos"
+shot_alt: "Walker uz %model% (%mode%)"
+mode_dark: "Tumšais režīms"
+mode_light: "Gaišais režīms"
+mode_speed_zone: "Ātrums un pulsa zona"
+mode_mip_light: "MIP, gaišais režīms"
+
+setup_eyebrow: "Uzstādīšana"
+setup_title: "Uz plaukstas locītavas trīs soļos."
+setup_lede: "Walker ir <strong>datu lauks</strong>, nevis lietotne vai ciparnīca. Pēc instalēšanas to pievieno datu ekrānam ar 1 lauku aktivitātē, piemēram, Iešana."
+step1_h: "Instalē"
+step1_p: 'Atver tālrunī lietotni Connect IQ Store (vai <a href="%store%" target="_blank" rel="noopener">Walker veikala lapu</a>), izvēlies pulksteni un pieskaries <strong>Instalēt</strong>.'
+step2_h: "Sinhronizē"
+step2_p: "Atver lietotni Garmin Connect un sinhronizē pulksteni, lai Walker nonāktu tajā."
+step3_h: "Pievieno Iešanai"
+step3_p: "Pievieno aktivitātei Iešana datu ekrānu ar <strong>1 lauku</strong> un Connect IQ laukos izvēlies <strong>Walker</strong>."
+guide_h: "Soli pa solim tavam pulkstenim"
+guide_p: "Izvēlies modeli, lai redzētu precīzas izvēlnes."
+guide_pick: "Tavs pulkstenis"
+guide_easiest: "Vienkāršāk"
+
+faq_eyebrow: "BUJ"
+faq_title: "Jautājumi un atbildes."
+faq_lede: 'Neatradi savu jautājumu? <a href="#contact">Raksti man</a>.'
+
+dev_eyebrow: "Atbalstītie pulksteņi"
+dev_title: "Vai mans pulkstenis tiek atbalstīts?"
+dev_search_label: "Meklē savu pulksteni"
+dev_search_placeholder: "Meklēt, piem., fenix 7 vai Venu 3"
+dev_empty: 'Nekas netika atrasts. Pārbaudi, vai pulksteņa programmatūra ir atjaunināta, vai <a href="#contact">raksti man</a>, ja tas ir pavisam jauns modelis.'
+dev_note: 'Ļoti veci pulksteņi ar tikai 16 KB atmiņas datu laukiem un vienkrāsainie Instinct modeļi netiek atbalstīti. Sīkāk <a href="#faq">BUJ</a>.'
+dev_show_all: "Rādīt visus pulksteņus (%count%)"
+
+langs_label: "Atbalstītās valodas"
+langs_pause: "Pauze"
+langs_play: "Atskaņot"
+
+cl_eyebrow: "Izmaiņas"
+cl_title: "Kas jauns."
+cl_latest: "Jaunākā"
+cl_earlier: "Rādīt agrākās versijas"
+
+cta_title: "Kājās apavus."
+cta_lede: "Walker ir bez maksas un tāds paliks."
+help_h: "Palīdzība"
+help_p: 'Lai saņemtu palīdzību un sniegtu atsauksmes, atver <a href="%store%" target="_blank" rel="noopener">Walker veikala lapu</a> un izvēlies <strong>Sazināties ar izstrādātāju</strong>.'
+bug_h: "Ziņo par kļūdu vai palīdzi"
+bug_p: 'Atver issue vai pull request <a href="https://github.com/wwarby/walker/issues" target="_blank" rel="noopener">GitHub</a>. Dzimtās valodas runātāju tulkojumu labojumi ir ļoti gaidīti.'
+coffee_h: "Uzsauc man kafiju"
+coffee_p: 'Ja Walker tev noder, neliels atbalsts uzturēšanai ir gaidīts <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>. Tas nekad nav obligāti.'
+
+byline: 'Izstrādājis <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+license: 'Atvērtais kods ar MIT licenci: <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
+credits_code: 'Kodu un idejas iedvesmojuši projekti <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> (kpaumann) un <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> (rgergely).'
+credits_icons: 'Ikonas: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, liesmas ikona: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, no <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+
+faq:
+  - q: "Instalēju Walker, bet nevaru to atrast pulkstenī. Kur tas ir?"
+    a: "Walker ir **datu lauks**, nevis atsevišķa lietotne vai ciparnīca. Tas parādās tikai tad, kad to pievieno datu ekrānam ar 1 lauku aktivitātē, piemēram, **Iešana**. Skati [instalēšanas norādījumus](#installation) augstāk."
+  - q: "Pulkstenis iestatīts uz km, bet Walker rāda jūdzes (vai otrādi)."
+    a: |
+      - Vienkāršāk ir atvērt Walker iestatījumus tālruņa lietotnē **Connect IQ Store** un iestatīt **Vienības** tieši uz **Kilometri (km)** vai **Jūdzes (mi)**.
+      - Ja **Vienības** ir **Pulksteņa iestatījums** (noklusējums), Walker izmanto atsevišķos pulksteņa iestatījumus **Attāluma vienības** un **Tempa/ātruma vienības** (pulkstenī sadaļā **Iestatījumi → Sistēma → Vienības**), kam ir priekšroka pār Garmin Connect vispārējo metrisko/britu iestatījumu. Pārliecinies, ka abi ir km vai abi jūdzes.
+  - q: "Kā ieslēgt melnu fonu?"
+    a: "Atver Walker iestatījumus tālruņa lietotnē **Connect IQ Store** un ieslēdz **Melns fons** (vienmēr tumšais režīms) vai atstāj izslēgtu, lai darbotos katras aktivitātes **Fona krāsas** iestatījums pulkstenī."
+  - q: "Kāpēc jaunākais atjauninājums vēl nav redzams?"
+    a: "Garmin Connect IQ atjauninājumus izlaiž pakāpeniski, tāpēc jauna versija var parādīties tikai pēc dažām stundām. Atver lietotni Connect IQ Store, pārbaudi atjauninājumus un sinhronizē pulksteni."
+  - q: "Mans pulkstenis nav norādīts kā saderīgs."
+    a: |
+      - Vispirms pārbaudi [atbalstīto pulksteņu](#devices) sarakstu zemāk. Ja tavs pulkstenis tur ir, pārliecinies, ka programmatūra ir atjaunināta (novecojusi programmatūra bloķē Connect IQ instalēšanu). Ja tev ir pavisam jauns pulkstenis, kura sarakstā vēl nav, [raksti man](#contact).
+      - *Piezīme: ļoti veci pulksteņi ar tikai 16 KB atmiņas datu laukiem (piem., Forerunner 230/235/630/920XT, fēnix 3, pirmais vívoactive, D2 Bravo) un vienkrāsainie Instinct modeļi netiek atbalstīti. Pēdējā versija 16 KB ierīcēm bija v1.6.1.*
+  - q: "Vai vari pievienot augstumu, kadenci vai navigāciju?"
+    a: "Ieteikumi vienmēr ir gaidīti, taču Walker apzināti koncentrējas uz ikdienas pastaigām, nevis tehniskiem pārgājieniem vai skriešanu."
+  - q: "Tulkojums manā valodā varētu būt labāks, vai mana valoda trūkst."
+    a: "Dzimtās valodas runātāju labojumi un uzlabojumi ir ļoti gaidīti: [raksti man](#contact) vai atver pull request GitHub."
+  - q: "Šķiet, atradu kļūdu."
+    a: "Lietotnē Connect IQ pārbaudi, vai Walker un pulksteņa programmatūra ir atjaunināti, tad [raksti man](#contact) vai atver [issue GitHub](https://github.com/wwarby/walker/issues), norādot pulksteņa modeli un notikušo."
+  - q: "Vai varu piedalīties Walker izstrādē vai izveidot fork?"
+    a: "Jā! Walker ir atvērtā koda ar MIT licenci. Pull request, kas atbilst Walker ikdienas iešanas idejai (un saglabā saderību ar visiem atbalstītajiem pulksteņiem), ir gaidīti. Ja publicē fork, saglabā to atvērtā koda un nenosauc to par *Walker 2* vai *Walker Pro*."
+
+changelog:
+  "1.9.0": |
+    - Atbalsts 30 jauniem Garmin pulksteņiem, tostarp fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 un 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 un S72 un Descent Mk3 un G2
+    - Jauns iestatījums Vienības, lai lietotnes iestatījumos tieši izvēlētos Pulksteņa iestatījums, Kilometri (km) vai Jūdzes (mi)
+    - Novērsta avārija pulksteņos ar taju valodu un uzlaboti taju tulkojumi
+    - Novērsta iespējama avārija, saglabājot apli
+    - Labāks teksta izmērs un atstarpes Forerunner 165 un pastaigās, kas ilgst vairāk par stundu, augstas izšķirtspējas pulksteņos
+  "1.8.0": |
+    - Novērstas iespējamas avārijas, rādot soļus, mērķus vai kalorijas
+    - Novērstas iespējamas avārijas, saglabājot aktivitātes
+    - Pārtraukts ļoti vecu modeļu atbalsts, lai atbrīvotu vietu jaunām iespējām
+    - Uzlaboti indonēziešu tulkojumi
+  "1.7.1": |
+    - Novērsta avārija pauzējot/atsākot
+    - Novērsti trūkstoši FIT lauki
+  "1.7.0": |
+    - Jaunu ierīču atbalsts
+    - Avārijas novēršana, ja FIT datus nevar ierakstīt
+    - Pārtraukts ļoti vecu ierīču atbalsts
+  "1.6.1": |
+    - Novērsta 1.6.0 versijā ieviesta kļūda
+  "1.6.0": |
+    - Jaunu ierīču atbalsts, atjaunināti tulkojumi
+  "1.5.1": |
+    - Ātruma/tempa vienības var tulkot, tostarp ivrita tulkojums
+  "1.5.0": |
+    - D2 Mach 1, Forerunner 55, 255, 255S un 955 atbalsts
+    - Iekšējs darbs, lai iesaldētu kodu vecākām ierīcēm ar mazu atmiņu, piemēram, Forerunner 235, un ļautu jaunas iespējas jaunākās
+    - Novērsta sena kļūda, kuras dēļ soļi pēc „Atsākt vēlāk” uzvedās dīvaini
+    - Uzlaboti ungāru un ivrita tulkojumi (paldies [flocsy](https://github.com/flocsy))
+    - Angliski camelCase nosaukumi pielāgotajiem FIT laukiem
+  "1.4.0": |
+    - Jaunu ierīču atbalsts
+  "1.3.1": |
+    - Jaunu ierīču atbalsts, atjaunināts ķīniešu tulkojums (paldies [Chuanyi](https://github.com/Likenttt))
+  "1.3.0": |
+    - Venu 2 un Venu 2S atbalsts
+  "1.2.0": |
+    - Jaunu ierīču atbalsts
+  "1.1.2": |
+    - Atjaunināts poļu tulkojums
+  "1.1.1": |
+    - Novērsta fonta samazināšanās pastaigās, kas ilgst vairāk par stundu
+  "1.1.0": |
+    - Melna fona iestatījums
+    - Atmiņas optimizācija
+  "1.0.8": |
+    - Novērsta aprēķina kļūda, rādot ātrumu jūdzēs
+  "1.0.7": |
+    - Melns akumulatora procentu teksts, kad akumulators ir dzeltens (10–20%)
+  "1.0.6": |
+    - Pievienota „English” kā atsevišķa valoda blakus noklusējuma valodai
+  "1.0.5": |
+    - No lietotnes nosaukuma noņemts „BETA”
+  "1.0.4": |
+    - Noņemtas izlaidumā kļūdas pēc atstātās ekrānuzņēmumu vērtības
+  "1.0.3": |
+    - Lielāki fonti Forerunner 230, 235, 630 un 735XT
+  "1.0.2": |
+    - Novērsta aprēķina kļūda, ja izvēlēta ātruma rādīšana
+  "1.0.1": |
+    - Pievienoti arābu, ivrita un taju tulkojumi
+  "1.0.0": |
+    - FIT lauki ar vidējiem soļiem uz km/jūdzi/stundu
+    - Mazāka sirds ikona, ja pulsa zonas ir izslēgtas
+    - + vai − rādīšana, ja pulss ir ārpus zonām
+    - Atmiņas optimizācija
+    - Visu pārējo Garmin atbalstīto valodu atbalsts
+  "0.6.3": |
+    - Novērsta nepareizas pulsa zonas rādīšana
+    - Novērsts nepareizs ātruma aprēķins jūdzēs, ja ieslēgta ātruma rādīšana
+    - Novērsta pulksteņa tempa vienības ignorēšana (tika izmantota attāluma vienība)
+  "0.6.2": |
+    - Novērsts dubults uzraksts iestatījumos
+  "0.6.1": |
+    - Laboti franču un krievu tulkojumi
+  "0.6.0": |
+    - Novērsti trūkstoši iestatījumi
+    - Iestatījums ātruma rādīšanai tempa vietā
+    - Vēl dažu valodu atbalsts
+  "0.5.0": |
+    - Lielāki fonti, kur iespējams, visās ierīcēs
+    - Tumšāki dienas soļi un kalorijas uz balta fona
+    - Jaunu pulksteņu modeļu atbalsts
+  "0.4.1": |
+    - Novērsta akumulatora ikonas pozīcija 240×240 ekrānos
+  "0.4.0": |
+    - Pulsa zona sirds ikonā (ieslēdzama iestatījumos, pēc noklusējuma izslēgta)
+    - Sirds ikonas krāsa pēc pulsa zonas
+  "0.3.0": |
+    - Soļu FIT lauks
+    - „Atsākt vēlāk” atbalsts aktivitātēs
+    - Tulkojumi vairākās Eiropas valodās
+    - Novērsta aktivitātes soļu atiestatīšana pēc „apturēšanas” (nevis „atiestatīšanas”)
+    - Atmiņas lietojuma optimizācija
+  "0.2.0": |
+    - Soļu mērķa progresa josla
+    - Cerams, droša soļu skaitītāja pāreja pāri pusnaktij
+    - Saspiešanai optimizēti attēli
+    - Ekrānuzņēmumi Garmin Store
+  "0.1.0": |
+    - Pirmā alfa versija
