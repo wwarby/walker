@@ -244,7 +244,7 @@
       pick.appendChild(pickLabel); pick.appendChild(pickSelect); pick.appendChild(result);
 
       var list = document.createElement("div");
-      list.className = "guide-guideFamilies";
+      list.className = "guide-families";
       guideFamilies.forEach(function (f) {
         var d = document.createElement("details");
         d.className = "guide-family";
