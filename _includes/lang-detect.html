@@ -3,9 +3,9 @@
   in <head>, before anything renders:
   - A language the visitor picked from the menu (saved in localStorage "lang")
     always wins, on every page.
-  - Otherwise, only the English home page redirects: to the first language in
-    the browser's preferred languages that the site has, unless English comes
-    first. Translated pages never redirect on their own, so shared links work.
+  - Otherwise, only the English home page redirects, and only when the visitor
+    arrives from outside the site: to the first language in the browser's
+    preferred languages that the site has, unless English comes first. Translated pages never redirect on their own, so shared links work.
   - Search engine and link-preview bots are never redirected; they follow the
     hreflang links instead.
 {%- endcomment -%}
@@ -36,6 +36,9 @@
     var target = saved && langs.indexOf(saved) >= 0 ? saved : null;
     if (!target) {
       if (here !== "en") return;
+      // Arrived from another page of this site: the visitor chose English (for
+      // example from the menu while storage is blocked), so don't override it.
+      try { if (document.referrer && new URL(document.referrer).host === location.host) return; } catch (e) {}
       var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
       for (var i = 0; i < prefs.length && !target; i++) {
         if (/^en\b/i.test(prefs[i])) return;
