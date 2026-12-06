@@ -28,7 +28,7 @@ decimal: ","
 bga_alt: "Prezentat pe Best Garmin Apps"
 watch_aria: "Câmpul de date Walker afișând ora, ritmul mediu, distanța, ritmul curent, pulsul, cronometrul, pașii, caloriile și bateria"
 watch_pace: "RITM"
-watch_timer: "TIMP"
+watch_timer: "CRONO"
 
 stats_label: "Walker pe scurt"
 stat_free: "Gratuit"

@@ -28,8 +28,8 @@ rating: '<strong>%rating%</strong>/5 από %reviews% κριτικές <span ari
 decimal: ","
 bga_alt: "Προβλήθηκε στο Best Garmin Apps"
 watch_aria: "Το πεδίο δεδομένων Walker δείχνει ώρα, μέσο ρυθμό, απόσταση, τρέχοντα ρυθμό, παλμούς, χρονόμετρο, βήματα, θερμίδες και μπαταρία"
-watch_pace: "ΡΥΘΜΟΣ"
-watch_timer: "ΧΡΟΝΟΣ"
+watch_pace: "Ρυθμός"
+watch_timer: "Χρόνο"
 
 stats_label: "Το Walker με μια ματιά"
 stat_free: "Δωρεάν"

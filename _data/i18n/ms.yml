@@ -28,7 +28,7 @@ rating: '<strong>%rating%</strong>/5 daripada %reviews% ulasan <span aria-hidden
 decimal: "."
 bga_alt: "Dipaparkan di Best Garmin Apps"
 watch_aria: "Medan data Walker menunjukkan masa, rentak purata, jarak, rentak semasa, kadar jantung, pemasa, langkah, kalori dan bateri"
-watch_pace: "RENTAK"
+watch_pace: "LAJU"
 watch_timer: "PEMASA"
 
 stats_label: "Walker secara ringkas"

@@ -29,7 +29,7 @@ decimal: ","
 bga_alt: "Uvedené na Best Garmin Apps"
 watch_aria: "Dátové pole Walker zobrazujúce čas, priemerné tempo, vzdialenosť, aktuálne tempo, tep, stopky, kroky, kalórie a batériu"
 watch_pace: "TEMPO"
-watch_timer: "STOPKY"
+watch_timer: "ČAS"
 
 stats_label: "Walker v skratke"
 stat_free: "Zadarmo"

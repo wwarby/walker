@@ -28,8 +28,8 @@ rating: '<strong>%rating%</strong>/5 от %reviews% отзива <span aria-hidd
 decimal: ","
 bga_alt: "Представено в Best Garmin Apps"
 watch_aria: "Полето с данни Walker показва час, средно темпо, разстояние, текущо темпо, пулс, таймер, стъпки, калории и батерия"
-watch_pace: "ТЕМПО"
-watch_timer: "ТАЙМЕР"
+watch_pace: "темпо"
+watch_timer: "часовник"
 
 stats_label: "Walker накратко"
 stat_free: "Безплатно"

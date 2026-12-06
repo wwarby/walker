@@ -29,7 +29,7 @@ decimal: ","
 bga_alt: "Pristatyta Best Garmin Apps"
 watch_aria: "Walker duomenų laukas rodo laiką, vidutinį tempą, atstumą, dabartinį tempą, pulsą, laikmatį, žingsnius, kalorijas ir bateriją"
 watch_pace: "TEMPAS"
-watch_timer: "LAIKAS"
+watch_timer: "CHRONO"
 
 stats_label: "Walker trumpai"
 stat_free: "Nemokamai"

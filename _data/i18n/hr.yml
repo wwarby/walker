@@ -29,7 +29,7 @@ decimal: ","
 bga_alt: "Predstavljeno na Best Garmin Apps"
 watch_aria: "Podatkovno polje Walker prikazuje vrijeme, prosječni tempo, udaljenost, trenutni tempo, puls, štopericu, korake, kalorije i bateriju"
 watch_pace: "TEMPO"
-watch_timer: "VRIJEME"
+watch_timer: "KRONO"
 
 stats_label: "Walker ukratko"
 stat_free: "Besplatno"

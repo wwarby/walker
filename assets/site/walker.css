@@ -674,3 +674,9 @@ strong { font-weight: 650; }
   [dir="rtl"] .stat:nth-child(odd) { border-right: 0; padding-right: 0; }
   [dir="rtl"] .faq-a { padding-left: 0; }
 }
+
+/* Scripts with tall marks (Thai, Vietnamese) need taller heading lines; cursive
+   and CJK scripts must not have their letters squeezed together. */
+:lang(th) :is(h1, h2), :lang(vi) :is(h1, h2) { line-height: 1.22; }
+:lang(th) .cta h2, :lang(vi) .cta h2 { line-height: 1.1; }
+:lang(ar) :is(h1, h2, .stat-n), :lang(th) :is(h1, h2), :lang(ja) :is(h1, h2), :lang(ko) :is(h1, h2), :lang(zh) :is(h1, h2) { letter-spacing: 0; }

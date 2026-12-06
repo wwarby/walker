@@ -27,7 +27,7 @@ rating: '<strong>%rating%</strong>/5 iz %reviews% ocen <span aria-hidden="true">
 decimal: ","
 bga_alt: "Predstavljeno na Best Garmin Apps"
 watch_aria: "Podatkovno polje Walker prikazuje čas, povprečni tempo, razdaljo, trenutni tempo, srčni utrip, štoparico, korake, kalorije in baterijo"
-watch_pace: "TEMPO"
+watch_pace: "TEMPA"
 watch_timer: "ČAS"
 
 stats_label: "Walker na kratko"

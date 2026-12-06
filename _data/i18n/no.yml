@@ -28,7 +28,7 @@ decimal: ","
 bga_alt: "Omtalt på Best Garmin Apps"
 watch_aria: "Datafeltet Walker viser tid, gjennomsnittstempo, distanse, nåværende tempo, puls, timer, skritt, kalorier og batteri"
 watch_pace: "TEMPO"
-watch_timer: "TID"
+watch_timer: "TIMER"
 
 stats_label: "Walker kort fortalt"
 stat_free: "Gratis"

@@ -29,7 +29,7 @@ decimal: ","
 bga_alt: "Iekļauts Best Garmin Apps"
 watch_aria: "Walker datu lauks rāda laiku, vidējo tempu, attālumu, pašreizējo tempu, pulsu, taimeri, soļus, kalorijas un akumulatoru"
 watch_pace: "TEMPS"
-watch_timer: "TAIMERIS"
+watch_timer: "HRONO"
 
 stats_label: "Walker īsumā"
 stat_free: "Bez maksas"

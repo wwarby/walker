@@ -29,7 +29,7 @@ decimal: ","
 bga_alt: "Ditampilkan di Best Garmin Apps"
 watch_aria: "Bidang data Walker menampilkan waktu, pace rata-rata, jarak, pace saat ini, detak jantung, timer, langkah, kalori, dan baterai"
 watch_pace: "PACE"
-watch_timer: "TIMER"
+watch_timer: "WAKTU"
 
 stats_label: "Walker sekilas"
 stat_free: "Gratis"

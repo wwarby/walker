@@ -29,7 +29,7 @@ decimal: ","
 bga_alt: "In evidenza su Best Garmin Apps"
 watch_aria: "Il campo dati Walker con ora, passo medio, distanza, passo attuale, frequenza cardiaca, timer, passi, calorie e batteria"
 watch_pace: "PASSO"
-watch_timer: "TIMER"
+watch_timer: "CHRONO"
 
 stats_label: "Walker in breve"
 stat_free: "Gratis"
