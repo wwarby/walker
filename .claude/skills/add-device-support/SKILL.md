@@ -117,6 +117,7 @@ Inspect every device screenshot for:
 ## 6. Final Verification & Documentation
 
 1. Update the **Supported Devices** list in `README.md`, including marketing aliases found in `compiler.json` `displayName` (e.g., `tactix 8`, `quatix 8 Pro`, `D2 Air X15`).
+   Add each new watch name to `_data/install_watches.yml` under the family whose menus it uses (check its Garmin owner's manual, *Customizing the Data Screens*), so the website's setup-guide picker lists it. If no family fits, add a new `<a name="install-<family>">` section to the README's Installation steps.
 2. Compile the full `.iq` export bundle to verify every single target builds cleanly with zero missing resources:
    ```bash
    PATH="$(cat "$HOME/Library/Application Support/Garmin/ConnectIQ/current-sdk.cfg")bin:/opt/homebrew/opt/openjdk@17/bin:$PATH" monkeyc -f monkey.jungle -y /Users/wwarby/ConnectIQ/developer_key.der -o bin/walker.iq -e -r

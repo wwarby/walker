@@ -1,0 +1,147 @@
+# The "Your watch" picker in the website's setup guide. Each key is a family of watches that share the
+# same menus: the steps are the README section marked <a name="install-<key>"></a> (README.md, Installation).
+# Which menus each watch uses was checked against its Garmin owner's manual ("Customizing the Data Screens"),
+# December 2026. Every watch in "Supported Devices" should be listed here once. The picker groups watches by
+# the first word of their name.
+menu:
+  - fēnix 6
+  - fēnix 6S
+  - fēnix 6 Pro
+  - fēnix 6S Pro
+  - fēnix 6X Pro
+  - fēnix 7
+  - fēnix 7S
+  - fēnix 7X
+  - fēnix 7 Pro
+  - fēnix 7S Pro
+  - fēnix 7X Pro
+  - epix (Gen 2)
+  - epix Pro (Gen 2)
+  - Enduro
+  - Enduro 2
+  - Forerunner 745
+  - Forerunner 945 LTE
+  - Forerunner 955
+  - Forerunner 955 Solar
+  - Forerunner 965
+  - MARQ Adventurer
+  - MARQ Athlete
+  - MARQ Aviator
+  - MARQ Captain
+  - MARQ Commander
+  - MARQ Driver
+  - MARQ Expedition
+  - MARQ Golfer
+  - MARQ (Gen 2)
+  - D2 Mach 1
+  - D2 Mach 1 Pro
+  - Descent G2
+  - Descent Mk2
+  - Descent Mk2i
+  - Descent Mk2S
+  - Descent Mk3
+  - Descent Mk3i
+  - Instinct 3 AMOLED
+  - quatix 6
+  - quatix 6X
+  - quatix 7
+  - quatix 7 Sapphire
+  - quatix 7 Pro
+  - quatix 7X Solar
+  - tactix Delta
+  - tactix 7
+  - tactix 7 AMOLED
+menu-settings:
+  - fēnix 5
+  - fēnix 5S
+  - fēnix 5X
+  - fēnix 5 Plus
+  - fēnix 5S Plus
+  - fēnix 5X Plus
+  - fēnix Chronos
+  - D2 Charlie
+  - D2 Delta
+  - D2 Delta PX
+  - D2 Delta S
+  - Descent Mk1
+  - Forerunner 945
+  - quatix 5
+  - tactix Charlie
+up:
+  - Forerunner 55
+  - Forerunner 165
+  - Forerunner 165 Music
+  - Forerunner 245
+  - Forerunner 245 Music
+  - Forerunner 255
+  - Forerunner 255 Music
+  - Forerunner 255S
+  - Forerunner 255S Music
+  - Forerunner 265
+  - Forerunner 265S
+start-hold:
+  - Forerunner 645
+  - Forerunner 645 Music
+  - Forerunner 935
+start:
+  - fēnix 8
+  - fēnix 8 Solar
+  - fēnix 8 Pro
+  - fēnix 9
+  - fēnix 9 Pro
+  - fēnix 9 Pro Solar
+  - fēnix E
+  - Enduro 3
+  - Enduro 4
+  - Forerunner 70
+  - Forerunner 170
+  - Forerunner 170 Music
+  - Forerunner 570
+  - Forerunner 970
+  - D2 Mach 2
+  - D2 Mach 2 Pro
+  - MARQ (Gen 3)
+  - quatix 8
+  - quatix 8 Pro
+  - tactix 8
+  - tactix 8 Solar
+swipe:
+  - Venu 4
+  - Venu X1
+  - vívoactive 6
+  - D2 Air X15
+  - Approach S72
+press-a:
+  - Venu 3
+  - Venu 3S
+  - vívoactive 5
+hold-b:
+  - Venu
+  - Venu Mercedes-Benz Collection
+  - Venu 2
+  - Venu 2S
+  - Venu 2 Plus
+  - Venu Sq
+  - Venu Sq Music
+  - Venu Sq 2
+  - Venu Sq 2 Music
+  - vívoactive 4
+  - vívoactive 4S
+  - D2 Air
+  - D2 Air X10
+  - Legacy Hero Captain Marvel
+  - Legacy Hero First Avenger
+  - Legacy Saga Darth Vader
+  - Legacy Saga Rey
+va3:
+  - vívoactive 3
+  - vívoactive 3 Music
+  - vívoactive 3 Music LTE
+s50:
+  - Approach S50
+s60:
+  - Approach S60
+s62:
+  - Approach S62
+s70:
+  - Approach S70
