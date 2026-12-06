@@ -1,0 +1,417 @@
+# Vietnamese website text. Keys and %placeholders% match en.yml.
+title: "Walker · Trường dữ liệu Garmin miễn phí cho đi bộ trên Connect IQ"
+description: "Walker là trường dữ liệu Garmin miễn phí, mã nguồn mở, được tạo cho những buổi đi bộ hằng ngày. Số bước, quãng đường, tốc độ, nhịp tim và calo trên một màn hình rõ ràng."
+og_description: "Số bước, quãng đường, tốc độ, nhịp tim và calo trên một màn hình rõ ràng. Miễn phí và mã nguồn mở."
+og_image_alt: "Trường dữ liệu Walker trên đồng hồ Garmin, phía trên hai người đi bộ trên đường mòn trong rừng"
+
+skip: "Chuyển đến nội dung"
+home_label: "Trang chủ Walker"
+nav_label: "Các phần"
+nav_features: "Tính năng"
+nav_screens: "Màn hình"
+nav_setup: "Cài đặt"
+nav_faq: "Hỏi đáp"
+nav_devices: "Đồng hồ"
+nav_changelog: "Cập nhật"
+get_free: "Miễn phí"
+menu: "Menu"
+language: "Ngôn ngữ"
+
+pill: "Phiên bản %version% đã ra mắt · xem có gì mới"
+hero_title_1: "Mỗi bước chân."
+hero_title_2: "Một cái nhìn."
+hero_scale: 0.76
+hero_lede: "Walker là trường dữ liệu Garmin miễn phí được tạo cho những buổi đi bộ hằng ngày. Số bước, quãng đường, tốc độ, nhịp tim và calo trên một màn hình rõ ràng."
+badge_alt: "Có trên Garmin Connect IQ"
+how_to: "Cách cài đặt"
+rating: '<strong>%rating%</strong>/5 từ %reviews% đánh giá <span aria-hidden="true">·</span> hơn %downloads% nghìn lượt tải trên Connect IQ'
+decimal: ","
+bga_alt: "Được giới thiệu trên Best Garmin Apps"
+watch_aria: "Trường dữ liệu Walker hiển thị giờ, tốc độ trung bình, quãng đường, tốc độ hiện tại, nhịp tim, bộ hẹn giờ, số bước, calo và pin"
+watch_pace: "TỐC ĐỘ"
+watch_timer: "HẸN GIỜ"
+
+stats_label: "Walker tóm tắt"
+stat_free: "Miễn phí"
+stat_free_l: "Không quảng cáo, không bẫy"
+stat_watches_l: "Đồng hồ Garmin"
+stat_langs_l: "Ngôn ngữ"
+stat_mit_l: "Mã nguồn mở"
+
+feat_eyebrow: "Một màn hình"
+feat_title: "Mọi thứ cần cho một buổi đi bộ.<br>Không hơn."
+feat_lede: "Walker bỏ qua dữ liệu leo núi như độ cao và hướng đi, và gom trên một màn hình những con số bạn thật sự nhìn khi đi bộ."
+toggles_label: "Thử các cài đặt của Walker"
+tg_bg: "Nền"
+tg_bg_on: "Trắng"
+tg_bg_off: "Đen"
+tg_units: "Đơn vị"
+tg_units_on: "Dặm"
+tg_units_off: "km"
+tg_zone: "Vùng tim"
+tg_zone_on: "Bật"
+tg_zone_off: "Tắt"
+tg_demo: "Demo"
+tg_demo_on: "Dừng"
+tg_demo_off: "Trực tiếp"
+explore:
+  - { t: "Giờ", d: "Định dạng 12 hoặc 24 giờ, giống đồng hồ của bạn." }
+  - { t: "Tốc độ trung bình và quãng đường", d: "Tốc độ (phút/km) hoặc vận tốc trung bình và tổng quãng đường, theo km hoặc dặm." }
+  - { t: "Tốc độ hiện tại", d: "Tức thời hoặc làm mượt trong 5, 10, 30 hay 60 giây gần nhất." }
+  - { t: "Nhịp tim", d: "Tức thời hoặc trung bình trượt, có thể kèm vùng màu trong trái tim." }
+  - { t: "Bộ hẹn giờ hoạt động", d: "Bạn đã đi được bao lâu, ở giữa màn hình." }
+  - { t: "Tiến độ mục tiêu bước", d: "Thanh đầy dần khi bạn gần đến mục tiêu bước mỗi ngày." }
+  - { t: "Số bước: buổi đi và cả ngày", d: "Bước của hoạt động ở trên, tổng cả ngày ở dưới." }
+  - { t: "Calo: buổi đi và cả ngày", d: "Calo của hoạt động ở trên, tổng cả ngày ở dưới." }
+  - { t: "Pin", d: "Mức pin và biểu tượng đổi màu khi pin yếu dần." }
+card_watch_h: "Theo đồng hồ của bạn"
+card_watch_p: "Đơn vị, định dạng giờ và màu nền tự động theo cài đặt đồng hồ."
+card_way_h: "Hoặc theo ý bạn"
+card_way_p: "Chọn cố định km hay dặm, nền đen, hiển thị vận tốc thay cho tốc độ, và chọn mức làm mượt tốc độ và nhịp tim."
+card_connect_h: "Lưu vào Garmin Connect"
+card_connect_p: "Tổng số bước, bước mỗi vòng và số bước trung bình mỗi km, dặm và giờ được đưa vào bản tóm tắt hoạt động."
+card_langs_h: "Nói %count% ngôn ngữ"
+card_langs_p: "Nhãn và cài đặt trên đồng hồ đã được dịch, từ tiếng Ả Rập đến tiếng Việt."
+
+band_alt: "Hai người đi bộ trên đường mòn trong rừng"
+band_eyebrow: "Sinh ra để đi bộ"
+band_title: "Không phải để leo đỉnh."
+band_text: "Walker dành cho những buổi đi bộ hằng ngày: vòng dạo sau bữa trưa, con đường về nhà dài hơn, cuộc săn mười nghìn bước. Dùng trong hoạt động Đi bộ, hoặc Leo núi, Máy chạy bộ hay bất cứ đâu bạn muốn."
+
+pro_soon: "Walker Pro · Sắp ra mắt"
+pro_out: "Walker Pro · Đã ra mắt"
+pro_title_1: "Bước đi của bạn."
+pro_title_2: "Số liệu của bạn."
+pro_lede: "Walker Pro giữ mọi điều bạn thích ở Walker và cho bạn tự chọn từng con số trên màn hình. Chọn từ hơn 100 trường và năm bố cục, thêm vùng nhịp tim, vòng mục tiêu và biểu đồ trực tiếp của buổi đi bộ, rồi thiết kế tất cả trong trình duyệt chỉ trong khoảng một phút."
+pro_fact_fields: "trường"
+pro_fact_layouts: "bố cục"
+pro_fact_watches: "đồng hồ Garmin"
+pro_fact_price: "trả một lần, không thuê bao"
+pro_peek: "Xem trước"
+pro_designer: "Thử trình thiết kế màn hình"
+pro_get: "Mua Walker Pro · %price%"
+pro_free: "Walker vẫn miễn phí, mãi mãi. Walker Pro dành cho khi bạn muốn nhiều hơn."
+pro_watch_alt: "Walker Pro trên ba đồng hồ Garmin tròn: vòng mục tiêu quanh viền, bố cục màn hình lớn với 13 con số và biểu đồ độ cao"
+pro_fields_h: "Hơn 100 trường"
+pro_fields_p: "Tốc độ, nhịp tim, số bước, calo, độ cao leo, độ dốc, thời gian trong vùng và nhiều hơn nữa. Bất kỳ con số nào, ở bất kỳ vị trí nào."
+pro_layouts_h: "Màn hình lớn hơn, nhiều số hơn"
+pro_layouts_p: "Năm bố cục, từ màn hình cổ điển của Walker đến 13 con số trên đồng hồ lớn. Chữ được chỉnh theo đúng đồng hồ của bạn và luôn vừa."
+pro_browser_h: "Thiết kế trong trình duyệt"
+pro_browser_p: "Không còn menu đồng hồ rắc rối. Chạm vào một con số trong bản xem trước trực tiếp, chọn nội dung hiển thị và dán một mã ngắn vào điện thoại."
+pro_extras_h: "Thanh, vòng và biểu đồ"
+pro_extras_p: "Thanh vùng nhịp tim, vòng quanh màn hình tròn đầy dần tới mục tiêu và biểu đồ độ cao hoặc nhịp tim khi bạn đi."
+pro_hills_h: "Sẵn sàng cho đồi dốc"
+pro_hills_p: "Độ cao leo, xuống, tốc độ thẳng đứng và độ dốc cho những ngày đường đi lên. Thêm đi bộ ngắt quãng và bao nhiêu giờ nữa có khả năng mưa."
+pro_price_h: "Rẻ hơn một ly cà phê"
+pro_price_p: "%price% một lần, gồm mọi bản cập nhật sau này. Không thuê bao, không tài khoản, không quảng cáo."
+
+scr_eyebrow: "Màn hình"
+scr_title: "Hợp với mọi chiếc Garmin."
+scr_lede: "Tròn hay vuông, AMOLED hay MIP, sáng hay tối. Bố cục được tinh chỉnh cho từng kích thước màn hình."
+gallery_label: "Ảnh chụp màn hình Walker trên đồng hồ Garmin"
+shot_alt: "Walker trên %model% (%mode%)"
+mode_dark: "Chế độ tối"
+mode_light: "Chế độ sáng"
+mode_speed_zone: "Vận tốc và vùng tim"
+mode_mip_light: "MIP, chế độ sáng"
+
+setup_eyebrow: "Cài đặt"
+setup_title: "Lên cổ tay trong ba bước."
+setup_lede: "Walker là <strong>trường dữ liệu</strong>, không phải ứng dụng hay mặt đồng hồ. Sau khi cài, bạn thêm nó vào màn hình dữ liệu 1 trường trong một hoạt động như Đi bộ."
+step1_h: "Cài đặt"
+step1_p: 'Mở ứng dụng Connect IQ Store trên điện thoại (hoặc <a href="%store%" target="_blank" rel="noopener">trang Walker trên cửa hàng</a>), chọn đồng hồ và chạm <strong>Cài đặt</strong>.'
+step2_h: "Đồng bộ"
+step2_p: "Mở ứng dụng Garmin Connect và đồng bộ đồng hồ để Walker được chuyển sang."
+step3_h: "Thêm vào Đi bộ"
+step3_p: "Thêm màn hình dữ liệu <strong>1 trường</strong> vào hoạt động Đi bộ và chọn <strong>Walker</strong> trong các trường Connect IQ."
+guide_h: "Từng bước cho đồng hồ của bạn"
+guide_p: "Chọn mẫu đồng hồ để xem đúng menu."
+guide_pick: "Đồng hồ của bạn"
+guide_prompt: "Chọn đồng hồ của bạn"
+guide_result: "Đây là các bước cho %watch% của bạn."
+
+faq_eyebrow: "Hỏi đáp"
+faq_title: "Câu hỏi thường gặp."
+faq_lede: 'Không thấy câu hỏi của bạn? <a href="#contact">Liên hệ với tôi</a>.'
+
+dev_eyebrow: "Đồng hồ được hỗ trợ"
+dev_title: "Đồng hồ của tôi có được hỗ trợ không?"
+dev_search_label: "Tìm đồng hồ của bạn"
+dev_search_placeholder: "Tìm, ví dụ fenix 7 hoặc Venu 3"
+dev_empty: 'Không tìm thấy. Hãy kiểm tra phần mềm đồng hồ đã được cập nhật chưa, hoặc <a href="#contact">liên hệ với tôi</a> nếu đó là mẫu hoàn toàn mới.'
+dev_note: 'Đồng hồ rất cũ chỉ có 16 KB bộ nhớ cho trường dữ liệu và các mẫu Instinct đơn sắc không được hỗ trợ. Chi tiết trong <a href="#faq">hỏi đáp</a>.'
+dev_show_all: "Hiện tất cả đồng hồ (%count%)"
+
+langs_label: "Ngôn ngữ được hỗ trợ"
+langs_pause: "Dừng"
+langs_play: "Phát"
+
+cl_eyebrow: "Cập nhật"
+cl_title: "Có gì mới."
+cl_latest: "Mới nhất"
+cl_earlier: "Hiện các phiên bản trước"
+
+cta_title: "Xỏ giày thôi."
+cta_lede: "Walker miễn phí và sẽ luôn như vậy."
+help_h: "Trợ giúp"
+help_p: 'Để được trợ giúp và góp ý, mở <a href="%store%" target="_blank" rel="noopener">trang Walker trên cửa hàng</a> và chọn <strong>Liên hệ nhà phát triển</strong>.'
+bug_h: "Báo lỗi hoặc đóng góp"
+bug_p: 'Tạo issue hoặc pull request trên <a href="https://github.com/wwarby/walker/issues" target="_blank" rel="noopener">GitHub</a>. Rất hoan nghênh các chỉnh sửa bản dịch từ người bản ngữ.'
+coffee_h: "Mời tôi một ly cà phê"
+coffee_p: 'Nếu Walker hữu ích với bạn, một chút ủng hộ cho việc duy trì luôn được trân trọng tại <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>. Không bao giờ bắt buộc.'
+
+byline: 'Thiết kế và phát triển bởi <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+license: 'Mã nguồn mở theo giấy phép MIT tại <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
+credits_code: 'Mã và ý tưởng lấy cảm hứng từ <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> của kpaumann và <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> của rgergely.'
+credits_icons: 'Biểu tượng của <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, biểu tượng ngọn lửa của <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, từ <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 và 7, epix (Gen 2), Enduro và Enduro 2, Forerunner 745, 945 LTE, 955 và 965, MARQ (thế hệ đầu và Gen 2), D2 Mach 1, Descent G2, Mk2 và Mk3, Instinct 3 AMOLED, quatix 6 và 7, tactix Delta và 7
+  1. Từ mặt đồng hồ, giữ **MENU**, nút giữa bên trái.
+  2. Chọn **Hoạt động & ứng dụng**, rồi **Đi bộ** (hoặc **Leo núi**).
+  3. Chọn **Cài đặt đi bộ** › **Màn hình dữ liệu**.
+  4. Chọn một màn hình để thay đổi, hoặc **Thêm mới** để thêm màn hình.
+  5. Chọn **Bố cục** rồi chọn bố cục một trường.
+  6. Chọn **Trường dữ liệu**, chọn trường, rồi chọn **Connect IQ** › **Walker**.
+  7. Để thấy Walker đầu tiên khi bắt đầu, chọn lại màn hình, chọn **Sắp xếp lại** và đưa nó lên đầu.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus và Chronos, D2 Charlie và Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Từ mặt đồng hồ, giữ **MENU**, nút giữa bên trái.
+  2. Chọn **Cài đặt** › **Hoạt động & ứng dụng**, rồi **Đi bộ** (hoặc **Leo núi**).
+  3. Chọn **Cài đặt đi bộ** › **Màn hình dữ liệu**.
+  4. Chọn một màn hình để thay đổi, hoặc **Thêm mới** để thêm màn hình.
+  5. Chọn **Bố cục** rồi chọn bố cục một trường.
+  6. Chọn trường (trên một số đồng hồ, chọn **Trường dữ liệu** trước), rồi chọn **Connect IQ** › **Walker**.
+  7. Để thấy Walker đầu tiên khi bắt đầu, chọn lại màn hình, chọn **Sắp xếp lại** và đưa nó lên đầu.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 và 265
+  1. Từ mặt đồng hồ, giữ **UP**, nút giữa bên trái.
+  2. Chọn **Hoạt động & ứng dụng** (trên Forerunner 55, 245 và 245 Music, chọn **Cài đặt** trước), rồi **Đi bộ**.
+  3. Chọn **Cài đặt đi bộ** › **Màn hình dữ liệu**.
+  4. Chọn một màn hình để thay đổi, hoặc **Thêm mới** để thêm màn hình.
+  5. Chọn **Bố cục** rồi chọn bố cục một trường.
+  6. Chọn **Trường dữ liệu**, chọn trường, rồi chọn **Connect IQ** › **Walker**.
+  7. Để thấy Walker đầu tiên khi bắt đầu, chọn lại màn hình, chọn **Sắp xếp lại** và đưa nó lên đầu.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 và 935
+  1. Từ mặt đồng hồ, nhấn **START**, nút trên bên phải, rồi chọn **Đi bộ**.
+  2. Giữ **UP**, nút giữa bên trái, rồi chọn **Cài đặt đi bộ** › **Màn hình dữ liệu**.
+  3. Chọn một màn hình để thay đổi, hoặc **Thêm mới** để thêm màn hình.
+  4. Chọn **Bố cục** rồi chọn bố cục một trường.
+  5. Chọn trường (trên một số đồng hồ, chọn **Trường dữ liệu** trước), rồi chọn **Connect IQ** › **Walker**.
+  6. Để thấy Walker đầu tiên khi bắt đầu, chọn lại màn hình, chọn **Sắp xếp lại** và đưa nó lên đầu.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 và 9, fēnix E, Enduro 3 và 4, Forerunner 70, 170, 570 và 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Từ mặt đồng hồ, nhấn nút trên bên phải.
+  2. Chọn **Hoạt động**, rồi **Đi bộ** (hoặc **Leo núi**).
+  3. Cuộn xuống và chọn **Cài đặt đi bộ** › **Màn hình dữ liệu**.
+  4. Cuộn đến một màn hình và chọn biểu tượng sửa (bút chì), hoặc chọn **Thêm mới** để thêm màn hình.
+  5. Chọn **Bố cục** rồi chọn bố cục một trường.
+  6. Chọn **Trường dữ liệu**, chọn trường, rồi chọn **Connect IQ** › **Walker**.
+  7. Để thấy Walker đầu tiên khi bắt đầu, chọn **Sắp xếp lại** và đưa màn hình lên đầu.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Từ mặt đồng hồ, vuốt sang trái và chọn **Hoạt động** (trên Approach S72, biểu tượng thêm hoạt động), rồi **Đi bộ**.
+  2. Cuộn xuống và chọn **Cài đặt đi bộ** › **Màn hình dữ liệu**.
+  3. Cuộn đến một màn hình và vuốt sang trái. Chọn **Bố cục** rồi chọn bố cục một trường, hoặc **Thêm mới** để thêm màn hình.
+  4. Chạm vào trường dữ liệu, chọn **Connect IQ**, rồi chọn **Walker**.
+  5. Để thấy Walker đầu tiên khi bắt đầu, vuốt sang trái trên màn hình, chọn **Sắp xếp lại** và đưa nó lên đầu.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 và 3S, vívoactive 5
+  1. Từ mặt đồng hồ, nhấn **A**, nút trên bên phải, rồi chọn **Đi bộ**.
+  2. Chọn biểu tượng menu, rồi **Cài đặt đi bộ** › **Màn hình dữ liệu**.
+  3. Chọn một màn hình, chọn **Bố cục**, rồi chọn bố cục một trường.
+  4. Chọn **Sửa trường dữ liệu**, chạm vào trường, rồi chọn **Connect IQ** › **Walker**.
+  5. Nếu màn hình đang tắt, bật công tắc của nó trong danh sách **Màn hình dữ liệu**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 và Venu Sq (mọi phiên bản), vívoactive 4, D2 Air và Air X10, Legacy Hero và Legacy Saga
+  1. Từ mặt đồng hồ, giữ **B**, nút dưới.
+  2. Chọn **Cài đặt** › **Hoạt động & ứng dụng** › **Đi bộ** › **Cài đặt đi bộ** › **Màn hình dữ liệu**.
+  3. Chọn một màn hình, chọn **Bố cục**, rồi chọn bố cục một trường.
+  4. Chọn **Sửa trường dữ liệu**, chạm vào trường, rồi chọn **Connect IQ** › **Walker**.
+  5. Nếu màn hình đang tắt, bật công tắc của nó trong danh sách **Màn hình dữ liệu**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Từ mặt đồng hồ, nhấn nút để mở danh sách hoạt động, rồi chọn **Đi bộ**.
+  2. Chọn **Cài đặt** › **Màn hình dữ liệu**.
+  3. Chọn **Bố cục** rồi chọn bố cục một trường.
+  4. Chọn màn hình, chọn **Sửa trường dữ liệu**, chạm vào trường, rồi chọn **Connect IQ** › **Walker**.
+  5. Nếu màn hình đang tắt, bật công tắc của nó trong danh sách **Màn hình dữ liệu**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Từ mặt đồng hồ, nhấn nút trên, chọn biểu tượng thêm hoạt động, rồi **Đi bộ**.
+  2. Chọn biểu tượng cài đặt, rồi **Cài đặt đi bộ** › **Màn hình dữ liệu**.
+  3. Chọn một màn hình, chọn **Bố cục**, rồi chọn bố cục một trường.
+  4. Chọn **Sửa trường dữ liệu**, chạm vào trường, rồi chọn **Connect IQ** › **Walker**.
+  5. Nếu màn hình đang tắt, bật công tắc của nó trong danh sách **Màn hình dữ liệu**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Từ mặt đồng hồ, chọn biểu tượng menu, rồi **Cài đặt** › **Ứng dụng & hoạt động**.
+  2. Chọn **Đi bộ** (hoặc hoạt động khác), rồi cài đặt của nó › **Trường dữ liệu**.
+  3. Chọn một màn hình, chọn **Bố cục**, rồi chọn bố cục một trường.
+  4. Chọn **Sửa trường dữ liệu**, chạm vào trường, rồi chọn **Connect IQ** › **Walker**.
+  5. Nếu màn hình đang tắt, bật công tắc của nó.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Từ mặt đồng hồ, nhấn nút hành động, chọn biểu tượng thêm hoạt động, rồi **Đi bộ**.
+  2. Chọn **Cài đặt** › **Màn hình dữ liệu**.
+  3. Chọn **Bố cục** rồi chọn bố cục một trường.
+  4. Chọn màn hình, chọn **Sửa trường dữ liệu**, chạm vào trường, rồi chọn **Connect IQ** › **Walker**.
+  5. Nếu màn hình đang tắt, bật công tắc của nó.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Từ mặt đồng hồ, nhấn nút hành động (trên bên phải), chọn biểu tượng thêm hoạt động, rồi **Đi bộ**.
+  2. Chọn biểu tượng cài đặt, rồi **Cài đặt đi bộ** › **Màn hình dữ liệu**.
+  3. Vuốt đến một màn hình và nhấn nút hành động. Chọn **Bố cục** rồi chọn bố cục một trường, hoặc **Thêm mới** để thêm màn hình.
+  4. Chọn trường, rồi chọn **Connect IQ** › **Walker**.
+  5. Để thấy Walker đầu tiên khi bắt đầu, chọn **Sắp xếp lại** và đưa màn hình lên đầu.
+
+  <a name="install-phone-app"></a>
+  Trên nhiều đồng hồ mới hơn, bạn cũng có thể sửa màn hình dữ liệu từ điện thoại, trong ứng dụng **Garmin Connect** ở phần cài đặt hoạt động của đồng hồ. Những gì ứng dụng cung cấp tùy vào đồng hồ, nên các bước ở trên là cách chắc chắn.
+
+  > **Mẹo:** các bước này lấy từ hướng dẫn sử dụng Garmin của từng đồng hồ (*Tùy chỉnh màn hình dữ liệu*), kiểm tra vào tháng 12 năm 2026. Tên menu có thể thay đổi đôi chút sau khi cập nhật đồng hồ. Nếu gặp khó khăn, [liên hệ với tôi](#contact).
+
+faq:
+  - q: "Tôi đã cài Walker nhưng không thấy trên đồng hồ. Nó ở đâu?"
+    a: "Walker là **trường dữ liệu**, không phải ứng dụng hay mặt đồng hồ riêng. Nó chỉ xuất hiện khi bạn thêm vào màn hình dữ liệu 1 trường trong một hoạt động như **Đi bộ**. Xem [hướng dẫn cài đặt](#installation) ở trên."
+  - q: "Đồng hồ của tôi để km nhưng Walker hiển thị dặm (hoặc ngược lại)."
+    a: |
+      - Cách dễ nhất là mở cài đặt Walker trong ứng dụng **Connect IQ Store** trên điện thoại và đặt **Đơn vị** trực tiếp thành **Kilômét (km)** hoặc **Dặm (mi)**.
+      - Khi **Đơn vị** là **Cài đặt đồng hồ** (mặc định), Walker dùng các cài đặt riêng của đồng hồ là **Đơn vị quãng đường** và **Đơn vị tốc độ/vận tốc** (trên đồng hồ tại **Cài đặt → Hệ thống → Đơn vị**), vốn được ưu tiên hơn cài đặt chung hệ mét/hệ Anh trong Garmin Connect. Hãy đảm bảo cả hai cùng là km hoặc cùng là dặm.
+  - q: "Làm sao bật nền đen?"
+    a: "Mở cài đặt Walker trong ứng dụng **Connect IQ Store** trên điện thoại và bật **Nền đen** (luôn chế độ tối), hoặc để tắt để dùng cài đặt **Màu nền** của từng hoạt động trên đồng hồ."
+  - q: "Vì sao bản cập nhật mới nhất chưa xuất hiện?"
+    a: "Garmin phát hành bản cập nhật Connect IQ dần dần, nên phiên bản mới có thể xuất hiện sau vài giờ. Mở ứng dụng Connect IQ Store, kiểm tra cập nhật và đồng bộ đồng hồ."
+  - q: "Đồng hồ của tôi không có trong danh sách tương thích."
+    a: |
+      - Trước hết hãy xem danh sách [đồng hồ được hỗ trợ](#devices) bên dưới. Nếu đồng hồ của bạn có ở đó, hãy đảm bảo phần mềm đã được cập nhật (phần mềm cũ chặn cài đặt từ Connect IQ). Nếu bạn có đồng hồ hoàn toàn mới chưa có trong danh sách, [liên hệ với tôi](#contact).
+      - *Lưu ý: đồng hồ rất cũ chỉ có 16 KB bộ nhớ cho trường dữ liệu (ví dụ Forerunner 230/235/630/920XT, fēnix 3, vívoactive đời đầu, D2 Bravo) và các mẫu Instinct đơn sắc không được hỗ trợ. Phiên bản cuối cho thiết bị 16 KB là v1.6.1.*
+  - q: "Có thể thêm độ cao, nhịp bước hay dẫn đường không?"
+    a: "Mọi góp ý đều được hoan nghênh, nhưng Walker cố ý tập trung vào đi bộ hằng ngày, không phải leo núi kỹ thuật hay chạy bộ."
+  - q: "Bản dịch ngôn ngữ của tôi có thể tốt hơn, hoặc chưa có ngôn ngữ của tôi."
+    a: "Rất hoan nghênh các chỉnh sửa và cải thiện từ người bản ngữ: [liên hệ với tôi](#contact) hoặc tạo pull request trên GitHub."
+  - q: "Tôi nghĩ mình đã tìm thấy lỗi."
+    a: "Hãy kiểm tra trong ứng dụng Connect IQ rằng Walker và phần mềm đồng hồ đều đã cập nhật, rồi [liên hệ với tôi](#contact) hoặc tạo [issue trên GitHub](https://github.com/wwarby/walker/issues) kèm mẫu đồng hồ và mô tả sự việc."
+  - q: "Tôi có thể đóng góp cho Walker hoặc tạo fork không?"
+    a: "Có! Walker là mã nguồn mở theo giấy phép MIT. Pull request phù hợp với định hướng đi bộ hằng ngày của Walker (và giữ tương thích với mọi đồng hồ được hỗ trợ) đều được hoan nghênh. Nếu bạn phát hành fork, hãy giữ nó là mã nguồn mở và đừng đặt tên là *Walker 2* hay *Walker Pro*."
+
+changelog:
+  "1.9.0": |
+    - Hỗ trợ 30 đồng hồ Garmin mới, gồm fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 và 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 và S72, cùng Descent Mk3 và G2
+    - Cài đặt Đơn vị mới để chọn Cài đặt đồng hồ, Kilômét (km) hoặc Dặm (mi) ngay trong cài đặt ứng dụng
+    - Sửa lỗi treo trên đồng hồ đặt tiếng Thái và cải thiện bản dịch tiếng Thái
+    - Sửa lỗi treo có thể xảy ra khi lưu vòng
+    - Cỡ chữ và lề tốt hơn trên Forerunner 165 và khi đi bộ hơn một giờ trên đồng hồ độ phân giải cao
+  "1.8.0": |
+    - Sửa lỗi treo có thể xảy ra khi hiển thị số bước, mục tiêu hoặc calo
+    - Sửa lỗi treo có thể xảy ra khi lưu hoạt động
+    - Ngừng hỗ trợ các mẫu rất cũ để dành chỗ cho tính năng mới
+    - Cải thiện bản dịch tiếng Indonesia
+  "1.7.1": |
+    - Sửa lỗi treo khi tạm dừng/tiếp tục
+    - Sửa các trường FIT bị thiếu
+  "1.7.0": |
+    - Hỗ trợ thiết bị mới
+    - Ngăn treo khi không thể ghi dữ liệu FIT
+    - Ngừng hỗ trợ thiết bị rất cũ
+  "1.6.1": |
+    - Sửa lỗi phát sinh trong 1.6.0
+  "1.6.0": |
+    - Hỗ trợ thiết bị mới, cập nhật bản dịch
+  "1.5.1": |
+    - Đơn vị vận tốc/tốc độ có thể dịch, gồm cả bản dịch tiếng Do Thái
+  "1.5.0": |
+    - Hỗ trợ D2 Mach 1, Forerunner 55, 255, 255S và 955
+    - Thay đổi nội bộ để đóng băng mã cho thiết bị cũ ít bộ nhớ như Forerunner 235 và mở đường cho tính năng mới trên thiết bị mới hơn
+    - Sửa lỗi lâu năm khiến số bước bị rối sau „Tiếp tục sau”
+    - Cải thiện bản dịch tiếng Hungary và tiếng Do Thái (cảm ơn [flocsy](https://github.com/flocsy))
+    - Tên tiếng Anh kiểu camelCase cho các trường FIT tùy chỉnh
+  "1.4.0": |
+    - Hỗ trợ thiết bị mới
+  "1.3.1": |
+    - Hỗ trợ thiết bị mới, cập nhật bản dịch tiếng Trung (cảm ơn [Chuanyi](https://github.com/Likenttt))
+  "1.3.0": |
+    - Hỗ trợ Venu 2 và Venu 2S
+  "1.2.0": |
+    - Hỗ trợ thiết bị mới
+  "1.1.2": |
+    - Cập nhật bản dịch tiếng Ba Lan
+  "1.1.1": |
+    - Sửa lỗi chữ bị thu nhỏ khi đi bộ hơn một giờ
+  "1.1.0": |
+    - Cài đặt nền đen
+    - Tối ưu bộ nhớ
+  "1.0.8": |
+    - Sửa lỗi tính toán khi hiển thị vận tốc theo dặm
+  "1.0.7": |
+    - Chữ phần trăm pin màu đen khi pin màu vàng (10–20%)
+  "1.0.6": |
+    - Thêm „English” là ngôn ngữ riêng bên cạnh ngôn ngữ mặc định
+  "1.0.5": |
+    - Bỏ „BETA” khỏi tên ứng dụng
+  "1.0.4": |
+    - Bỏ các giá trị chụp màn hình vô tình còn lại trong bản phát hành
+  "1.0.3": |
+    - Chữ lớn hơn trên Forerunner 230, 235, 630 và 735XT
+  "1.0.2": |
+    - Sửa lỗi tính toán khi chọn hiển thị vận tốc
+  "1.0.1": |
+    - Thêm bản dịch tiếng Ả Rập, Do Thái và Thái
+  "1.0.0": |
+    - Trường FIT số bước trung bình mỗi km/dặm/giờ
+    - Biểu tượng tim nhỏ hơn khi tắt vùng nhịp tim
+    - Hiển thị + hoặc − khi nhịp tim nằm ngoài các vùng
+    - Tối ưu bộ nhớ
+    - Hỗ trợ tất cả ngôn ngữ còn lại mà Garmin hỗ trợ
+  "0.6.3": |
+    - Sửa lỗi hiển thị sai vùng nhịp tim
+    - Sửa lỗi tính sai vận tốc theo dặm khi bật hiển thị vận tốc
+    - Sửa lỗi bỏ qua đơn vị tốc độ của đồng hồ (dùng nhầm đơn vị quãng đường)
+  "0.6.2": |
+    - Sửa nhãn bị lặp trong cài đặt
+  "0.6.1": |
+    - Sửa bản dịch tiếng Pháp và tiếng Nga
+  "0.6.0": |
+    - Sửa các cài đặt bị thiếu
+    - Cài đặt hiển thị vận tốc thay cho tốc độ
+    - Hỗ trợ thêm vài ngôn ngữ
+  "0.5.0": |
+    - Chữ lớn hơn ở nơi có thể, trên mọi thiết bị
+    - Số bước và calo trong ngày đậm hơn trên nền trắng
+    - Hỗ trợ các mẫu đồng hồ mới
+  "0.4.1": |
+    - Sửa vị trí biểu tượng pin trên màn hình 240×240
+  "0.4.0": |
+    - Vùng nhịp tim trong biểu tượng tim (bật trong cài đặt, mặc định tắt)
+    - Màu biểu tượng tim theo vùng nhịp tim
+  "0.3.0": |
+    - Trường FIT số bước
+    - Hỗ trợ „Tiếp tục sau” trong hoạt động
+    - Bản dịch sang một số ngôn ngữ châu Âu
+    - Sửa lỗi số bước hoạt động bị đặt lại sau „dừng” (thay vì „đặt lại”)
+    - Tối ưu sử dụng bộ nhớ
+  "0.2.0": |
+    - Thanh tiến độ mục tiêu bước
+    - Hy vọng bộ đếm bước qua nửa đêm giờ đã ổn định
+    - Hình ảnh tối ưu cho nén
+    - Ảnh chụp màn hình cho Garmin Store
+  "0.1.0": |
+    - Bản alpha đầu tiên

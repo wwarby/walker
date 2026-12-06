@@ -1,0 +1,417 @@
+# Finnish website text. Keys and %placeholders% match en.yml.
+title: "Walker · Ilmainen Garmin-tietokenttä kävelyyn Connect IQ:ssa"
+description: "Walker on ilmainen avoimen lähdekoodin tietokenttä Garmin-kelloihin, tehty arjen kävelyihin. Askeleet, matka, vauhti, syke ja kalorit yhdellä selkeällä ja helposti luettavalla näytöllä."
+og_description: "Askeleet, matka, vauhti, syke ja kalorit yhdellä selkeällä ja helposti luettavalla näytöllä. Ilmainen ja avointa lähdekoodia."
+og_image_alt: "Walker-tietokenttä Garmin-kellossa, taustalla kaksi ihmistä kävelemässä metsäpolulla"
+
+skip: "Siirry sisältöön"
+home_label: "Walker etusivu"
+nav_label: "Osiot"
+nav_features: "Ominaisuudet"
+nav_screens: "Näytöt"
+nav_setup: "Käyttöönotto"
+nav_faq: "UKK"
+nav_devices: "Kellot"
+nav_changelog: "Uutta"
+get_free: "Ilmaiseksi"
+menu: "Valikko"
+language: "Kieli"
+
+pill: "v%version% on julkaistu · katso mitä uutta"
+hero_title_1: "Jokainen askel."
+hero_title_2: "Yksi vilkaisu."
+hero_scale: 0.72
+hero_lede: "Walker on ilmainen Garmin-tietokenttä arjen kävelyihin. Askeleet, matka, vauhti, syke ja kalorit yhdellä selkeällä ja helposti luettavalla näytöllä."
+badge_alt: "Saatavilla Garmin Connect IQ:sta"
+how_to: "Näin otat sen käyttöön"
+rating: '<strong>%rating%</strong>/5, %reviews% arvostelua <span aria-hidden="true">·</span> yli %downloads% 000 latausta Connect IQ:ssa'
+decimal: ","
+bga_alt: "Esillä Best Garmin Apps -sivustolla"
+watch_aria: "Walker-tietokenttä näyttää ajan, keskivauhdin, matkan, nykyisen vauhdin, sykkeen, ajastimen, askeleet, kalorit ja akun"
+watch_pace: "VAUHTI"
+watch_timer: "KRONO"
+
+stats_label: "Walker lyhyesti"
+stat_free: "Ilmainen"
+stat_free_l: "Ei mainoksia, ei koukkuja"
+stat_watches_l: "Garmin-kelloa"
+stat_langs_l: "Kieltä"
+stat_mit_l: "Avoin lähdekoodi"
+
+feat_eyebrow: "Yksi näyttö"
+feat_title: "Kaikki mitä kävely tarvitsee.<br>Ei mitään ylimääräistä."
+feat_lede: "Walker jättää pois vaellustiedot, kuten korkeuden ja suunnan, ja kokoaa yhdelle näytölle luvut, joita oikeasti vilkuilet."
+toggles_label: "Kokeile Walkerin asetuksia"
+tg_bg: "Tausta"
+tg_bg_on: "Valkoinen"
+tg_bg_off: "Musta"
+tg_units: "Yksiköt"
+tg_units_on: "Mailit"
+tg_units_off: "km"
+tg_zone: "Sykealue"
+tg_zone_on: "Päällä"
+tg_zone_off: "Pois"
+tg_demo: "Demo"
+tg_demo_on: "Tauolla"
+tg_demo_off: "Käynnissä"
+explore:
+  - { t: "Kellonaika", d: "12 tai 24 tunnin muoto, kellosi mukaan." }
+  - { t: "Keskivauhti &amp; matka", d: "Kävelyn keskivauhti tai keskinopeus ja kokonaismatka kilometreinä tai maileina." }
+  - { t: "Nykyinen vauhti tai nopeus", d: "Hetkellinen, tai tasoitettu liukuvasti 5, 10, 30 tai 60 sekunnin ajalta." }
+  - { t: "Syke", d: "Hetkellinen tai liukuva keskiarvo, halutessasi värillinen sykealue sydämen sisällä." }
+  - { t: "Suorituksen ajastin", d: "Kuinka kauan olet ollut liikkeellä, keskellä näyttöä." }
+  - { t: "Askeltavoitteen edistyminen", d: "Palkki, joka täyttyy sitä mukaa kuin lähestyt päivän askeltavoitetta." }
+  - { t: "Askeleet, kävely &amp; tänään", d: "Ylhäällä suorituksen askeleet, alla päivän kokonaismäärä." }
+  - { t: "Kalorit, kävely &amp; tänään", d: "Ylhäällä suorituksen kalorit, alla päivän kokonaismäärä." }
+  - { t: "Akku", d: "Varaustaso, ja kuvake, joka vaihtaa väriä akun hiipuessa." }
+card_watch_h: "Seuraa kelloasi"
+card_watch_p: "Yksiköt, kellonajan muoto ja taustaväri seuraavat automaattisesti kellosi omia asetuksia."
+card_way_h: "Tai juuri niin kuin haluat"
+card_way_p: "Pakota kilometrit tai mailit, pakota musta tausta, näytä nopeus vauhdin sijaan ja valitse, kuinka paljon vauhtia ja sykettä tasoitetaan."
+card_connect_h: "Tallentuu Garmin Connectiin"
+card_connect_p: "Askeleet yhteensä, kierroksen askeleet sekä keskimääräiset askeleet kilometriä, mailia ja tuntia kohden tallentuvat suorituksen yhteenvetoon."
+card_langs_h: "Puhuu %count% kieltä"
+card_langs_p: "Kellon tekstit ja asetukset on käännetty arabiasta vietnamiin."
+
+band_alt: "Kaksi ihmistä kävelemässä metsäpolulla"
+band_eyebrow: "Tehty kävelyyn"
+band_title: "Ei huipulle."
+band_text: "Walker on tehty arjen kävelyihin: iltapäivälenkki, pidempi reitti kotiin, kymmenentuhannen askeleen metsästys. Käytä sitä Kävely-suorituksessa tai Vaelluksessa, Juoksumatolla ja missä tahansa haluat."
+
+pro_soon: "Walker Pro · Tulossa pian"
+pro_out: "Walker Pro · Nyt saatavilla"
+pro_title_1: "Sinun kävelysi."
+pro_title_2: "Sinun lukusi."
+pro_lede: "Walker Pro säilyttää kaiken, mistä pidät Walkerissa, ja antaa sinun valita jokaisen näytön luvun. Valitse yli 100 kentästä ja viidestä asettelusta, lisää sykealueet, tavoiterenkaat ja kävelysi reaaliaikainen kaavio, ja suunnittele kaikki selaimessa noin minuutissa."
+pro_fact_fields: "kenttää"
+pro_fact_layouts: "asettelua"
+pro_fact_watches: "Garmin-kelloa"
+pro_fact_price: "kertamaksu, ei tilausta"
+pro_peek: "Kurkista etukäteen"
+pro_designer: "Kokeile näyttösuunnittelijaa"
+pro_get: "Hanki Walker Pro · %price%"
+pro_free: "Walker pysyy ilmaisena, aina. Walker Pro on sitä varten, kun haluat enemmän."
+pro_watch_alt: "Walker Pro kolmessa pyöreässä Garmin-kellossa: tavoiterengas reunalla, suuren näytön asettelu 13 luvulla ja korkeuskaavio"
+pro_fields_h: "Yli 100 kenttää"
+pro_fields_p: "Vauhti, syke, askeleet, kalorit, nousu, kaltevuus, aika alueella ja paljon muuta. Mikä tahansa luku, missä tahansa kohdassa."
+pro_layouts_h: "Isompi näyttö, enemmän lukuja"
+pro_layouts_p: "Viisi asettelua Walkerin klassisesta näytöstä aina 13 lukuun isoissa kelloissa. Teksti mitoitetaan juuri sinun kellollesi ja mahtuu aina."
+pro_browser_h: "Suunniteltu selaimessa"
+pro_browser_p: "Ei hankalia kellovalikoita. Napauta lukua reaaliaikaisessa esikatselussa, valitse mitä siinä näkyy ja liitä yksi lyhyt koodi puhelimeesi."
+pro_extras_h: "Palkit, renkaat ja kaaviot"
+pro_extras_p: "Sykealuepalkit, pyöreiden näyttöjen reunaa kiertävä rengas, joka täyttyy kohti tavoitettasi, ja kaavio korkeudesta tai sykkeestä matkan aikana."
+pro_hills_h: "Valmis mäkiin"
+pro_hills_p: "Nousu, lasku, pystynopeus ja kaltevuus päiviin, jolloin polku nousee. Lisäksi intervallikävely ja montako tuntia on todennäköiseen sateeseen."
+pro_price_h: "Halvempi kuin kahvi"
+pro_price_p: "%price% kertamaksuna, kaikki tulevat päivitykset mukana. Ei tilausta, ei tiliä, ei mainoksia."
+
+scr_eyebrow: "Näytöt"
+scr_title: "Kotonaan jokaisessa Garminissa."
+scr_lede: "Pyöreä tai suorakulmainen, AMOLED tai MIP, vaalea tai tumma. Asettelu on viritetty jokaiselle näyttökoolle."
+gallery_label: "Kuvakaappauksia Walkerista Garmin-kelloissa"
+shot_alt: "Walker, %model% (%mode%)"
+mode_dark: "Tumma tila"
+mode_light: "Vaalea tila"
+mode_speed_zone: "Nopeus &amp; sykealue"
+mode_mip_light: "MIP, vaalea tila"
+
+setup_eyebrow: "Käyttöönotto"
+setup_title: "Ranteessa kolmessa vaiheessa."
+setup_lede: "Walker on <strong>tietokenttä</strong>, ei sovellus eikä kellotaulu. Asennuksen jälkeen lisäät sen yhden kentän tietonäyttöön esimerkiksi Kävely-suorituksessa."
+step1_h: "Asenna"
+step1_p: 'Avaa Connect IQ Store -sovellus puhelimessa (tai <a href="%store%" target="_blank" rel="noopener">Walkerin kauppasivu</a>), valitse kellosi ja napauta <strong>Asenna</strong>.'
+step2_h: "Synkronoi"
+step2_p: "Avaa Garmin Connect -sovellus ja synkronoi kello, jotta Walker siirtyy siihen."
+step3_h: "Lisää Kävelyyn"
+step3_p: "Lisää Kävely-suoritukseen <strong>yhden kentän</strong> tietonäyttö ja valitse <strong>Walker</strong> Connect IQ -kentistä."
+guide_h: "Vaihe vaiheelta kellollesi"
+guide_p: "Valitse mallisi, niin näet tarkat valikot."
+guide_pick: "Kellosi"
+guide_prompt: "Valitse kellosi"
+guide_result: "Näin se tehdään kellossa %watch%."
+
+faq_eyebrow: "UKK"
+faq_title: "Kysymyksiä ja vastauksia."
+faq_lede: 'Etkö löydä kysymystäsi? <a href="#contact">Ota yhteyttä</a>.'
+
+dev_eyebrow: "Tuetut kellot"
+dev_title: "Tukeeko Walker kelloani?"
+dev_search_label: "Hae kelloasi"
+dev_search_placeholder: "Hae, esim. fenix 7 tai Venu 3"
+dev_empty: 'Ei tuloksia. Tarkista, että kellon ohjelmisto on ajan tasalla, tai <a href="#contact">ota yhteyttä</a>, jos kyseessä on aivan uusi malli.'
+dev_note: 'Hyvin vanhoja kelloja, joissa tietokentille on vain 16 kt muistia, ja mustavalkoisia Instinct-malleja ei tueta. Lisätietoja <a href="#faq">UKK:ssa</a>.'
+dev_show_all: "Näytä kaikki %count% kelloa"
+
+langs_label: "Tuetut kielet"
+langs_pause: "Tauko"
+langs_play: "Toista"
+
+cl_eyebrow: "Uutta"
+cl_title: "Mitä uutta."
+cl_latest: "Uusin"
+cl_earlier: "Näytä aiemmat versiot"
+
+cta_title: "Kengät jalkaan."
+cta_lede: "Walker on ilmainen, ja niin se myös pysyy."
+help_h: "Hae apua"
+help_p: 'Tukea ja palautetta varten avaa <a href="%store%" target="_blank" rel="noopener">Walkerin kauppasivu</a> ja valitse <strong>Ota yhteyttä kehittäjään</strong>.'
+bug_h: "Ilmoita virheestä tai osallistu"
+bug_p: 'Avaa issue tai pull request <a href="https://github.com/wwarby/walker/issues" target="_blank" rel="noopener">GitHubissa</a>. Äidinkielisten käännöskorjaukset ovat erittäin tervetulleita.'
+coffee_h: "Tarjoa minulle kahvi"
+coffee_p: 'Jos Walker on sinulle hyödyllinen, pienet lahjoitukset ylläpitoon ovat tervetulleita osoitteessa <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>. Ei koskaan pakollista.'
+
+byline: 'Suunnitellut ja toteuttanut <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+license: 'Avointa lähdekoodia MIT-lisenssillä: <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
+credits_code: 'Koodi ja ideat saivat innoituksensa projekteista <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> (kpaumann) ja <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> (rgergely).'
+credits_icons: 'Kuvakkeet: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, liekkikuvake: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, lähde <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 ja 7, epix (Gen 2), Enduro ja Enduro 2, Forerunner 745, 945 LTE, 955 ja 965, MARQ (ensimmäinen sukupolvi ja Gen 2), D2 Mach 1, Descent G2, Mk2 ja Mk3, Instinct 3 AMOLED, quatix 6 ja 7, tactix Delta ja 7
+  1. Pidä kellotaulusta **MENU**-painiketta painettuna (vasemman reunan keskimmäinen painike).
+  2. Valitse **Toiminnot ja sovellukset** ja sitten **Kävely** (tai **Vaellus**).
+  3. Valitse **Kävelyn asetukset** › **Datasivut**.
+  4. Valitse muutettava sivu tai **Lisää uusi**, jos haluat lisätä sivun.
+  5. Valitse **Asettelu** ja valitse yhden kentän asettelu.
+  6. Valitse **Datakentät**, valitse kenttä ja valitse sitten **Connect IQ** › **Walker**.
+  7. Jos haluat Walkerin näkyvän ensimmäisenä aloittaessasi, valitse sivu uudelleen, valitse **Järjestä uudelleen** ja siirrä se ylimmäksi.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus ja Chronos, D2 Charlie ja Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Pidä kellotaulusta **MENU**-painiketta painettuna (vasemman reunan keskimmäinen painike).
+  2. Valitse **Asetukset** › **Toiminnot ja sovellukset** ja sitten **Kävely** (tai **Vaellus**).
+  3. Valitse **Kävelyn asetukset** › **Datasivut**.
+  4. Valitse muutettava sivu tai **Lisää uusi**, jos haluat lisätä sivun.
+  5. Valitse **Asettelu** ja valitse yhden kentän asettelu.
+  6. Valitse kenttä (joissakin kelloissa ensin **Datakentät**) ja valitse sitten **Connect IQ** › **Walker**.
+  7. Jos haluat Walkerin näkyvän ensimmäisenä aloittaessasi, valitse sivu uudelleen, valitse **Järjestä uudelleen** ja siirrä se ylimmäksi.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 ja 265
+  1. Pidä kellotaulusta **UP**-painiketta painettuna (vasemman reunan keskimmäinen painike).
+  2. Valitse **Toiminnot ja sovellukset** (Forerunner 55:ssä, 245:ssä ja 245 Musicissa valitse ensin **Asetukset**) ja sitten **Kävely**.
+  3. Valitse **Kävelyn asetukset** › **Datasivut**.
+  4. Valitse muutettava sivu tai **Lisää uusi**, jos haluat lisätä sivun.
+  5. Valitse **Asettelu** ja valitse yhden kentän asettelu.
+  6. Valitse **Datakentät**, valitse kenttä ja valitse sitten **Connect IQ** › **Walker**.
+  7. Jos haluat Walkerin näkyvän ensimmäisenä aloittaessasi, valitse sivu uudelleen, valitse **Järjestä uudelleen** ja siirrä se ylimmäksi.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 ja 935
+  1. Paina kellotaulusta **START**-painiketta (oikean reunan ylempi painike) ja valitse **Kävely**.
+  2. Pidä **UP**-painiketta (vasemman reunan keskimmäinen) painettuna ja valitse **Kävelyn asetukset** › **Datasivut**.
+  3. Valitse muutettava sivu tai **Lisää uusi**, jos haluat lisätä sivun.
+  4. Valitse **Asettelu** ja valitse yhden kentän asettelu.
+  5. Valitse kenttä (joissakin kelloissa ensin **Datakentät**) ja valitse sitten **Connect IQ** › **Walker**.
+  6. Jos haluat Walkerin näkyvän ensimmäisenä aloittaessasi, valitse sivu uudelleen, valitse **Järjestä uudelleen** ja siirrä se ylimmäksi.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 ja 9, fēnix E, Enduro 3 ja 4, Forerunner 70, 170, 570 ja 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Paina kellotaulusta oikean reunan ylempää painiketta.
+  2. Valitse **Toiminnot** ja sitten **Kävely** (tai **Vaellus**).
+  3. Vieritä alas ja valitse **Kävelyn asetukset** › **Datasivut**.
+  4. Vieritä sivun kohdalle ja valitse muokkauskuvake (kynä) tai **Lisää uusi**, jos haluat lisätä sivun.
+  5. Valitse **Asettelu** ja valitse yhden kentän asettelu.
+  6. Valitse **Datakentät**, valitse kenttä ja valitse sitten **Connect IQ** › **Walker**.
+  7. Jos haluat Walkerin näkyvän ensimmäisenä aloittaessasi, valitse **Järjestä uudelleen** ja siirrä sivu ylimmäksi.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Pyyhkäise kellotaulusta vasemmalle ja valitse **Toiminnot** (Approach S72:ssa lisää toimintoja -kuvake) ja sitten **Kävely**.
+  2. Vieritä alas ja valitse **Kävelyn asetukset** › **Datasivut**.
+  3. Vieritä sivun kohdalle ja pyyhkäise vasemmalle. Valitse **Asettelu** ja valitse yhden kentän asettelu, tai **Lisää uusi**, jos haluat lisätä sivun.
+  4. Napauta datakenttää, valitse **Connect IQ** ja valitse **Walker**.
+  5. Jos haluat Walkerin näkyvän ensimmäisenä aloittaessasi, pyyhkäise sivulla vasemmalle, valitse **Järjestä uudelleen** ja siirrä se ylimmäksi.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 ja 3S, vívoactive 5
+  1. Paina kellotaulusta **A**-painiketta (oikean reunan ylempi painike) ja valitse **Kävely**.
+  2. Valitse valikkokuvake ja sitten **Kävelyn asetukset** › **Datasivut**.
+  3. Valitse sivu, valitse **Asettelu** ja valitse yhden kentän asettelu.
+  4. Valitse **Muokkaa datakenttiä**, napauta kenttää ja valitse sitten **Connect IQ** › **Walker**.
+  5. Jos sivu on poistettu käytöstä, ota sen kytkin käyttöön **Datasivut**-luettelossa.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 ja Venu Sq (kaikki versiot), vívoactive 4, D2 Air ja Air X10, Legacy Hero ja Legacy Saga
+  1. Pidä kellotaulusta **B**-painiketta (alempi painike) painettuna.
+  2. Valitse **Asetukset** › **Toiminnot ja sovellukset** › **Kävely** › **Kävelyn asetukset** › **Datasivut**.
+  3. Valitse sivu, valitse **Asettelu** ja valitse yhden kentän asettelu.
+  4. Valitse **Muokkaa datakenttiä**, napauta kenttää ja valitse sitten **Connect IQ** › **Walker**.
+  5. Jos sivu on poistettu käytöstä, ota sen kytkin käyttöön **Datasivut**-luettelossa.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Avaa toiminnot painamalla kellotaulusta painiketta ja valitse **Kävely**.
+  2. Valitse **Asetukset** › **Datasivut**.
+  3. Valitse **Asettelu** ja valitse yhden kentän asettelu.
+  4. Valitse sivu, valitse **Muokkaa datakenttiä**, napauta kenttää ja valitse sitten **Connect IQ** › **Walker**.
+  5. Jos sivu on poistettu käytöstä, ota sen kytkin käyttöön **Datasivut**-luettelossa.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Paina kellotaulusta ylempää painiketta, valitse lisää toimintoja -kuvake ja sitten **Kävely**.
+  2. Valitse asetuskuvake ja sitten **Kävelyn asetukset** › **Datasivut**.
+  3. Valitse sivu, valitse **Asettelu** ja valitse yhden kentän asettelu.
+  4. Valitse **Muokkaa datakenttiä**, napauta kenttää ja valitse sitten **Connect IQ** › **Walker**.
+  5. Jos sivu on poistettu käytöstä, ota sen kytkin käyttöön **Datasivut**-luettelossa.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Valitse kellotaulusta valikkokuvake ja sitten **Asetukset** › **Sovellukset ja toiminnot**.
+  2. Valitse **Kävely** (tai muu toiminto) ja sitten sen asetukset › **Datakentät**.
+  3. Valitse sivu, valitse **Asettelu** ja valitse yhden kentän asettelu.
+  4. Valitse **Muokkaa datakenttiä**, napauta kenttää ja valitse sitten **Connect IQ** › **Walker**.
+  5. Jos sivu on poistettu käytöstä, ota sen kytkin käyttöön.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Paina kellotaulusta toimintopainiketta, valitse lisää toimintoja -kuvake ja sitten **Kävely**.
+  2. Valitse **Asetukset** › **Datasivut**.
+  3. Valitse **Asettelu** ja valitse yhden kentän asettelu.
+  4. Valitse sivu, valitse **Muokkaa datakenttiä**, napauta kenttää ja valitse sitten **Connect IQ** › **Walker**.
+  5. Jos sivu on poistettu käytöstä, ota sen kytkin käyttöön.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Paina kellotaulusta toimintopainiketta (oikealla ylhäällä), valitse lisää toimintoja -kuvake ja sitten **Kävely**.
+  2. Valitse asetuskuvake ja sitten **Kävelyn asetukset** › **Datasivut**.
+  3. Pyyhkäise sivun kohdalle ja paina toimintopainiketta. Valitse **Asettelu** ja valitse yhden kentän asettelu, tai **Lisää uusi**, jos haluat lisätä sivun.
+  4. Valitse kenttä ja valitse sitten **Connect IQ** › **Walker**.
+  5. Jos haluat Walkerin näkyvän ensimmäisenä aloittaessasi, valitse **Järjestä uudelleen** ja siirrä sivu ylimmäksi.
+
+  <a name="install-phone-app"></a>
+  Monissa uudemmissa kelloissa voit muokata datasivuja myös puhelimella **Garmin Connect** -sovelluksessa kellon toimintoasetuksista. Sovelluksen vaihtoehdot riippuvat kellosta, joten yllä olevat vaiheet toimivat varmasti.
+
+  > **Vinkki:** vaiheet ovat kunkin kellon Garmin-käyttöoppaasta (*Datasivujen mukauttaminen*), tarkistettu joulukuussa 2026. Valikoiden nimet voivat muuttua hieman kellon päivitysten myötä. Jos jäät jumiin, [ota yhteyttä](#contact).
+
+faq:
+  - q: "Asensin Walkerin, mutta en löydä sitä kellosta. Missä se on?"
+    a: "Walker on **tietokenttä**, ei erillinen sovellus eikä kellotaulu. Se näkyy vasta, kun lisäät sen yhden kentän tietonäyttöön esimerkiksi **Kävely**-suorituksessa. Katso [käyttöönotto-ohjeet](#installation) yllä."
+  - q: "Kelloni on asetettu kilometreille, mutta Walker näyttää maileja (tai päinvastoin)."
+    a: |
+      - Helpointa on avata Walkerin asetukset puhelimen **Connect IQ Store** -sovelluksessa ja asettaa **Yksiköt** suoraan arvoon **Kilometrit (km)** tai **Mailit (mi)**.
+      - Kun **Yksiköt** on **Kellon asetus** (oletus), Walker käyttää kellon erillisiä asetuksia **Matkan yksiköt** ja **Vauhdin/nopeuden yksiköt** (kellossa kohdassa **Asetukset → Järjestelmä → Yksiköt**), jotka ohittavat Garmin Connectin yleisen metrinen/brittiläinen-asetuksen. Varmista, että molemmat ovat kilometreinä tai molemmat maileina.
+  - q: "Miten otan mustan taustan käyttöön?"
+    a: "Avaa Walkerin asetukset puhelimen **Connect IQ Store** -sovelluksessa ja ota käyttöön **Musta tausta** (aina tumma tila), tai jätä se pois päältä, jolloin kellon kunkin suorituksen **Taustaväri**-asetus on käytössä."
+  - q: "Miksi uusin päivitys ei vielä näy?"
+    a: "Garmin julkaisee Connect IQ -päivitykset vähitellen, joten uuden version ilmestyminen voi kestää muutaman tunnin. Avaa Connect IQ Store -sovellus, tarkista päivitykset ja synkronoi kello."
+  - q: "Kelloani ei näytetä yhteensopivana."
+    a: |
+      - Tarkista ensin alla oleva [tuettujen kellojen](#devices) luettelo. Jos kellosi on siinä, varmista, että sen ohjelmisto on ajan tasalla (vanha ohjelmisto estää Connect IQ -asennukset). Jos sinulla on aivan uusi kello, jota ei vielä ole listalla, [ota yhteyttä](#contact).
+      - *Huom: hyvin vanhoja kelloja, joissa tietokentille on vain 16 kt muistia (esim. Forerunner 230/235/630/920XT, fēnix 3, ensimmäinen vívoactive, D2 Bravo), ja mustavalkoisia Instinct-malleja ei tueta. Viimeinen 16 kt:n laitteita tukenut versio oli v1.6.1.*
+  - q: "Voitko lisätä korkeuden, askeltiheyden tai navigoinnin?"
+    a: "Ehdotukset ovat aina tervetulleita, mutta Walker keskittyy tarkoituksella arjen kävelyyn eikä tekniseen vaellukseen tai juoksuun."
+  - q: "Käännös omalle kielelleni voisi olla parempi, tai kieleni puuttuu."
+    a: "Äidinkielisten korjaukset ja parannukset ovat erittäin tervetulleita: [ota yhteyttä](#contact) tai avaa pull request GitHubissa."
+  - q: "Luulen löytäneeni virheen."
+    a: "Varmista Connect IQ -sovelluksessa, että Walker ja kellon ohjelmisto ovat ajan tasalla, ja [ota sitten yhteyttä](#contact) tai avaa [GitHub-issue](https://github.com/wwarby/walker/issues), jossa kerrot kellomallisi ja mitä tapahtui."
+  - q: "Voinko osallistua Walkerin kehitykseen tai tehdä siitä forkin?"
+    a: "Kyllä! Walker on avointa lähdekoodia MIT-lisenssillä. Pull requestit, jotka sopivat Walkerin arjen kävelyyn keskittyvään ajatukseen (ja säilyttävät yhteensopivuuden kaikkien tuettujen kellojen kanssa), ovat tervetulleita. Jos julkaiset forkin, pidä se avoimena äläkä nimeä sitä *Walker 2* tai *Walker Pro*."
+
+changelog:
+  "1.9.0": |
+    - Tuki 30 uudelle Garmin-kellolle, mm. fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 ja 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 ja S72 sekä Descent Mk3 ja G2
+    - Uusi Yksiköt-asetus, jolla voit valita Kellon asetus, Kilometrit (km) tai Mailit (mi) suoraan sovelluksen asetuksista
+    - Korjattu kaatuminen thaiksi asetetuissa kelloissa ja parannettu thainkielisiä käännöksiä
+    - Korjattu mahdollinen kaatuminen kierroksen tallennuksessa
+    - Parempi tekstikoko ja näytön reunukset Forerunner 165:ssä sekä yli tunnin kävelyillä korkearesoluutioisissa kelloissa
+  "1.8.0": |
+    - Korjattu mahdollisia kaatumisia askelten, tavoitteiden tai kalorien näyttämisessä
+    - Korjattu mahdollisia kaatumisia suoritusten tallennuksessa
+    - Poistettu hyvin vanhojen mallien tuki uusien ominaisuuksien tieltä
+    - Parannettu indonesiankielisiä käännöksiä
+  "1.7.1": |
+    - Korjattu kaatuminen tauon/jatkamisen yhteydessä
+    - Korjattu puuttuvat FIT-kentät
+  "1.7.0": |
+    - Tuki uusille laitteille
+    - Estetty kaatuminen, kun FIT-tietoja ei voi kirjoittaa
+    - Poistettu hyvin vanhojen laitteiden tuki
+  "1.6.1": |
+    - Korjattu versiossa 1.6.0 syntynyt virhe
+  "1.6.0": |
+    - Tuki uusille laitteille, päivitettyjä käännöksiä
+  "1.5.1": |
+    - Nopeuden/vauhdin yksiköt voi kääntää, mukana hepreankielinen käännös
+  "1.5.0": |
+    - Tuki laitteille D2 Mach 1, Forerunner 55, 255, 255S ja 955
+    - Sisäistä työtä vanhojen, vähämuistisien laitteiden, kuten Forerunner 235:n, koodin lukitsemiseksi, jotta uusiin laitteisiin voidaan tehdä uusia ominaisuuksia
+    - Korjattu vanha virhe, jossa askeleet sekosivat ”Jatka myöhemmin” -toiminnon jälkeen
+    - Korjattu unkarin- ja hepreankielisiä käännöksiä (kiitos [flocsy](https://github.com/flocsy))
+    - Englanninkieliset camelCase-nimet omille FIT-kentille
+  "1.4.0": |
+    - Tuki uusille laitteille
+  "1.3.1": |
+    - Tuki uusille laitteille, päivitetty kiinankielinen käännös (kiitos [Chuanyi](https://github.com/Likenttt))
+  "1.3.0": |
+    - Tuki laitteille Venu 2 ja Venu 2S
+  "1.2.0": |
+    - Tuki uusille laitteille
+  "1.1.2": |
+    - Päivitetty puolankielinen käännös
+  "1.1.1": |
+    - Korjattu fonttikoon pieneneminen yli tunnin kävelyillä
+  "1.1.0": |
+    - Asetus mustalle taustalle
+    - Muistin optimointia
+  "1.0.8": |
+    - Korjattu laskuvirhe, kun nopeusnäyttö yhdistettiin maileihin
+  "1.0.7": |
+    - Akun prosenttiluku mustana, kun akku on keltainen (10–20 %)
+  "1.0.6": |
+    - Lisätty ”English” omaksi kieleksi oletuskielen lisäksi
+  "1.0.5": |
+    - Poistettu ”BETA” sovelluksen nimestä
+  "1.0.4": |
+    - Poistettu vahingossa versioon jääneet kuvakaappausarvot
+  "1.0.3": |
+    - Suuremmat fontit laitteissa Forerunner 230, 235, 630 ja 735XT
+  "1.0.2": |
+    - Korjattu laskuvirhe, kun nopeusnäyttö oli valittuna
+  "1.0.1": |
+    - Lisätty arabian-, heprean- ja thainkieliset käännökset
+  "1.0.0": |
+    - FIT-kentät keskimääräisille askelille km/maili/tunti
+    - Pienempi sydänkuvake, kun sykealueet ovat pois päältä
+    - Näyttää + tai −, kun syke on sykealueiden ulkopuolella
+    - Muistin optimointia
+    - Tuki kaikille muille Garminin tukemille kielille
+  "0.6.3": |
+    - Korjattu virhe, jossa näytettiin väärä sykealue
+    - Korjattu virhe, jossa nopeus laskettiin väärin maileilla ja nopeusnäytön ollessa päällä
+    - Korjattu virhe, jossa kellon vauhtiyksikkö ohitettiin (käytettiin matkan yksikköä)
+  "0.6.2": |
+    - Korjattu asetusten kaksinkertainen nimike
+  "0.6.1": |
+    - Tarkat ranskan- ja venäjänkieliset käännökset
+  "0.6.0": |
+    - Korjattu puuttuvia asetuksia
+    - Asetus nopeuden näyttämiseen vauhdin sijaan
+    - Tuki useille uusille kielille
+  "0.5.0": |
+    - Suuremmat fontit kaikissa laitteissa, missä mahdollista
+    - Päivän askeleet ja kalorit tummempina valkoisella taustalla
+    - Tuki uusille kellomalleille
+  "0.4.1": |
+    - Korjattu akkukuvakkeen sijainti 240×240-näytöillä
+  "0.4.0": |
+    - Sykealue sydänkuvakkeessa (asetuksella, oletuksena pois)
+    - Sydänkuvakkeen väri sykealueen mukaan
+  "0.3.0": |
+    - FIT-kenttä askelille
+    - Tuki ”Jatka myöhemmin” -toiminnolle suorituksissa
+    - Käännökset useille Euroopan kielille
+    - Korjattu virhe, joka nollasi suorituksen askeleet ”pysäytettäessä” (eikä ”nollattaessa”)
+    - Muistinkäytön optimointia
+  "0.2.0": |
+    - Askeltavoitteen edistymispalkki
+    - Toivottavasti vakaa siirtymä keskiyön yli askelmittarille
+    - Kuvat optimoitu paremmin pakattaviksi
+    - Kuvakaappaukset Garmin Storea varten
+  "0.1.0": |
+    - Ensimmäinen alfaversio

@@ -1,0 +1,416 @@
+# Portuguese website text (Brazilian usage, like the watch app). Keys and %placeholders% match en.yml.
+title: "Walker · Campo de dados Garmin gratuito para caminhada no Connect IQ"
+description: "Walker é um campo de dados gratuito e de código aberto para Garmin, feito para caminhadas do dia a dia. Passos, distância, ritmo, frequência cardíaca e calorias em uma única tela limpa e fácil de ler."
+og_description: "Passos, distância, ritmo, frequência cardíaca e calorias em uma única tela limpa e fácil de ler. Gratuito e de código aberto."
+og_image_alt: "O campo de dados Walker em um relógio Garmin, sobre duas pessoas caminhando por uma trilha na floresta"
+
+skip: "Pular para o conteúdo"
+home_label: "Início do Walker"
+nav_label: "Seções"
+nav_features: "Recursos"
+nav_screens: "Telas"
+nav_setup: "Instalação"
+nav_faq: "Dúvidas"
+nav_devices: "Relógios"
+nav_changelog: "Novidades"
+get_free: "Grátis"
+menu: "Menu"
+language: "Idioma"
+
+pill: "A v%version% chegou · veja as novidades"
+hero_title_1: "Cada passo."
+hero_title_2: "Um olhar."
+hero_lede: "Walker é um campo de dados Garmin gratuito feito para caminhadas do dia a dia. Passos, distância, ritmo, frequência cardíaca e calorias em uma única tela limpa e fácil de ler."
+badge_alt: "Disponível no Garmin Connect IQ"
+how_to: "Como instalar"
+rating: '<strong>%rating%</strong>/5 de %reviews% avaliações <span aria-hidden="true">·</span> mais de %downloads% mil downloads no Connect IQ'
+decimal: ","
+bga_alt: "Em destaque no Best Garmin Apps"
+watch_aria: "O campo de dados Walker mostrando hora, ritmo médio, distância, ritmo atual, frequência cardíaca, cronômetro, passos, calorias e bateria"
+watch_pace: "RITMO"
+watch_timer: "CRONÔ"
+
+stats_label: "Walker em resumo"
+stat_free: "Grátis"
+stat_free_l: "Sem anúncios, sem pegadinha"
+stat_watches_l: "Relógios Garmin"
+stat_langs_l: "Idiomas"
+stat_mit_l: "Código aberto"
+
+feat_eyebrow: "Uma tela"
+feat_title: "Tudo o que uma caminhada precisa.<br>Nada além disso."
+feat_lede: "Walker deixa de fora métricas de trilha como altitude e rumo e coloca em uma única tela os números que você realmente olha."
+toggles_label: "Experimente as configurações do Walker"
+tg_bg: "Fundo"
+tg_bg_on: "Branco"
+tg_bg_off: "Preto"
+tg_units: "Unidades"
+tg_units_on: "Milhas"
+tg_units_off: "km"
+tg_zone: "Zona FC"
+tg_zone_on: "Sim"
+tg_zone_off: "Não"
+tg_demo: "Demo"
+tg_demo_on: "Pausado"
+tg_demo_off: "Ao vivo"
+explore:
+  - { t: "Hora do dia", d: "Formato de 12 ou 24 horas, igual ao seu relógio." }
+  - { t: "Ritmo médio e distância", d: "Ritmo ou velocidade média e distância total da caminhada, em km ou milhas." }
+  - { t: "Ritmo ou velocidade atual", d: "Instantâneo, ou suavizado em 5, 10, 30 ou 60 segundos." }
+  - { t: "Frequência cardíaca", d: "Instantânea ou média móvel, com a zona colorida dentro do coração, se quiser." }
+  - { t: "Cronômetro da atividade", d: "Há quanto tempo você está na rua, bem no centro." }
+  - { t: "Progresso da meta de passos", d: "Uma barra que enche conforme você se aproxima da sua meta diária." }
+  - { t: "Passos, caminhada e dia", d: "Em cima os passos da atividade, embaixo o total do dia." }
+  - { t: "Calorias, caminhada e dia", d: "Em cima as calorias da atividade, embaixo o total do dia." }
+  - { t: "Bateria", d: "Nível de carga, com um ícone que muda de cor conforme descarrega." }
+card_watch_h: "Segue o seu relógio"
+card_watch_p: "Unidades, formato de hora e cor de fundo seguem automaticamente as configurações do seu relógio."
+card_way_h: "Ou do seu jeito"
+card_way_p: "Force km ou milhas, force o fundo preto, mostre a velocidade em vez do ritmo e escolha quanto suavizar o ritmo e a frequência cardíaca."
+card_connect_h: "Salvo no Garmin Connect"
+card_connect_p: "Total de passos, passos por volta e média de passos por km, milha e hora são registrados no resumo da atividade."
+card_langs_h: "Fala %count% idiomas"
+card_langs_p: "Os textos e configurações no relógio são traduzidos, do árabe ao vietnamita."
+
+band_alt: "Duas pessoas caminhando por uma trilha na floresta"
+band_eyebrow: "Feito para caminhar"
+band_title: "Não para o cume."
+band_text: "Walker é feito para a caminhada de todo dia: a volta depois do jantar, o caminho mais longo, a busca pelos dez mil passos. Use na atividade Caminhada, ou em Trilha, Esteira e onde mais quiser."
+
+pro_soon: "Walker Pro · Em breve"
+pro_out: "Walker Pro · Já disponível"
+pro_title_1: "Sua caminhada."
+pro_title_2: "Seus números."
+pro_lede: "O Walker Pro mantém tudo o que você gosta no Walker e deixa você escolher cada número da tela. Escolha entre mais de 100 campos e cinco layouts, adicione zonas de frequência cardíaca, anéis de meta e um gráfico ao vivo da caminhada, e monte tudo no navegador em cerca de um minuto."
+pro_fact_fields: "campos"
+pro_fact_layouts: "layouts"
+pro_fact_watches: "relógios Garmin"
+pro_fact_price: "pagamento único, sem assinatura"
+pro_peek: "Dê uma espiada"
+pro_designer: "Experimente o editor de tela"
+pro_get: "Obtenha o Walker Pro · %price%"
+pro_free: "O Walker continua grátis, sempre. O Walker Pro é para quando você quiser mais."
+pro_watch_alt: "Walker Pro em três relógios Garmin redondos: um anel de meta na borda, um layout de tela grande com 13 números e um gráfico de altitude"
+pro_fields_h: "Mais de 100 campos"
+pro_fields_p: "Ritmo, frequência cardíaca, passos, calorias, subida, inclinação, tempo na zona e muito mais. Qualquer número, em qualquer posição."
+pro_layouts_h: "Tela maior, mais números"
+pro_layouts_p: "Cinco layouts, da tela clássica do Walker até 13 números em relógios grandes. O texto é dimensionado para o seu relógio e sempre cabe."
+pro_browser_h: "Criado no navegador"
+pro_browser_p: "Nada de menus complicados no relógio. Toque em um número na prévia ao vivo, escolha o que vai ali e cole um código curto no celular."
+pro_extras_h: "Barras, anéis e gráficos"
+pro_extras_p: "Barras de zonas de frequência cardíaca, um anel em telas redondas que se enche rumo à sua meta e um gráfico da altitude ou da frequência cardíaca durante o percurso."
+pro_hills_h: "Pronto para as subidas"
+pro_hills_p: "Subida, descida, velocidade vertical e inclinação para os dias em que o caminho sobe. E ainda caminhada intervalada e quantas horas faltam para a chuva provável."
+pro_price_h: "Menos que um café"
+pro_price_p: "%price% uma vez, com todas as atualizações futuras incluídas. Sem assinatura, sem conta, sem anúncios."
+
+scr_eyebrow: "Telas"
+scr_title: "Em casa em qualquer Garmin."
+scr_lede: "Redondo ou retangular, AMOLED ou MIP, claro ou escuro. Os layouts são ajustados para cada tamanho de tela."
+gallery_label: "Capturas de tela do Walker em relógios Garmin"
+shot_alt: "Walker no %model% (%mode%)"
+mode_dark: "Modo escuro"
+mode_light: "Modo claro"
+mode_speed_zone: "Velocidade e zona FC"
+mode_mip_light: "MIP, modo claro"
+
+setup_eyebrow: "Instalação"
+setup_title: "No seu pulso em três passos."
+setup_lede: "Walker é um <strong>campo de dados</strong>, não um app nem um mostrador. Depois de instalado, você o adiciona a uma tela de dados de 1 campo dentro de uma atividade como Caminhada."
+step1_h: "Instale"
+step1_p: 'Abra o app Connect IQ Store no celular (ou a <a href="%store%" target="_blank" rel="noopener">página do Walker na loja</a>), escolha o seu relógio e toque em <strong>Instalar</strong>.'
+step2_h: "Sincronize"
+step2_p: "Abra o app Garmin Connect e sincronize o relógio para o Walker chegar até ele."
+step3_h: "Adicione à Caminhada"
+step3_p: "Dê à sua atividade Caminhada uma tela de dados de <strong>1 campo</strong> e escolha <strong>Walker</strong> nos campos do Connect IQ."
+guide_h: "Passo a passo para o seu relógio"
+guide_p: "Escolha o seu modelo para ver os menus exatos."
+guide_pick: "Seu relógio"
+guide_prompt: "Escolha seu relógio"
+guide_result: "Estes são os passos para %watch%."
+
+faq_eyebrow: "Dúvidas"
+faq_title: "Perguntas e respostas."
+faq_lede: 'Não achou sua pergunta? <a href="#contact">Fale comigo</a>.'
+
+dev_eyebrow: "Relógios compatíveis"
+dev_title: "Meu relógio é compatível?"
+dev_search_label: "Procure seu relógio"
+dev_search_placeholder: "Procure, ex.: fenix 7 ou Venu 3"
+dev_empty: 'Nenhum resultado. Verifique se o software do relógio está atualizado, ou <a href="#contact">fale comigo</a> se for um modelo recém-lançado.'
+dev_note: 'Relógios muito antigos limitados a 16 KB de memória para campos de dados e modelos Instinct monocromáticos não são compatíveis. Detalhes nas <a href="#faq">dúvidas frequentes</a>.'
+dev_show_all: "Ver todos os %count% relógios"
+
+langs_label: "Idiomas disponíveis"
+langs_pause: "Pausar"
+langs_play: "Reproduzir"
+
+cl_eyebrow: "Novidades"
+cl_title: "O que há de novo."
+cl_latest: "Mais recente"
+cl_earlier: "Ver versões anteriores"
+
+cta_title: "Bora caminhar."
+cta_lede: "Walker é gratuito, e sempre será."
+help_h: "Peça ajuda"
+help_p: 'Para suporte e sugestões, abra a <a href="%store%" target="_blank" rel="noopener">página do Walker na loja</a> e escolha <strong>Contatar desenvolvedor</strong>.'
+bug_h: "Relate um bug ou contribua"
+bug_p: 'Abra uma issue ou um pull request no <a href="https://github.com/wwarby/walker/issues" target="_blank" rel="noopener">GitHub</a>. Correções de tradução de falantes nativos são muito bem-vindas.'
+coffee_h: "Me pague um café"
+coffee_p: 'Se o Walker é útil para você, pequenas doações para a manutenção são bem-vindas em <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>. Nunca obrigatório.'
+
+byline: 'Criado e desenvolvido por <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+license: 'Código aberto sob a licença MIT em <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
+credits_code: 'Código e ideias inspirados no <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> de kpaumann e no <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> de rgergely.'
+credits_icons: 'Ícones de <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> e ícone de chama de <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, do <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 e 7, epix (Gen 2), Enduro e Enduro 2, Forerunner 745, 945 LTE, 955 e 965, MARQ (primeira geração e Gen 2), D2 Mach 1, Descent G2, Mk2 e Mk3, Instinct 3 AMOLED, quatix 6 e 7, tactix Delta e 7
+  1. No mostrador do relógio, mantenha pressionado **MENU**, o botão do meio à esquerda.
+  2. Selecione **Atividades e apps** e depois **Caminhada** (ou **Trilha**).
+  3. Selecione **Configurações de Caminhada** › **Telas de dados**.
+  4. Selecione uma tela para alterar, ou **Adicionar nova** para adicionar uma.
+  5. Selecione **Layout** e escolha o layout de um campo.
+  6. Selecione **Campos de dados**, selecione o campo e depois escolha **Connect IQ** › **Walker**.
+  7. Para ver o Walker primeiro ao iniciar, selecione a tela de novo, escolha **Reordenar** e mova-a para o topo.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus e Chronos, D2 Charlie e Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. No mostrador do relógio, mantenha pressionado **MENU**, o botão do meio à esquerda.
+  2. Selecione **Configurações** › **Atividades e apps** e depois **Caminhada** (ou **Trilha**).
+  3. Selecione **Configurações de Caminhada** › **Telas de dados**.
+  4. Selecione uma tela para alterar, ou **Adicionar nova** para adicionar uma.
+  5. Selecione **Layout** e escolha o layout de um campo.
+  6. Selecione o campo (em alguns relógios, primeiro **Campos de dados**) e depois escolha **Connect IQ** › **Walker**.
+  7. Para ver o Walker primeiro ao iniciar, selecione a tela de novo, escolha **Reordenar** e mova-a para o topo.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 e 265
+  1. No mostrador do relógio, mantenha pressionado **UP**, o botão do meio à esquerda.
+  2. Selecione **Atividades e apps** (no Forerunner 55, 245 e 245 Music, selecione primeiro **Configurações**) e depois **Caminhada**.
+  3. Selecione **Configurações de Caminhada** › **Telas de dados**.
+  4. Selecione uma tela para alterar, ou **Adicionar nova** para adicionar uma.
+  5. Selecione **Layout** e escolha o layout de um campo.
+  6. Selecione **Campos de dados**, selecione o campo e depois escolha **Connect IQ** › **Walker**.
+  7. Para ver o Walker primeiro ao iniciar, selecione a tela de novo, escolha **Reordenar** e mova-a para o topo.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 e 935
+  1. No mostrador do relógio, pressione **START**, o botão superior direito, e selecione **Caminhada**.
+  2. Mantenha pressionado **UP**, o botão do meio à esquerda, e selecione **Configurações de Caminhada** › **Telas de dados**.
+  3. Selecione uma tela para alterar, ou **Adicionar nova** para adicionar uma.
+  4. Selecione **Layout** e escolha o layout de um campo.
+  5. Selecione o campo (em alguns relógios, primeiro **Campos de dados**) e depois escolha **Connect IQ** › **Walker**.
+  6. Para ver o Walker primeiro ao iniciar, selecione a tela de novo, escolha **Reordenar** e mova-a para o topo.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 e 9, fēnix E, Enduro 3 e 4, Forerunner 70, 170, 570 e 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. No mostrador do relógio, pressione o botão superior direito.
+  2. Selecione **Atividades** e depois **Caminhada** (ou **Trilha**).
+  3. Role para baixo e selecione **Configurações de Caminhada** › **Telas de dados**.
+  4. Role até uma tela e selecione o ícone de edição (lápis), ou **Adicionar nova** para adicionar uma.
+  5. Selecione **Layout** e escolha o layout de um campo.
+  6. Selecione **Campos de dados**, selecione o campo e depois escolha **Connect IQ** › **Walker**.
+  7. Para ver o Walker primeiro ao iniciar, escolha **Reordenar** e mova a tela para o topo.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. No mostrador do relógio, deslize para a esquerda e selecione **Atividades** (no Approach S72, o ícone de mais atividades) e depois **Caminhada**.
+  2. Role para baixo e selecione **Configurações de Caminhada** › **Telas de dados**.
+  3. Role até uma tela e deslize para a esquerda. Selecione **Layout** e escolha o layout de um campo, ou **Adicionar nova** para adicionar uma tela.
+  4. Toque no campo de dados, escolha **Connect IQ** e selecione **Walker**.
+  5. Para ver o Walker primeiro ao iniciar, deslize a tela para a esquerda, escolha **Reordenar** e mova-a para o topo.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 e 3S, vívoactive 5
+  1. No mostrador do relógio, pressione **A**, o botão superior direito, e selecione **Caminhada**.
+  2. Selecione o ícone de menu e depois **Configurações de Caminhada** › **Telas de dados**.
+  3. Selecione uma tela, selecione **Layout** e escolha o layout de um campo.
+  4. Selecione **Editar campos de dados**, toque no campo e depois escolha **Connect IQ** › **Walker**.
+  5. Se a tela estiver desligada, ative o seu botão na lista **Telas de dados**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 e Venu Sq (todas as versões), vívoactive 4, D2 Air e Air X10, Legacy Hero e Legacy Saga
+  1. No mostrador do relógio, mantenha pressionado **B**, o botão inferior.
+  2. Selecione **Configurações** › **Atividades e apps** › **Caminhada** › **Configurações de Caminhada** › **Telas de dados**.
+  3. Selecione uma tela, selecione **Layout** e escolha o layout de um campo.
+  4. Selecione **Editar campos de dados**, toque no campo e depois escolha **Connect IQ** › **Walker**.
+  5. Se a tela estiver desligada, ative o seu botão na lista **Telas de dados**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. No mostrador do relógio, pressione o botão para abrir suas atividades e selecione **Caminhada**.
+  2. Selecione **Configurações** › **Telas de dados**.
+  3. Selecione **Layout** e escolha o layout de um campo.
+  4. Selecione a tela, selecione **Editar campos de dados**, toque no campo e depois escolha **Connect IQ** › **Walker**.
+  5. Se a tela estiver desligada, ative o seu botão na lista **Telas de dados**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. No mostrador do relógio, pressione o botão superior, selecione o ícone de mais atividades e depois **Caminhada**.
+  2. Selecione o ícone de configurações e depois **Configurações de Caminhada** › **Telas de dados**.
+  3. Selecione uma tela, selecione **Layout** e escolha o layout de um campo.
+  4. Selecione **Editar campos de dados**, toque no campo e depois escolha **Connect IQ** › **Walker**.
+  5. Se a tela estiver desligada, ative o seu botão na lista **Telas de dados**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. No mostrador do relógio, selecione o ícone de menu e depois **Configurações** › **Apps e atividades**.
+  2. Selecione **Caminhada** (ou outra atividade) e depois as configurações dela › **Campos de dados**.
+  3. Selecione uma tela, selecione **Layout** e escolha o layout de um campo.
+  4. Selecione **Editar campos de dados**, toque no campo e depois escolha **Connect IQ** › **Walker**.
+  5. Se a tela estiver desligada, ative o seu botão.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. No mostrador do relógio, pressione o botão de ação, selecione o ícone de mais atividades e depois **Caminhada**.
+  2. Selecione **Configurações** › **Telas de dados**.
+  3. Selecione **Layout** e escolha o layout de um campo.
+  4. Selecione a tela, selecione **Editar campos de dados**, toque no campo e depois escolha **Connect IQ** › **Walker**.
+  5. Se a tela estiver desligada, ative o seu botão.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. No mostrador do relógio, pressione o botão de ação (superior direito), selecione o ícone de mais atividades e depois **Caminhada**.
+  2. Selecione o ícone de configurações e depois **Configurações de Caminhada** › **Telas de dados**.
+  3. Deslize até uma tela e pressione o botão de ação. Selecione **Layout** e escolha o layout de um campo, ou **Adicionar nova** para adicionar uma tela.
+  4. Selecione o campo e depois escolha **Connect IQ** › **Walker**.
+  5. Para ver o Walker primeiro ao iniciar, escolha **Reordenar** e mova a tela para o topo.
+
+  <a name="install-phone-app"></a>
+  Em muitos relógios mais recentes, você também pode editar as telas de dados pelo celular, no app **Garmin Connect**, nas configurações de atividade do relógio. O que o app oferece depende do relógio, então os passos acima são o caminho garantido.
+
+  > **Dica:** estes passos vêm do manual do proprietário Garmin de cada relógio (*Personalizar as telas de dados*), verificado em dezembro de 2026. Os nomes dos menus podem mudar um pouco com as atualizações do relógio. Se tiver dificuldade, [fale comigo](#contact).
+
+faq:
+  - q: "Instalei o Walker, mas não encontro no relógio. Onde ele está?"
+    a: "O Walker é um **campo de dados**, não um app independente nem um mostrador: ele só aparece depois que você o adiciona a uma tela de dados de 1 campo dentro de uma atividade como **Caminhada**. Veja o [guia de instalação](#installation) acima."
+  - q: "Meu relógio está em km, mas o Walker mostra milhas (ou o contrário)."
+    a: |
+      - O mais fácil é abrir as configurações do Walker no app **Connect IQ Store** do celular e definir **Unidades** diretamente como **Quilômetros (km)** ou **Milhas (mi)**.
+      - Quando **Unidades** está em **Configuração do relógio** (padrão), o Walker usa as configurações separadas **Unidades de distância** e **Unidades de ritmo/velocidade** do relógio (no relógio, em **Configurações → Sistema → Unidades**), que valem mais que a configuração geral Métrico/Imperial do Garmin Connect. Confira se as duas estão em km ou as duas em milhas.
+  - q: "Como ativo o fundo preto?"
+    a: "Abra as configurações do Walker no app **Connect IQ Store** do celular e ative **Fundo preto** (modo escuro sempre), ou deixe desativado para seguir a configuração **Cor de fundo** de cada atividade no relógio."
+  - q: "Por que a atualização mais recente ainda não aparece?"
+    a: "A Garmin libera as atualizações do Connect IQ aos poucos, então uma nova versão pode levar algumas horas para aparecer. Abra o app Connect IQ Store, procure atualizações e sincronize o relógio."
+  - q: "Meu relógio não aparece como compatível."
+    a: |
+      - Primeiro confira a lista de [relógios compatíveis](#devices) abaixo. Se o seu relógio estiver lá, verifique se o software está atualizado (software desatualizado bloqueia instalações do Connect IQ). Se você tem um relógio recém-lançado que ainda não está na lista, [fale comigo](#contact).
+      - *Observação: relógios muito antigos limitados a 16 KB de memória para campos de dados (ex.: Forerunner 230/235/630/920XT, fēnix 3, o primeiro vívoactive, D2 Bravo) e modelos Instinct monocromáticos não são compatíveis. A última versão para aparelhos de 16 KB foi a v1.6.1.*
+  - q: "Você pode adicionar altitude, cadência ou navegação?"
+    a: "Sugestões são sempre bem-vindas, mas o Walker é focado de propósito em caminhadas do dia a dia, e não em trilhas técnicas ou corrida."
+  - q: "A tradução no meu idioma pode melhorar, ou meu idioma está faltando."
+    a: "Correções e melhorias de falantes nativos são muito bem-vindas: [fale comigo](#contact) ou abra um pull request no GitHub."
+  - q: "Acho que encontrei um bug."
+    a: "Confira no app Connect IQ se o Walker e o software do relógio estão atualizados e depois [fale comigo](#contact) ou abra uma [issue no GitHub](https://github.com/wwarby/walker/issues) com o modelo do relógio e o que aconteceu."
+  - q: "Posso contribuir com o Walker ou fazer um fork?"
+    a: "Pode! O Walker é de código aberto sob a licença MIT. Pull requests alinhados ao foco do Walker em caminhadas do dia a dia (e que mantenham a compatibilidade com todos os relógios) são bem-vindos. Se publicar um fork, mantenha o código aberto e evite chamá-lo de *Walker 2* ou *Walker Pro*."
+
+changelog:
+  "1.9.0": |
+    - Suporte a 30 novos relógios Garmin, incluindo fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 e 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 e S72, e Descent Mk3 e G2
+    - Nova configuração Unidades para escolher Configuração do relógio, Quilômetros (km) ou Milhas (mi) direto nas configurações do app
+    - Corrigido um travamento em relógios configurados em tailandês e melhoradas as traduções em tailandês
+    - Corrigido um possível travamento ao registrar uma volta
+    - Melhor tamanho de texto e margens no Forerunner 165 e em caminhadas de mais de 1 hora em relógios de alta resolução
+  "1.8.0": |
+    - Corrigidos possíveis travamentos ao mostrar passos, metas ou calorias
+    - Corrigidos possíveis travamentos ao salvar atividades
+    - Removido o suporte a modelos muito antigos para permitir novos recursos
+    - Melhoradas as traduções em indonésio
+  "1.7.1": |
+    - Corrigido um travamento ao pausar/retomar
+    - Corrigidos campos FIT ausentes
+  "1.7.0": |
+    - Suporte a novos aparelhos
+    - Evitado um travamento quando não é possível gravar os dados FIT
+    - Removido o suporte a aparelhos muito antigos
+  "1.6.1": |
+    - Corrigido um bug introduzido na 1.6.0
+  "1.6.0": |
+    - Suporte a novos aparelhos, traduções atualizadas
+  "1.5.1": |
+    - As unidades de velocidade/ritmo podem ser traduzidas, com a tradução em hebraico incluída
+  "1.5.0": |
+    - Suporte a D2 Mach 1, Forerunner 55, 255, 255S e 955
+    - Trabalho interno para congelar o código de aparelhos antigos com pouca memória, como o Forerunner 235, e permitir novos recursos nos mais novos
+    - Corrigido um bug antigo em que os passos ficavam malucos depois de "Retomar mais tarde"
+    - Corrigidas as traduções em húngaro e hebraico (obrigado, [flocsy](https://github.com/flocsy))
+    - Nomes em inglês em camelCase para os campos FIT personalizados
+  "1.4.0": |
+    - Suporte a novos aparelhos
+  "1.3.1": |
+    - Suporte a novos aparelhos, tradução em chinês atualizada (obrigado, [Chuanyi](https://github.com/Likenttt))
+  "1.3.0": |
+    - Suporte a Venu 2 e Venu 2S
+  "1.2.0": |
+    - Suporte a novos aparelhos
+  "1.1.2": |
+    - Tradução em polonês atualizada
+  "1.1.1": |
+    - Corrigida a redução do tamanho da fonte em caminhadas de mais de 1 hora
+  "1.1.0": |
+    - Configuração para fundo preto
+    - Otimização de memória
+  "1.0.8": |
+    - Corrigido um erro de cálculo com velocidade e milhas ao mesmo tempo
+  "1.0.7": |
+    - Porcentagem da bateria em preto quando a bateria está amarela (10–20%)
+  "1.0.6": |
+    - Adicionado "English" como idioma próprio além do idioma "padrão"
+  "1.0.5": |
+    - Removido "BETA" do nome do app
+  "1.0.4": |
+    - Removidos valores de captura de tela deixados por engano na versão
+  "1.0.3": |
+    - Fontes maiores no Forerunner 230, 235, 630 e 735XT
+  "1.0.2": |
+    - Corrigido um erro de cálculo com a velocidade selecionada
+  "1.0.1": |
+    - Adicionadas traduções em árabe, hebraico e tailandês
+  "1.0.0": |
+    - Campos FIT para a média de passos por km/milha/hora
+    - Ícone de coração menor quando as zonas de FC estão desativadas
+    - Mostra + ou − quando a FC está fora das zonas
+    - Otimização de memória
+    - Suporte a todos os demais idiomas aceitos pela Garmin
+  "0.6.3": |
+    - Corrigida a exibição de uma zona de FC errada
+    - Corrigido o cálculo da velocidade com milhas e velocidade ativada
+    - Corrigido o uso da unidade de distância no lugar da unidade de ritmo do relógio
+  "0.6.2": |
+    - Corrigido um rótulo duplicado nas configurações
+  "0.6.1": |
+    - Traduções em francês e russo corrigidas
+  "0.6.0": |
+    - Corrigidas configurações ausentes
+    - Configuração para mostrar velocidade em vez de ritmo
+    - Suporte a vários idiomas novos
+  "0.5.0": |
+    - Fontes maiores onde possível em todos os aparelhos
+    - Passos e calorias do dia mais escuros no fundo branco
+    - Suporte a novos modelos de relógio
+  "0.4.1": |
+    - Corrigida a posição do ícone da bateria em telas de 240×240
+  "0.4.0": |
+    - Zona de FC no ícone de coração (por configuração, desativada por padrão)
+    - Coração colorido conforme a zona de FC
+  "0.3.0": |
+    - Campo FIT para passos
+    - Suporte a "Retomar mais tarde" nas atividades
+    - Traduções para vários idiomas europeus
+    - Corrigido o zeramento dos passos da atividade ao "parar" (e não ao "redefinir")
+    - Otimização do uso de memória
+  "0.2.0": |
+    - Barra de progresso da meta de passos
+    - Virada da meia-noite mais estável para o contador de passos, esperamos
+    - Imagens otimizadas para melhor compressão
+    - Capturas de tela para a Garmin Store
+  "0.1.0": |
+    - Primeira versão alfa

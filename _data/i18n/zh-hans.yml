@@ -1,0 +1,416 @@
+# Simplified Chinese website text. Keys and %placeholders% match en.yml.
+title: "Walker · 免费的 Connect IQ Garmin 步行数据字段"
+description: "Walker 是一款免费开源的 Garmin 数据字段，专为日常步行打造。步数、距离、配速、心率和卡路里，一屏清晰呈现。"
+og_description: "步数、距离、配速、心率和卡路里，一屏清晰呈现。免费且开源。"
+og_image_alt: "Garmin 手表上的 Walker 数据字段，下方是两个人走在林间小路上"
+
+skip: "跳到正文"
+home_label: "Walker 首页"
+nav_label: "栏目"
+nav_features: "功能"
+nav_screens: "界面"
+nav_setup: "设置"
+nav_faq: "常见问题"
+nav_devices: "支持手表"
+nav_changelog: "更新日志"
+get_free: "免费获取"
+menu: "菜单"
+language: "语言"
+
+pill: "%version% 版已发布 · 查看新功能"
+hero_title_1: "每一步，"
+hero_title_2: "一眼看清。"
+hero_lede: "Walker 是一款免费的 Garmin 数据字段，专为日常步行打造。步数、距离、配速、心率和卡路里，一屏清晰呈现。"
+badge_alt: "可在 Garmin Connect IQ 获取"
+how_to: "如何设置"
+rating: '<strong>%rating%</strong>/5，共 %reviews% 条评价 <span aria-hidden="true">·</span> Connect IQ 下载量超过 %downloads%K'
+decimal: "."
+bga_alt: "入选 Best Garmin Apps"
+watch_aria: "Walker 数据字段，显示时间、平均配速、距离、当前配速、心率、计时器、步数、卡路里和电量"
+watch_pace: "配速"
+watch_timer: "计时器"
+
+stats_label: "Walker 概览"
+stat_free: "免费"
+stat_free_l: "无广告，无套路"
+stat_watches_l: "款 Garmin 手表"
+stat_langs_l: "种语言"
+stat_mit_l: "开源"
+
+feat_eyebrow: "一屏"
+feat_title: "步行所需，一应俱全。<br>多余的，一概没有。"
+feat_lede: "Walker 去掉了海拔、航向这类登山数据，把步行时真正会看的数字集中在一屏。"
+toggles_label: "试试 Walker 的设置"
+tg_bg: "背景"
+tg_bg_on: "白色"
+tg_bg_off: "黑色"
+tg_units: "单位"
+tg_units_on: "英里"
+tg_units_off: "公里"
+tg_zone: "心率区间"
+tg_zone_on: "开"
+tg_zone_off: "关"
+tg_demo: "演示"
+tg_demo_on: "暂停"
+tg_demo_off: "实时"
+explore:
+  - { t: "时间", d: "12 或 24 小时制，与手表一致。" }
+  - { t: "平均配速和距离", d: "平均配速或速度，以及本次步行的总距离，单位为公里或英里。" }
+  - { t: "当前配速或速度", d: "瞬时值，或按最近 5、10、30、60 秒平滑。" }
+  - { t: "心率", d: "瞬时值或移动平均，可在心形内显示彩色区间。" }
+  - { t: "活动计时器", d: "已经走了多久，显示在屏幕中央。" }
+  - { t: "步数目标进度", d: "离每日步数目标越近，进度条越满。" }
+  - { t: "步数：本次与全天", d: "上方是本次活动的步数，下方是全天总计。" }
+  - { t: "卡路里：本次与全天", d: "上方是本次活动的卡路里，下方是全天总计。" }
+  - { t: "电量", d: "剩余电量，图标颜色随电量下降而变化。" }
+card_watch_h: "跟随手表设置"
+card_watch_p: "单位、时间格式和背景色自动跟随手表设置。"
+card_way_h: "也可随心设置"
+card_way_p: "固定公里或英里、固定黑色背景、用速度代替配速，还能选择配速和心率的平滑程度。"
+card_connect_h: "保存到 Garmin Connect"
+card_connect_p: "总步数、每圈步数，以及每公里、每英里、每小时的平均步数，都会写入活动摘要。"
+card_langs_h: "支持 %count% 种语言"
+card_langs_p: "手表上的文字和设置已翻译成从阿拉伯语到越南语的多种语言。"
+
+band_alt: "两个人走在林间小路上"
+band_eyebrow: "为步行而生"
+band_title: "不为登顶。"
+band_text: "Walker 为日常步行而生：午饭后的散步、绕远一点的回家路、冲刺一万步。可在步行活动中使用，也可用于徒步、跑步机等任何活动。"
+
+pro_soon: "Walker Pro · 即将推出"
+pro_out: "Walker Pro · 现已推出"
+pro_title_1: "你的步行。"
+pro_title_2: "你的数据。"
+pro_lede: "Walker Pro 保留了你喜欢的 Walker 的一切，还能让你自选屏幕上的每个数字。从 100 多个字段和五种布局中选择，加上心率区间、目标圆环和实时步行图表，大约一分钟就能在浏览器里设计好。"
+pro_fact_fields: "个字段"
+pro_fact_layouts: "种布局"
+pro_fact_watches: "款 Garmin 手表"
+pro_fact_price: "一次买断，无需订阅"
+pro_peek: "抢先看看"
+pro_designer: "试试屏幕设计器"
+pro_get: "获取 Walker Pro · %price%"
+pro_free: "Walker 永远免费。想要更多时，选择 Walker Pro。"
+pro_watch_alt: "三块圆形 Garmin 手表上的 Walker Pro：边缘的目标圆环、显示 13 个数字的大屏布局，以及海拔图表"
+pro_fields_h: "100 多个字段"
+pro_fields_p: "配速、心率、步数、卡路里、爬升、坡度、区间时间等等。任何数字，任何位置。"
+pro_layouts_h: "更大屏幕，更多数字"
+pro_layouts_p: "五种布局，从 Walker 的经典屏幕到大屏手表上的 13 个数字。文字大小专为你的手表调整，总能放得下。"
+pro_browser_h: "在浏览器中设计"
+pro_browser_p: "不用再翻手表菜单。在实时预览中点一下数字，选择要显示的内容，再把一段短代码粘贴到手机上。"
+pro_extras_h: "条形、圆环和图表"
+pro_extras_p: "心率区间条、圆形屏幕边缘随目标进度填满的圆环，以及途中海拔或心率的图表。"
+pro_hills_h: "爬坡也不怕"
+pro_hills_p: "爬升、下降、垂直速度和坡度，适合上坡的日子。还有间歇步行，以及距离可能下雨还有几小时。"
+pro_price_h: "比一杯咖啡还便宜"
+pro_price_p: "%price% 一次买断，包含今后所有更新。无需订阅，无需账号，没有广告。"
+
+scr_eyebrow: "界面"
+scr_title: "每款 Garmin 都合身。"
+scr_lede: "圆屏或方屏，AMOLED 或 MIP，浅色或深色。布局针对每种屏幕尺寸调校。"
+gallery_label: "Walker 在 Garmin 手表上的截图"
+shot_alt: "%model% 上的 Walker（%mode%）"
+mode_dark: "深色模式"
+mode_light: "浅色模式"
+mode_speed_zone: "速度和心率区间"
+mode_mip_light: "MIP，浅色模式"
+
+setup_eyebrow: "设置"
+setup_title: "三步戴上手腕。"
+setup_lede: "Walker 是<strong>数据字段</strong>，不是应用或表盘。安装后，把它添加到步行等活动的单字段数据屏幕中。"
+step1_h: "安装"
+step1_p: '在手机上打开 Connect IQ Store 应用（或 <a href="%store%" target="_blank" rel="noopener">Walker 商店页面</a>），选择手表并点按<strong>安装</strong>。'
+step2_h: "同步"
+step2_p: "打开 Garmin Connect 应用并同步手表，Walker 就会传到手表上。"
+step3_h: "添加到步行"
+step3_p: "为步行活动添加一个<strong>单字段</strong>数据屏幕，并从 Connect IQ 字段中选择 <strong>Walker</strong>。"
+guide_h: "按你的手表分步设置"
+guide_p: "选择型号，查看要点按的具体菜单。"
+guide_pick: "你的手表"
+guide_prompt: "选择你的手表"
+guide_result: "以下是 %watch% 的设置步骤。"
+
+faq_eyebrow: "常见问题"
+faq_title: "问与答。"
+faq_lede: '没找到你的问题？<a href="#contact">联系我</a>。'
+
+dev_eyebrow: "支持的手表"
+dev_title: "我的手表支持吗？"
+dev_search_label: "搜索你的手表"
+dev_search_placeholder: "搜索，例如 fenix 7 或 Venu 3"
+dev_empty: '没有结果。请确认手表软件已是最新；如果是刚发布的新款，请<a href="#contact">联系我</a>。'
+dev_note: '数据字段内存只有 16 KB 的老款手表以及黑白屏 Instinct 不受支持。详情见<a href="#faq">常见问题</a>。'
+dev_show_all: "显示全部手表（%count%）"
+
+langs_label: "支持的语言"
+langs_pause: "暂停"
+langs_play: "播放"
+
+cl_eyebrow: "更新日志"
+cl_title: "新功能。"
+cl_latest: "最新"
+cl_earlier: "查看早期版本"
+
+cta_title: "出发吧。"
+cta_lede: "Walker 免费，并将永远免费。"
+help_h: "获取帮助"
+help_p: '如需帮助或反馈，请打开 <a href="%store%" target="_blank" rel="noopener">Walker 商店页面</a>，选择<strong>联系开发者</strong>。'
+bug_h: "报告问题或参与贡献"
+bug_p: '在 <a href="https://github.com/wwarby/walker/issues" target="_blank" rel="noopener">GitHub</a> 上提交 issue 或 pull request。非常欢迎母语者修正翻译。'
+coffee_h: "请我喝杯咖啡"
+coffee_p: '如果 Walker 对你有帮助，欢迎通过 <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a> 小额支持维护。完全自愿。'
+
+byline: '由 <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a> 设计和开发。'
+license: '基于 MIT 许可开源：<a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>。'
+credits_code: '代码和思路受 kpaumann 的 <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> 和 rgergely 的 <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> 启发。'
+credits_icons: '图标来自 <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>，火焰图标来自 <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>，均取自 <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>。'
+
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 和 7, epix (Gen 2), Enduro 和 Enduro 2, Forerunner 745, 945 LTE, 955 和 965, MARQ (第一代 和 Gen 2), D2 Mach 1, Descent G2, Mk2 和 Mk3, Instinct 3 AMOLED, quatix 6 和 7, tactix Delta 和 7
+  1. 在表盘上，按住左侧中间的 **MENU** 键。
+  2. 选择**活动和应用**，然后选择**步行**（或**徒步**）。
+  3. 选择**步行设置** › **数据页面**。
+  4. 选择要更改的页面，或选择**添加新页面**来添加页面。
+  5. 选择**布局**，然后选择单字段布局。
+  6. 选择**数据字段**，选择字段，然后选择**Connect IQ** › **Walker**。
+  7. 如果想在开始时先看到 Walker，请再次选择该页面，选择**重新排序**，将其移到最上面。
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus 和 Chronos, D2 Charlie 和 Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. 在表盘上，按住左侧中间的 **MENU** 键。
+  2. 选择**设置** › **活动和应用**，然后选择**步行**（或**徒步**）。
+  3. 选择**步行设置** › **数据页面**。
+  4. 选择要更改的页面，或选择**添加新页面**来添加页面。
+  5. 选择**布局**，然后选择单字段布局。
+  6. 选择字段（部分手表需先选择**数据字段**），然后选择**Connect IQ** › **Walker**。
+  7. 如果想在开始时先看到 Walker，请再次选择该页面，选择**重新排序**，将其移到最上面。
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 和 265
+  1. 在表盘上，按住左侧中间的 **UP** 键。
+  2. 选择**活动和应用**（Forerunner 55、245 和 245 Music 需先选择**设置**），然后选择**步行**。
+  3. 选择**步行设置** › **数据页面**。
+  4. 选择要更改的页面，或选择**添加新页面**来添加页面。
+  5. 选择**布局**，然后选择单字段布局。
+  6. 选择**数据字段**，选择字段，然后选择**Connect IQ** › **Walker**。
+  7. 如果想在开始时先看到 Walker，请再次选择该页面，选择**重新排序**，将其移到最上面。
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 和 935
+  1. 在表盘上，按右上方的 **START** 键，然后选择**步行**。
+  2. 按住左侧中间的 **UP** 键，然后选择**步行设置** › **数据页面**。
+  3. 选择要更改的页面，或选择**添加新页面**来添加页面。
+  4. 选择**布局**，然后选择单字段布局。
+  5. 选择字段（部分手表需先选择**数据字段**），然后选择**Connect IQ** › **Walker**。
+  6. 如果想在开始时先看到 Walker，请再次选择该页面，选择**重新排序**，将其移到最上面。
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 和 9, fēnix E, Enduro 3 和 4, Forerunner 70, 170, 570 和 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. 在表盘上，按右上方的按键。
+  2. 选择**活动**，然后选择**步行**（或**徒步**）。
+  3. 向下滚动并选择**步行设置** › **数据页面**。
+  4. 滚动到某个页面并选择编辑（铅笔）图标，或选择**添加新页面**来添加页面。
+  5. 选择**布局**，然后选择单字段布局。
+  6. 选择**数据字段**，选择字段，然后选择**Connect IQ** › **Walker**。
+  7. 如果想在开始时先看到 Walker，请选择**重新排序**，将该页面移到最上面。
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. 在表盘上向左滑动并选择**活动**（Approach S72 上为更多活动图标），然后选择**步行**。
+  2. 向下滚动并选择**步行设置** › **数据页面**。
+  3. 滚动到某个页面并向左滑动。选择**布局**并选择单字段布局，或选择**添加新页面**来添加页面。
+  4. 点击数据字段，选择**Connect IQ**，然后选择**Walker**。
+  5. 如果想在开始时先看到 Walker，请在页面上向左滑动，选择**重新排序**，将其移到最上面。
+
+  <a name="install-press-a"></a>
+  #### Venu 3 和 3S, vívoactive 5
+  1. 在表盘上，按右上方的 **A** 键，然后选择**步行**。
+  2. 选择菜单图标，然后选择**步行设置** › **数据页面**。
+  3. 选择一个页面，选择**布局**，然后选择单字段布局。
+  4. 选择**编辑数据字段**，点击字段，然后选择**Connect IQ** › **Walker**。
+  5. 如果该页面已关闭，请在**数据页面**列表中打开它的开关。
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 和 Venu Sq (所有版本), vívoactive 4, D2 Air 和 Air X10, Legacy Hero 和 Legacy Saga
+  1. 在表盘上，按住底部的 **B** 键。
+  2. 选择**设置** › **活动和应用** › **步行** › **步行设置** › **数据页面**。
+  3. 选择一个页面，选择**布局**，然后选择单字段布局。
+  4. 选择**编辑数据字段**，点击字段，然后选择**Connect IQ** › **Walker**。
+  5. 如果该页面已关闭，请在**数据页面**列表中打开它的开关。
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. 在表盘上，按按键打开活动列表，然后选择**步行**。
+  2. 选择**设置** › **数据页面**。
+  3. 选择**布局**，然后选择单字段布局。
+  4. 选择页面，选择**编辑数据字段**，点击字段，然后选择**Connect IQ** › **Walker**。
+  5. 如果该页面已关闭，请在**数据页面**列表中打开它的开关。
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. 在表盘上，按顶部按键，选择更多活动图标，然后选择**步行**。
+  2. 选择设置图标，然后选择**步行设置** › **数据页面**。
+  3. 选择一个页面，选择**布局**，然后选择单字段布局。
+  4. 选择**编辑数据字段**，点击字段，然后选择**Connect IQ** › **Walker**。
+  5. 如果该页面已关闭，请在**数据页面**列表中打开它的开关。
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. 在表盘上，选择菜单图标，然后选择**设置** › **应用和活动**。
+  2. 选择**步行**（或其他活动），然后选择其设置 › **数据字段**。
+  3. 选择一个页面，选择**布局**，然后选择单字段布局。
+  4. 选择**编辑数据字段**，点击字段，然后选择**Connect IQ** › **Walker**。
+  5. 如果该页面已关闭，请打开它的开关。
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. 在表盘上，按操作键，选择更多活动图标，然后选择**步行**。
+  2. 选择**设置** › **数据页面**。
+  3. 选择**布局**，然后选择单字段布局。
+  4. 选择页面，选择**编辑数据字段**，点击字段，然后选择**Connect IQ** › **Walker**。
+  5. 如果该页面已关闭，请打开它的开关。
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. 在表盘上，按操作键（右上方），选择更多活动图标，然后选择**步行**。
+  2. 选择设置图标，然后选择**步行设置** › **数据页面**。
+  3. 滑动到某个页面并按操作键。选择**布局**并选择单字段布局，或选择**添加新页面**来添加页面。
+  4. 选择字段，然后选择**Connect IQ** › **Walker**。
+  5. 如果想在开始时先看到 Walker，请选择**重新排序**，将该页面移到最上面。
+
+  <a name="install-phone-app"></a>
+  在许多较新的手表上，你也可以在手机上的 **Garmin Connect** 应用中，从手表的活动设置里编辑数据页面。应用提供的选项因手表而异，因此上面的步骤是最可靠的方法。
+
+  > **提示：** 这些步骤来自每款手表的 Garmin 用户手册（*自定义数据页面*），于 2026 年 12 月核对。菜单名称可能会随手表更新略有变化。如果遇到困难，请[联系我](#contact)。
+
+faq:
+  - q: "我装好了 Walker，但在手表上找不到。它在哪？"
+    a: "Walker 是**数据字段**，不是独立的应用或表盘。只有把它添加到**步行**等活动的单字段数据屏幕后才会出现。请参阅上方的[设置步骤](#installation)。"
+  - q: "手表设为公里，但 Walker 显示英里（或反过来）。"
+    a: |
+      - 最简单的方法是在手机上的 **Connect IQ Store** 应用中打开 Walker 设置，把**单位**直接设为**公里 (km)**或**英里 (mi)**。
+      - 当**单位**为**手表设置**（默认）时，Walker 会分别使用手表的**距离单位**和**配速/速度单位**（在手表的**设置 → 系统 → 单位**中），它们优先于 Garmin Connect 中的公制/英制总设置。请确保两者都是公里，或都是英里。
+  - q: "怎样开启黑色背景？"
+    a: "在手机上的 **Connect IQ Store** 应用中打开 Walker 设置，开启**黑色背景**（始终深色模式）；关闭时则沿用手表上各活动的**背景颜色**设置。"
+  - q: "为什么还看不到最新更新？"
+    a: "Garmin 会分批推送 Connect IQ 更新，新版本可能要几个小时后才出现。打开 Connect IQ Store 应用检查更新，然后同步手表。"
+  - q: "我的手表不在兼容列表里。"
+    a: |
+      - 请先查看下方的[支持手表](#devices)列表。如果你的手表在列表中，请确认手表软件已是最新（旧软件会阻止从 Connect IQ 安装）。如果是刚发布、还没列入的新表，请[联系我](#contact)。
+      - *注意：数据字段内存只有 16 KB 的老款手表（如 Forerunner 230/235/630/920XT、fēnix 3、初代 vívoactive、D2 Bravo）以及黑白屏 Instinct 不受支持。16 KB 设备的最后一个版本是 v1.6.1。*
+  - q: "能加入海拔、步频或导航吗？"
+    a: "欢迎提出建议，但 Walker 有意专注于日常步行，而不是专业徒步或跑步。"
+  - q: "我的语言翻译还能更好，或者没有我的语言。"
+    a: "非常欢迎母语者修正和改进：请[联系我](#contact)，或在 GitHub 上提交 pull request。"
+  - q: "我好像发现了一个问题。"
+    a: "请在 Connect IQ 应用中确认 Walker 和手表软件都是最新的，然后[联系我](#contact)，或附上手表型号和具体情况，在 GitHub 上[提交 issue](https://github.com/wwarby/walker/issues)。"
+  - q: "我可以为 Walker 做贡献或 fork 吗？"
+    a: "可以！Walker 基于 MIT 许可开源。欢迎符合 Walker 日常步行定位（并保持与所有支持手表兼容）的 pull request。如果发布 fork，请保持开源，也不要命名为 *Walker 2* 或 *Walker Pro*。"
+
+changelog:
+  "1.9.0": |
+    - 新增支持 30 款 Garmin 手表，包括 fēnix 9、fēnix 9 Pro、fēnix 8 Pro、Forerunner 70、170、570 和 970、Venu 4、Venu X1、vívoactive 6、Enduro 4、Instinct 3 AMOLED、MARQ (Gen 3)、D2 Mach 2、Approach S50 和 S72，以及 Descent Mk3 和 G2
+    - 新增单位设置，可在应用设置中直接选择手表设置、公里 (km) 或英里 (mi)
+    - 修复手表语言为泰语时的崩溃，并改进泰语翻译
+    - 修复保存一圈时可能出现的崩溃
+    - 改进 Forerunner 165 以及高分辨率手表上步行超过一小时时的文字大小和边距
+  "1.8.0": |
+    - 修复显示步数、目标或卡路里时可能出现的崩溃
+    - 修复保存活动时可能出现的崩溃
+    - 停止支持非常旧的型号，为新功能腾出空间
+    - 改进印尼语翻译
+  "1.7.1": |
+    - 修复暂停/继续时的崩溃
+    - 修复缺失的 FIT 字段
+  "1.7.0": |
+    - 支持新设备
+    - 无法写入 FIT 数据时防止崩溃
+    - 停止支持非常旧的设备
+  "1.6.1": |
+    - 修复 1.6.0 引入的问题
+  "1.6.0": |
+    - 支持新设备，更新翻译
+  "1.5.1": |
+    - 速度/配速单位可翻译，含希伯来语翻译
+  "1.5.0": |
+    - 支持 D2 Mach 1、Forerunner 55、255、255S 和 955
+    - 内部调整：冻结 Forerunner 235 等低内存旧设备的代码，为新设备的新功能铺路
+    - 修复“稍后继续”后步数错乱的老问题
+    - 改进匈牙利语和希伯来语翻译（感谢 [flocsy](https://github.com/flocsy)）
+    - 自定义 FIT 字段改用 camelCase 风格的英文名称
+  "1.4.0": |
+    - 支持新设备
+  "1.3.1": |
+    - 支持新设备，更新中文翻译（感谢 [Chuanyi](https://github.com/Likenttt)）
+  "1.3.0": |
+    - 支持 Venu 2 和 Venu 2S
+  "1.2.0": |
+    - 支持新设备
+  "1.1.2": |
+    - 更新波兰语翻译
+  "1.1.1": |
+    - 修复步行超过一小时后字体变小的问题
+  "1.1.0": |
+    - 黑色背景设置
+    - 内存优化
+  "1.0.8": |
+    - 修复以英里显示速度时的计算错误
+  "1.0.7": |
+    - 电量为黄色（10–20%）时，电量百分比文字改为黑色
+  "1.0.6": |
+    - 在默认语言之外单独添加“English”
+  "1.0.5": |
+    - 从应用名称中去掉“BETA”
+  "1.0.4": |
+    - 删除误留在发布版中的截图数值
+  "1.0.3": |
+    - Forerunner 230、235、630 和 735XT 上字体更大
+  "1.0.2": |
+    - 修复选择显示速度时的计算错误
+  "1.0.1": |
+    - 新增阿拉伯语、希伯来语和泰语翻译
+  "1.0.0": |
+    - 每公里/英里/小时平均步数 FIT 字段
+    - 关闭心率区间时心形图标更小
+    - 心率超出区间时显示 + 或 −
+    - 内存优化
+    - 支持 Garmin 支持的其余所有语言
+  "0.6.3": |
+    - 修复显示错误心率区间的问题
+    - 修复开启速度显示时英里速度计算错误的问题
+    - 修复忽略手表配速单位的问题（之前使用的是距离单位）
+  "0.6.2": |
+    - 修复设置中重复的标签
+  "0.6.1": |
+    - 修正法语和俄语翻译
+  "0.6.0": |
+    - 修复缺失的设置
+    - 新增用速度代替配速的设置
+    - 新增支持几种语言
+  "0.5.0": |
+    - 所有设备上尽可能使用更大字体
+    - 白色背景下每日步数和卡路里颜色更深
+    - 支持新的手表型号
+  "0.4.1": |
+    - 修复 240×240 屏幕上电池图标的位置
+  "0.4.0": |
+    - 心形图标中显示心率区间（在设置中开启，默认关闭）
+    - 心形图标颜色随心率区间变化
+  "0.3.0": |
+    - 步数 FIT 字段
+    - 活动支持“稍后继续”
+    - 翻译成多种欧洲语言
+    - 修复“停止”（而非“重置”）后活动步数被清零的问题
+    - 优化内存使用
+  "0.2.0": |
+    - 步数目标进度条
+    - 步数计数器跨午夜切换（希望）更可靠
+    - 图片针对压缩优化
+    - Garmin Store 截图
+  "0.1.0": |
+    - 首个 alpha 版本

@@ -1,0 +1,417 @@
+# Croatian website text. Keys and %placeholders% match en.yml.
+title: "Walker · Besplatno Garmin podatkovno polje za hodanje u Connect IQ"
+description: "Walker je besplatno Garmin podatkovno polje otvorenog koda, osmišljeno za svakodnevne šetnje. Koraci, udaljenost, tempo, puls i kalorije na jednom preglednom zaslonu."
+og_description: "Koraci, udaljenost, tempo, puls i kalorije na jednom preglednom zaslonu. Besplatno i otvorenog koda."
+og_image_alt: "Podatkovno polje Walker na Garmin satu iznad dvoje ljudi na šumskoj stazi"
+
+skip: "Prijeđi na sadržaj"
+home_label: "Walker početna"
+nav_label: "Odjeljci"
+nav_features: "Značajke"
+nav_screens: "Zasloni"
+nav_setup: "Postavljanje"
+nav_faq: "FAQ"
+nav_devices: "Satovi"
+nav_changelog: "Novosti"
+get_free: "Besplatno"
+menu: "Izbornik"
+language: "Jezik"
+
+pill: "Izašla je verzija %version% · što je novo"
+hero_title_1: "Svaki korak."
+hero_title_2: "Jedan pogled."
+hero_scale: 0.84
+hero_lede: "Walker je besplatno Garmin podatkovno polje osmišljeno za svakodnevne šetnje. Koraci, udaljenost, tempo, puls i kalorije na jednom preglednom zaslonu."
+badge_alt: "Dostupno na Garmin Connect IQ"
+how_to: "Kako postaviti"
+rating: '<strong>%rating%</strong>/5 iz %reviews% recenzija <span aria-hidden="true">·</span> više od %downloads% tis. preuzimanja na Connect IQ'
+decimal: ","
+bga_alt: "Predstavljeno na Best Garmin Apps"
+watch_aria: "Podatkovno polje Walker prikazuje vrijeme, prosječni tempo, udaljenost, trenutni tempo, puls, štopericu, korake, kalorije i bateriju"
+watch_pace: "TEMPO"
+watch_timer: "KRONO"
+
+stats_label: "Walker ukratko"
+stat_free: "Besplatno"
+stat_free_l: "Bez oglasa, bez kvake"
+stat_watches_l: "Garmin satova"
+stat_langs_l: "Jezika"
+stat_mit_l: "Otvoreni kod"
+
+feat_eyebrow: "Jedan zaslon"
+feat_title: "Sve što treba za šetnju.<br>Ništa više."
+feat_lede: "Walker izostavlja planinarske podatke poput nadmorske visine i smjera i na jednom zaslonu okuplja brojeve koje zaista gledate dok hodate."
+toggles_label: "Isprobajte Walkerove postavke"
+tg_bg: "Pozadina"
+tg_bg_on: "Bijela"
+tg_bg_off: "Crna"
+tg_units: "Jedinice"
+tg_units_on: "Milje"
+tg_units_off: "km"
+tg_zone: "Zona pulsa"
+tg_zone_on: "Uklj."
+tg_zone_off: "Isklj."
+tg_demo: "Demo"
+tg_demo_on: "Pauza"
+tg_demo_off: "Uživo"
+explore:
+  - { t: "Vrijeme", d: "12- ili 24-satni format, kako je postavljeno na satu." }
+  - { t: "Prosječni tempo i udaljenost", d: "Prosječni tempo ili brzina i ukupna udaljenost šetnje, u km ili miljama." }
+  - { t: "Trenutni tempo ili brzina", d: "Trenutni ili izglađen kroz zadnjih 5, 10, 30 ili 60 sekundi." }
+  - { t: "Puls", d: "Trenutni ili klizni prosjek, uz po želji obojenu zonu u srcu." }
+  - { t: "Štoperica aktivnosti", d: "Koliko ste dugo u pokretu, u sredini zaslona." }
+  - { t: "Napredak prema cilju koraka", d: "Traka koja se puni kako se približavate dnevnom cilju koraka." }
+  - { t: "Koraci: šetnja i dan", d: "Gore koraci aktivnosti, ispod ukupno za cijeli dan." }
+  - { t: "Kalorije: šetnja i dan", d: "Gore kalorije aktivnosti, ispod ukupno za cijeli dan." }
+  - { t: "Baterija", d: "Razina napunjenosti i ikona koja mijenja boju kako se baterija prazni." }
+card_watch_h: "Prati vaš sat"
+card_watch_p: "Jedinice, format vremena i boja pozadine automatski slijede postavke sata."
+card_way_h: "Ili po vašem"
+card_way_p: "Zadajte km ili milje, zadajte crnu pozadinu, prikažite brzinu umjesto tempa i odaberite koliko izgladiti tempo i puls."
+card_connect_h: "Sprema se u Garmin Connect"
+card_connect_p: "Ukupni koraci, koraci po krugu i prosječni koraci po km, milji i satu spremaju se u sažetak aktivnosti."
+card_langs_h: "Govori %count% jezika"
+card_langs_p: "Oznake i postavke na satu prevedene su, od arapskog do vijetnamskog."
+
+band_alt: "Dvoje ljudi hoda šumskom stazom"
+band_eyebrow: "Stvoren za hodanje"
+band_title: "Ne za vrhove."
+band_text: "Walker je za svakodnevne šetnje: krug nakon ručka, duži put kući, lov na deset tisuća koraka. Koristite ga u aktivnosti Hodanje, ali i u Planinarenju, na Traci ili gdje god želite."
+
+pro_soon: "Walker Pro · Uskoro"
+pro_out: "Walker Pro · Dostupno sada"
+pro_title_1: "Vaša šetnja."
+pro_title_2: "Vaši brojevi."
+pro_lede: "Walker Pro zadržava sve što volite kod Walkera i dopušta vam da sami odaberete svaki broj na zaslonu. Birajte između više od 100 polja i pet izgleda, dodajte zone otkucaja srca, prstenove ciljeva i grafikon šetnje uživo, i sve osmislite u pregledniku za otprilike minutu."
+pro_fact_fields: "polja"
+pro_fact_layouts: "izgleda"
+pro_fact_watches: "Garmin satova"
+pro_fact_price: "jednokratno, bez pretplate"
+pro_peek: "Zavirite unaprijed"
+pro_designer: "Isprobajte dizajner zaslona"
+pro_get: "Nabavite Walker Pro · %price%"
+pro_free: "Walker ostaje besplatan, zauvijek. Walker Pro je za kad želite više."
+pro_watch_alt: "Walker Pro na tri okrugla Garmin sata: prsten cilja uz rub, izgled za veliki zaslon s 13 brojeva i grafikon nadmorske visine"
+pro_fields_h: "Više od 100 polja"
+pro_fields_p: "Tempo, otkucaji srca, koraci, kalorije, uspon, nagib, vrijeme u zoni i još mnogo toga. Bilo koji broj, na bilo kojem mjestu."
+pro_layouts_h: "Veći zaslon, više brojeva"
+pro_layouts_p: "Pet izgleda, od klasičnog Walkerova zaslona do 13 brojeva na velikim satovima. Tekst je prilagođen baš vašem satu i uvijek stane."
+pro_browser_h: "Osmišljeno u pregledniku"
+pro_browser_p: "Bez zamornih izbornika na satu. Dodirnite broj u pregledu uživo, odaberite što će tamo stajati i zalijepite jedan kratki kôd u telefon."
+pro_extras_h: "Trake, prstenovi i grafikoni"
+pro_extras_p: "Trake zona otkucaja srca, prsten oko okruglih zaslona koji se puni prema vašem cilju i grafikon nadmorske visine ili otkucaja srca dok hodate."
+pro_hills_h: "Spreman za uspone"
+pro_hills_p: "Uspon, spust, okomita brzina i nagib za dane kad staza ide uzbrdo. Uz to intervalno hodanje i za koliko sati je kiša vjerojatna."
+pro_price_h: "Manje od kave"
+pro_price_p: "%price% jednokratno, uz sva buduća ažuriranja. Bez pretplate, bez računa, bez oglasa."
+
+scr_eyebrow: "Zasloni"
+scr_title: "Kao kod kuće na svakom Garminu."
+scr_lede: "Okrugli ili pravokutni, AMOLED ili MIP, svijetli ili tamni. Raspored je prilagođen svakoj veličini zaslona."
+gallery_label: "Snimke zaslona Walkera na Garmin satovima"
+shot_alt: "Walker na %model% (%mode%)"
+mode_dark: "Tamni način"
+mode_light: "Svijetli način"
+mode_speed_zone: "Brzina i zona pulsa"
+mode_mip_light: "MIP, svijetli način"
+
+setup_eyebrow: "Postavljanje"
+setup_title: "Na zapešću u tri koraka."
+setup_lede: "Walker je <strong>podatkovno polje</strong>, a ne aplikacija ni brojčanik. Nakon instalacije dodajete ga na zaslon s 1 podatkovnim poljem u aktivnosti poput Hodanja."
+step1_h: "Instalirajte"
+step1_p: 'Otvorite aplikaciju Connect IQ Store na telefonu (ili <a href="%store%" target="_blank" rel="noopener">Walkerovu stranicu u trgovini</a>), odaberite sat i dodirnite <strong>Instaliraj</strong>.'
+step2_h: "Sinkronizirajte"
+step2_p: "Otvorite aplikaciju Garmin Connect i sinkronizirajte sat kako bi se Walker pojavio na njemu."
+step3_h: "Dodajte u Hodanje"
+step3_p: "Aktivnosti Hodanje dodajte podatkovni zaslon s <strong>1 poljem</strong> i među Connect IQ poljima odaberite <strong>Walker</strong>."
+guide_h: "Korak po korak za vaš sat"
+guide_p: "Odaberite model za točne izbornike."
+guide_pick: "Vaš sat"
+guide_prompt: "Odaberite svoj sat"
+guide_result: "Ovo su koraci za %watch%."
+
+faq_eyebrow: "FAQ"
+faq_title: "Pitanja i odgovori."
+faq_lede: 'Nema vašeg pitanja? <a href="#contact">Javite mi se</a>.'
+
+dev_eyebrow: "Podržani satovi"
+dev_title: "Je li moj sat podržan?"
+dev_search_label: "Potražite svoj sat"
+dev_search_placeholder: "Traži, npr. fenix 7 ili Venu 3"
+dev_empty: 'Nema rezultata. Provjerite je li softver sata ažuran ili mi se <a href="#contact">javite</a> ako je model sasvim nov.'
+dev_note: 'Vrlo stari satovi sa samo 16 KB memorije za podatkovna polja i jednobojni modeli Instinct nisu podržani. Detalji su u <a href="#faq">FAQ-u</a>.'
+dev_show_all: "Prikaži sve satove (%count%)"
+
+langs_label: "Podržani jezici"
+langs_pause: "Pauza"
+langs_play: "Pokreni"
+
+cl_eyebrow: "Novosti"
+cl_title: "Što je novo."
+cl_latest: "Najnovija"
+cl_earlier: "Prikaži starije verzije"
+
+cta_title: "Vežite tenisice."
+cta_lede: "Walker je besplatan i uvijek će biti."
+help_h: "Pomoć"
+help_p: 'Za pomoć i povratne informacije otvorite <a href="%store%" target="_blank" rel="noopener">Walkerovu stranicu u trgovini</a> i odaberite <strong>Kontaktiraj razvojnog programera</strong>.'
+bug_h: "Prijavite grešku ili pomozite"
+bug_p: 'Otvorite issue ili pull request na <a href="https://github.com/wwarby/walker/issues" target="_blank" rel="noopener">GitHubu</a>. Ispravci prijevoda od izvornih govornika vrlo su dobrodošli.'
+coffee_h: "Častite me kavom"
+coffee_p: 'Ako vam je Walker koristan, mala podrška za održavanje dobrodošla je na <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>. Nikad nije obavezno.'
+
+byline: 'Osmislio i izradio <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+license: 'Otvoreni kod pod MIT licencom na <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
+credits_code: 'Kod i ideje nadahnuti projektima <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> autora kpaumann i <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> autora rgergely.'
+credits_icons: 'Ikone: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, ikona plamena: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, s <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 i 7, epix (Gen 2), Enduro i Enduro 2, Forerunner 745, 945 LTE, 955 i 965, MARQ (prva generacija i Gen 2), D2 Mach 1, Descent G2, Mk2 i Mk3, Instinct 3 AMOLED, quatix 6 i 7, tactix Delta i 7
+  1. Na brojčaniku držite **MENU**, srednji gumb s lijeve strane.
+  2. Odaberite **Aktivnosti i aplikacije**, zatim **Hodanje** (ili **Planinarenje**).
+  3. Odaberite **Postavke hodanja** › **Zasloni s podacima**.
+  4. Odaberite zaslon koji želite promijeniti ili **Dodaj novi** da biste dodali novi.
+  5. Odaberite **Izgled** i izgled s jednim poljem.
+  6. Odaberite **Podatkovna polja**, odaberite polje, zatim **Connect IQ** › **Walker**.
+  7. Da bi se Walker prikazivao prvi kad krenete, ponovno odaberite zaslon, odaberite **Promijeni redoslijed** i premjestite ga na vrh.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus i Chronos, D2 Charlie i Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Na brojčaniku držite **MENU**, srednji gumb s lijeve strane.
+  2. Odaberite **Postavke** › **Aktivnosti i aplikacije**, zatim **Hodanje** (ili **Planinarenje**).
+  3. Odaberite **Postavke hodanja** › **Zasloni s podacima**.
+  4. Odaberite zaslon koji želite promijeniti ili **Dodaj novi** da biste dodali novi.
+  5. Odaberite **Izgled** i izgled s jednim poljem.
+  6. Odaberite polje (na nekim satovima najprije **Podatkovna polja**), zatim **Connect IQ** › **Walker**.
+  7. Da bi se Walker prikazivao prvi kad krenete, ponovno odaberite zaslon, odaberite **Promijeni redoslijed** i premjestite ga na vrh.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 i 265
+  1. Na brojčaniku držite **UP**, srednji gumb s lijeve strane.
+  2. Odaberite **Aktivnosti i aplikacije** (na Forerunner 55, 245 i 245 Music najprije odaberite **Postavke**), zatim **Hodanje**.
+  3. Odaberite **Postavke hodanja** › **Zasloni s podacima**.
+  4. Odaberite zaslon koji želite promijeniti ili **Dodaj novi** da biste dodali novi.
+  5. Odaberite **Izgled** i izgled s jednim poljem.
+  6. Odaberite **Podatkovna polja**, odaberite polje, zatim **Connect IQ** › **Walker**.
+  7. Da bi se Walker prikazivao prvi kad krenete, ponovno odaberite zaslon, odaberite **Promijeni redoslijed** i premjestite ga na vrh.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 i 935
+  1. Na brojčaniku pritisnite **START**, gornji gumb s desne strane, i odaberite **Hodanje**.
+  2. Držite **UP**, srednji gumb s lijeve strane, i odaberite **Postavke hodanja** › **Zasloni s podacima**.
+  3. Odaberite zaslon koji želite promijeniti ili **Dodaj novi** da biste dodali novi.
+  4. Odaberite **Izgled** i izgled s jednim poljem.
+  5. Odaberite polje (na nekim satovima najprije **Podatkovna polja**), zatim **Connect IQ** › **Walker**.
+  6. Da bi se Walker prikazivao prvi kad krenete, ponovno odaberite zaslon, odaberite **Promijeni redoslijed** i premjestite ga na vrh.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 i 9, fēnix E, Enduro 3 i 4, Forerunner 70, 170, 570 i 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Na brojčaniku pritisnite gornji gumb s desne strane.
+  2. Odaberite **Aktivnosti**, zatim **Hodanje** (ili **Planinarenje**).
+  3. Pomaknite se prema dolje i odaberite **Postavke hodanja** › **Zasloni s podacima**.
+  4. Pomaknite se do zaslona i odaberite ikonu za uređivanje (olovka) ili **Dodaj novi** da biste dodali novi.
+  5. Odaberite **Izgled** i izgled s jednim poljem.
+  6. Odaberite **Podatkovna polja**, odaberite polje, zatim **Connect IQ** › **Walker**.
+  7. Da bi se Walker prikazivao prvi kad krenete, odaberite **Promijeni redoslijed** i premjestite zaslon na vrh.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Na brojčaniku povucite prstom ulijevo i odaberite **Aktivnosti** (na Approach S72 ikonu više aktivnosti), zatim **Hodanje**.
+  2. Pomaknite se prema dolje i odaberite **Postavke hodanja** › **Zasloni s podacima**.
+  3. Pomaknite se do zaslona i povucite ulijevo. Odaberite **Izgled** i izgled s jednim poljem ili **Dodaj novi** da biste dodali zaslon.
+  4. Dodirnite podatkovno polje, odaberite **Connect IQ**, zatim **Walker**.
+  5. Da bi se Walker prikazivao prvi kad krenete, povucite zaslon ulijevo, odaberite **Promijeni redoslijed** i premjestite ga na vrh.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 i 3S, vívoactive 5
+  1. Na brojčaniku pritisnite **A**, gornji gumb s desne strane, i odaberite **Hodanje**.
+  2. Odaberite ikonu izbornika, zatim **Postavke hodanja** › **Zasloni s podacima**.
+  3. Odaberite zaslon, odaberite **Izgled** i izgled s jednim poljem.
+  4. Odaberite **Uredi podatkovna polja**, dodirnite polje, zatim odaberite **Connect IQ** › **Walker**.
+  5. Ako je zaslon isključen, uključite njegov prekidač na popisu **Zasloni s podacima**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 i Venu Sq (sve verzije), vívoactive 4, D2 Air i Air X10, Legacy Hero i Legacy Saga
+  1. Na brojčaniku držite **B**, donji gumb.
+  2. Odaberite **Postavke** › **Aktivnosti i aplikacije** › **Hodanje** › **Postavke hodanja** › **Zasloni s podacima**.
+  3. Odaberite zaslon, odaberite **Izgled** i izgled s jednim poljem.
+  4. Odaberite **Uredi podatkovna polja**, dodirnite polje, zatim odaberite **Connect IQ** › **Walker**.
+  5. Ako je zaslon isključen, uključite njegov prekidač na popisu **Zasloni s podacima**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Na brojčaniku pritisnite gumb da biste otvorili aktivnosti i odaberite **Hodanje**.
+  2. Odaberite **Postavke** › **Zasloni s podacima**.
+  3. Odaberite **Izgled** i izgled s jednim poljem.
+  4. Odaberite zaslon, odaberite **Uredi podatkovna polja**, dodirnite polje, zatim odaberite **Connect IQ** › **Walker**.
+  5. Ako je zaslon isključen, uključite njegov prekidač na popisu **Zasloni s podacima**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Na brojčaniku pritisnite gornji gumb, odaberite ikonu više aktivnosti, zatim **Hodanje**.
+  2. Odaberite ikonu postavki, zatim **Postavke hodanja** › **Zasloni s podacima**.
+  3. Odaberite zaslon, odaberite **Izgled** i izgled s jednim poljem.
+  4. Odaberite **Uredi podatkovna polja**, dodirnite polje, zatim odaberite **Connect IQ** › **Walker**.
+  5. Ako je zaslon isključen, uključite njegov prekidač na popisu **Zasloni s podacima**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Na brojčaniku odaberite ikonu izbornika, zatim **Postavke** › **Aplikacije i aktivnosti**.
+  2. Odaberite **Hodanje** (ili drugu aktivnost), zatim njezine postavke › **Podatkovna polja**.
+  3. Odaberite zaslon, odaberite **Izgled** i izgled s jednim poljem.
+  4. Odaberite **Uredi podatkovna polja**, dodirnite polje, zatim odaberite **Connect IQ** › **Walker**.
+  5. Ako je zaslon isključen, uključite njegov prekidač.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Na brojčaniku pritisnite gumb za radnju, odaberite ikonu više aktivnosti, zatim **Hodanje**.
+  2. Odaberite **Postavke** › **Zasloni s podacima**.
+  3. Odaberite **Izgled** i izgled s jednim poljem.
+  4. Odaberite zaslon, odaberite **Uredi podatkovna polja**, dodirnite polje, zatim odaberite **Connect IQ** › **Walker**.
+  5. Ako je zaslon isključen, uključite njegov prekidač.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Na brojčaniku pritisnite gumb za radnju (gore desno), odaberite ikonu više aktivnosti, zatim **Hodanje**.
+  2. Odaberite ikonu postavki, zatim **Postavke hodanja** › **Zasloni s podacima**.
+  3. Povucite do zaslona i pritisnite gumb za radnju. Odaberite **Izgled** i izgled s jednim poljem ili **Dodaj novi** da biste dodali zaslon.
+  4. Odaberite polje, zatim **Connect IQ** › **Walker**.
+  5. Da bi se Walker prikazivao prvi kad krenete, odaberite **Promijeni redoslijed** i premjestite zaslon na vrh.
+
+  <a name="install-phone-app"></a>
+  Na mnogim novijim satovima zaslone s podacima možete urediti i na telefonu, u aplikaciji **Garmin Connect** pod postavkama aktivnosti sata. Ponuda aplikacije ovisi o satu, pa su gornji koraci siguran put.
+
+  > **Savjet:** ovi koraci potječu iz Garminova korisničkog priručnika za svaki sat (*Prilagođavanje zaslona s podacima*), provjereno u prosincu 2026. Nazivi izbornika mogu se malo promijeniti s ažuriranjima sata. Ako zapnete, [javite mi se](#contact).
+
+faq:
+  - q: "Instalirao sam Walker, ali ga ne mogu pronaći na satu. Gdje je?"
+    a: "Walker je **podatkovno polje**, a ne zasebna aplikacija ili brojčanik. Pojavljuje se tek kad ga dodate na podatkovni zaslon s 1 poljem u aktivnosti poput **Hodanja**. Pogledajte [upute za instalaciju](#installation) iznad."
+  - q: "Sat mi je postavljen na km, a Walker prikazuje milje (ili obrnuto)."
+    a: |
+      - Najlakše je otvoriti Walkerove postavke u aplikaciji **Connect IQ Store** na telefonu i postaviti **Jedinice** izravno na **Kilometri (km)** ili **Milje (mi)**.
+      - Kad su **Jedinice** postavljene na **Postavka sata** (zadano), Walker koristi zasebne postavke sata **Jedinice udaljenosti** i **Jedinice tempa/brzine** (na satu u **Postavke → Sustav → Jedinice**), koje imaju prednost pred općom postavkom metrički/imperijalni u Garmin Connectu. Provjerite jesu li obje na km ili obje na milje.
+  - q: "Kako uključiti crnu pozadinu?"
+    a: "Otvorite Walkerove postavke u aplikaciji **Connect IQ Store** na telefonu i uključite **Crna pozadina** (uvijek tamni način) ili je ostavite isključenom da vrijedi postavka **Boja pozadine** svake aktivnosti na satu."
+  - q: "Zašto se najnovije ažuriranje još ne prikazuje?"
+    a: "Garmin objavljuje Connect IQ ažuriranja postupno, pa se nova verzija može pojaviti tek za nekoliko sati. Otvorite aplikaciju Connect IQ Store, provjerite ažuriranja i sinkronizirajte sat."
+  - q: "Moj sat nije naveden kao kompatibilan."
+    a: |
+      - Najprije provjerite popis [podržanih satova](#devices) ispod. Ako je vaš sat ondje, provjerite je li softver ažuran (zastarjeli softver blokira instalacije s Connect IQ-a). Ako imate sasvim nov sat koji još nije na popisu, [javite mi se](#contact).
+      - *Napomena: vrlo stari satovi sa samo 16 KB memorije za podatkovna polja (npr. Forerunner 230/235/630/920XT, fēnix 3, prvi vívoactive, D2 Bravo) i jednobojni modeli Instinct nisu podržani. Zadnja verzija za uređaje od 16 KB bila je v1.6.1.*
+  - q: "Možete li dodati nadmorsku visinu, kadencu ili navigaciju?"
+    a: "Prijedlozi su uvijek dobrodošli, ali Walker je namjerno usmjeren na svakodnevne šetnje, a ne na zahtjevno planinarenje ili trčanje."
+  - q: "Prijevod na moj jezik mogao bi biti bolji ili moj jezik nedostaje."
+    a: "Ispravci i poboljšanja od izvornih govornika vrlo su dobrodošli: [javite mi se](#contact) ili otvorite pull request na GitHubu."
+  - q: "Mislim da sam pronašao grešku."
+    a: "U aplikaciji Connect IQ provjerite jesu li Walker i softver sata ažurni, a zatim mi se [javite](#contact) ili otvorite [issue na GitHubu](https://github.com/wwarby/walker/issues) s modelom sata i opisom što se dogodilo."
+  - q: "Mogu li pridonijeti Walkeru ili napraviti fork?"
+    a: "Da! Walker je otvorenog koda pod MIT licencom. Pull requestovi koji odgovaraju Walkerovoj usmjerenosti na svakodnevno hodanje (i čuvaju kompatibilnost sa svim podržanim satovima) dobrodošli su. Ako objavite fork, neka ostane otvorenog koda i nemojte ga nazvati *Walker 2* ili *Walker Pro*."
+
+changelog:
+  "1.9.0": |
+    - Podrška za 30 novih Garmin satova, među njima fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 i 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 i S72 te Descent Mk3 i G2
+    - Nova postavka Jedinice za izbor Postavka sata, Kilometri (km) ili Milje (mi) izravno u postavkama aplikacije
+    - Ispravljeno rušenje na satovima postavljenima na tajlandski i poboljšani tajlandski prijevodi
+    - Ispravljeno moguće rušenje pri spremanju kruga
+    - Bolja veličina teksta i margine na Forerunneru 165 te u šetnjama dužima od sat vremena na satovima visoke razlučivosti
+  "1.8.0": |
+    - Ispravljena moguća rušenja pri prikazu koraka, ciljeva ili kalorija
+    - Ispravljena moguća rušenja pri spremanju aktivnosti
+    - Ukinuta podrška za vrlo stare modele kako bi bilo mjesta za nove značajke
+    - Poboljšani indonezijski prijevodi
+  "1.7.1": |
+    - Ispravljeno rušenje pri pauziranju/nastavku
+    - Ispravljena nedostajuća FIT polja
+  "1.7.0": |
+    - Podrška za nove uređaje
+    - Sprječavanje rušenja kad se FIT podaci ne mogu zapisati
+    - Ukinuta podrška za vrlo stare uređaje
+  "1.6.1": |
+    - Ispravljena greška uvedena u 1.6.0
+  "1.6.0": |
+    - Podrška za nove uređaje, ažurirani prijevodi
+  "1.5.1": |
+    - Jedinice brzine/tempa mogu se prevoditi, uključujući hebrejski prijevod
+  "1.5.0": |
+    - Podrška za D2 Mach 1, Forerunner 55, 255, 255S i 955
+    - Interni rad kako bi se zamrznuo kod za starije uređaje s malo memorije poput Forerunnera 235 i omogućile nove značajke na novijima
+    - Ispravljena stara greška zbog koje su koraci ludovali nakon „Nastavi kasnije”
+    - Poboljšani mađarski i hebrejski prijevodi (hvala [flocsy](https://github.com/flocsy))
+    - Engleski nazivi u camelCase stilu za vlastita FIT polja
+  "1.4.0": |
+    - Podrška za nove uređaje
+  "1.3.1": |
+    - Podrška za nove uređaje, ažurirani kineski prijevod (hvala [Chuanyi](https://github.com/Likenttt))
+  "1.3.0": |
+    - Podrška za Venu 2 i Venu 2S
+  "1.2.0": |
+    - Podrška za nove uređaje
+  "1.1.2": |
+    - Ažurirani poljski prijevod
+  "1.1.1": |
+    - Ispravljeno smanjivanje fonta u šetnjama dužima od sat vremena
+  "1.1.0": |
+    - Postavka crne pozadine
+    - Optimizacija memorije
+  "1.0.8": |
+    - Ispravljena greška u izračunu pri prikazu brzine u miljama
+  "1.0.7": |
+    - Crni tekst postotka baterije kad je baterija žuta (10–20 %)
+  "1.0.6": |
+    - Dodan „English” kao zaseban jezik uz zadani
+  "1.0.5": |
+    - Uklonjeno „BETA” iz naziva aplikacije
+  "1.0.4": |
+    - Uklonjene vrijednosti za snimke zaslona slučajno ostavljene u izdanju
+  "1.0.3": |
+    - Veći fontovi na Forerunnerima 230, 235, 630 i 735XT
+  "1.0.2": |
+    - Ispravljena greška u izračunu kad je odabran prikaz brzine
+  "1.0.1": |
+    - Dodani arapski, hebrejski i tajlandski prijevodi
+  "1.0.0": |
+    - FIT polja s prosječnim koracima po km/milji/satu
+    - Manja ikona srca kad su zone pulsa isključene
+    - Prikaz + ili − kad je puls izvan zona
+    - Optimizacija memorije
+    - Podrška za sve preostale jezike koje Garmin podržava
+  "0.6.3": |
+    - Ispravljen prikaz pogrešne zone pulsa
+    - Ispravljen pogrešan izračun brzine u miljama kad je uključen prikaz brzine
+    - Ispravljeno zanemarivanje jedinice tempa sa sata (koristila se jedinica udaljenosti)
+  "0.6.2": |
+    - Ispravljena dvostruka oznaka u postavkama
+  "0.6.1": |
+    - Ispravljeni francuski i ruski prijevodi
+  "0.6.0": |
+    - Ispravljene nedostajuće postavke
+    - Postavka za prikaz brzine umjesto tempa
+    - Podrška za još nekoliko jezika
+  "0.5.0": |
+    - Veći fontovi gdje je moguće, na svim uređajima
+    - Tamniji dnevni koraci i kalorije na bijeloj pozadini
+    - Podrška za nove modele satova
+  "0.4.1": |
+    - Ispravljen položaj ikone baterije na zaslonima 240×240
+  "0.4.0": |
+    - Zona pulsa u ikoni srca (uključuje se u postavkama, zadano isključeno)
+    - Boja ikone srca prema zoni pulsa
+  "0.3.0": |
+    - FIT polje s koracima
+    - Podrška za „Nastavi kasnije” u aktivnostima
+    - Prijevodi na nekoliko europskih jezika
+    - Ispravljeno poništavanje koraka aktivnosti nakon „zaustavljanja” (umjesto „resetiranja”)
+    - Optimizacija potrošnje memorije
+  "0.2.0": |
+    - Traka napretka prema cilju koraka
+    - Nadamo se pouzdan prijelaz brojača koraka preko ponoći
+    - Slike optimizirane za kompresiju
+    - Snimke zaslona za Garmin Store
+  "0.1.0": |
+    - Prva alfa verzija

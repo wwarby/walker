@@ -92,13 +92,29 @@ strong { font-weight: 650; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font: 800 1.35rem/1 var(--display); text-decoration: none; letter-spacing: -0.02em; }
 .brand-mark { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: #000; box-shadow: inset 0 0 0 1.5px rgba(69,240,127,.5); }
 .brand-mark img { width: 24px; height: 24px; }
-.nav-links { display: flex; gap: 4px; margin-left: auto; }
+.nav-links { display: flex; gap: 4px; margin-inline-start: auto; }
 .nav-links a { padding: 8px 12px; border-radius: 999px; text-decoration: none; font-size: .95rem; font-weight: 500; color: var(--muted-d); transition: color .2s, background .2s; }
 .nav-links a:hover { color: var(--text-d); background: rgba(255,255,255,.06); }
 .nav-menu { display: none; }
+
+/* ───────── Language menus (same pattern as rainbow-yatzy.wwarby.com) ───────── */
+.lang { position: relative; display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; color: var(--muted-d); box-shadow: inset 0 0 0 1px var(--line-d); transition: color .2s, box-shadow .2s; }
+.lang:hover { color: var(--text-d); box-shadow: inset 0 0 0 1px rgba(226, 255, 236, .28); }
+.lang:focus-within { outline: 3px solid var(--lime); outline-offset: 2px; }
+.lang svg { flex: none; fill: none; stroke: currentColor; stroke-width: 1.5; }
+.lang select { appearance: none; -webkit-appearance: none; border: 0; background: transparent; color: inherit; font: 500 .92rem/1.2 var(--body); cursor: pointer; padding: 2px 4px 2px 0; outline: none; text-overflow: ellipsis; field-sizing: content; }
+.lang option { background: var(--ink-2); color: var(--text-d); }
+.lang--nav { padding: 5px 10px; }
+.lang--nav select { max-width: 9.5em; }
+.lang--footer { margin-top: 18px; }
 @media (max-width: 880px) {
   .nav-inner { gap: 12px; }
-  .nav-inner > .btn { margin-left: auto; }
+  .nav-inner > .btn { margin-inline-start: auto; }
+  .lang--nav { margin-inline-start: auto; }
+  .nav-inner > .lang--nav + .btn { margin-inline-start: 0; }
+  .lang--nav { min-width: 0; }
+  .lang--nav select { min-width: 0; }
+  .nav-inner > .btn, .nav-inner > .nav-menu, .nav-inner > .brand { flex: none; }
   .nav-links {
     display: none; position: absolute; top: 100%; left: 0; right: 0;
     flex-direction: column; gap: 2px; margin: 0; padding: 8px var(--gutter) 18px;
@@ -154,7 +170,7 @@ strong { font-weight: 650; }
 .pill-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 4px rgba(69,240,127,.2); }
 .hero-title {
   margin: 28px 0 0;
-  font-size: clamp(3.4rem, 8.6vw, 7.4rem); font-weight: 800; line-height: .9; letter-spacing: -0.045em;
+  font-size: calc(clamp(3.4rem, 8.6vw, 7.4rem) * var(--hero-scale, 1)); font-weight: 800; line-height: .9; letter-spacing: -0.045em;
 }
 .hl {
   background: linear-gradient(100deg, var(--lime) 10%, #b6ff6a 60%, var(--lime));
@@ -547,7 +563,7 @@ strong { font-weight: 650; }
 .pro-dot { position: relative; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--amber); }
 .pro-dot::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--amber); animation: pro-ping 2s ease-out infinite; }
 @keyframes pro-ping { from { transform: scale(1); opacity: .7; } to { transform: scale(3.2); opacity: 0; } }
-.pro h2 { font-size: clamp(2.6rem, 6vw, 5rem); }
+.pro h2 { font-size: calc(clamp(2.6rem, 6vw, 5rem) * var(--pro-scale, 1)); }
 .pro-hl { background: linear-gradient(100deg, var(--amber-2), var(--amber) 70%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .pro-facts { display: flex; flex-wrap: wrap; gap: 0; margin: 34px 0 0; padding: 0; list-style: none; }
 .pro-facts li { display: flex; flex-direction: column; gap: 4px; padding: 0 24px; border-left: 1px solid rgba(255, 255, 255, .12); }
@@ -659,6 +675,14 @@ strong { font-weight: 650; }
   .release { grid-template-columns: 1fr; gap: 10px; }
   .footer-grid { grid-template-columns: 1fr; }
 }
+@media (max-width: 480px) {
+  .lang--nav select { max-width: 5.2em; }
+  .nav-inner:has(.lang--nav) > .brand > span:last-child { display: none; }
+}
+@media (max-width: 360px) {
+  .lang--nav { padding-inline: 8px; }
+  .lang--nav select { max-width: 4.2em; }
+}
 @media (max-width: 560px) {
   body { font-size: 16px; }
   .section { padding: 72px 0; }
@@ -711,3 +735,44 @@ strong { font-weight: 650; }
 .rating strong { color: var(--text-d); font-weight: 700; }
 .rating-stars { color: var(--lime); margin-right: 2px; }
 .rating:hover { color: var(--text-d); }
+
+/* ───────── Right-to-left pages (Arabic, Hebrew) ─────────
+   Mirrors the rules above that use physical sides. LTR pages are untouched. */
+[dir="rtl"] .arrow { display: inline-block; transform: scaleX(-1); }
+[dir="rtl"] .nav-menu { margin-right: 0; margin-left: -8px; }
+[dir="rtl"] .stat { border-left: 0; border-right: 1.5px solid rgba(7,16,11,.16); }
+[dir="rtl"] .stat:first-child { border-right: 0; padding-left: 20px; padding-right: 0; }
+[dir="rtl"] .gallery figure:first-child { margin-left: 0; margin-right: auto; }
+[dir="rtl"] .gallery figure:last-child { margin-right: 0; margin-left: auto; }
+[dir="rtl"] .gallery figcaption strong { margin-right: 0; margin-left: 4px; }
+[dir="rtl"] .step:not(:last-child)::after { right: auto; left: -14px; transform: rotate(-135deg); }
+[dir="rtl"] .guide-body ol { padding-left: 0; padding-right: 1.3em; }
+[dir="rtl"] .guide-body blockquote { border-left: 0; border-right: 3px solid var(--lime); border-radius: 12px 0 0 12px; }
+[dir="rtl"] .guide-family ol { padding: 4px 0 8px; }
+[dir="rtl"] .guide-family ol > li { padding: 0 48px 0 0; }
+[dir="rtl"] .guide-family ol > li::before { left: auto; right: 0; }
+[dir="rtl"] .faq-a { padding: 0 0 24px 54px; }
+[dir="rtl"] .release-notes ul { padding-left: 0; padding-right: 1.1em; }
+[dir="rtl"] .rating-stars { margin-right: 0; margin-left: 2px; }
+[dir="rtl"] .langs { direction: ltr; }
+@media (max-width: 860px) {
+  [dir="rtl"] .step:not(:last-child)::after { left: auto; right: 50px; transform: rotate(135deg); }
+}
+@media (max-width: 560px) {
+  [dir="rtl"] .step:not(:last-child)::after { right: 37px; }
+  [dir="rtl"] .stat:nth-child(odd) { border-right: 0; padding-right: 0; }
+  [dir="rtl"] .faq-a { padding-left: 0; }
+  [dir="rtl"] .guide-family ol > li { padding-left: 0; padding-right: 42px; }
+}
+
+/* Scripts with tall marks (Thai, Vietnamese) need taller heading lines; cursive
+   and CJK scripts must not have their letters squeezed together. */
+:lang(th) :is(h1, h2), :lang(vi) :is(h1, h2) { line-height: 1.22; }
+:lang(th) .cta h2, :lang(vi) .cta h2 { line-height: 1.1; }
+:lang(ar) :is(h1, h2, .stat-n), :lang(th) :is(h1, h2), :lang(ja) :is(h1, h2), :lang(ko) :is(h1, h2), :lang(zh) :is(h1, h2) { letter-spacing: 0; }
+/* CJK: keep each hero line whole and give the glyphs room; Korean breaks between words. */
+:lang(ja) .hero-title, :lang(zh) .hero-title { word-break: keep-all; line-height: 1.08; }
+:lang(ko) { word-break: keep-all; }
+:lang(ko) .hero-title { line-height: 1.08; }
+:lang(ja) h2, :lang(zh) h2, :lang(ko) h2 { line-height: 1.18; }
+:lang(ja) .cta h2, :lang(zh) .cta h2, :lang(ko) .cta h2 { line-height: 1.05; }

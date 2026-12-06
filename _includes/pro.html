@@ -15,7 +15,7 @@
         <div class="pro-grid">
           <div class="pro-copy">
             <p class="pro-pill"><span class="pro-dot" aria-hidden="true"></span>{% if pro.released %}{{ t.pro_out | default: e.pro_out }}{% else %}{{ t.pro_soon | default: e.pro_soon }}{% endif %}</p>
-            <h2 id="pro-title">{{ t.pro_title_1 | default: e.pro_title_1 }}<br><span class="pro-hl">{{ t.pro_title_2 | default: e.pro_title_2 }}</span></h2>
+            <h2 id="pro-title"{% if t.pro_scale %} style="--pro-scale: {{ t.pro_scale }}"{% endif %}>{{ t.pro_title_1 | default: e.pro_title_1 }}<br><span class="pro-hl">{{ t.pro_title_2 | default: e.pro_title_2 }}</span></h2>
             <p class="lede">{{ t.pro_lede | default: e.pro_lede }}</p>
             <ul class="pro-facts">
               <li><strong>{{ pro.fields }}</strong><span>{{ t.pro_fact_fields | default: e.pro_fact_fields }}</span></li>

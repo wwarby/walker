@@ -1,4 +1,92 @@
-# English website text. %name% placeholders are filled in by the template; keep them as they are.
+# English website text. Every other _data/i18n/<code>.yml uses the same keys;
+# any key a translation leaves out falls back to the English here.
+# %name% placeholders are filled in by the template; keep them as they are.
+#
+# English only: the setup guide, FAQ and changelog come straight from README.md.
+# Translations carry their own copies in install_md, faq and changelog
+# (keyed by version). A release that has no translation yet shows in English.
+# install_md is the README Installation text from the install-watches marker to
+# the faq marker: same <a name> markers in the same order, one #### heading and
+# one numbered list per watch family, then the phone-app note and the Tip.
+
+title: "Walker · Free Garmin walking data field for Connect IQ"
+description: "Walker is a free, open-source Garmin data field built for casual walking. Steps, distance, pace, heart rate and calories on one clean, easy-to-read screen."
+og_description: "Steps, distance, pace, heart rate and calories on one clean, easy-to-read screen. Free and open source."
+og_image_alt: "The Walker data field on a Garmin watch, over two people walking along a forest path"
+
+skip: "Skip to content"
+home_label: "Walker home"
+nav_label: "Sections"
+nav_features: "Features"
+nav_screens: "Screens"
+nav_setup: "Setup"
+nav_faq: "FAQ"
+nav_devices: "Devices"
+nav_changelog: "Changelog"
+get_free: "Get it free"
+menu: "Menu"
+language: "Language"
+
+pill: "v%version% is out · see what's new"
+hero_title_1: "Every step."
+hero_title_2: "One glance."
+# hero_scale: optional, shrinks the desktop hero headline (e.g. 0.8) when a translation would wrap onto a third line.
+hero_lede: "Walker is a free Garmin data field made for casual walking. Steps, distance, pace, heart rate and calories on one clean, easy-to-read screen."
+badge_alt: "Available on Garmin Connect IQ"
+how_to: "How to set it up"
+rating: '<strong>%rating%</strong>/5 from %reviews% reviews <span aria-hidden="true">·</span> %downloads%K+ downloads on Connect IQ'
+decimal: "."
+bga_alt: "Featured on Best Garmin Apps"
+watch_aria: "The Walker data field showing time, average pace, distance, current pace, heart rate, timer, steps, calories and battery"
+watch_pace: "PACE"
+watch_timer: "TIMER"
+
+stats_label: "Walker at a glance"
+stat_free: "Free"
+stat_free_l: "No ads, no catch"
+stat_watches_l: "Garmin watches"
+stat_langs_l: "Languages"
+stat_mit_l: "Open source"
+
+feat_eyebrow: "One screen"
+feat_title: "Everything a walk needs.<br>Nothing it doesn't."
+feat_lede: "Walker leaves out hiking-heavy metrics like altitude and bearing, and puts the numbers you actually glance at on a single screen."
+toggles_label: "Try Walker's settings"
+tg_bg: "Background"
+tg_bg_on: "White"
+tg_bg_off: "Black"
+tg_units: "Units"
+tg_units_on: "Miles"
+tg_units_off: "Km"
+tg_zone: "HR zone"
+tg_zone_on: "On"
+tg_zone_off: "Off"
+tg_demo: "Demo"
+tg_demo_on: "Paused"
+tg_demo_off: "Live"
+explore:
+  - { t: "Time of day", d: "12 or 24-hour, to match your watch." }
+  - { t: "Average pace &amp; distance", d: "Average pace or speed and total distance for the walk, in km or miles." }
+  - { t: "Current pace or speed", d: "Instant, or smoothed over a rolling 5, 10, 30 or 60 seconds." }
+  - { t: "Heart rate", d: "Instant or rolling average, with an optional colour-coded zone inside the heart." }
+  - { t: "Activity timer", d: "How long you've been out, front and centre." }
+  - { t: "Step goal progress", d: "A bar that fills as you close in on your daily step goal." }
+  - { t: "Steps, this walk &amp; today", d: "Steps for the activity on top, your daily total underneath." }
+  - { t: "Calories, this walk &amp; today", d: "Activity calories on top, your daily total underneath." }
+  - { t: "Battery", d: "Charge level, with an icon that changes colour as it runs down." }
+card_watch_h: "Follows your watch"
+card_watch_p: "Units, clock format and background colour all follow your watch's own settings automatically."
+card_way_h: "Or set it your way"
+card_way_p: "Force km or miles, force a black background, show speed instead of pace, and choose how much to smooth pace and heart rate."
+card_connect_h: "Saved to Garmin Connect"
+card_connect_p: "Total steps, lap steps and average steps per km, mile and hour are recorded into your activity summary."
+card_langs_h: "Speaks %count% languages"
+card_langs_p: "On-watch labels and settings are translated, from Arabic to Vietnamese."
+
+band_alt: "Two people walking along a forest path"
+band_eyebrow: "Built for the walk"
+band_title: "Not the summit."
+band_text: "Walker is focused on everyday walking: the stroll after dinner, the long way round, the hunt for ten thousand steps. Use it in your Walk activity, or Hike, Treadmill and anything else you like."
 
 # Walker Pro teaser (_includes/pro.html, facts in _data/pro.yml). %price% is filled in from _data/pro.yml.
 pro_soon: "Walker Pro · Coming soon"
@@ -27,3 +115,63 @@ pro_hills_h: "Ready for the hills"
 pro_hills_p: "Ascent, descent, vertical speed and grade for the days the path goes up. Plus interval walking, and how many hours until rain is likely."
 pro_price_h: "Less than a coffee"
 pro_price_p: "%price% once, with every future update included. No subscription, no account, no ads."
+
+scr_eyebrow: "Screens"
+scr_title: "At home on any Garmin."
+scr_lede: "Round or rectangular, AMOLED or MIP, light or dark. Layouts are tuned for each screen size."
+gallery_label: "Screenshots of Walker on Garmin watches"
+shot_alt: "Walker on %model% (%mode%)"
+mode_dark: "Dark mode"
+mode_light: "Light mode"
+mode_speed_zone: "Speed &amp; HR zone"
+mode_mip_light: "MIP light mode"
+
+setup_eyebrow: "Setup"
+setup_title: "On your wrist in three steps."
+setup_lede: "Walker is a <strong>data field</strong>, not an app or a watch face. Once installed, you add it to a 1-field data screen inside an activity like Walk."
+step1_h: "Install"
+step1_p: 'Open the Connect IQ Store app on your phone (or the <a href="%store%" target="_blank" rel="noopener">Walker store page</a>), pick your watch and tap <strong>Install</strong>.'
+step2_h: "Sync"
+step2_p: "Open the Garmin Connect app and sync your watch so Walker lands on it."
+step3_h: "Add it to Walk"
+step3_p: "Give your Walk activity a <strong>1-field</strong> data screen and choose <strong>Walker</strong> from Connect IQ fields."
+guide_h: "Step-by-step for your watch"
+guide_p: "Pick your model for the exact menus to tap through."
+guide_pick: "Your watch"
+guide_prompt: "Choose your watch"
+guide_result: "These are the steps for your %watch%."
+
+faq_eyebrow: "FAQ"
+faq_title: "Questions, answered."
+faq_lede: 'Can''t see your question? <a href="#contact">Get in touch</a>.'
+
+dev_eyebrow: "Supported devices"
+dev_title: "Is my watch supported?"
+dev_search_label: "Search for your watch"
+dev_search_placeholder: "Search, e.g. fenix 7 or Venu 3"
+dev_empty: 'No match. Check your watch''s firmware is up to date, or <a href="#contact">get in touch</a> if it''s a newly released model.'
+dev_note: 'Very old watches limited to 16KB of data field memory and monochrome Instinct models aren''t supported. See the <a href="#faq">FAQ</a> for details.'
+dev_show_all: "Show all %count% watches"
+
+langs_label: "Supported languages"
+langs_pause: "Pause"
+langs_play: "Play"
+
+cl_eyebrow: "Changelog"
+cl_title: "What's new."
+cl_latest: "Latest"
+cl_earlier: "Show earlier releases"
+
+cta_title: "Lace up."
+cta_lede: "Walker is free, and always will be."
+help_h: "Get help"
+help_p: 'For support and feedback, open the <a href="%store%" target="_blank" rel="noopener">Walker store page</a> and choose <strong>Contact Developer</strong>.'
+bug_h: "Report a bug or contribute"
+bug_p: 'Open an issue or a pull request on <a href="https://github.com/wwarby/walker/issues" target="_blank" rel="noopener">GitHub</a>. Translation fixes from native speakers are very welcome.'
+coffee_h: "Buy me a coffee"
+coffee_p: 'If Walker is useful to you, small donations towards upkeep are appreciated at <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>. Never required.'
+
+byline: 'Designed and built by <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+license: 'Open source under the MIT license at <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
+credits_code: 'Code and ideas inspired by <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> by kpaumann and <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> by rgergely.'
+credits_icons: 'Icons by <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> and flame icon by <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, from <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'

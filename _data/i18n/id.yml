@@ -1,0 +1,417 @@
+# Indonesian website text. Keys and %placeholders% match en.yml.
+title: "Walker · Bidang data Garmin gratis untuk jalan kaki di Connect IQ"
+description: "Walker adalah bidang data Garmin gratis dan sumber terbuka, dibuat untuk jalan kaki sehari-hari. Langkah, jarak, pace, detak jantung, dan kalori dalam satu layar yang jelas."
+og_description: "Langkah, jarak, pace, detak jantung, dan kalori dalam satu layar yang jelas. Gratis dan sumber terbuka."
+og_image_alt: "Bidang data Walker di jam Garmin, di atas dua orang yang berjalan di jalur hutan"
+
+skip: "Langsung ke konten"
+home_label: "Beranda Walker"
+nav_label: "Bagian"
+nav_features: "Fitur"
+nav_screens: "Layar"
+nav_setup: "Pemasangan"
+nav_faq: "FAQ"
+nav_devices: "Jam"
+nav_changelog: "Pembaruan"
+get_free: "Gratis"
+menu: "Menu"
+language: "Bahasa"
+
+pill: "Versi %version% sudah rilis · lihat yang baru"
+hero_title_1: "Setiap langkah."
+hero_title_2: "Sekali lihat."
+hero_scale: 0.76
+hero_lede: "Walker adalah bidang data Garmin gratis yang dibuat untuk jalan kaki sehari-hari. Langkah, jarak, pace, detak jantung, dan kalori dalam satu layar yang jelas."
+badge_alt: "Tersedia di Garmin Connect IQ"
+how_to: "Cara memasang"
+rating: '<strong>%rating%</strong>/5 dari %reviews% ulasan <span aria-hidden="true">·</span> lebih dari %downloads% ribu unduhan di Connect IQ'
+decimal: ","
+bga_alt: "Ditampilkan di Best Garmin Apps"
+watch_aria: "Bidang data Walker menampilkan waktu, pace rata-rata, jarak, pace saat ini, detak jantung, timer, langkah, kalori, dan baterai"
+watch_pace: "PACE"
+watch_timer: "WAKTU"
+
+stats_label: "Walker sekilas"
+stat_free: "Gratis"
+stat_free_l: "Tanpa iklan, tanpa jebakan"
+stat_watches_l: "Jam Garmin"
+stat_langs_l: "Bahasa"
+stat_mit_l: "Sumber terbuka"
+
+feat_eyebrow: "Satu layar"
+feat_title: "Semua yang dibutuhkan untuk berjalan.<br>Tak lebih."
+feat_lede: "Walker melewatkan data gunung seperti ketinggian dan arah, lalu menaruh angka yang benar-benar Anda lihat saat berjalan dalam satu layar."
+toggles_label: "Coba pengaturan Walker"
+tg_bg: "Latar"
+tg_bg_on: "Putih"
+tg_bg_off: "Hitam"
+tg_units: "Satuan"
+tg_units_on: "Mil"
+tg_units_off: "km"
+tg_zone: "Zona detak"
+tg_zone_on: "Aktif"
+tg_zone_off: "Mati"
+tg_demo: "Demo"
+tg_demo_on: "Jeda"
+tg_demo_off: "Langsung"
+explore:
+  - { t: "Waktu", d: "Format 12 atau 24 jam, sesuai jam Anda." }
+  - { t: "Pace rata-rata dan jarak", d: "Pace atau kecepatan rata-rata dan total jarak jalan, dalam km atau mil." }
+  - { t: "Pace atau kecepatan saat ini", d: "Seketika atau dihaluskan selama 5, 10, 30, atau 60 detik terakhir." }
+  - { t: "Detak jantung", d: "Seketika atau rata-rata bergerak, dengan zona berwarna opsional di dalam hati." }
+  - { t: "Timer aktivitas", d: "Berapa lama Anda sudah berjalan, di tengah layar." }
+  - { t: "Kemajuan target langkah", d: "Bilah yang terisi saat Anda mendekati target langkah harian." }
+  - { t: "Langkah: jalan dan hari", d: "Langkah aktivitas di atas, total sehari di bawahnya." }
+  - { t: "Kalori: jalan dan hari", d: "Kalori aktivitas di atas, total sehari di bawahnya." }
+  - { t: "Baterai", d: "Tingkat daya dan ikon yang berubah warna saat baterai menipis." }
+card_watch_h: "Mengikuti jam Anda"
+card_watch_p: "Satuan, format waktu, dan warna latar otomatis mengikuti pengaturan jam."
+card_way_h: "Atau sesuai keinginan"
+card_way_p: "Paksa km atau mil, paksa latar hitam, tampilkan kecepatan alih-alih pace, dan pilih seberapa halus pace dan detak jantung."
+card_connect_h: "Tersimpan ke Garmin Connect"
+card_connect_p: "Total langkah, langkah per lap, dan rata-rata langkah per km, mil, dan jam masuk ke ringkasan aktivitas."
+card_langs_h: "Berbicara %count% bahasa"
+card_langs_p: "Label dan pengaturan di jam sudah diterjemahkan, dari Arab sampai Vietnam."
+
+band_alt: "Dua orang berjalan di jalur hutan"
+band_eyebrow: "Dibuat untuk berjalan"
+band_title: "Bukan untuk puncak."
+band_text: "Walker untuk jalan kaki sehari-hari: keliling setelah makan siang, jalan pulang yang lebih jauh, berburu sepuluh ribu langkah. Gunakan di aktivitas Jalan Kaki, juga di Hiking, Treadmill, atau di mana saja."
+
+pro_soon: "Walker Pro · Segera hadir"
+pro_out: "Walker Pro · Sudah tersedia"
+pro_title_1: "Jalanmu."
+pro_title_2: "Angkamu."
+pro_lede: "Walker Pro mempertahankan semua yang kamu suka dari Walker dan membiarkanmu memilih setiap angka di layar. Pilih dari lebih dari 100 bidang dan lima tata letak, tambahkan zona detak jantung, cincin target, dan grafik langsung perjalananmu, lalu rancang semuanya di browser dalam sekitar satu menit."
+pro_fact_fields: "bidang"
+pro_fact_layouts: "tata letak"
+pro_fact_watches: "jam Garmin"
+pro_fact_price: "sekali bayar, tanpa langganan"
+pro_peek: "Intip sekarang"
+pro_designer: "Coba perancang layar"
+pro_get: "Dapatkan Walker Pro · %price%"
+pro_free: "Walker tetap gratis, selamanya. Walker Pro untuk saat kamu ingin lebih."
+pro_watch_alt: "Walker Pro di tiga jam Garmin bundar: cincin target di tepi, tata letak layar besar dengan 13 angka, dan grafik ketinggian"
+pro_fields_h: "Lebih dari 100 bidang"
+pro_fields_p: "Kecepatan, detak jantung, langkah, kalori, pendakian, kemiringan, waktu di zona, dan banyak lagi. Angka apa pun, di posisi mana pun."
+pro_layouts_h: "Layar lebih besar, angka lebih banyak"
+pro_layouts_p: "Lima tata letak, dari layar klasik Walker hingga 13 angka di jam besar. Ukuran teks disesuaikan dengan jammu dan selalu muat."
+pro_browser_h: "Dirancang di browser"
+pro_browser_p: "Tanpa menu jam yang ribet. Ketuk angka di pratinjau langsung, pilih isinya, lalu tempel satu kode pendek di ponsel."
+pro_extras_h: "Bilah, cincin, dan grafik"
+pro_extras_p: "Bilah zona detak jantung, cincin di sekeliling layar bundar yang terisi menuju targetmu, dan grafik ketinggian atau detak jantung selama berjalan."
+pro_hills_h: "Siap untuk tanjakan"
+pro_hills_p: "Pendakian, penurunan, kecepatan vertikal, dan kemiringan untuk hari-hari saat jalannya menanjak. Plus jalan interval, dan berapa jam lagi kemungkinan hujan."
+pro_price_h: "Lebih murah dari kopi"
+pro_price_p: "%price% sekali bayar, semua pembaruan mendatang sudah termasuk. Tanpa langganan, tanpa akun, tanpa iklan."
+
+scr_eyebrow: "Layar"
+scr_title: "Pas di setiap Garmin."
+scr_lede: "Bulat atau persegi, AMOLED atau MIP, terang atau gelap. Tata letaknya disesuaikan untuk setiap ukuran layar."
+gallery_label: "Tangkapan layar Walker di jam Garmin"
+shot_alt: "Walker di %model% (%mode%)"
+mode_dark: "Mode gelap"
+mode_light: "Mode terang"
+mode_speed_zone: "Kecepatan dan zona detak"
+mode_mip_light: "MIP, mode terang"
+
+setup_eyebrow: "Pemasangan"
+setup_title: "Di pergelangan dalam tiga langkah."
+setup_lede: "Walker adalah <strong>bidang data</strong>, bukan aplikasi atau tampilan jam. Setelah dipasang, tambahkan ke layar data 1 bidang di aktivitas seperti Jalan Kaki."
+step1_h: "Pasang"
+step1_p: 'Buka aplikasi Connect IQ Store di ponsel (atau <a href="%store%" target="_blank" rel="noopener">halaman Walker di toko</a>), pilih jam Anda, lalu ketuk <strong>Pasang</strong>.'
+step2_h: "Sinkronkan"
+step2_p: "Buka aplikasi Garmin Connect dan sinkronkan jam agar Walker masuk ke jam."
+step3_h: "Tambahkan ke Jalan Kaki"
+step3_p: "Tambahkan layar data <strong>1 bidang</strong> ke aktivitas Jalan Kaki dan pilih <strong>Walker</strong> dari bidang Connect IQ."
+guide_h: "Langkah demi langkah untuk jam Anda"
+guide_p: "Pilih model untuk melihat menu persisnya."
+guide_pick: "Jam Anda"
+guide_prompt: "Pilih jam Anda"
+guide_result: "Ini langkah-langkah untuk %watch% Anda."
+
+faq_eyebrow: "FAQ"
+faq_title: "Tanya jawab."
+faq_lede: 'Pertanyaan Anda tidak ada? <a href="#contact">Hubungi saya</a>.'
+
+dev_eyebrow: "Jam yang didukung"
+dev_title: "Apakah jam saya didukung?"
+dev_search_label: "Cari jam Anda"
+dev_search_placeholder: "Cari, mis. fenix 7 atau Venu 3"
+dev_empty: 'Tidak ada hasil. Pastikan perangkat lunak jam sudah terbaru, atau <a href="#contact">hubungi saya</a> jika modelnya baru sekali.'
+dev_note: 'Jam yang sangat lama dengan memori bidang data hanya 16 KB dan model Instinct monokrom tidak didukung. Detail ada di <a href="#faq">FAQ</a>.'
+dev_show_all: "Tampilkan semua jam (%count%)"
+
+langs_label: "Bahasa yang didukung"
+langs_pause: "Jeda"
+langs_play: "Putar"
+
+cl_eyebrow: "Pembaruan"
+cl_title: "Yang baru."
+cl_latest: "Terbaru"
+cl_earlier: "Tampilkan versi sebelumnya"
+
+cta_title: "Ikat tali sepatu."
+cta_lede: "Walker gratis dan akan selalu gratis."
+help_h: "Bantuan"
+help_p: 'Untuk bantuan dan masukan, buka <a href="%store%" target="_blank" rel="noopener">halaman Walker di toko</a> dan pilih <strong>Hubungi Pengembang</strong>.'
+bug_h: "Laporkan bug atau bantu"
+bug_p: 'Buka issue atau pull request di <a href="https://github.com/wwarby/walker/issues" target="_blank" rel="noopener">GitHub</a>. Perbaikan terjemahan dari penutur asli sangat diterima.'
+coffee_h: "Traktir saya kopi"
+coffee_p: 'Jika Walker bermanfaat, dukungan kecil untuk pemeliharaan sangat dihargai di <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>. Tidak pernah wajib.'
+
+byline: 'Dirancang dan dibuat oleh <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+license: 'Sumber terbuka dengan lisensi MIT di <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
+credits_code: 'Kode dan ide terinspirasi oleh <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> karya kpaumann dan <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> karya rgergely.'
+credits_icons: 'Ikon oleh <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, ikon api oleh <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, dari <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+
+install_md: |
+  <a name="install-menu"></a>
+  #### fēnix 6 dan 7, epix (Gen 2), Enduro dan Enduro 2, Forerunner 745, 945 LTE, 955 dan 965, MARQ (generasi pertama dan Gen 2), D2 Mach 1, Descent G2, Mk2 dan Mk3, Instinct 3 AMOLED, quatix 6 dan 7, tactix Delta dan 7
+  1. Dari tampilan jam, tahan **MENU**, tombol tengah di kiri.
+  2. Pilih **Aktivitas & Aplikasi**, lalu **Jalan Kaki** (atau **Hiking**).
+  3. Pilih **Pengaturan Jalan Kaki** › **Layar Data**.
+  4. Pilih layar yang ingin diubah, atau **Tambah Baru** untuk menambahkan layar.
+  5. Pilih **Tata Letak** lalu pilih tata letak dengan satu bidang.
+  6. Pilih **Bidang Data**, pilih bidangnya, lalu pilih **Connect IQ** › **Walker**.
+  7. Agar Walker tampil pertama saat mulai, pilih layar itu lagi, pilih **Urutkan Ulang**, lalu pindahkan ke paling atas.
+
+  <a name="install-menu-settings"></a>
+  #### fēnix 5, 5 Plus dan Chronos, D2 Charlie dan Delta, Descent Mk1, Forerunner 945, quatix 5, tactix Charlie
+  1. Dari tampilan jam, tahan **MENU**, tombol tengah di kiri.
+  2. Pilih **Pengaturan** › **Aktivitas & Aplikasi**, lalu **Jalan Kaki** (atau **Hiking**).
+  3. Pilih **Pengaturan Jalan Kaki** › **Layar Data**.
+  4. Pilih layar yang ingin diubah, atau **Tambah Baru** untuk menambahkan layar.
+  5. Pilih **Tata Letak** lalu pilih tata letak dengan satu bidang.
+  6. Pilih bidangnya (di beberapa jam, **Bidang Data** dulu), lalu pilih **Connect IQ** › **Walker**.
+  7. Agar Walker tampil pertama saat mulai, pilih layar itu lagi, pilih **Urutkan Ulang**, lalu pindahkan ke paling atas.
+
+  <a name="install-up"></a>
+  #### Forerunner 55, 165, 245, 255 dan 265
+  1. Dari tampilan jam, tahan **UP**, tombol tengah di kiri.
+  2. Pilih **Aktivitas & Aplikasi** (di Forerunner 55, 245 dan 245 Music, pilih **Pengaturan** dulu), lalu **Jalan Kaki**.
+  3. Pilih **Pengaturan Jalan Kaki** › **Layar Data**.
+  4. Pilih layar yang ingin diubah, atau **Tambah Baru** untuk menambahkan layar.
+  5. Pilih **Tata Letak** lalu pilih tata letak dengan satu bidang.
+  6. Pilih **Bidang Data**, pilih bidangnya, lalu pilih **Connect IQ** › **Walker**.
+  7. Agar Walker tampil pertama saat mulai, pilih layar itu lagi, pilih **Urutkan Ulang**, lalu pindahkan ke paling atas.
+
+  <a name="install-start-hold"></a>
+  #### Forerunner 645 dan 935
+  1. Dari tampilan jam, tekan **START**, tombol atas di kanan, lalu pilih **Jalan Kaki**.
+  2. Tahan **UP**, tombol tengah di kiri, lalu pilih **Pengaturan Jalan Kaki** › **Layar Data**.
+  3. Pilih layar yang ingin diubah, atau **Tambah Baru** untuk menambahkan layar.
+  4. Pilih **Tata Letak** lalu pilih tata letak dengan satu bidang.
+  5. Pilih bidangnya (di beberapa jam, **Bidang Data** dulu), lalu pilih **Connect IQ** › **Walker**.
+  6. Agar Walker tampil pertama saat mulai, pilih layar itu lagi, pilih **Urutkan Ulang**, lalu pindahkan ke paling atas.
+
+  <a name="install-start"></a>
+  <a name="install-modern-5button"></a>
+  #### fēnix 8 dan 9, fēnix E, Enduro 3 dan 4, Forerunner 70, 170, 570 dan 970, D2 Mach 2, MARQ (Gen 3), quatix 8, tactix 8
+  1. Dari tampilan jam, tekan tombol atas di kanan.
+  2. Pilih **Aktivitas**, lalu **Jalan Kaki** (atau **Hiking**).
+  3. Gulir ke bawah dan pilih **Pengaturan Jalan Kaki** › **Layar Data**.
+  4. Gulir ke sebuah layar dan pilih ikon edit (pensil), atau pilih **Tambah Baru** untuk menambahkan layar.
+  5. Pilih **Tata Letak** lalu pilih tata letak dengan satu bidang.
+  6. Pilih **Bidang Data**, pilih bidangnya, lalu pilih **Connect IQ** › **Walker**.
+  7. Agar Walker tampil pertama saat mulai, pilih **Urutkan Ulang** lalu pindahkan layar ke paling atas.
+
+  <a name="install-swipe"></a>
+  <a name="install-venu4-va6"></a>
+  #### Venu 4, Venu X1, vívoactive 6, D2 Air X15, Approach S72
+  1. Dari tampilan jam, geser ke kiri dan pilih **Aktivitas** (di Approach S72, ikon aktivitas lainnya), lalu **Jalan Kaki**.
+  2. Gulir ke bawah dan pilih **Pengaturan Jalan Kaki** › **Layar Data**.
+  3. Gulir ke sebuah layar lalu geser ke kiri. Pilih **Tata Letak** dan pilih tata letak dengan satu bidang, atau **Tambah Baru** untuk menambahkan layar.
+  4. Ketuk bidang data, pilih **Connect IQ**, lalu pilih **Walker**.
+  5. Agar Walker tampil pertama saat mulai, geser layar ke kiri, pilih **Urutkan Ulang**, lalu pindahkan ke paling atas.
+
+  <a name="install-press-a"></a>
+  #### Venu 3 dan 3S, vívoactive 5
+  1. Dari tampilan jam, tekan **A**, tombol atas di kanan, lalu pilih **Jalan Kaki**.
+  2. Pilih ikon menu, lalu **Pengaturan Jalan Kaki** › **Layar Data**.
+  3. Pilih sebuah layar, pilih **Tata Letak**, lalu pilih tata letak dengan satu bidang.
+  4. Pilih **Edit Bidang Data**, ketuk bidangnya, lalu pilih **Connect IQ** › **Walker**.
+  5. Jika layar nonaktif, aktifkan sakelarnya di daftar **Layar Data**.
+
+  <a name="install-hold-b"></a>
+  <a name="install-venusq"></a>
+  <a name="install-va4"></a>
+  #### Venu, Venu 2 dan Venu Sq (semua versi), vívoactive 4, D2 Air dan Air X10, Legacy Hero dan Legacy Saga
+  1. Dari tampilan jam, tahan **B**, tombol bawah.
+  2. Pilih **Pengaturan** › **Aktivitas & Aplikasi** › **Jalan Kaki** › **Pengaturan Jalan Kaki** › **Layar Data**.
+  3. Pilih sebuah layar, pilih **Tata Letak**, lalu pilih tata letak dengan satu bidang.
+  4. Pilih **Edit Bidang Data**, ketuk bidangnya, lalu pilih **Connect IQ** › **Walker**.
+  5. Jika layar nonaktif, aktifkan sakelarnya di daftar **Layar Data**.
+
+  <a name="install-va3"></a>
+  <a name="othermodels"></a>
+  #### vívoactive 3
+  1. Dari tampilan jam, tekan tombol untuk membuka aktivitas, lalu pilih **Jalan Kaki**.
+  2. Pilih **Pengaturan** › **Layar Data**.
+  3. Pilih **Tata Letak** lalu pilih tata letak dengan satu bidang.
+  4. Pilih layarnya, pilih **Edit Bidang Data**, ketuk bidangnya, lalu pilih **Connect IQ** › **Walker**.
+  5. Jika layar nonaktif, aktifkan sakelarnya di daftar **Layar Data**.
+
+  <a name="install-s50"></a>
+  #### Approach S50
+  1. Dari tampilan jam, tekan tombol atas, pilih ikon aktivitas lainnya, lalu **Jalan Kaki**.
+  2. Pilih ikon pengaturan, lalu **Pengaturan Jalan Kaki** › **Layar Data**.
+  3. Pilih sebuah layar, pilih **Tata Letak**, lalu pilih tata letak dengan satu bidang.
+  4. Pilih **Edit Bidang Data**, ketuk bidangnya, lalu pilih **Connect IQ** › **Walker**.
+  5. Jika layar nonaktif, aktifkan sakelarnya di daftar **Layar Data**.
+
+  <a name="install-s60"></a>
+  #### Approach S60
+  1. Dari tampilan jam, pilih ikon menu, lalu **Pengaturan** › **Aplikasi & Aktivitas**.
+  2. Pilih **Jalan Kaki** (atau aktivitas lain), lalu pengaturannya › **Bidang Data**.
+  3. Pilih sebuah layar, pilih **Tata Letak**, lalu pilih tata letak dengan satu bidang.
+  4. Pilih **Edit Bidang Data**, ketuk bidangnya, lalu pilih **Connect IQ** › **Walker**.
+  5. Jika layar nonaktif, aktifkan sakelarnya.
+
+  <a name="install-s62"></a>
+  #### Approach S62
+  1. Dari tampilan jam, tekan tombol aksi, pilih ikon aktivitas lainnya, lalu **Jalan Kaki**.
+  2. Pilih **Pengaturan** › **Layar Data**.
+  3. Pilih **Tata Letak** lalu pilih tata letak dengan satu bidang.
+  4. Pilih layarnya, pilih **Edit Bidang Data**, ketuk bidangnya, lalu pilih **Connect IQ** › **Walker**.
+  5. Jika layar nonaktif, aktifkan sakelarnya.
+
+  <a name="install-s70"></a>
+  #### Approach S70
+  1. Dari tampilan jam, tekan tombol aksi (kanan atas), pilih ikon aktivitas lainnya, lalu **Jalan Kaki**.
+  2. Pilih ikon pengaturan, lalu **Pengaturan Jalan Kaki** › **Layar Data**.
+  3. Geser ke sebuah layar dan tekan tombol aksi. Pilih **Tata Letak** dan pilih tata letak dengan satu bidang, atau **Tambah Baru** untuk menambahkan layar.
+  4. Pilih bidangnya, lalu pilih **Connect IQ** › **Walker**.
+  5. Agar Walker tampil pertama saat mulai, pilih **Urutkan Ulang** lalu pindahkan layar ke paling atas.
+
+  <a name="install-phone-app"></a>
+  Di banyak jam yang lebih baru, layar data juga bisa diedit dari ponsel, di aplikasi **Garmin Connect** pada pengaturan aktivitas jam. Pilihan di aplikasi bergantung pada jamnya, jadi langkah di atas adalah cara yang pasti.
+
+  > **Tips:** langkah-langkah ini diambil dari buku panduan Garmin untuk setiap jam (*Menyesuaikan Layar Data*), diperiksa pada Desember 2026. Nama menu bisa sedikit berubah setelah pembaruan jam. Kalau bingung, [hubungi saya](#contact).
+
+faq:
+  - q: "Saya sudah memasang Walker, tapi tidak menemukannya di jam. Di mana?"
+    a: "Walker adalah **bidang data**, bukan aplikasi atau tampilan jam terpisah. Walker baru muncul setelah Anda menambahkannya ke layar data 1 bidang di aktivitas seperti **Jalan Kaki**. Lihat [petunjuk pemasangan](#installation) di atas."
+  - q: "Jam saya diatur ke km, tetapi Walker menampilkan mil (atau sebaliknya)."
+    a: |
+      - Cara termudah: buka pengaturan Walker di aplikasi **Connect IQ Store** di ponsel dan atur **Satuan** langsung ke **Kilometer (km)** atau **Mil (mi)**.
+      - Saat **Satuan** diatur ke **Pengaturan jam** (bawaan), Walker memakai pengaturan jam terpisah **Satuan jarak** dan **Satuan pace/kecepatan** (di jam pada **Pengaturan → Sistem → Satuan**), yang lebih diutamakan daripada pengaturan umum metrik/imperial di Garmin Connect. Pastikan keduanya km atau keduanya mil.
+  - q: "Bagaimana cara menyalakan latar hitam?"
+    a: "Buka pengaturan Walker di aplikasi **Connect IQ Store** di ponsel dan aktifkan **Latar hitam** (selalu mode gelap), atau biarkan mati agar pengaturan **Warna latar** tiap aktivitas di jam yang berlaku."
+  - q: "Mengapa pembaruan terbaru belum muncul?"
+    a: "Garmin merilis pembaruan Connect IQ secara bertahap, jadi versi baru bisa muncul beberapa jam kemudian. Buka aplikasi Connect IQ Store, periksa pembaruan, dan sinkronkan jam."
+  - q: "Jam saya tidak tercantum sebagai kompatibel."
+    a: |
+      - Pertama, periksa daftar [jam yang didukung](#devices) di bawah. Jika jam Anda ada di sana, pastikan perangkat lunaknya terbaru (perangkat lunak lama memblokir pemasangan Connect IQ). Jika jam Anda baru sekali dan belum ada di daftar, [hubungi saya](#contact).
+      - *Catatan: jam yang sangat lama dengan memori bidang data hanya 16 KB (mis. Forerunner 230/235/630/920XT, fēnix 3, vívoactive pertama, D2 Bravo) dan model Instinct monokrom tidak didukung. Versi terakhir untuk perangkat 16 KB adalah v1.6.1.*
+  - q: "Bisakah menambahkan ketinggian, kadens, atau navigasi?"
+    a: "Saran selalu diterima, tetapi Walker sengaja berfokus pada jalan kaki sehari-hari, bukan hiking teknis atau lari."
+  - q: "Terjemahan untuk bahasa saya bisa lebih baik, atau bahasa saya belum ada."
+    a: "Perbaikan dan penyempurnaan dari penutur asli sangat diterima: [hubungi saya](#contact) atau buka pull request di GitHub."
+  - q: "Sepertinya saya menemukan bug."
+    a: "Periksa di aplikasi Connect IQ bahwa Walker dan perangkat lunak jam sudah terbaru, lalu [hubungi saya](#contact) atau buka [issue di GitHub](https://github.com/wwarby/walker/issues) dengan model jam dan penjelasan kejadiannya."
+  - q: "Bisakah saya berkontribusi ke Walker atau membuat fork?"
+    a: "Bisa! Walker adalah sumber terbuka dengan lisensi MIT. Pull request yang sesuai dengan fokus Walker pada jalan kaki sehari-hari (dan tetap kompatibel dengan semua jam yang didukung) sangat diterima. Jika Anda menerbitkan fork, biarkan tetap sumber terbuka dan jangan beri nama *Walker 2* atau *Walker Pro*."
+
+changelog:
+  "1.9.0": |
+    - Dukungan untuk 30 jam Garmin baru, termasuk fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 dan 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 dan S72, serta Descent Mk3 dan G2
+    - Pengaturan Satuan baru untuk memilih Pengaturan jam, Kilometer (km), atau Mil (mi) langsung dari pengaturan aplikasi
+    - Memperbaiki crash pada jam berbahasa Thai dan menyempurnakan terjemahan Thai
+    - Memperbaiki kemungkinan crash saat menyimpan lap
+    - Ukuran teks dan margin lebih baik di Forerunner 165 dan saat berjalan lebih dari satu jam di jam beresolusi tinggi
+  "1.8.0": |
+    - Memperbaiki kemungkinan crash saat menampilkan langkah, target, atau kalori
+    - Memperbaiki kemungkinan crash saat menyimpan aktivitas
+    - Menghentikan dukungan model yang sangat lama untuk memberi ruang fitur baru
+    - Menyempurnakan terjemahan Indonesia
+  "1.7.1": |
+    - Memperbaiki crash saat jeda/lanjut
+    - Memperbaiki bidang FIT yang hilang
+  "1.7.0": |
+    - Dukungan perangkat baru
+    - Mencegah crash saat data FIT tidak bisa ditulis
+    - Menghentikan dukungan perangkat yang sangat lama
+  "1.6.1": |
+    - Memperbaiki bug yang muncul di 1.6.0
+  "1.6.0": |
+    - Dukungan perangkat baru, terjemahan diperbarui
+  "1.5.1": |
+    - Satuan kecepatan/pace bisa diterjemahkan, termasuk terjemahan Ibrani
+  "1.5.0": |
+    - Dukungan untuk D2 Mach 1, Forerunner 55, 255, 255S, dan 955
+    - Pekerjaan internal untuk membekukan kode bagi perangkat lama bermemori kecil seperti Forerunner 235 dan membuka jalan fitur baru di perangkat yang lebih baru
+    - Memperbaiki bug lama yang membuat langkah kacau setelah „Lanjutkan Nanti”
+    - Menyempurnakan terjemahan Hungaria dan Ibrani (terima kasih [flocsy](https://github.com/flocsy))
+    - Nama bahasa Inggris bergaya camelCase untuk bidang FIT kustom
+  "1.4.0": |
+    - Dukungan perangkat baru
+  "1.3.1": |
+    - Dukungan perangkat baru, terjemahan Tionghoa diperbarui (terima kasih [Chuanyi](https://github.com/Likenttt))
+  "1.3.0": |
+    - Dukungan untuk Venu 2 dan Venu 2S
+  "1.2.0": |
+    - Dukungan perangkat baru
+  "1.1.2": |
+    - Terjemahan Polandia diperbarui
+  "1.1.1": |
+    - Memperbaiki huruf yang mengecil saat berjalan lebih dari satu jam
+  "1.1.0": |
+    - Pengaturan latar hitam
+    - Optimasi memori
+  "1.0.8": |
+    - Memperbaiki kesalahan hitung saat menampilkan kecepatan dalam mil
+  "1.0.7": |
+    - Teks persen baterai hitam saat baterai kuning (10–20%)
+  "1.0.6": |
+    - Menambahkan „English” sebagai bahasa terpisah di samping bahasa bawaan
+  "1.0.5": |
+    - Menghapus „BETA” dari nama aplikasi
+  "1.0.4": |
+    - Menghapus nilai tangkapan layar yang tidak sengaja tertinggal di rilis
+  "1.0.3": |
+    - Huruf lebih besar di Forerunner 230, 235, 630, dan 735XT
+  "1.0.2": |
+    - Memperbaiki kesalahan hitung saat tampilan kecepatan dipilih
+  "1.0.1": |
+    - Menambahkan terjemahan Arab, Ibrani, dan Thai
+  "1.0.0": |
+    - Bidang FIT rata-rata langkah per km/mil/jam
+    - Ikon hati lebih kecil saat zona detak jantung dimatikan
+    - Menampilkan + atau − saat detak jantung di luar zona
+    - Optimasi memori
+    - Dukungan untuk semua bahasa lain yang didukung Garmin
+  "0.6.3": |
+    - Memperbaiki tampilan zona detak jantung yang salah
+    - Memperbaiki hitungan kecepatan dalam mil yang salah saat tampilan kecepatan aktif
+    - Memperbaiki satuan pace jam yang diabaikan (satuan jarak yang dipakai)
+  "0.6.2": |
+    - Memperbaiki label ganda di pengaturan
+  "0.6.1": |
+    - Memperbaiki terjemahan Prancis dan Rusia
+  "0.6.0": |
+    - Memperbaiki pengaturan yang hilang
+    - Pengaturan untuk menampilkan kecepatan alih-alih pace
+    - Dukungan beberapa bahasa lagi
+  "0.5.0": |
+    - Huruf lebih besar jika memungkinkan, di semua perangkat
+    - Langkah dan kalori harian lebih gelap di latar putih
+    - Dukungan model jam baru
+  "0.4.1": |
+    - Memperbaiki posisi ikon baterai di layar 240×240
+  "0.4.0": |
+    - Zona detak jantung di ikon hati (diaktifkan di pengaturan, mati secara bawaan)
+    - Warna ikon hati sesuai zona detak jantung
+  "0.3.0": |
+    - Bidang FIT langkah
+    - Dukungan „Lanjutkan Nanti” di aktivitas
+    - Terjemahan ke beberapa bahasa Eropa
+    - Memperbaiki langkah aktivitas yang ter-reset setelah „berhenti” (bukan „reset”)
+    - Optimasi penggunaan memori
+  "0.2.0": |
+    - Bilah kemajuan target langkah
+    - Semoga pergantian penghitung langkah di tengah malam kini andal
+    - Gambar dioptimalkan untuk kompresi
+    - Tangkapan layar untuk Garmin Store
+  "0.1.0": |
+    - Rilis alfa pertama

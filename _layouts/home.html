@@ -1,0 +1,465 @@
+---
+layout: null
+---
+{%- comment -%}
+  The home page, in every language. index.html (English, at /) and each
+  index.<code>.html (at /<code>/) use this layout and set page.lang.
+
+  Text comes from _data/i18n/<lang>.yml, falling back key by key to
+  _data/i18n/en.yml. The English long-form content (setup guides, FAQ,
+  supported devices, languages and changelog) is read straight out of
+  README.md at build time, using the <a name="..."></a> markers in the README
+  as section boundaries. Keep those markers in place and the site stays in
+  sync with every release. Translations carry their own copies of the setup
+  guide, FAQ and changelog; a release they don't have yet shows in English.
+
+  The pages that use this layout must sit in the repository root, because
+  include_relative below looks for README.md next to the page.
+{%- endcomment -%}
+{%- assign e = site.data.i18n.en -%}
+{%- assign t = site.data.i18n[page.lang] | default: e -%}
+{%- assign lang = site.data.languages | where: "code", page.lang | first -%}
+{%- if page.lang == 'en' -%}{%- assign page_path = '/' -%}{%- else -%}{%- assign page_path = '/' | append: page.lang | append: '/' -%}{%- endif -%}
+{%- assign page_url = site.url | append: page_path -%}
+{%- capture readme -%}{% include_relative README.md %}{%- endcapture -%}
+{%- assign install_md = readme | split: '<a name="install-watches"></a>' | last | split: '<a name="faq"></a>' | first -%}
+{%- assign faq_md = readme | split: '<a name="faq"></a>' | last | split: '<a name="contact"></a>' | first -%}
+{%- assign faq_items = faq_md | split: '
+- **' -%}
+{%- assign devices_md = readme | split: '<a name="devices"></a>' | last | split: '<a name="languages"></a>' | first -%}
+{%- assign device_lines = devices_md | split: '
+' -%}
+{%- assign languages_md = readme | split: '<a name="languages"></a>' | last | split: '<a name="source"></a>' | first -%}
+{%- assign language_chunks = languages_md | split: '
+
+' -%}
+{%- assign language_line = '' -%}
+{%- for chunk in language_chunks -%}{%- if chunk contains 'English,' -%}{%- assign language_line = chunk | strip -%}{%- endif -%}{%- endfor -%}
+{%- assign languages = language_line | replace: ', and ', ', ' | remove: '.' | split: ', ' -%}
+{%- assign changelog_md = readme | split: '<a name="changelog"></a>' | last -%}
+{%- assign releases = changelog_md | split: '
+- ' -%}
+{%- assign latest_version = releases[1] | split: '
+' | first | strip -%}
+{%- assign model_count = 0 -%}
+{%- for line in device_lines -%}{%- assign head = line | slice: 0, 3 -%}{%- if head == '- *' -%}{%- assign models = line | split: ':** ' | last | split: ' / ' -%}{%- assign model_count = model_count | plus: models.size -%}{%- endif -%}{%- endfor -%}
+{%- assign model_floor = model_count | divided_by: 10 | times: 10 -%}
+{%- assign store_url = 'https://apps.garmin.com/apps/6cfd1ea6-e841-4c6a-98d2-b87a0b68ee74' -%}
+{%- assign page_title = t.title | default: e.title -%}
+{%- assign page_desc = t.description | default: e.description -%}
+{%- assign og_desc = t.og_description | default: e.og_description -%}
+{%- assign og_alt = t.og_image_alt | default: e.og_image_alt -%}
+{%- assign explore = t.explore | default: e.explore -%}
+{%- assign shot_alt = t.shot_alt | default: e.shot_alt -%}
+{%- assign mode_dark = t.mode_dark | default: e.mode_dark -%}
+{%- assign mode_light = t.mode_light | default: e.mode_light -%}
+{%- assign mode_speed_zone = t.mode_speed_zone | default: e.mode_speed_zone -%}
+{%- assign mode_mip_light = t.mode_mip_light | default: e.mode_mip_light -%}
+{%- assign badge_alt = t.badge_alt | default: e.badge_alt -%}
+<!doctype html>
+<html lang="{{ lang.hreflang }}"{% if lang.dir %} dir="{{ lang.dir }}"{% endif %}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ page_desc | escape }}">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="William Warby">
+  <meta name="theme-color" content="#07100b">
+  {%- include lang-detect.html %}
+  <link rel="canonical" href="{{ page_url }}">
+  {%- for l in site.data.languages %}
+  <link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ site.url }}/{% unless l.code == 'en' %}{{ l.code }}/{% endunless %}">
+  {%- endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}/">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/site/img/favicon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Walker">
+  <meta property="og:locale" content="{{ lang.locale }}">
+  {%- for l in site.data.languages %}{% unless l.code == page.lang %}
+  <meta property="og:locale:alternate" content="{{ l.locale }}">
+  {%- endunless %}{% endfor %}
+  <meta property="og:title" content="{{ page_title | escape }}">
+  <meta property="og:description" content="{{ og_desc | escape }}">
+  <meta property="og:url" content="{{ page_url }}">
+  <meta property="og:image" content="{{ site.url }}/assets/site/img/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="{{ og_alt | escape }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page_title | escape }}">
+  <meta name="twitter:description" content="{{ og_desc | escape }}">
+  <meta name="twitter:image" content="{{ site.url }}/assets/site/img/og.jpg">
+  <meta name="twitter:image:alt" content="{{ og_alt | escape }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&display=swap&text=0123456789:%25/.kmiaphPACETIMRSD" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&display=swap&text=0123456789:%25/.kmiaphPACETIMRSD">
+  </noscript>
+  {%- include structured-data.html %}
+  <link rel="stylesheet" href="/assets/site/walker.css">
+</head>
+<body>
+  <a class="skip" href="#features">{{ t.skip | default: e.skip }}</a>
+
+  <header class="nav" data-nav>
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="{{ t.home_label | default: e.home_label }}">
+        <span class="brand-mark" aria-hidden="true"><img src="/assets/site/img/icon.png" alt="" width="28" height="28"></span>
+        <span>Walker</span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="{{ t.nav_label | default: e.nav_label }}">
+        <a href="#features">{{ t.nav_features | default: e.nav_features }}</a>
+        <a href="#screenshots">{{ t.nav_screens | default: e.nav_screens }}</a>
+        <a href="#installation">{{ t.nav_setup | default: e.nav_setup }}</a>
+        <a href="#faq">{{ t.nav_faq | default: e.nav_faq }}</a>
+        <a href="#devices">{{ t.nav_devices | default: e.nav_devices }}</a>
+        <a href="#changelog">{{ t.nav_changelog | default: e.nav_changelog }}</a>
+      </nav>
+      {% include lang-menu.html class="lang--nav" %}
+      <a class="btn btn--sm btn--accent" href="{{ store_url }}" target="_blank" rel="noopener">{{ t.get_free | default: e.get_free }}</a>
+      <button type="button" class="nav-menu" aria-expanded="false" aria-controls="nav-links" data-nav-menu><span class="visually-hidden">{{ t.menu | default: e.menu }}</span><span class="nav-menu-bars" aria-hidden="true"></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ───────────── HERO ───────────── -->
+    <section class="hero">
+      <div class="topo" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          {%- assign pill = t.pill | default: e.pill %}
+          <a class="pill" href="#changelog"><span class="pill-dot"></span>{{ pill | replace: '%version%', latest_version }}</a>
+          <h1 class="hero-title"{% if t.hero_scale %} style="--hero-scale: {{ t.hero_scale }}"{% endif %}>{{ t.hero_title_1 | default: e.hero_title_1 }}<br><span class="hl">{{ t.hero_title_2 | default: e.hero_title_2 }}</span></h1>
+          <p class="hero-lede">{{ t.hero_lede | default: e.hero_lede }}</p>
+          <div class="hero-cta" id="download">
+            <a class="store-badge" href="{{ store_url }}" target="_blank" rel="noopener"><img src="/supporting-files/available-connect-iq-badge.svg" alt="{{ badge_alt }}" width="270" height="56"></a>
+            <a class="btn btn--ghost" href="#installation">{{ t.how_to | default: e.how_to }} <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-proof">
+            {%- assign rating = t.rating | default: e.rating -%}
+            {%- assign decimal = t.decimal | default: e.decimal -%}
+            {%- capture rating_n %}{{ site.data.store.rating }}{% endcapture -%}
+            {%- assign rating_n = rating_n | replace: '.', decimal -%}
+            {%- assign downloads_k = site.data.store.downloads | divided_by: 1000 %}
+            <a class="rating" href="{{ store_url }}" target="_blank" rel="noopener"><span class="rating-stars" aria-hidden="true">★</span> {{ rating | replace: '%rating%', rating_n | replace: '%reviews%', site.data.store.reviews | replace: '%downloads%', downloads_k }}</a>
+            <a class="bga" href="https://bestgarminapps.com/apps/walker/" target="_blank" rel="noopener"><img src="https://bestgarminapps.com/badge/apps-walker.svg" width="192" height="48" alt="{{ t.bga_alt | default: e.bga_alt }}" loading="lazy"></a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="ripples" aria-hidden="true"><span></span><span></span><span></span></div>
+          {% include watch.html id="hero" class="watch--hero" %}
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── STATS ───────────── -->
+    <section class="stats" aria-label="{{ t.stats_label | default: e.stats_label }}">
+      <div class="wrap stats-grid">
+        <div class="stat"><span class="stat-n">{{ t.stat_free | default: e.stat_free }}</span><span class="stat-l">{{ t.stat_free_l | default: e.stat_free_l }}</span></div>
+        <div class="stat"><span class="stat-n">{{ model_floor }}+</span><span class="stat-l">{{ t.stat_watches_l | default: e.stat_watches_l }}</span></div>
+        <div class="stat"><span class="stat-n">{{ languages.size }}</span><span class="stat-l">{{ t.stat_langs_l | default: e.stat_langs_l }}</span></div>
+        <div class="stat"><span class="stat-n">MIT</span><span class="stat-l">{{ t.stat_mit_l | default: e.stat_mit_l }}</span></div>
+      </div>
+    </section>
+
+    <!-- ───────────── FEATURES ───────────── -->
+    <section class="section section--dark" id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">{{ t.feat_eyebrow | default: e.feat_eyebrow }}</p>
+          <h2>{{ t.feat_title | default: e.feat_title }}</h2>
+          <p class="lede">{{ t.feat_lede | default: e.feat_lede }}</p>
+        </div>
+
+        <div class="explore">
+          <div class="explore-watch">
+            {% include watch.html id="explore" class="watch--explore" %}
+            <div class="toggles" role="group" aria-label="{{ t.toggles_label | default: e.toggles_label }}">
+              <button type="button" class="toggle" data-toggle="light" aria-pressed="false"><span class="toggle-k">{{ t.tg_bg | default: e.tg_bg }}</span><span class="toggle-v" data-on="{{ t.tg_bg_on | default: e.tg_bg_on }}" data-off="{{ t.tg_bg_off | default: e.tg_bg_off }}">{{ t.tg_bg_off | default: e.tg_bg_off }}</span></button>
+              <button type="button" class="toggle" data-toggle="miles" aria-pressed="false"><span class="toggle-k">{{ t.tg_units | default: e.tg_units }}</span><span class="toggle-v" data-on="{{ t.tg_units_on | default: e.tg_units_on }}" data-off="{{ t.tg_units_off | default: e.tg_units_off }}">{{ t.tg_units_off | default: e.tg_units_off }}</span></button>
+              <button type="button" class="toggle" data-toggle="zone" aria-pressed="false"><span class="toggle-k">{{ t.tg_zone | default: e.tg_zone }}</span><span class="toggle-v" data-on="{{ t.tg_zone_on | default: e.tg_zone_on }}" data-off="{{ t.tg_zone_off | default: e.tg_zone_off }}">{{ t.tg_zone_off | default: e.tg_zone_off }}</span></button>
+              <button type="button" class="toggle" data-toggle="paused" data-sim-toggle aria-pressed="false"><span class="toggle-k">{{ t.tg_demo | default: e.tg_demo }}</span><span class="toggle-v" data-on="{{ t.tg_demo_on | default: e.tg_demo_on }}" data-off="{{ t.tg_demo_off | default: e.tg_demo_off }}">{{ t.tg_demo_off | default: e.tg_demo_off }}</span></button>
+            </div>
+          </div>
+
+          {%- assign regions = 'clock,avg,pace,hr,timer,goal,steps,cal,battery' | split: ',' %}
+          <ol class="explore-list" data-explore>
+            {%- for item in explore %}
+            <li><button type="button" data-region="{{ regions[forloop.index0] }}"><span class="ex-n">0{{ forloop.index }}</span><span class="ex-t">{{ item.t }}</span><span class="ex-d">{{ item.d }}</span></button></li>
+            {%- endfor %}
+          </ol>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9M12 7v5l3 2M16 3h5v5"/></svg></div>
+            <h3>{{ t.card_watch_h | default: e.card_watch_h }}</h3>
+            <p>{{ t.card_watch_p | default: e.card_watch_p }}</p>
+          </article>
+          <article class="card">
+            <div class="card-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></div>
+            <h3>{{ t.card_way_h | default: e.card_way_h }}</h3>
+            <p>{{ t.card_way_p | default: e.card_way_p }}</p>
+          </article>
+          <article class="card">
+            <div class="card-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 4 8-8M14 8h6v6"/></svg></div>
+            <h3>{{ t.card_connect_h | default: e.card_connect_h }}</h3>
+            <p>{{ t.card_connect_p | default: e.card_connect_p }}</p>
+          </article>
+          <article class="card">
+            <div class="card-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div>
+            {%- assign card_langs_h = t.card_langs_h | default: e.card_langs_h %}
+            <h3>{{ card_langs_h | replace: '%count%', languages.size }}</h3>
+            <p>{{ t.card_langs_p | default: e.card_langs_p }}</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── PHOTO BAND ───────────── -->
+    <section class="band">
+      <picture><img class="band-img" src="/assets/site/img/walk.webp" srcset="/assets/site/img/walk-480.webp 480w, /assets/site/img/walk.webp 840w" sizes="(max-width: 860px) 100vw, 53vw" alt="{{ t.band_alt | default: e.band_alt }}" loading="lazy" width="840" height="720"></picture>
+      <div class="band-copy">
+        <p class="eyebrow">{{ t.band_eyebrow | default: e.band_eyebrow }}</p>
+        <h2>{{ t.band_title | default: e.band_title }}</h2>
+        <p>{{ t.band_text | default: e.band_text }}</p>
+      </div>
+    </section>
+
+    {%- include pro.html %}
+
+    <!-- ───────────── SCREENSHOTS ───────────── -->
+    <section class="section section--sand" id="screenshots">
+      <div class="wrap">
+        <div class="section-head section-head--center">
+          <p class="eyebrow">{{ t.scr_eyebrow | default: e.scr_eyebrow }}</p>
+          <h2>{{ t.scr_title | default: e.scr_title }}</h2>
+          <p class="lede">{{ t.scr_lede | default: e.scr_lede }}</p>
+        </div>
+      </div>
+      <div class="gallery" tabindex="0" aria-label="{{ t.gallery_label | default: e.gallery_label }}">
+        <figure><img src="/assets/site/img/watch-1-520.webp" srcset="/assets/site/img/watch-1-260.webp 260w, /assets/site/img/watch-1-520.webp 520w, /assets/site/img/watch-1.webp 740w" sizes="(max-width: 560px) 62vw, 250px" alt="{{ shot_alt | replace: '%model%', 'fēnix 9 Pro 51mm' | replace: '%mode%', mode_dark }}" loading="lazy" width="740" height="960"><figcaption><strong>fēnix 9 Pro</strong> {{ mode_dark }}</figcaption></figure>
+        <figure><img src="/assets/site/img/watch-2-520.webp" srcset="/assets/site/img/watch-2-260.webp 260w, /assets/site/img/watch-2-520.webp 520w, /assets/site/img/watch-2.webp 696w" sizes="(max-width: 560px) 62vw, 250px" alt="{{ shot_alt | replace: '%model%', 'Forerunner 970' | replace: '%mode%', mode_speed_zone }}" loading="lazy" width="696" height="960"><figcaption><strong>Forerunner 970</strong> {{ mode_speed_zone }}</figcaption></figure>
+        <figure><img src="/assets/site/img/watch-4-520.webp" srcset="/assets/site/img/watch-4-260.webp 260w, /assets/site/img/watch-4-520.webp 520w, /assets/site/img/watch-4.webp 678w" sizes="(max-width: 560px) 62vw, 250px" alt="{{ shot_alt | replace: '%model%', 'Venu 4 45mm' | replace: '%mode%', mode_light }}" loading="lazy" width="678" height="960"><figcaption><strong>Venu 4</strong> {{ mode_light }}</figcaption></figure>
+        <figure><img src="/assets/site/img/watch-3-520.webp" srcset="/assets/site/img/watch-3-260.webp 260w, /assets/site/img/watch-3-520.webp 520w, /assets/site/img/watch-3.webp 763w" sizes="(max-width: 560px) 62vw, 250px" alt="{{ shot_alt | replace: '%model%', 'Venu X1' | replace: '%mode%', mode_dark }}" loading="lazy" width="763" height="960"><figcaption><strong>Venu X1</strong> {{ mode_dark }}</figcaption></figure>
+        <figure><img src="/assets/site/img/watch-5-520.webp" srcset="/assets/site/img/watch-5-260.webp 260w, /assets/site/img/watch-5-520.webp 520w, /assets/site/img/watch-5.webp 689w" sizes="(max-width: 560px) 62vw, 250px" alt="{{ shot_alt | replace: '%model%', 'Enduro 4' | replace: '%mode%', mode_mip_light }}" loading="lazy" width="689" height="960"><figcaption><strong>Enduro 4</strong> {{ mode_mip_light }}</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ───────────── SETUP ───────────── -->
+    <section class="section section--light" id="installation">
+      <a id="help" aria-hidden="true"></a>
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">{{ t.setup_eyebrow | default: e.setup_eyebrow }}</p>
+          <h2>{{ t.setup_title | default: e.setup_title }}</h2>
+          <p class="lede">{{ t.setup_lede | default: e.setup_lede }}</p>
+        </div>
+        {%- assign step1_p = t.step1_p | default: e.step1_p %}
+        <ol class="steps">
+          <li class="step">
+            <span class="step-n">1</span>
+            <h3>{{ t.step1_h | default: e.step1_h }}</h3>
+            <p>{{ step1_p | replace: '%store%', store_url }}</p>
+          </li>
+          <li class="step">
+            <span class="step-n">2</span>
+            <h3>{{ t.step2_h | default: e.step2_h }}</h3>
+            <p>{{ t.step2_p | default: e.step2_p }}</p>
+          </li>
+          <li class="step">
+            <span class="step-n">3</span>
+            <h3>{{ t.step3_h | default: e.step3_h }}</h3>
+            <p>{{ t.step3_p | default: e.step3_p }}</p>
+          </li>
+        </ol>
+
+        <div class="guide" data-guide data-pick-label="{{ t.guide_pick | default: e.guide_pick }}" data-pick-prompt="{{ t.guide_prompt | default: e.guide_prompt }}" data-pick-result="{{ t.guide_result | default: e.guide_result }}">
+          <div class="guide-head">
+            <a id="install-classic-5button" aria-hidden="true"></a><a id="install-venu2-3-va5" aria-hidden="true"></a>
+            <h3>{{ t.guide_h | default: e.guide_h }}</h3>
+            <p>{{ t.guide_p | default: e.guide_p }}</p>
+          </div>
+          <script type="application/json" data-guide-watches>{{ site.data.install_watches | jsonify }}</script>
+          <div class="guide-body" data-guide-source>
+            {%- if t.install_md %}
+            {{ t.install_md | markdownify }}
+            {%- else %}
+            {{ install_md | markdownify }}
+            {%- endif %}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── FAQ ───────────── -->
+    <section class="section section--sand" id="faq">
+      <div class="wrap faq-grid">
+        <div class="section-head">
+          <p class="eyebrow">{{ t.faq_eyebrow | default: e.faq_eyebrow }}</p>
+          <h2>{{ t.faq_title | default: e.faq_title }}</h2>
+          <p class="lede">{{ t.faq_lede | default: e.faq_lede }}</p>
+        </div>
+        <div class="faq">
+          {%- if t.faq -%}
+          {%- for item in t.faq %}
+          <details class="faq-item">
+            <summary><span>{{ item.q | strip }}</span><span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-a">{{ item.a | markdownify }}</div>
+          </details>
+          {%- endfor -%}
+          {%- else -%}
+          {%- for item in faq_items offset: 1 -%}
+            {%- assign q = item | split: '**' | first -%}
+            {%- assign a = item | remove_first: q | remove_first: '**' | replace: '
+  - ', '
+- ' | strip %}
+          <details class="faq-item">
+            <summary><span>{{ q | strip }}</span><span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-a">{{ a | markdownify }}</div>
+          </details>
+          {%- endfor -%}
+          {%- endif %}
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── DEVICES ───────────── -->
+    <section class="section section--dark" id="devices">
+      <div class="wrap">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow">{{ t.dev_eyebrow | default: e.dev_eyebrow }}</p>
+            <h2>{{ t.dev_title | default: e.dev_title }}</h2>
+          </div>
+          <label class="search">
+            <span class="visually-hidden">{{ t.dev_search_label | default: e.dev_search_label }}</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+            <input type="search" placeholder="{{ t.dev_search_placeholder | default: e.dev_search_placeholder }}" autocomplete="off" data-device-search>
+          </label>
+        </div>
+        <div class="devices" data-devices data-label-show-all="{{ t.dev_show_all | default: e.dev_show_all }}">
+          {%- for line in device_lines -%}
+            {%- assign head = line | slice: 0, 3 -%}
+            {%- if head == '- *' -%}
+              {%- assign family = line | split: ':** ' | first | remove_first: '- **' -%}
+              {%- assign models = line | split: ':** ' | last | strip | split: ' / ' %}
+          <div class="family" data-family="{{ family | escape }}">
+            <h3>{{ family }}</h3>
+            <ul>{% for m in models %}<li>{{ m | strip }}</li>{% endfor %}</ul>
+          </div>
+            {%- endif -%}
+          {%- endfor %}
+        </div>
+        <p class="devices-empty" data-devices-empty hidden>{{ t.dev_empty | default: e.dev_empty }}</p>
+        <p class="devices-note">{{ t.dev_note | default: e.dev_note }}</p>
+      </div>
+    </section>
+
+    <!-- ───────────── LANGUAGES ───────────── -->
+    {%- if page.lang == 'en' -%}
+      {%- assign marquee = languages -%}
+    {%- else -%}
+      {%- assign marquee = site.data.languages | map: 'name' -%}
+    {%- endif %}
+    <section class="langs" id="languages" aria-label="{{ t.langs_label | default: e.langs_label }}">
+      <button type="button" class="langs-pause" aria-pressed="false" data-langs-pause data-label-play="{{ t.langs_play | default: e.langs_play }}" data-label-pause="{{ t.langs_pause | default: e.langs_pause }}">{{ t.langs_pause | default: e.langs_pause }}</button>
+      <div class="langs-track">
+        <div class="langs-row">{% for l in marquee %}<span>{{ l | strip }}</span>{% endfor %}</div>
+        <div class="langs-row" aria-hidden="true">{% for l in marquee %}<span>{{ l | strip }}</span>{% endfor %}</div>
+      </div>
+    </section>
+
+    <!-- ───────────── CHANGELOG ───────────── -->
+    <section class="section section--light" id="changelog">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">{{ t.cl_eyebrow | default: e.cl_eyebrow }}</p>
+          <h2>{{ t.cl_title | default: e.cl_title }}</h2>
+        </div>
+        <div class="releases">
+          {%- for rel in releases offset: 1 -%}
+            {%- assign version = rel | split: '
+' | first | strip -%}
+            {%- assign notes = rel | remove_first: version | replace: '
+    - ', '
+- ' | strip -%}
+            {%- if t.changelog[version] -%}{%- assign notes = t.changelog[version] | strip -%}{%- endif -%}
+            {%- if forloop.first %}
+          <article class="release release--latest">
+            <div class="release-v"><span class="tag">{{ t.cl_latest | default: e.cl_latest }}</span><span class="v">v{{ version }}</span></div>
+            <div class="release-notes">{{ notes | markdownify }}</div>
+          </article>
+          <details class="older">
+            <summary>{{ t.cl_earlier | default: e.cl_earlier }}</summary>
+            <div class="older-list">
+            {%- else %}
+              <article class="release">
+                <div class="release-v"><span class="v">v{{ version }}</span></div>
+                <div class="release-notes">{{ notes | markdownify }}</div>
+              </article>
+            {%- endif -%}
+            {%- if forloop.last %}
+            </div>
+          </details>
+            {%- endif -%}
+          {%- endfor %}
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── SUPPORT ───────────── -->
+    <section class="section section--dark section--cta" id="contact">
+      <a id="donate" aria-hidden="true"></a>
+      <a id="source" aria-hidden="true"></a>
+      <div class="topo topo--soft" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="cta">
+          <h2>{{ t.cta_title | default: e.cta_title }}</h2>
+          <p class="lede">{{ t.cta_lede | default: e.cta_lede }}</p>
+          <a class="store-badge store-badge--lg" href="{{ store_url }}" target="_blank" rel="noopener"><img src="/supporting-files/available-connect-iq-badge.svg" alt="{{ badge_alt }}" width="309" height="64"></a>
+        </div>
+        {%- assign help_p = t.help_p | default: e.help_p %}
+        <div class="cards cards--3">
+          <article class="card">
+            <h3>{{ t.help_h | default: e.help_h }}</h3>
+            <p>{{ help_p | replace: '%store%', store_url }}</p>
+          </article>
+          <article class="card">
+            <h3>{{ t.bug_h | default: e.bug_h }}</h3>
+            <p>{{ t.bug_p | default: e.bug_p }}</p>
+          </article>
+          <article class="card">
+            <h3>{{ t.coffee_h | default: e.coffee_h }}</h3>
+            <p>{{ t.coffee_p | default: e.coffee_p }}</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="credits">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><img src="/assets/site/img/icon.png" alt="" width="28" height="28"></span><span>Walker</span></a>
+        <p class="byline">{{ t.byline | default: e.byline }}</p>
+        <p>{{ t.license | default: e.license }}</p>
+        {% include lang-menu.html class="lang--footer" %}
+      </div>
+      <div class="credits">
+        <p>{{ t.credits_code | default: e.credits_code }}</p>
+        <p>{{ t.credits_icons | default: e.credits_icons }}</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/site/walker.js" defer></script>
+</body>
+</html>
