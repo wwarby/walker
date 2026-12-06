@@ -20,6 +20,7 @@ language: "Lingua"
 pill: "È uscita la v%version% · scopri le novità"
 hero_title_1: "Ogni passo."
 hero_title_2: "Uno sguardo."
+hero_scale: 0.8
 hero_lede: "Walker è un campo dati Garmin gratuito pensato per le camminate di tutti i giorni. Passi, distanza, passo, frequenza cardiaca e calorie in un'unica schermata chiara e facile da leggere."
 badge_alt: "Disponibile su Garmin Connect IQ"
 how_to: "Come installarlo"
