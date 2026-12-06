@@ -1,0 +1,264 @@
+# Slovenian website text. Keys and %placeholders% match en.yml.
+title: "Walker · Brezplačno Garmin podatkovno polje za hojo v Connect IQ"
+description: "Walker je brezplačno Garmin podatkovno polje odprte kode, zasnovano za vsakodnevne sprehode. Koraki, razdalja, tempo, srčni utrip in kalorije na enem preglednem zaslonu."
+og_description: "Koraki, razdalja, tempo, srčni utrip in kalorije na enem preglednem zaslonu. Brezplačno in odprtokodno."
+og_image_alt: "Podatkovno polje Walker na uri Garmin nad dvema osebama na gozdni poti"
+
+skip: "Preskoči na vsebino"
+home_label: "Domača stran Walker"
+nav_label: "Razdelki"
+nav_features: "Funkcije"
+nav_screens: "Zasloni"
+nav_setup: "Namestitev"
+nav_faq: "Vprašanja"
+nav_devices: "Ure"
+nav_changelog: "Novosti"
+get_free: "Brezplačno"
+menu: "Meni"
+language: "Jezik"
+
+pill: "Izšla je različica %version% · kaj je novega"
+hero_title_1: "Vsak korak."
+hero_title_2: "En pogled."
+hero_lede: "Walker je brezplačno Garmin podatkovno polje, zasnovano za vsakodnevne sprehode. Koraki, razdalja, tempo, srčni utrip in kalorije na enem preglednem zaslonu."
+badge_alt: "Na voljo v Garmin Connect IQ"
+how_to: "Kako nastaviti"
+rating: '<strong>%rating%</strong>/5 iz %reviews% ocen <span aria-hidden="true">·</span> več kot %downloads% tis. prenosov v Connect IQ'
+decimal: ","
+bga_alt: "Predstavljeno na Best Garmin Apps"
+watch_aria: "Podatkovno polje Walker prikazuje čas, povprečni tempo, razdaljo, trenutni tempo, srčni utrip, štoparico, korake, kalorije in baterijo"
+watch_pace: "TEMPO"
+watch_timer: "ČAS"
+
+stats_label: "Walker na kratko"
+stat_free: "Brezplačno"
+stat_free_l: "Brez oglasov in pasti"
+stat_watches_l: "Ur Garmin"
+stat_langs_l: "Jezikov"
+stat_mit_l: "Odprta koda"
+
+feat_eyebrow: "En zaslon"
+feat_title: "Vse, kar potrebujete za sprehod.<br>Nič več."
+feat_lede: "Walker izpusti gorniške podatke, kot sta nadmorska višina in smer, in na enem zaslonu zbere številke, ki jih med hojo res gledate."
+toggles_label: "Preizkusite nastavitve Walkerja"
+tg_bg: "Ozadje"
+tg_bg_on: "Belo"
+tg_bg_off: "Črno"
+tg_units: "Enote"
+tg_units_on: "Milje"
+tg_units_off: "km"
+tg_zone: "Območje utripa"
+tg_zone_on: "Vklop"
+tg_zone_off: "Izklop"
+tg_demo: "Demo"
+tg_demo_on: "Premor"
+tg_demo_off: "V živo"
+explore:
+  - { t: "Čas", d: "12- ali 24-urna oblika, kot je nastavljeno na uri." }
+  - { t: "Povprečni tempo in razdalja", d: "Povprečni tempo ali hitrost in skupna razdalja sprehoda, v km ali miljah." }
+  - { t: "Trenutni tempo ali hitrost", d: "Takojšnji ali zglajen v zadnjih 5, 10, 30 ali 60 sekundah." }
+  - { t: "Srčni utrip", d: "Takojšnji ali drseče povprečje, po želji z barvnim območjem v srcu." }
+  - { t: "Štoparica dejavnosti", d: "Kako dolgo ste že na poti, na sredini zaslona." }
+  - { t: "Napredek do cilja korakov", d: "Vrstica, ki se polni, ko se bližate dnevnemu cilju korakov." }
+  - { t: "Koraki: sprehod in dan", d: "Zgoraj koraki dejavnosti, spodaj skupno za ves dan." }
+  - { t: "Kalorije: sprehod in dan", d: "Zgoraj kalorije dejavnosti, spodaj skupno za ves dan." }
+  - { t: "Baterija", d: "Raven napolnjenosti in ikona, ki spremeni barvo, ko se baterija prazni." }
+card_watch_h: "Sledi vaši uri"
+card_watch_p: "Enote, oblika časa in barva ozadja samodejno sledijo nastavitvam ure."
+card_way_h: "Ali po vaše"
+card_way_p: "Določite km ali milje, določite črno ozadje, prikažite hitrost namesto tempa in izberite, koliko zgladiti tempo in utrip."
+card_connect_h: "Shranjeno v Garmin Connect"
+card_connect_p: "Skupni koraki, koraki na krog in povprečni koraki na km, miljo in uro se shranijo v povzetek dejavnosti."
+card_langs_h: "Govori %count% jezikov"
+card_langs_p: "Oznake in nastavitve na uri so prevedene, od arabščine do vietnamščine."
+
+band_alt: "Dve osebi hodita po gozdni poti"
+band_eyebrow: "Narejen za hojo"
+band_title: "Ne za vrhove."
+band_text: "Walker je za vsakodnevne sprehode: krog po kosilu, daljšo pot domov, lov na deset tisoč korakov. Uporabljajte ga v dejavnosti Hoja, pa tudi v Pohodništvu, na Tekalni stezi ali kjer koli želite."
+
+scr_eyebrow: "Zasloni"
+scr_title: "Kot doma na vsaki uri Garmin."
+scr_lede: "Okrogel ali pravokoten, AMOLED ali MIP, svetel ali temen. Postavitev je prilagojena vsaki velikosti zaslona."
+gallery_label: "Posnetki zaslona Walkerja na urah Garmin"
+shot_alt: "Walker na %model% (%mode%)"
+mode_dark: "Temni način"
+mode_light: "Svetli način"
+mode_speed_zone: "Hitrost in območje utripa"
+mode_mip_light: "MIP, svetli način"
+
+setup_eyebrow: "Namestitev"
+setup_title: "Na zapestju v treh korakih."
+setup_lede: "Walker je <strong>podatkovno polje</strong>, ne aplikacija ali številčnica. Po namestitvi ga dodate na zaslon z 1 podatkovnim poljem v dejavnosti, kot je Hoja."
+step1_h: "Namestite"
+step1_p: 'Na telefonu odprite aplikacijo Connect IQ Store (ali <a href="%store%" target="_blank" rel="noopener">Walkerjevo stran v trgovini</a>), izberite uro in tapnite <strong>Namesti</strong>.'
+step2_h: "Sinhronizirajte"
+step2_p: "Odprite aplikacijo Garmin Connect in sinhronizirajte uro, da se Walker prikaže na njej."
+step3_h: "Dodajte k Hoji"
+step3_p: "Dejavnosti Hoja dodajte podatkovni zaslon z <strong>1 poljem</strong> in med polji Connect IQ izberite <strong>Walker</strong>."
+guide_h: "Korak za korakom za vašo uro"
+guide_p: "Izberite model za natančne menije."
+guide_pick: "Vaša ura"
+guide_easiest: "Najlažje"
+
+faq_eyebrow: "Vprašanja"
+faq_title: "Vprašanja in odgovori."
+faq_lede: 'Vašega vprašanja ni tu? <a href="#contact">Pišite mi</a>.'
+
+dev_eyebrow: "Podprte ure"
+dev_title: "Ali je moja ura podprta?"
+dev_search_label: "Poiščite svojo uro"
+dev_search_placeholder: "Iskanje, npr. fenix 7 ali Venu 3"
+dev_empty: 'Ni zadetkov. Preverite, ali ima ura posodobljeno programsko opremo, ali mi <a href="#contact">pišite</a>, če je model povsem nov.'
+dev_note: 'Zelo stare ure s samo 16 KB pomnilnika za podatkovna polja in enobarvni modeli Instinct niso podprti. Podrobnosti so v <a href="#faq">vprašanjih</a>.'
+dev_show_all: "Prikaži vse ure (%count%)"
+
+langs_label: "Podprti jeziki"
+langs_pause: "Premor"
+langs_play: "Predvajaj"
+
+cl_eyebrow: "Novosti"
+cl_title: "Kaj je novega."
+cl_latest: "Najnovejša"
+cl_earlier: "Prikaži starejše različice"
+
+cta_title: "Zavežite čevlje."
+cta_lede: "Walker je brezplačen in vedno bo."
+help_h: "Pomoč"
+help_p: 'Za pomoč in povratne informacije odprite <a href="%store%" target="_blank" rel="noopener">Walkerjevo stran v trgovini</a> in izberite <strong>Stik z razvijalcem</strong>.'
+bug_h: "Prijavite napako ali pomagajte"
+bug_p: 'Odprite issue ali pull request na <a href="https://github.com/wwarby/walker/issues" target="_blank" rel="noopener">GitHubu</a>. Popravki prevodov od naravnih govorcev so zelo dobrodošli.'
+coffee_h: "Častite me s kavo"
+coffee_p: 'Če vam je Walker koristen, je majhna podpora za vzdrževanje dobrodošla na <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>. Nikoli ni obvezna.'
+
+byline: 'Zasnoval in izdelal <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+license: 'Odprta koda z licenco MIT na <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
+credits_code: 'Koda in ideje po zgledu projektov <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> avtorja kpaumann in <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> avtorja rgergely.'
+credits_icons: 'Ikone: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, ikona plamena: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, z <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+
+faq:
+  - q: "Namestil sem Walker, a ga na uri ne najdem. Kje je?"
+    a: "Walker je **podatkovno polje**, ne samostojna aplikacija ali številčnica. Prikaže se šele, ko ga dodate na podatkovni zaslon z 1 poljem v dejavnosti, kot je **Hoja**. Glejte [navodila za namestitev](#installation) zgoraj."
+  - q: "Ura je nastavljena na km, Walker pa kaže milje (ali obratno)."
+    a: |
+      - Najlažje je, da v aplikaciji **Connect IQ Store** na telefonu odprete nastavitve Walkerja in **Enote** nastavite neposredno na **Kilometri (km)** ali **Milje (mi)**.
+      - Ko so **Enote** nastavljene na **Nastavitev ure** (privzeto), Walker uporablja ločeni nastavitvi ure **Enote razdalje** in **Enote tempa/hitrosti** (na uri v **Nastavitve → Sistem → Enote**), ki imata prednost pred splošno nastavitvijo metrično/imperialno v Garmin Connect. Poskrbite, da sta obe na km ali obe na miljah.
+  - q: "Kako vklopim črno ozadje?"
+    a: "V aplikaciji **Connect IQ Store** na telefonu odprite nastavitve Walkerja in vklopite **Črno ozadje** (vedno temni način) ali ga pustite izklopljenega, da velja nastavitev **Barva ozadja** posamezne dejavnosti na uri."
+  - q: "Zakaj se najnovejša posodobitev še ne prikaže?"
+    a: "Garmin posodobitve Connect IQ objavlja postopoma, zato se nova različica lahko prikaže šele čez nekaj ur. Odprite aplikacijo Connect IQ Store, preverite posodobitve in sinhronizirajte uro."
+  - q: "Moja ura ni navedena kot združljiva."
+    a: |
+      - Najprej preverite seznam [podprtih ur](#devices) spodaj. Če je vaša ura na njem, preverite, ali ima posodobljeno programsko opremo (zastarela programska oprema blokira namestitve iz Connect IQ). Če imate povsem novo uro, ki je še ni na seznamu, mi [pišite](#contact).
+      - *Opomba: zelo stare ure s samo 16 KB pomnilnika za podatkovna polja (npr. Forerunner 230/235/630/920XT, fēnix 3, prvi vívoactive, D2 Bravo) in enobarvni modeli Instinct niso podprti. Zadnja različica za naprave s 16 KB je bila v1.6.1.*
+  - q: "Lahko dodate nadmorsko višino, kadenco ali navigacijo?"
+    a: "Predlogi so vedno dobrodošli, vendar je Walker namenoma osredotočen na vsakodnevne sprehode, ne na zahtevno pohodništvo ali tek."
+  - q: "Prevod v moj jezik bi bil lahko boljši ali pa moj jezik manjka."
+    a: "Popravki in izboljšave naravnih govorcev so zelo dobrodošli: [pišite mi](#contact) ali odprite pull request na GitHubu."
+  - q: "Mislim, da sem našel napako."
+    a: "V aplikaciji Connect IQ preverite, ali sta Walker in programska oprema ure posodobljena, nato mi [pišite](#contact) ali odprite [issue na GitHubu](https://github.com/wwarby/walker/issues) z modelom ure in opisom, kaj se je zgodilo."
+  - q: "Lahko prispevam k Walkerju ali naredim fork?"
+    a: "Da! Walker je odprtokoden z licenco MIT. Pull requesti, ki ustrezajo Walkerjevi usmeritvi v vsakodnevno hojo (in ohranijo združljivost z vsemi podprtimi urami), so dobrodošli. Če objavite fork, naj ostane odprtokoden in ga ne poimenujte *Walker 2* ali *Walker Pro*."
+
+changelog:
+  "1.9.0": |
+    - Podpora za 30 novih ur Garmin, med njimi fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 in 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 in S72 ter Descent Mk3 in G2
+    - Nova nastavitev Enote za izbiro Nastavitev ure, Kilometri (km) ali Milje (mi) neposredno v nastavitvah aplikacije
+    - Odpravljeno sesutje na urah s tajskim jezikom in izboljšani tajski prevodi
+    - Odpravljeno morebitno sesutje pri shranjevanju kroga
+    - Boljša velikost besedila in robovi na Forerunnerju 165 ter pri sprehodih, daljših od ure, na urah z visoko ločljivostjo
+  "1.8.0": |
+    - Odpravljena morebitna sesutja pri prikazu korakov, ciljev ali kalorij
+    - Odpravljena morebitna sesutja pri shranjevanju dejavnosti
+    - Opuščena podpora za zelo stare modele, da je prostor za nove funkcije
+    - Izboljšani indonezijski prevodi
+  "1.7.1": |
+    - Odpravljeno sesutje pri premoru/nadaljevanju
+    - Odpravljena manjkajoča polja FIT
+  "1.7.0": |
+    - Podpora za nove naprave
+    - Preprečeno sesutje, ko podatkov FIT ni mogoče zapisati
+    - Opuščena podpora za zelo stare naprave
+  "1.6.1": |
+    - Odpravljena napaka iz različice 1.6.0
+  "1.6.0": |
+    - Podpora za nove naprave, posodobljeni prevodi
+  "1.5.1": |
+    - Enote hitrosti/tempa je mogoče prevesti, vključno s hebrejskim prevodom
+  "1.5.0": |
+    - Podpora za D2 Mach 1, Forerunner 55, 255, 255S in 955
+    - Notranje delo za zamrznitev kode za starejše naprave z malo pomnilnika, kot je Forerunner 235, in nove funkcije na novejših
+    - Odpravljena dolgoletna napaka, zaradi katere so se koraki po „Nadaljuj pozneje” čudno obnašali
+    - Izboljšana madžarski in hebrejski prevod (hvala [flocsy](https://github.com/flocsy))
+    - Angleška imena v slogu camelCase za lastna polja FIT
+  "1.4.0": |
+    - Podpora za nove naprave
+  "1.3.1": |
+    - Podpora za nove naprave, posodobljen kitajski prevod (hvala [Chuanyi](https://github.com/Likenttt))
+  "1.3.0": |
+    - Podpora za Venu 2 in Venu 2S
+  "1.2.0": |
+    - Podpora za nove naprave
+  "1.1.2": |
+    - Posodobljen poljski prevod
+  "1.1.1": |
+    - Odpravljeno manjšanje pisave pri sprehodih, daljših od ure
+  "1.1.0": |
+    - Nastavitev črnega ozadja
+    - Optimizacija pomnilnika
+  "1.0.8": |
+    - Odpravljena računska napaka pri prikazu hitrosti v miljah
+  "1.0.7": |
+    - Črno besedilo odstotka baterije, ko je baterija rumena (10–20 %)
+  "1.0.6": |
+    - Dodana „English” kot ločen jezik poleg privzetega
+  "1.0.5": |
+    - Iz imena aplikacije odstranjeno „BETA”
+  "1.0.4": |
+    - Odstranjene vrednosti za posnetke zaslona, ki so po pomoti ostale v izdaji
+  "1.0.3": |
+    - Večje pisave na Forerunnerjih 230, 235, 630 in 735XT
+  "1.0.2": |
+    - Odpravljena računska napaka pri izbranem prikazu hitrosti
+  "1.0.1": |
+    - Dodani arabski, hebrejski in tajski prevodi
+  "1.0.0": |
+    - Polja FIT s povprečnimi koraki na km/miljo/uro
+    - Manjša ikona srca, ko so območja utripa izklopljena
+    - Prikaz + ali −, ko je utrip zunaj območij
+    - Optimizacija pomnilnika
+    - Podpora za vse preostale jezike, ki jih podpira Garmin
+  "0.6.3": |
+    - Odpravljen prikaz napačnega območja utripa
+    - Odpravljen napačen izračun hitrosti v miljah pri vklopljenem prikazu hitrosti
+    - Odpravljeno prezrtje enote tempa z ure (uporabljena je bila enota razdalje)
+  "0.6.2": |
+    - Odpravljena podvojena oznaka v nastavitvah
+  "0.6.1": |
+    - Popravljena francoski in ruski prevod
+  "0.6.0": |
+    - Odpravljene manjkajoče nastavitve
+    - Nastavitev za prikaz hitrosti namesto tempa
+    - Podpora za še nekaj jezikov
+  "0.5.0": |
+    - Večje pisave, kjer je mogoče, na vseh napravah
+    - Temnejši dnevni koraki in kalorije na belem ozadju
+    - Podpora za nove modele ur
+  "0.4.1": |
+    - Odpravljen položaj ikone baterije na zaslonih 240×240
+  "0.4.0": |
+    - Območje utripa v ikoni srca (vklop v nastavitvah, privzeto izklopljeno)
+    - Barva ikone srca glede na območje utripa
+  "0.3.0": |
+    - Polje FIT s koraki
+    - Podpora za „Nadaljuj pozneje” pri dejavnostih
+    - Prevodi v več evropskih jezikov
+    - Odpravljeno ponastavljanje korakov dejavnosti po „ustavitvi” (namesto „ponastavitvi”)
+    - Optimizacija porabe pomnilnika
+  "0.2.0": |
+    - Vrstica napredka do cilja korakov
+    - Upajmo zanesljiv prehod števca korakov čez polnoč
+    - Slike, optimizirane za stiskanje
+    - Posnetki zaslona za Garmin Store
+  "0.1.0": |
+    - Prva alfa različica
