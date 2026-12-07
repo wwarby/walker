@@ -38,7 +38,11 @@
   };
   fitNav();
   window.addEventListener("resize", fitNav);
-  if (document.fonts && document.fonts.ready) { document.fonts.ready.then(fitNav); }
+  // The web fonts load from stylesheets applied after the page, so remeasure whenever any font finishes loading.
+  if (document.fonts) {
+    if (document.fonts.ready) { document.fonts.ready.then(fitNav); }
+    if (document.fonts.addEventListener) { document.fonts.addEventListener("loadingdone", fitNav); }
+  }
 
   /* ───────── Phone menu for the section links ───────── */
   var menuBtn = $("[data-nav-menu]");

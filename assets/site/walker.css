@@ -583,21 +583,53 @@ strong { font-weight: 650; }
 .footer .byline a { font-weight: 600; }
 
 /* ───────── Walker Pro (_includes/pro.html) ─────────
-   Walker Pro's own amber, on Walker's dark ink, so it reads as a sibling app. */
-.pro {
-  --amber: #ff8a2a; --amber-2: #ffc061;
-  background:
-    radial-gradient(60% 55% at 85% 20%, rgba(255, 138, 42, .16), transparent 70%),
-    radial-gradient(50% 50% at 0% 100%, rgba(255, 192, 97, .07), transparent 70%),
-    #0a0c0d;
+   An ad for a separate app, so it deliberately doesn't look like the rest of
+   the page: a framed dark card on a light section, in Walker Pro's own
+   typeface, colours, logo and photography. */
+@font-face {
+  font-family: "Walker Pro Sans"; font-style: normal; font-display: swap; font-weight: 200 800;
+  src: url(fonts/plus-jakarta-sans-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
-.pro .topo { background: var(--amber); }
+@font-face {
+  font-family: "Walker Pro Sans"; font-style: normal; font-display: swap; font-weight: 200 800;
+  src: url(fonts/plus-jakarta-sans-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+.pro { --amber: #ff8a2a; --amber-2: #ffc061; --pro-bg: #07090c; background: var(--paper); color: var(--text-l); }
+.pro-kicker {
+  display: flex; align-items: center; justify-content: center; gap: 16px; margin-bottom: 22px;
+  font: 700 .78rem/1.3 var(--body); letter-spacing: .16em; text-transform: uppercase; color: var(--muted-l); text-align: center;
+}
+.pro-kicker::before, .pro-kicker::after { content: ""; flex: 0 1 80px; height: 1px; background: var(--line-l); }
+.pro-ad {
+  position: relative; isolation: isolate; overflow: hidden;
+  padding: clamp(28px, 4.2vw, 56px); border-radius: 32px;
+  background: var(--pro-bg); color: var(--text-d);
+  font-family: "Walker Pro Sans", var(--body);
+  box-shadow: 0 0 0 1px rgba(255, 138, 42, .45), 0 50px 100px -50px rgba(255, 110, 20, .55), 0 30px 60px -30px rgba(7, 16, 11, .5);
+}
+.pro-ad :is(h2, h3), .pro-facts strong, .pro-brand { font-family: "Walker Pro Sans", var(--display); }
+.pro-ad-photo { position: absolute; inset: 0 0 auto; height: 760px; z-index: -1; }
+.pro-ad-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 70% 40%; }
+.pro-ad-photo::after {
+  content: ""; position: absolute; inset: 0;
+  background:
+    linear-gradient(to bottom, transparent 55%, var(--pro-bg) 100%),
+    linear-gradient(90deg, var(--pro-bg) 0%, rgba(7, 9, 12, .88) 38%, rgba(7, 9, 12, .25) 72%, rgba(7, 9, 12, .45) 100%);
+}
+.pro-ad-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: clamp(32px, 4vw, 48px); }
+.pro-brand { display: inline-flex; align-items: center; gap: 12px; font-size: 1.5rem; font-weight: 800; letter-spacing: -0.02em; }
+.pro-brand img { width: 40px; height: 40px; border-radius: 11px; box-shadow: 0 6px 18px -6px rgba(255, 122, 26, .6); }
+.pro-brand b { font-weight: 800; color: var(--amber); }
+.pro h2 { letter-spacing: -0.035em; }
 .pro-grid { position: relative; display: grid; grid-template-columns: 1.05fr 1fr; align-items: center; gap: 48px; }
 .pro-pill {
-  display: inline-flex; align-items: center; gap: 10px; margin-bottom: 26px;
+  display: inline-flex; align-items: center; gap: 10px;
   padding: 8px 16px 8px 12px; border-radius: 999px;
-  background: rgba(255, 138, 42, .1); border: 1px solid rgba(255, 138, 42, .35);
-  font: 700 .8rem/1.2 var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--amber-2);
+  background: rgba(7, 9, 12, .55); border: 1px solid rgba(255, 138, 42, .45);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  font: 700 .78rem/1.2 "Walker Pro Sans", var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--amber-2);
 }
 .pro-dot { position: relative; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--amber); }
 .pro-dot::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--amber); animation: pro-ping 2s ease-out infinite; }
@@ -605,7 +637,7 @@ strong { font-weight: 650; }
 .pro h2 { font-size: calc(clamp(2.6rem, 6vw, 5rem) * var(--pro-scale, 1)); }
 .pro-hl { background: linear-gradient(100deg, var(--amber-2), var(--amber) 70%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .pro-facts { display: flex; flex-wrap: wrap; gap: 0; margin: 34px 0 0; padding: 0; list-style: none; }
-.pro-facts li { display: flex; flex-direction: column; gap: 4px; padding: 0 24px; border-left: 1px solid rgba(255, 255, 255, .12); }
+.pro-facts li { display: flex; flex-direction: column; gap: 4px; padding: 0 18px; border-left: 1px solid rgba(255, 255, 255, .12); }
 .pro-facts li:first-child { padding-left: 0; border-left: 0; }
 .pro-facts strong { direction: ltr; unicode-bidi: isolate; font: 800 clamp(1.6rem, 2.6vw, 2.1rem)/1 var(--display); letter-spacing: -0.03em; color: var(--text-d); }
 .pro-facts span { font-size: .88rem; color: var(--muted-d); }
@@ -623,12 +655,12 @@ strong { font-weight: 650; }
 .pro-watch--a { transform: translateX(-62%) rotate(-8deg); }
 .pro-watch--b { transform: translateX(62%) rotate(8deg); }
 
-.pro-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: clamp(64px, 8vw, 100px); }
-.pro-card { background: rgba(255, 255, 255, .03); border-color: rgba(255, 255, 255, .09); }
+.pro-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: clamp(48px, 6vw, 72px); }
+.pro-card { background: rgba(255, 255, 255, .035); border-color: rgba(255, 255, 255, .09); }
 .pro-card:hover { border-color: rgba(255, 138, 42, .45); }
 .pro-card .card-ic { background: rgba(255, 138, 42, .12); }
 .pro-card .card-ic svg { stroke: var(--amber); }
-.pro-free { margin-top: 40px; text-align: center; color: var(--muted-d); font-size: 1rem; }
+.pro-free { margin-top: 28px; text-align: center; color: var(--muted-l); font-size: 1rem; }
 
 @media (max-width: 1000px) {
   .pro-cards { grid-template-columns: repeat(2, 1fr); }
@@ -645,7 +677,10 @@ strong { font-weight: 650; }
   .pro-facts li, .pro-facts li:nth-child(odd) { padding: 0 12px; }
   .pro-cta { justify-content: center; }
   .pro-visual { order: -1; min-height: 0; padding: 4px 0 40px; }
-  .pro-pill { margin-bottom: 20px; }
+  .pro-ad-photo { height: 560px; }
+  .pro-ad-photo img { object-position: 60% 50%; }
+  .pro-ad-photo::after { background: linear-gradient(to bottom, rgba(7, 9, 12, .55) 0%, rgba(7, 9, 12, .25) 30%, rgba(7, 9, 12, .7) 62%, var(--pro-bg) 92%); }
+  .pro-ad-bar { justify-content: center; margin-bottom: 20px; }
   .pro-watch--main { width: min(56vw, 300px); }
   .pro-watch--side { width: min(38vw, 210px); }
 }
@@ -656,13 +691,16 @@ strong { font-weight: 650; }
   .pro-card { display: grid; grid-template-columns: 40px 1fr; column-gap: 16px; align-items: center; padding: 20px; text-align: start; }
   .pro-card .card-ic { width: 40px; height: 40px; border-radius: 12px; margin: 0; }
   .pro-card p { grid-column: 1 / -1; margin-top: 12px; }
-  .pro-free { margin-top: 28px; font-size: .95rem; }
+  .pro-free { margin-top: 22px; font-size: .95rem; }
+  .pro-ad { margin: 0 calc(var(--gutter) * -1 + 8px); padding: 24px 16px 20px; border-radius: 24px; }
+  .pro-ad-bar { flex-direction: column; gap: 14px; }
+  .pro-kicker::before, .pro-kicker::after { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   .pro-dot::after { display: none; }
 }
 [dir="rtl"] .pro-facts li { border-left: 0; border-right: 1px solid rgba(255, 255, 255, .12); }
-[dir="rtl"] .pro-facts li:first-child { padding-right: 0; padding-left: 24px; border-right: 0; }
+[dir="rtl"] .pro-facts li:first-child { padding-right: 0; padding-left: 18px; border-right: 0; }
 @media (max-width: 1000px) {
   [dir="rtl"] .pro-facts li { padding: 0 16px; }
   [dir="rtl"] .pro-facts li:nth-child(odd) { border-right: 0; padding-right: 0; }
