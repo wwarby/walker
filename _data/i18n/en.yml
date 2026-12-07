@@ -89,6 +89,7 @@ band_title: "Not the summit."
 band_text: "Walker is focused on everyday walking: the stroll after dinner, the long way round, the hunt for ten thousand steps. Use it in your Walk activity, or Hike, Treadmill and anything else you like."
 
 # Walker Pro teaser (_includes/pro.html, facts in _data/pro.yml). %price% is filled in from _data/pro.yml.
+pro_kicker: "New from the maker of Walker"
 pro_soon: "Walker Pro · Coming soon"
 pro_out: "Walker Pro · Out now"
 pro_title_1: "Your walk."

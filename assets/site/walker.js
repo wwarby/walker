@@ -21,6 +21,43 @@
   window.addEventListener("scroll", onScroll, { passive: true });
   window.requestAnimationFrame(onScroll);
 
+  /* ───────── Section links that don't fit ─────────
+     Some languages' links are too long for one line on narrower desktops, so
+     the nav switches to the phone menu (.is-compact) whenever it overflows. */
+  var navInner = $(".nav-inner"), navLinks = $(".nav-links");
+  var fitNav = function () {
+    if (!navInner || !navLinks) { return; }
+    var wasOpen = nav.classList.contains("is-open");
+    nav.classList.remove("is-compact");
+    if (window.innerWidth > 880 && (navInner.scrollWidth > navInner.clientWidth || navLinks.offsetHeight > 48)) {
+      nav.classList.add("is-compact");
+    } else if (wasOpen && window.innerWidth > 880) {
+      nav.classList.remove("is-open");
+      var btn = $("[data-nav-menu]"); if (btn) { btn.setAttribute("aria-expanded", "false"); }
+    }
+  };
+  fitNav();
+  window.addEventListener("resize", fitNav);
+  // The web fonts load from stylesheets applied after the page, so remeasure whenever any font finishes loading.
+  if (document.fonts) {
+    if (document.fonts.ready) { document.fonts.ready.then(fitNav); }
+    if (document.fonts.addEventListener) { document.fonts.addEventListener("loadingdone", fitNav); }
+  }
+
+  /* ───────── Walker Pro ad ─────────
+     Its own typeface is only worth downloading once someone scrolls near it. */
+  var proAd = $("#pro");
+  if (proAd) {
+    if ("IntersectionObserver" in window) {
+      var proIO = new IntersectionObserver(function (entries) {
+        if (entries.some(function (en) { return en.isIntersecting; })) { proAd.classList.add("pro-fonts"); proIO.disconnect(); }
+      }, { rootMargin: "800px 0px" });
+      proIO.observe(proAd);
+    } else {
+      proAd.classList.add("pro-fonts");
+    }
+  }
+
   /* ───────── Phone menu for the section links ───────── */
   var menuBtn = $("[data-nav-menu]");
   if (menuBtn) {

@@ -10,11 +10,16 @@
 {%- if pro.released and pro.store_url != "" -%}{%- assign pro_href = pro.store_url -%}{%- endif -%}
     <!-- ───────────── WALKER PRO ───────────── -->
     <section class="section pro" id="pro" aria-labelledby="pro-title">
-      <div class="topo topo--soft" aria-hidden="true"></div>
       <div class="wrap">
+        <p class="pro-kicker">{{ t.pro_kicker | default: e.pro_kicker }}</p>
+        <div class="pro-ad">
+          <picture class="pro-ad-photo" aria-hidden="true"><img src="/assets/site/img/pro-ridge-1200.webp" srcset="/assets/site/img/pro-ridge-700.webp 700w, /assets/site/img/pro-ridge-1200.webp 1200w" sizes="(max-width: 860px) 100vw, 1200px" alt="" width="1200" height="750" loading="lazy"></picture>
+          <div class="pro-ad-bar">
+            <span class="pro-brand"><img src="/assets/site/img/pro-icon.svg" alt="" width="40" height="40" loading="lazy"><span>Walker <b>Pro</b></span></span>
+            <span class="pro-pill"><span class="pro-dot" aria-hidden="true"></span>{% if pro.released %}{{ t.pro_out | default: e.pro_out }}{% else %}{{ t.pro_soon | default: e.pro_soon }}{% endif %}</span>
+          </div>
         <div class="pro-grid">
           <div class="pro-copy">
-            <p class="pro-pill"><span class="pro-dot" aria-hidden="true"></span>{% if pro.released %}{{ t.pro_out | default: e.pro_out }}{% else %}{{ t.pro_soon | default: e.pro_soon }}{% endif %}</p>
             <h2 id="pro-title"{% if t.pro_scale %} style="--pro-scale: {{ t.pro_scale }}"{% endif %}>{{ t.pro_title_1 | default: e.pro_title_1 }}<br><span class="pro-hl">{{ t.pro_title_2 | default: e.pro_title_2 }}</span></h2>
             <p class="lede">{{ t.pro_lede | default: e.pro_lede }}</p>
             <ul class="pro-facts">
@@ -58,6 +63,7 @@
             <p>{{ pp | replace: '%price%', pro.price }}</p>
           </article>
           {%- endfor %}
+        </div>
         </div>
 
         <p class="pro-free">{{ t.pro_free | default: e.pro_free }}</p>

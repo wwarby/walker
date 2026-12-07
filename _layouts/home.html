@@ -116,6 +116,7 @@ layout: null
       </a>
       <nav class="nav-links" id="nav-links" aria-label="{{ t.nav_label | default: e.nav_label }}">
         <a href="#features">{{ t.nav_features | default: e.nav_features }}</a>
+        <a class="nav-pro" href="#pro">Pro</a>
         <a href="#screenshots">{{ t.nav_screens | default: e.nav_screens }}</a>
         <a href="#installation">{{ t.nav_setup | default: e.nav_setup }}</a>
         <a href="#faq">{{ t.nav_faq | default: e.nav_faq }}</a>
@@ -135,7 +136,10 @@ layout: null
       <div class="wrap hero-grid">
         <div class="hero-copy">
           {%- assign pill = t.pill | default: e.pill %}
-          <a class="pill" href="#changelog"><span class="pill-dot"></span>{{ pill | replace: '%version%', latest_version }}</a>
+          <div class="hero-pills">
+            <a class="pill pill--pro" href="#pro"><span class="pill-dot"></span>{% if site.data.pro.released %}{{ t.pro_out | default: e.pro_out }}{% else %}{{ t.pro_soon | default: e.pro_soon }}{% endif %} <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="pill" href="#changelog"><span class="pill-dot"></span>{{ pill | replace: '%version%', latest_version }}</a>
+          </div>
           <h1 class="hero-title"{% if t.hero_scale %} style="--hero-scale: {{ t.hero_scale }}"{% endif %}>{{ t.hero_title_1 | default: e.hero_title_1 }}<br><span class="hl">{{ t.hero_title_2 | default: e.hero_title_2 }}</span></h1>
           <p class="hero-lede">{{ t.hero_lede | default: e.hero_lede }}</p>
           <div class="hero-cta" id="download">
