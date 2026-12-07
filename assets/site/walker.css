@@ -140,6 +140,39 @@ strong { font-weight: 650; }
   .nav.is-open .nav-menu-bars::before { transform: translateY(6px) rotate(45deg); }
   .nav.is-open .nav-menu-bars::after { transform: translateY(-6px) rotate(-45deg); }
 }
+/* Same as the phone menu above, for wider screens where a language's links don't fit on one line
+   (walker.js adds .is-compact when the nav overflows). */
+.nav.is-compact .nav-inner { gap: 12px; }
+.nav.is-compact .nav-inner > .btn { margin-inline-start: auto; }
+.nav.is-compact .lang--nav { margin-inline-start: auto; }
+.nav.is-compact .nav-inner > .lang--nav + .btn { margin-inline-start: 0; }
+.nav.is-compact .lang--nav { min-width: 0; }
+.nav.is-compact .lang--nav select { min-width: 0; }
+.nav.is-compact .nav-inner > .btn, .nav.is-compact .nav-inner > .nav-menu, .nav.is-compact .nav-inner > .brand { flex: none; }
+.nav.is-compact .nav-links {
+    display: none; position: absolute; top: 100%; left: 0; right: 0;
+    flex-direction: column; gap: 2px; margin: 0; padding: 8px var(--gutter) 18px;
+    max-height: calc(100vh - 68px); max-height: calc(100dvh - 68px); overflow-y: auto; overscroll-behavior: contain;
+    background: rgba(7, 16, 11, .96); border-bottom: 1px solid var(--line-d);
+    backdrop-filter: blur(14px) saturate(1.4); -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  }
+.nav.is-compact.is-open .nav-links { display: flex; }
+.nav.is-compact.is-open { background: rgba(7, 16, 11, .96); border-color: var(--line-d); }
+.nav.is-compact .nav-links a { padding: 13px 12px; font-size: 1.05rem; color: var(--text-d); border-radius: 12px; }
+.nav.is-compact .nav-menu {
+    display: grid; place-items: center; flex: none; width: 44px; height: 44px; margin-right: -8px; padding: 0;
+    border: 0; border-radius: 12px; background: transparent; color: var(--text-d); cursor: pointer;
+  }
+.nav.is-compact .nav-menu-bars, .nav.is-compact .nav-menu-bars::before, .nav.is-compact .nav-menu-bars::after {
+    display: block; width: 20px; height: 2px; border-radius: 2px; background: currentColor; transition: transform .25s ease, background .25s ease;
+  }
+.nav.is-compact .nav-menu-bars { position: relative; }
+.nav.is-compact .nav-menu-bars::before, .nav.is-compact .nav-menu-bars::after { content: ""; position: absolute; left: 0; }
+.nav.is-compact .nav-menu-bars::before { top: -6px; }
+.nav.is-compact .nav-menu-bars::after { top: 6px; }
+.nav.is-compact.is-open .nav-menu-bars { background: transparent; }
+.nav.is-compact.is-open .nav-menu-bars::before { transform: translateY(6px) rotate(45deg); }
+.nav.is-compact.is-open .nav-menu-bars::after { transform: translateY(-6px) rotate(-45deg); }
 
 /* ───────── Hero ───────── */
 .hero {
@@ -168,6 +201,12 @@ strong { font-weight: 650; }
 }
 .pill:hover { border-color: var(--lime); }
 .pill-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 4px rgba(69,240,127,.2); }
+.hero-pills { display: flex; flex-wrap: wrap; gap: 10px; }
+.pill--pro { border-color: rgba(255, 138, 42, .45); background: rgba(255, 138, 42, .1); color: #ffc061; }
+.pill--pro:hover { border-color: #ff8a2a; }
+.pill--pro .pill-dot { background: #ff8a2a; box-shadow: 0 0 0 4px rgba(255, 138, 42, .22); }
+.nav .nav-links a.nav-pro { color: #ffc061; }
+.nav .nav-links a.nav-pro:hover { color: #ffd896; }
 .hero-title {
   margin: 28px 0 0;
   font-size: calc(clamp(3.4rem, 8.6vw, 7.4rem) * var(--hero-scale, 1)); font-weight: 800; line-height: .9; letter-spacing: -0.045em;
@@ -651,7 +690,8 @@ strong { font-weight: 650; }
   .hero-proof { order: 5; display: flex; flex-direction: column; align-items: center; }
   .rating { margin: 22px auto 0; font-size: .9rem; }
   .bga { margin-top: 16px; }
-  .pill { order: 6; margin-top: 18px; font-size: .85rem; }
+  .hero-pills { order: 6; margin-top: 18px; justify-content: center; }
+  .pill { font-size: .85rem; }
 
   /* Explore: a compact sticky watch with one fixed row of settings, so the list stays visible below */
   .explore { grid-template-columns: 1fr; gap: 0; }
