@@ -44,6 +44,20 @@
     if (document.fonts.addEventListener) { document.fonts.addEventListener("loadingdone", fitNav); }
   }
 
+  /* ───────── Walker Pro ad ─────────
+     Its own typeface is only worth downloading once someone scrolls near it. */
+  var proAd = $("#pro");
+  if (proAd) {
+    if ("IntersectionObserver" in window) {
+      var proIO = new IntersectionObserver(function (entries) {
+        if (entries.some(function (en) { return en.isIntersecting; })) { proAd.classList.add("pro-fonts"); proIO.disconnect(); }
+      }, { rootMargin: "800px 0px" });
+      proIO.observe(proAd);
+    } else {
+      proAd.classList.add("pro-fonts");
+    }
+  }
+
   /* ───────── Phone menu for the section links ───────── */
   var menuBtn = $("[data-nav-menu]");
   if (menuBtn) {
