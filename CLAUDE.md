@@ -8,7 +8,7 @@ Garmin Connect IQ data field (Monkey C). `master` is the default branch; `README
 - FIT `:units` strings must be at most 15 UTF-8 bytes; longer crashes the watch on start-up.
 - Keep memory use low: data fields on older watches have 32KB.
 - Changelogs and store notes describe user-facing benefits only.
-- Feature branches and conventional commits; never push to `master`. Publishing and public replies need William's go-ahead.
+- Feature branches and conventional commits; never push to `master`. Store releases and replies to users happen in the daily maintenance sweep; outside it they need William's go-ahead.
 
 ## Disk hygiene
 
