@@ -138,7 +138,7 @@ walker_build_running() {
         | grep -qE "$REPO_ROOT/|bin/walker[-.]|walker_tests_"; then
       return 0
     fi
-    cwd="$(lsof -a -p "$pid" -d cwd -Fn 2>/dev/null | sed -n 's/^n//p' | head -n 1)"
+    cwd="$(lsof -a -p "$pid" -d cwd -Fn 2>/dev/null | sed -n 's/^n//p' | sed -n 1p)"
     case "$cwd" in
       "$REPO_ROOT"|"$REPO_ROOT"/*) return 0 ;;
     esac
@@ -162,7 +162,7 @@ if [ "$BUILD_RUNNING" -eq 0 ]; then
   # With nullglob, no match gives an empty array; never call ls with no arguments.
   prgs=(bin/*.prg)
   if [ "${#prgs[@]}" -gt 0 ]; then
-    newest="$(ls -t -- "${prgs[@]}" | head -n 1)"
+    newest="$(ls -t -- "${prgs[@]}" | sed -n 1p)"
     KEEP="${newest%.prg}"
   fi
   kept=""
