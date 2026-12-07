@@ -1,0 +1,271 @@
+#!/usr/bin/env bash
+# Reclaim disk space from Walker's own build and test output.
+#
+# Dry run by default: lists each item with its size and deletes nothing.
+# --apply deletes the items under "Will delete". Everything there is rebuilt by
+# monkeyc, test/run_tests.sh or the Connect IQ simulator. The newest release
+# package and the newest device build are kept.
+#
+# Every path below is Walker's own: this repo, /tmp/walker_tests_* (written by
+# test/run_tests.sh) and WALKER-* files in the shared simulator folder (never
+# WALKERPRO-* or other apps' files). Tracked files are never deleted.
+set -euo pipefail
+
+usage() {
+  cat <<'USAGE'
+Usage: scripts/clean.sh [--apply] [--scratch]
+
+  (no flag)  Dry run: list what would be deleted, with sizes.
+  --apply    Delete the items listed under "Will delete".
+  --scratch  Also delete untracked files in scratch/ (only with --apply).
+             Check the list first: scratch/ can hold scripts that exist nowhere else.
+USAGE
+}
+
+APPLY=0
+SCRATCH=0
+for arg in "$@"; do
+  case "$arg" in
+    --apply) APPLY=1 ;;
+    --scratch) SCRATCH=1 ;;
+    -h|--help) usage; exit 0 ;;
+    *) usage >&2; exit 2 ;;
+  esac
+done
+
+REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd -P)"
+cd "$REPO_ROOT"
+
+if ! git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
+  echo "clean.sh: $REPO_ROOT is not a readable git work tree; nothing deleted." >&2
+  exit 1
+fi
+
+# Never follow a symlinked output folder out of the project.
+for dir in bin scratch; do
+  if [ -L "$dir" ]; then
+    echo "clean.sh: $dir/ is a symlink; refusing to clean through it. Nothing deleted." >&2
+    exit 1
+  fi
+done
+
+USER_TMP="$(getconf DARWIN_USER_TEMP_DIR 2>/dev/null || true)"
+USER_TMP="${USER_TMP:-${TMPDIR:-/tmp/}}"
+SIM_DEBUG="${USER_TMP%/}/com.garmin.connectiq/GARMIN/Debug"
+CIQ_HOME="$HOME/Library/Application Support/Garmin/ConnectIQ"
+DISK="/System/Volumes/Data"
+[ -d "$DISK" ] || DISK="/"
+
+TOTAL_KB=0
+COUNT=0
+SKIPPED=()
+
+size_kb() { du -sk "$1" 2>/dev/null | awk '{print $1}'; }
+free_space() { df -h "$DISK" | awk 'NR==2 {print $4}'; }
+
+human() {
+  awk -v kb="$1" 'BEGIN {
+    if (kb >= 1048576) printf "%.1fG", kb / 1048576
+    else if (kb >= 1024) printf "%.1fM", kb / 1024
+    else printf "%dK", kb
+  }'
+}
+
+# True if git tracks the path or anything under it. Stops the whole run if git
+# can't answer, so a failed lookup is never taken as "untracked".
+is_tracked() {
+  local out
+  case "$1" in
+    "$REPO_ROOT"/*)
+      if ! out="$(git ls-files -- "${1#"$REPO_ROOT"/}")"; then
+        echo "clean.sh: git ls-files failed for $1; stopping without deleting anything else." >&2
+        exit 1
+      fi
+      [ -n "$out" ]
+      ;;
+    *) return 1 ;;
+  esac
+}
+
+# Delete (or with a dry run, list) one Walker-owned path.
+remove() {
+  local path="$1" kb
+  [ -e "$path" ] || return 0
+  if is_tracked "$path"; then
+    SKIPPED+=("$path (tracked by git)")
+    return 0
+  fi
+  kb="$(size_kb "$path")"
+  TOTAL_KB=$((TOTAL_KB + kb))
+  COUNT=$((COUNT + 1))
+  printf '    %7s  %s\n' "$(human "$kb")" "${path#"$REPO_ROOT"/}"
+  if [ "$APPLY" -eq 1 ]; then
+    rm -rf -- "$path"
+  fi
+}
+
+note() {
+  local path="$1" why="$2"
+  [ -e "$path" ] || return 0
+  printf '    %7s  %s  (%s)\n' "$(human "$(size_kb "$path")")" "${path#"$REPO_ROOT"/}" "$why"
+}
+
+running() { pgrep -f "$1" >/dev/null 2>&1; }
+
+FREE_BEFORE="$(free_space)"
+if [ "$APPLY" -eq 1 ]; then
+  echo "Walker clean: deleting. Free on $DISK: $FREE_BEFORE"
+else
+  echo "Walker clean: dry run, nothing is deleted. Free on $DISK: $FREE_BEFORE"
+fi
+
+echo
+echo "Biggest folders in the project:"
+du -sk "$REPO_ROOT"/* "$REPO_ROOT"/.git 2>/dev/null | sort -rn | head -n 6 | while read -r kb path; do
+  printf '    %7s  %s\n' "$(human "$kb")" "${path#"$REPO_ROOT"/}"
+done
+
+# A Walker build or test run: a Connect IQ tool or run_tests.sh, however it was
+# started, whose arguments name Walker's paths or whose working folder is this
+# repo. Other Garmin projects (walker-pro, pacemaker, ...) don't count.
+walker_build_running() {
+  local pid cmd cwd
+  for pid in $(pgrep -f 'monkeybrains|monkeyc|monkeydo|run_tests\.sh' 2>/dev/null); do
+    [ "$pid" = "$$" ] && continue
+    cmd="$(ps -o command= -p "$pid" 2>/dev/null || true)"
+    [ -n "$cmd" ] || continue
+    if printf '%s\n' "$cmd" | grep -vE 'walker-pro|walkerpro' \
+        | grep -qE "$REPO_ROOT/|bin/walker[-.]|walker_tests_"; then
+      return 0
+    fi
+    cwd="$(lsof -a -p "$pid" -d cwd -Fn 2>/dev/null | sed -n 's/^n//p' | sed -n 1p)"
+    case "$cwd" in
+      "$REPO_ROOT"|"$REPO_ROOT"/*) return 0 ;;
+    esac
+  done
+  return 1
+}
+
+BUILD_RUNNING=0
+if walker_build_running; then
+  BUILD_RUNNING=1
+  SKIPPED+=("bin/ and /tmp/walker_tests_* (a Walker build or test run is in progress)")
+fi
+
+shopt -s nullglob
+
+echo
+echo "Will delete:"
+if [ "$BUILD_RUNNING" -eq 0 ]; then
+  # Keep the newest device build and its sidecar files; the release package is kept below.
+  KEEP=""
+  # With nullglob, no match gives an empty array; never call ls with no arguments.
+  prgs=(bin/*.prg)
+  if [ "${#prgs[@]}" -gt 0 ]; then
+    newest="$(ls -t -- "${prgs[@]}" | sed -n 1p)"
+    KEEP="${newest%.prg}"
+  fi
+  kept=""
+  [ -n "$KEEP" ] && kept="$KEEP.prg"
+  [ -e bin/walker.iq ] && kept="${kept:+$kept and }bin/walker.iq"
+  echo "  Build output in bin/ (rebuilt by monkeyc; keeping ${kept:-nothing}):"
+  for item in bin/*.prg bin/*.prg.debug.xml bin/*-settings.json bin/*-fit_contributions.json; do
+    if [ -n "$KEEP" ]; then
+      case "$item" in
+        "$KEEP.prg"|"$KEEP.prg.debug.xml"|"$KEEP-settings.json"|"$KEEP-fit_contributions.json") continue ;;
+      esac
+    fi
+    remove "$REPO_ROOT/$item"
+  done
+  for dir in gen mir internal-mir external-mir; do
+    remove "$REPO_ROOT/bin/$dir"
+  done
+
+  echo "  Unit test builds (rebuilt on every test run):"
+  for item in /tmp/walker_tests_*; do
+    remove "$item"
+  done
+fi
+
+echo "  Walker debug copies in the Connect IQ simulator (copied again on the next run):"
+sim_files=("$SIM_DEBUG"/WALKER-*.PRG.DEBUG.XML)
+if [ "${#sim_files[@]}" -gt 0 ]; then
+  if running "ConnectIQ.app/Contents/MacOS/simulator"; then
+    sim_kb="$(du -ck "${sim_files[@]}" | tail -n 1 | awk '{print $1}')"
+    SKIPPED+=("$SIM_DEBUG/WALKER-*: $(human "$sim_kb") in ${#sim_files[@]} files (the simulator is running)")
+  else
+    for item in "${sim_files[@]}"; do
+      remove "$item"
+    done
+  fi
+fi
+
+echo
+if [ "$SCRATCH" -eq 1 ]; then
+  echo "  Untracked files in scratch/ (--scratch):"
+else
+  echo "Needs your call: untracked files in scratch/ (delete with --apply --scratch):"
+fi
+for item in scratch/* scratch/.[!.]*; do
+  if is_tracked "$REPO_ROOT/$item"; then
+    continue
+  fi
+  if [ "$SCRATCH" -eq 1 ]; then
+    remove "$REPO_ROOT/$item"
+  else
+    note "$REPO_ROOT/$item" "untracked"
+  fi
+done
+
+shopt -u nullglob
+
+echo
+echo "Left alone (not certain to be regenerable, or shared with other projects):"
+note "$REPO_ROOT/bin/walker.iq" "newest release package"
+if [ -n "${KEEP:-}" ]; then
+  note "$REPO_ROOT/$KEEP.prg" "newest device build"
+fi
+note "$REPO_ROOT/bin/store" "Store screenshots"
+note "$REPO_ROOT/bin/store_upload.json" "Store listing text"
+for f in "$REPO_ROOT"/*crashes.json; do
+  note "$f" "downloaded crash reports"
+done
+if [ -d "$CIQ_HOME/Sdks" ] && [ -f "$CIQ_HOME/current-sdk.cfg" ]; then
+  current="$(cat "$CIQ_HOME/current-sdk.cfg")"
+  for sdk in "$CIQ_HOME"/Sdks/*/; do
+    [ "${sdk%/}" = "${current%/}" ] && continue
+    note "${sdk%/}" "older Connect IQ SDK, shared by all Garmin projects"
+  done
+fi
+note "$CIQ_HOME/Devices" "Connect IQ device files, shared by all Garmin projects"
+
+echo
+echo "Simulators:"
+if running "ConnectIQ.app/Contents/MacOS/simulator"; then
+  echo "    The Connect IQ simulator is running. It is shared by all Garmin projects: quit it if Walker work started it."
+else
+  echo "    The Connect IQ simulator is not running."
+fi
+if command -v xcrun >/dev/null 2>&1; then
+  walker_sims="$(xcrun simctl list devices 2>/dev/null | grep -E '^[[:space:]]+Walker ' || true)"
+  if [ -n "$walker_sims" ]; then
+    echo "    Xcode simulators named \"Walker ...\" (delete by UDID with xcrun simctl delete, after checking):"
+    echo "$walker_sims" | sed 's/^[[:space:]]*/      /'
+  else
+    echo "    No Xcode simulators named \"Walker ...\"."
+  fi
+fi
+
+if [ "${#SKIPPED[@]}" -gt 0 ]; then
+  echo
+  echo "Skipped:"
+  for s in "${SKIPPED[@]}"; do echo "    $s"; done
+fi
+
+echo
+if [ "$APPLY" -eq 1 ]; then
+  echo "Freed $(human "$TOTAL_KB") from $COUNT items. Free on $DISK: $(free_space) (was $FREE_BEFORE)."
+else
+  echo "Would free $(human "$TOTAL_KB") from $COUNT items. Free on $DISK: $FREE_BEFORE."
+  echo "Run scripts/clean.sh --apply to delete them."
+fi
