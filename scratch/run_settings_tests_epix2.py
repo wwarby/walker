@@ -11,7 +11,8 @@ WALKER_VIEW_PATH = "/Users/wwarby/GIT/walker/source/WalkerView.mc"
 SDK_BIN_PATH = "/Users/wwarby/Library/Application Support/Garmin/ConnectIQ/Sdks/connectiq-sdk-mac-9.2.0-2026-06-09-92a1605b2/bin"
 JAVA_PATH = "/opt/homebrew/opt/openjdk@17/bin"
 DEV_KEY = "/Users/wwarby/ConnectIQ/developer_key.der"
-ARTIFACTS_DIR = "/Users/wwarby/.gemini/antigravity/brain/f8f3e32a-aff8-4b9a-8f42-3f3b98a29ca4"
+ARTIFACTS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "settings-screenshots")
+os.makedirs(ARTIFACTS_DIR, exist_ok=True)
 
 # Backup original files to restore later
 with open(PROPERTIES_PATH, "r") as f:
