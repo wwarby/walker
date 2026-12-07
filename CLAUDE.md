@@ -17,5 +17,5 @@ The generic rules, the end-of-task clean-up and the `scripts/clean.sh` contract 
 
 - Device builds go to `bin/walker-<device>.prg`, the release to `bin/walker.iq`, unit test builds to `/tmp/walker_tests_<device>.prg` (set by `test/run_tests.sh`). No `bin2/`, `bin-pr16/` or similar.
 - The Connect IQ simulator is shared by every Garmin project (`garmin-simulator` skill). Once it has quit, `scripts/clean.sh --apply` also clears its Walker debug copies.
-- `scripts/clean.sh --scratch` also deletes untracked `scratch/` files; `scratch/run_settings_tests_epix2.py` is tracked and stays.
+- `scripts/clean.sh --apply --scratch` also deletes untracked `scratch/` files (`--scratch` alone is still a dry run). Check the list first: `scratch/` can hold scripts that exist nowhere else. `scratch/run_settings_tests_epix2.py` is tracked and stays.
 - Never delete `bin/walker.iq`, `bin/store/`, `bin/store_upload.json` or crash JSON.
