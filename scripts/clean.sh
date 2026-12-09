@@ -6,7 +6,8 @@
 # monkeyc, test/run_tests.sh or the Connect IQ simulator. The newest release
 # package and the newest device build are kept.
 #
-# Every path below is Walker's own: this repo, /tmp/walker_tests_* (written by
+# Every path below is Walker's own: this repo (bin/cloud-sim/ is written by
+# scripts/cloud_sim/run_tests.py in cloud containers), /tmp/walker_tests_* (written by
 # test/run_tests.sh) and WALKER-* files in the shared simulator folder (never
 # WALKERPRO-* or other apps' files). Tracked files are never deleted.
 set -euo pipefail
@@ -130,7 +131,7 @@ done
 # repo. Other Garmin projects (walker-pro, pacemaker, ...) don't count.
 walker_build_running() {
   local pid cmd cwd
-  for pid in $(pgrep -f 'monkeybrains|monkeyc|monkeydo|run_tests\.sh' 2>/dev/null); do
+  for pid in $(pgrep -f 'monkeybrains|monkeyc|monkeydo|run_tests\.(sh|py)' 2>/dev/null); do
     [ "$pid" = "$$" ] && continue
     cmd="$(ps -o command= -p "$pid" 2>/dev/null || true)"
     [ -n "$cmd" ] || continue
@@ -139,6 +140,8 @@ walker_build_running() {
       return 0
     fi
     cwd="$(lsof -a -p "$pid" -d cwd -Fn 2>/dev/null | sed -n 's/^n//p' | sed -n 1p)"
+    # Linux cloud containers may have no lsof
+    [ -n "$cwd" ] || cwd="$(readlink "/proc/$pid/cwd" 2>/dev/null || true)"
     case "$cwd" in
       "$REPO_ROOT"|"$REPO_ROOT"/*) return 0 ;;
     esac
@@ -149,7 +152,7 @@ walker_build_running() {
 BUILD_RUNNING=0
 if walker_build_running; then
   BUILD_RUNNING=1
-  SKIPPED+=("bin/ and /tmp/walker_tests_* (a Walker build or test run is in progress)")
+  SKIPPED+=("bin/, bin/cloud-sim/ and /tmp/walker_tests_* (a Walker build or test run is in progress)")
 fi
 
 shopt -s nullglob
@@ -180,6 +183,8 @@ if [ "$BUILD_RUNNING" -eq 0 ]; then
   for dir in gen mir internal-mir external-mir; do
     remove "$REPO_ROOT/bin/$dir"
   done
+  echo "  Cloud simulator test builds and logs (rebuilt by scripts/cloud_sim/run_tests.py):"
+  remove "$REPO_ROOT/bin/cloud-sim"
 
   echo "  Unit test builds (rebuilt on every test run):"
   for item in /tmp/walker_tests_*; do

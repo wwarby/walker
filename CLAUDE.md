@@ -5,6 +5,7 @@ Garmin Connect IQ data field (Monkey C). `master` is the default branch; `README
 Store: https://apps.garmin.com/apps/6cfd1ea6-e841-4c6a-98d2-b87a0b68ee74 (free, open source: support stays as email, handled by `feedback-triage` in the daily maintenance sweep).
 
 - Tests: `./test/run_tests.sh` (needs the Connect IQ simulator). Structural checks only: `python3 test/test_project_integrity.py`.
+  In a cloud container: `bash scripts/cloud_sim/setup.sh && source /root/ciq/env.sh && python3 scripts/cloud_sim/run_tests.py <devices>` (e.g. `venu3 fenix6pro`; see `scripts/cloud_sim/README.md`).
 - Skills in `.claude/skills/`: `release-process`, `add-device-support`, `functionality-test`, `feedback-triage`. `garmin-devices`, `garmin-simulator` and `disk-hygiene` are global.
 - Never ship with the debug/screenshot overrides in `source/WalkerView.mc` uncommented.
 - FIT `:units` strings must be at most 15 UTF-8 bytes; longer crashes the watch on start-up.
@@ -16,7 +17,7 @@ Store: https://apps.garmin.com/apps/6cfd1ea6-e841-4c6a-98d2-b87a0b68ee74 (free, 
 
 The generic rules, the end-of-task clean-up and the `scripts/clean.sh` contract are in the global `disk-hygiene` skill. Specific to Walker:
 
-- Device builds go to `bin/walker-<device>.prg`, the release to `bin/walker.iq`, unit test builds to `/tmp/walker_tests_<device>.prg` (set by `test/run_tests.sh`). No `bin2/`, `bin-pr16/` or similar.
+- Device builds go to `bin/walker-<device>.prg`, the release to `bin/walker.iq`, unit test builds to `/tmp/walker_tests_<device>.prg` (set by `test/run_tests.sh`), cloud test builds and logs to `bin/cloud-sim/` (set by `scripts/cloud_sim/run_tests.py`). No `bin2/`, `bin-pr16/` or similar.
 - The Connect IQ simulator is shared by every Garmin project (`garmin-simulator` skill). Once it has quit, `scripts/clean.sh --apply` also clears its Walker debug copies.
 - `scripts/clean.sh --apply --scratch` also deletes untracked `scratch/` files (`--scratch` alone is still a dry run). Check the list first: `scratch/` can hold scripts that exist nowhere else. `scratch/run_settings_tests_epix2.py` is tracked and stays.
 - Never delete `bin/walker.iq`, `bin/store/`, `bin/store_upload.json` or crash JSON.
