@@ -43,5 +43,5 @@ missing, download it in the Mac's SDK Manager and run `publish.sh` in that repo.
 - A simulator now and then exits as it starts when several lanes start at once; the lane starts it again (up to
   three tries) and says so in its log.
 - Every lane ends with everything it started, so no stray java or simulator processes are left behind.
-- Ctrl-C or SIGTERM kills every running lane and skips the watches still queued. A watch named twice runs once.
+- Ctrl-C or SIGTERM kills every running build and lane and skips the watches still queued. A watch named twice runs once.
 - The runner's own logic has unit tests that need no simulator: `python3 scripts/cloud_sim/test_run_tests.py`.

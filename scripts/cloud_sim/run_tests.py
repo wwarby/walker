@@ -27,9 +27,10 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 LANE = pathlib.Path(__file__).resolve().parent / "lane.sh"
 LOGS = ROOT / "bin" / "cloud-sim"
 print_lock = threading.Lock()
-# Lanes still running, so a cancelled run can kill them (each is its own session, out of reach of Ctrl-C)
-lanes: set[subprocess.Popen] = set()
-lanes_lock = threading.Lock()
+# Builds and lanes still running, so a cancelled run can kill them (each is its own session, out of reach of
+# Ctrl-C)
+children: set[subprocess.Popen] = set()
+children_lock = threading.Lock()
 stopping = threading.Event()
 
 
@@ -43,12 +44,29 @@ def unique_devices(devices: list[str]) -> list[str]:
     return list(dict.fromkeys(devices))
 
 
-def stop_lanes() -> None:
-    """Stops new work and kills every running lane (unshare --kill-child takes the lane's processes with it)"""
+def start(command: list[str], **popen_args) -> subprocess.Popen | None:
+    """Starts a build or lane in its own session and registers it for stop_children(); None once cancelled.
+    The check and the start happen under the lock, so a cancel can't miss a process that starts as it lands."""
+    with children_lock:
+        if stopping.is_set():
+            return None
+        process = subprocess.Popen(command, start_new_session=True, **popen_args)
+        children.add(process)
+        return process
+
+
+def finished(process: subprocess.Popen) -> None:
+    with children_lock:
+        children.discard(process)
+
+
+def stop_children() -> None:
+    """Stops new work and kills every running build and lane (unshare --kill-child takes a lane's processes with
+    it)"""
     stopping.set()
-    with lanes_lock:
-        running = list(lanes)
-        lanes.clear()
+    with children_lock:
+        running = list(children)
+        children.clear()
     for process in running:
         try:
             os.killpg(process.pid, signal.SIGKILL)
@@ -64,14 +82,22 @@ def test_prg(device: str) -> pathlib.Path:
 def build(sdk: pathlib.Path, key: str, device: str) -> tuple[pathlib.Path | None, str]:
     # Each watch builds in its own folder: the compiler keeps gen/ and *-mir/ beside the .prg, and parallel
     # builds sharing them crash the compiler ("A critical error has occurred")
+    if stopping.is_set():
+        return None, "cancelled"
     prg = test_prg(device)
     prg.parent.mkdir(parents=True, exist_ok=True)
     # The same flags as test/run_tests.sh
     command = [str(sdk / "bin" / "monkeyc"), "-d", device, "-f", str(ROOT / "monkey.jungle"), "-y", key,
                "-o", str(prg), "--unit-test"]
-    result = subprocess.run(command, cwd=ROOT, capture_output=True, text=True, errors="replace")
-    if result.returncode != 0 or not prg.exists():
-        return None, (result.stdout + result.stderr).strip()
+    process = start(command, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, errors="replace")
+    if process is None:
+        return None, "cancelled"
+    try:
+        output, _ = process.communicate()
+    finally:
+        finished(process)
+    if process.returncode != 0 or not prg.exists():
+        return None, output.strip()
     return prg, ""
 
 
@@ -95,13 +121,10 @@ def run(prg: pathlib.Path, device: str, tests: list[str], timeout: int) -> tuple
         return "CANCELLED", ""
     started = time.time()
     with open(log_path, "w") as log:
-        # Started and registered under the lock, after a last look at `stopping`, so a cancel can't miss it
-        with lanes_lock:
-            if stopping.is_set():
-                return "CANCELLED", ""
-            # Its own session, so a timeout can kill unshare, which takes the whole lane with it (--kill-child)
-            process = subprocess.Popen(command, stdout=log, stderr=subprocess.STDOUT, start_new_session=True)
-            lanes.add(process)
+        # Its own session, so a timeout can kill unshare, which takes the whole lane with it (--kill-child)
+        process = start(command, stdout=log, stderr=subprocess.STDOUT)
+        if process is None:
+            return "CANCELLED", ""
         try:
             process.wait(timeout=timeout)
         except subprocess.TimeoutExpired:
@@ -109,8 +132,7 @@ def run(prg: pathlib.Path, device: str, tests: list[str], timeout: int) -> tuple
             process.wait()
             return "TIMED OUT", f"after {timeout} s (see {log_path.relative_to(ROOT)})"
         finally:
-            with lanes_lock:
-                lanes.discard(process)
+            finished(process)
     if stopping.is_set():
         return "CANCELLED", ""
     output = log_path.read_text(errors="replace")
@@ -167,6 +189,8 @@ def main() -> None:
         else:
             say(f"{device}: building")
             prg, errors = build(sdk, key, device)
+            if prg is None and stopping.is_set():
+                return device, "CANCELLED", ""
             if prg is None:
                 (LOGS / f"{device}.log").write_text(errors + "\n")
                 return device, "BUILD FAILED", errors.splitlines()[-1] if errors else ""
@@ -179,8 +203,8 @@ def main() -> None:
 
     def cancel(signum, _frame) -> None:
         # Not say(): the signal may have interrupted say() in this thread while it held print_lock
-        os.write(sys.stderr.fileno(), f"=== {signal.Signals(signum).name}: stopping every lane\n".encode())
-        stop_lanes()
+        os.write(sys.stderr.fileno(), f"=== {signal.Signals(signum).name}: stopping every build and lane\n".encode())
+        stop_children()
         sys.exit(128 + signum)
 
     signal.signal(signal.SIGINT, cancel)

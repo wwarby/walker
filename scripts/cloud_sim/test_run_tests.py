@@ -29,20 +29,30 @@ class Cancelling(unittest.TestCase):
 
     def test_stop_kills_running_lanes_and_stops_new_work(self):
         lane = subprocess.Popen(["sleep", "60"], start_new_session=True)
-        run_tests.lanes.add(lane)
-        run_tests.stop_lanes()
+        run_tests.children.add(lane)
+        run_tests.stop_children()
         deadline = time.time() + 5
         while lane.poll() is None and time.time() < deadline:
             time.sleep(0.05)
         self.assertIsNotNone(lane.poll(), "the lane was killed")
         self.assertTrue(run_tests.stopping.is_set())
-        self.assertNotIn(lane, run_tests.lanes)
+        self.assertNotIn(lane, run_tests.children)
 
     def test_no_lane_starts_after_a_cancel(self):
         run_tests.stopping.set()
         status, _ = run_tests.run(pathlib.Path("/nonexistent.prg"), "cancel-test", [], 5)
         self.assertEqual(status, "CANCELLED")
-        self.assertEqual(run_tests.lanes, set())
+        self.assertEqual(run_tests.children, set())
+
+    def test_a_cancel_kills_a_running_build(self):
+        build = run_tests.start(["sleep", "60"])
+        self.assertIn(build, run_tests.children)
+        run_tests.stop_children()
+        self.assertIsNotNone(build.poll(), "the build was killed")
+
+    def test_no_build_starts_after_a_cancel(self):
+        run_tests.stopping.set()
+        self.assertEqual(run_tests.build(pathlib.Path("/nonexistent"), "key", "cancel-test"), (None, "cancelled"))
 
 
 if __name__ == "__main__":
