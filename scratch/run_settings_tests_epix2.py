@@ -8,7 +8,9 @@ from PIL import Image
 
 PROPERTIES_PATH = "/Users/wwarby/GIT/walker/resources/properties.xml"
 WALKER_VIEW_PATH = "/Users/wwarby/GIT/walker/source/WalkerView.mc"
-SDK_BIN_PATH = "/Users/wwarby/Library/Application Support/Garmin/ConnectIQ/Sdks/connectiq-sdk-mac-9.2.0-2026-06-09-92a1605b2/bin"
+# Follow whichever SDK the SDK manager has selected, so SDK upgrades need no edit here
+with open(os.path.expanduser("~/Library/Application Support/Garmin/ConnectIQ/current-sdk.cfg")) as _cfg:
+    SDK_BIN_PATH = os.path.join(_cfg.read().strip(), "bin")
 JAVA_PATH = "/opt/homebrew/opt/openjdk@17/bin"
 DEV_KEY = "/Users/wwarby/ConnectIQ/developer_key.der"
 ARTIFACTS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "settings-screenshots")
@@ -491,7 +493,7 @@ def ensure_simulator_running(force=False):
     subprocess.run(["killall", "simulator"], capture_output=True)
     subprocess.run(["pkill", "-f", "ConnectIQ"], capture_output=True)
     time.sleep(1.0)
-    subprocess.run(["open", "-a", "/Users/wwarby/Library/Application Support/Garmin/ConnectIQ/Sdks/connectiq-sdk-mac-9.2.0-2026-06-09-92a1605b2/bin/ConnectIQ.app"])
+    subprocess.run(["open", "-a", os.path.join(SDK_BIN_PATH, "ConnectIQ.app")])
     time.sleep(5.0)
     for _ in range(15):
         try:
