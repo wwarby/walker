@@ -83,6 +83,17 @@ test("escapes HTML in the email", async () => {
   assert.ok(email.html.includes("&lt;script&gt;"));
 });
 
+test("the reply link can't smuggle extra mailto fields such as Bcc", async () => {
+  const { calls, fetcher } = fakes();
+  const sender = "alice?bcc=hidden%40example.net&x=@example.com";
+  const res = await handleContact(request({ email: sender }), env, fetcher);
+  assert.equal(res.status, 200);
+  const { html } = JSON.parse(calls[1].init.body);
+  const href = html.match(/href="mailto:([^"]*)"/)[1];
+  assert.ok(!href.includes("?") && !href.includes("&"), href);
+  assert.equal(decodeURIComponent(href), sender);
+});
+
 test("keeps header fields on one line", async () => {
   const { calls, fetcher } = fakes();
   await handleContact(request({ name: "Ann\r\nBcc: evil@example.com", watch: "fēnix\n7" }), env, fetcher);

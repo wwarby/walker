@@ -104,7 +104,8 @@ function emailBodies({ name, email, watch, message, files, meta }) {
   ];
   const row = (label, value) =>
     `<tr><td style="padding:2px 12px 2px 0;color:#666;vertical-align:top">${label}</td><td style="padding:2px 0">${value}</td></tr>`;
-  const link = `<a href="mailto:${escapeHtml(email)}">${escapeHtml(email)}</a>`;
+  // Percent-encode the address so characters such as ? and & can't add mailto fields (a hidden Bcc, say)
+  const link = `<a href="mailto:${encodeURIComponent(email).replace("%40", "@")}">${escapeHtml(email)}</a>`;
   const html = `<!doctype html><html><body style="font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:15px;line-height:1.5;color:#111">
 <table style="border-collapse:collapse;margin-bottom:16px">
 ${row("From", name ? `${escapeHtml(name)} &lt;${link}&gt;` : link)}

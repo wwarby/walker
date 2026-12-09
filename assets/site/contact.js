@@ -10,6 +10,7 @@
   if (!form || !window.fetch || !window.FormData) { return; }
 
   var ENDPOINT = "https://walker-api.wwarby.com/contact";
+  var EMAIL = /^[^\s@<>"(),;:]+@[^\s@<>"(),;:]+\.[^\s@<>"(),;:]{2,}$/;
   var SITE_KEY = "0x4AAAAAAGnwbzVOeuitJWCA";
   // Cloudflare's test key, which always passes, for previews on this computer (the real key only works on the site)
   var TEST_SITE_KEY = "1x00000000000000000000AA";
@@ -224,7 +225,8 @@
       return;
     }
     var emailField = $("contact-email");
-    if (!emailField.checkValidity()) {
+    // Same rule as the Worker (contact-worker/src/index.js), which also wants a dot in the domain
+    if (!emailField.checkValidity() || !EMAIL.test(emailField.value.trim())) {
       emailField.setAttribute("aria-invalid", "true");
       showError("email");
       emailField.focus();
