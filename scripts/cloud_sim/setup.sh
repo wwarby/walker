@@ -9,17 +9,17 @@
 # - apt packages: Xvfb, iproute2 and the simulator's GTK libraries
 # - webkit2gtk-4.0 (Ubuntu 24.04 dropped it): 22.04's packages unpacked into libroot/, never installed system-wide
 # - the Linux Connect IQ SDK ($CIQ_SDK_VERSION, default 9.3.0) from Garmin's public download list
-# - Garmin's device and font files, from the draft release "cloud-sim-devices" in the private Walker Pro repo
-#   ($CIQ_DEVICES_REPO). They need the SDK Manager's sign-in, so they are uploaded from the Mac, and they are
-#   Garmin's files: never upload them to this public repo. Needs `gh` signed in with access to that repo.
+# - Garmin's device and font files, from the latest release of the private wwarby/garmin-sim-devices repo
+#   ($CIQ_DEVICES_REPO; $CIQ_DEVICES_TAG pins a release). They need the SDK Manager's sign-in, so the Mac publishes
+#   them, and they are Garmin's files: never upload them to this public repo. Needs `gh` with access to that repo.
 # - a throwaway developer key (test_key.der) for test builds: the real signing key never leaves the Mac
 # - env.sh, which sets CIQ_SDK and CIQ_KEY
 set -euo pipefail
 
 CIQ_HOME="${CIQ_HOME:-/root/ciq}"
 SDK_VERSION="${CIQ_SDK_VERSION:-9.3.0}"
-DEVICES_REPO="${CIQ_DEVICES_REPO:-wwarby/walker-pro}"
-DEVICES_TAG="cloud-sim-devices"
+DEVICES_REPO="${CIQ_DEVICES_REPO:-wwarby/garmin-sim-devices}"
+DEVICES_TAG="${CIQ_DEVICES_TAG:-}"
 GARMIN="$HOME/.Garmin/ConnectIQ"
 export DEBIAN_FRONTEND=noninteractive
 mkdir -p "$CIQ_HOME"
@@ -81,13 +81,14 @@ fi
 mkdir -p "$GARMIN"
 echo "$SDK" >"$GARMIN/current-sdk.cfg"
 
-# 4. Device and font files from the private draft release (re-downloaded when the Mac publishes new ones).
+# 4. Device and font files from the devices repo's release (re-downloaded when the Mac publishes a newer one).
 #    REST only (`gh api`): `gh release` does not work in cloud containers
 say "device files"
-assets="$(gh api "repos/$DEVICES_REPO/releases?per_page=100" \
-  --jq ".[] | select(.tag_name == \"$DEVICES_TAG\") | .assets[] | \"\(.id) \(.name) \(.updated_at)\"" | sort -k2)"
+if [ -n "$DEVICES_TAG" ]; then release="tags/$DEVICES_TAG"; else release=latest; fi
+assets="$(gh api "repos/$DEVICES_REPO/releases/$release" \
+  --jq '.assets[] | select(.name | startswith("ciq-devices.tar.gz")) | "\(.id) \(.name) \(.updated_at)"' | sort -k2)" || true
 if [ -z "$assets" ]; then
-  echo "No device files in $DEVICES_REPO: run scripts/cloud_sim/publish_devices.sh there, on the Mac"; exit 1
+  echo "No device files in $DEVICES_REPO ($release): run publish.sh in that repo, on the Mac"; exit 1
 fi
 if [ "$(cat "$GARMIN/.devices-stamp" 2>/dev/null)" != "$assets" ] || [ ! -d "$GARMIN/Devices" ]; then
   D="$(mktemp -d -t walker-devices-XXXX)"

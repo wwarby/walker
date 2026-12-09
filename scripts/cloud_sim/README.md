@@ -31,11 +31,11 @@ one. It installs Xvfb and the simulator's libraries, unpacks Ubuntu 22.04's webk
 `/root/ciq/libroot` (24.04 dropped it), downloads the Linux SDK (`CIQ_SDK_VERSION`, default 9.3.0) from
 Garmin's public list, and makes a throwaway developer key for test builds.
 
-Garmin's device and font files need the SDK Manager's sign-in, so they come from the Mac. Walker reuses the
-archive that Walker Pro's `publish_devices.sh` uploads to the draft release `cloud-sim-devices` in the private
-`wwarby/walker-pro` repo; `setup.sh` downloads it with `gh api` (REST) and refetches it when a new one is
-uploaded. Those are Garmin's files: never upload them to this public repo, and never publish that draft. If a
-watch is missing from the archive, refresh it from the Mac with Walker Pro's `publish_devices.sh`.
+Garmin's device and font files need the SDK Manager's sign-in, so they come from the Mac: its `publish.sh`
+uploads them as a release of the private `wwarby/garmin-sim-devices` repo, shared by every Garmin project.
+`setup.sh` downloads the latest release with `gh api` (REST) and refetches it when a newer one appears; set
+`CIQ_DEVICES_TAG` to pin a release. Those are Garmin's files: never upload them to this public repo. If a watch is
+missing, download it in the Mac's SDK Manager and run `publish.sh` in that repo.
 
 ## Notes
 
