@@ -117,6 +117,31 @@ Page: ${escapeHtml(meta.page || "unknown")}<br>Browser: ${escapeHtml(meta.userAg
   return { text: lines.join("\n"), html };
 }
 
+// The request body, or null (with the upload cancelled) as soon as it passes maxBytes
+async function readLimited(request, maxBytes) {
+  if (!request.body) return new Uint8Array();
+  const reader = request.body.getReader();
+  const chunks = [];
+  let size = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    size += value.byteLength;
+    if (size > maxBytes) {
+      await reader.cancel();
+      return null;
+    }
+    chunks.push(value);
+  }
+  const bytes = new Uint8Array(size);
+  let offset = 0;
+  for (const chunk of chunks) {
+    bytes.set(chunk, offset);
+    offset += chunk.byteLength;
+  }
+  return bytes;
+}
+
 export async function handleContact(request, env, fetcher = fetch) {
   const ip = request.headers.get("CF-Connecting-IP") || "";
   if (env.LIMITER) {
@@ -124,12 +149,16 @@ export async function handleContact(request, env, fetcher = fetch) {
     if (!success) return fail(request, env, 429, "rate");
   }
 
+  const maxBytes = LIMITS.totalBytes + 1024 * 1024;
   const length = Number(request.headers.get("Content-Length") || 0);
-  if (length > LIMITS.totalBytes + 1024 * 1024) return fail(request, env, 413, "too_big");
+  if (length > maxBytes) return fail(request, env, 413, "too_big");
+  // Content-Length can be missing or wrong, so count the bytes too, and stop reading once there are too many
+  const body = await readLimited(request, maxBytes);
+  if (body === null) return fail(request, env, 413, "too_big");
 
   let form;
   try {
-    form = await request.formData();
+    form = await new Response(body, { headers: { "Content-Type": request.headers.get("Content-Type") || "" } }).formData();
   } catch {
     return fail(request, env, 400, "invalid");
   }

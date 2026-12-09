@@ -440,7 +440,7 @@ layout: null
           </div>
           <div class="contact-body">
             {%- comment -%} Posts to the contact Worker (contact-worker/) through assets/site/contact.js. {%- endcomment %}
-            <form class="contact-form" id="contact-form" novalidate>
+            <form class="contact-form" id="contact-form" method="post" action="https://walker-api.wwarby.com/contact" enctype="multipart/form-data" novalidate>
               <div class="form-row">
                 <div class="form-field">
                   <label for="contact-name">{{ t.form_name | default: e.form_name }} <span class="opt">{{ form_optional }}</span></label>

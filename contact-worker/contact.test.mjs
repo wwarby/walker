@@ -171,6 +171,29 @@ test("refuses an oversized body before reading it", async () => {
   assert.equal(res.status, 413);
 });
 
+test("refuses an oversized streamed body with no Content-Length, without parsing it or calling Turnstile", async () => {
+  let pulled = 0;
+  let cancelled = false;
+  const chunk = new Uint8Array(1024 * 1024);
+  const body = new ReadableStream({
+    pull(controller) {
+      pulled += 1;
+      if (pulled > 100) return controller.close();
+      controller.enqueue(chunk);
+    },
+    cancel() { cancelled = true; },
+  });
+  const req = new Request(API, { method: "POST", body, duplex: "half", headers: { Origin: SITE, "Content-Type": "multipart/form-data; boundary=x" } });
+  assert.equal(req.headers.get("Content-Length"), null);
+  const { calls, fetcher } = fakes();
+  const res = await handleContact(req, env, fetcher);
+  assert.equal(res.status, 413);
+  assert.equal((await res.json()).error, "too_big");
+  assert.equal(calls.length, 0);
+  assert.ok(cancelled, "the upload is cancelled");
+  assert.ok(pulled < 20, `stopped reading early (read ${pulled} MB)`);
+});
+
 test("reports a Resend failure", async () => {
   const res = await handleContact(request(), env, fakes({ resendOk: false }).fetcher);
   assert.equal(res.status, 502);
