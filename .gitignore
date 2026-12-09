@@ -6,3 +6,5 @@ scratch/
 *.prg
 *.prg.debug.xml
 *.iq
+.claude/skills/garmin-devices/resources/
+.worktrees/
