@@ -6,3 +6,5 @@ scratch/
 *.prg
 *.prg.debug.xml
 *.iq
+contact-worker/.wrangler/
+contact-worker/node_modules/

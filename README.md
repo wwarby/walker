@@ -219,7 +219,7 @@ On many newer watches you can also edit data screens from your phone, in the **G
 
 <a name="contact"></a>
 ## Contact
-- **Support & feedback:** Visit the [Walker Connect IQ Store page](https://apps.garmin.com/apps/6cfd1ea6-e841-4c6a-98d2-b87a0b68ee74) and click **Contact Developer**.
+- **Support & feedback:** Use the [contact form on the Walker website](https://walker.wwarby.com/#get-in-touch), or visit the [Walker Connect IQ Store page](https://apps.garmin.com/apps/6cfd1ea6-e841-4c6a-98d2-b87a0b68ee74) and click **Contact Developer**.
 - **Bug reports & contributions:** Open an issue or pull request on [GitHub](https://github.com/wwarby/walker/issues).
 
 <a name="devices"></a>

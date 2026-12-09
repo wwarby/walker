@@ -1,0 +1,29 @@
+// The website's contact form back end: a Cloudflare Worker at walker-api.wwarby.com. POST /contact checks the
+// invisible Turnstile token, then emails the message and its attachments to walker@wwarby.com through Resend.
+// Deploy with `npx wrangler deploy` from this folder; set the two secrets once with
+// `npx wrangler secret put TURNSTILE_SECRET` and `npx wrangler secret put RESEND_API_KEY`. Tests: `node --test`.
+// More in README.md next to this file.
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "walker-contact",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  // Not api.walker.wwarby.com: walker.wwarby.com is a CNAME to GitHub Pages, so certificate authorities follow it
+  // to github.io's CAA records, which block Cloudflare's certificate. A first-level name uses wwarby.com's certificate.
+  "routes": [{ "pattern": "walker-api.wwarby.com", "custom_domain": true }],
+  "vars": {
+    "APP_NAME": "Walker",
+    "TO_EMAIL": "walker@wwarby.com",
+    "FROM_EMAIL": "Walker website <walker-site@wwarby.com>",
+    // Pages allowed to post to the form (browsers send the Origin header), and the hostnames Turnstile must report
+    "ALLOWED_ORIGINS": "https://walker.wwarby.com",
+    "TURNSTILE_HOSTNAMES": "walker.wwarby.com"
+  },
+  "ratelimits": [
+    // At most 5 messages a minute from one IP address, on top of Turnstile. Walker Pro's Worker uses 1001 and 1002.
+    { "name": "LIMITER", "namespace_id": "1101", "simple": { "limit": 5, "period": 60 } }
+  ],
+  "observability": { "enabled": true }
+}
