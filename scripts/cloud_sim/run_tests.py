@@ -91,11 +91,16 @@ def run(prg: pathlib.Path, device: str, tests: list[str], timeout: int) -> tuple
     log_path = LOGS / f"{device}.log"
     command = ["unshare", "--pid", "--fork", "--net", "--mount", "--mount-proc", "--kill-child",
                "bash", str(LANE), str(prg), device, "-t", *tests]
+    if stopping.is_set():
+        return "CANCELLED", ""
     started = time.time()
     with open(log_path, "w") as log:
-        # Its own session, so a timeout can kill unshare, which takes the whole lane with it (--kill-child)
-        process = subprocess.Popen(command, stdout=log, stderr=subprocess.STDOUT, start_new_session=True)
+        # Started and registered under the lock, after a last look at `stopping`, so a cancel can't miss it
         with lanes_lock:
+            if stopping.is_set():
+                return "CANCELLED", ""
+            # Its own session, so a timeout can kill unshare, which takes the whole lane with it (--kill-child)
+            process = subprocess.Popen(command, stdout=log, stderr=subprocess.STDOUT, start_new_session=True)
             lanes.add(process)
         try:
             process.wait(timeout=timeout)
@@ -173,7 +178,8 @@ def main() -> None:
         return device, status, detail
 
     def cancel(signum, _frame) -> None:
-        say(f"=== {signal.Signals(signum).name}: stopping every lane")
+        # Not say(): the signal may have interrupted say() in this thread while it held print_lock
+        os.write(sys.stderr.fileno(), f"=== {signal.Signals(signum).name}: stopping every lane\n".encode())
         stop_lanes()
         sys.exit(128 + signum)
 

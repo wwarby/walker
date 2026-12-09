@@ -38,6 +38,12 @@ class Cancelling(unittest.TestCase):
         self.assertTrue(run_tests.stopping.is_set())
         self.assertNotIn(lane, run_tests.lanes)
 
+    def test_no_lane_starts_after_a_cancel(self):
+        run_tests.stopping.set()
+        status, _ = run_tests.run(pathlib.Path("/nonexistent.prg"), "cancel-test", [], 5)
+        self.assertEqual(status, "CANCELLED")
+        self.assertEqual(run_tests.lanes, set())
+
 
 if __name__ == "__main__":
     unittest.main()
