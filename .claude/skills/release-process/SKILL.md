@@ -5,6 +5,8 @@ description: Executable steps and commands to prepare, test, package, and publis
 
 # Walker App Release Process
 
+**When a release may ship:** bug fixes and dependency upgrades ship without asking, once the bug is reproduced and fixed with a test. A release with new features (or fixes mixed with unreleased features) needs William's go-ahead. At most one release a day, none while the previous version is in review.
+
 This skill is split into two halves: **Part 1 (Release Preparation)** and **Part 2 (Release Execution & Publication)**.
 
 ---
@@ -84,7 +86,7 @@ Perform this part to compile, commit, push, create a GitHub release, and upload/
   ```
 - Merge the PR to `master` and delete the branch:
   ```bash
-  gh pr merge <pr_number> --merge --delete-branch
+  gh pr merge <pr_number> --squash --delete-branch
   ```
 
 ### 2. Compile Release App Bundle (.iq)
@@ -103,6 +105,7 @@ gh release create vX.Y.Z bin/walker.iq --title "vX.Y.Z" --notes "Release notes f
 ### 4. Upload & Publish to Garmin Connect IQ Store
 Open `https://apps.garmin.com/developer/965352cf-b6f0-4c7b-948a-89e949ed1d8f/apps/6cfd1ea6-e841-4c6a-98d2-b87a0b68ee74/edit`, upload `bin/walker.iq`, and update Description and What's New from `metadata/description.txt` and `metadata/whatsnew.txt`.
 
+- **No API**: drive the dashboard with Claude in Chrome. The file input can't be filled by typing a path: use the `postMessage` upload recipe in the `store-release` skill (Garmin Connect IQ section). "Trouble communicating with our servers" means the upload failed: retry once.
 - **New version**: on the app page choose **Upload New Version**, attach `bin/walker.iq`, enter the version, then **Upload and publish**. Upload to the production listing only, never Beta.
 - **Details**: **Edit Details** for the description, What's New, the per-language descriptions (`metadata/descriptions/`) and the five screen images (`supporting-files/screenshots/screenshot-1..5.png`).
 - **Developer email**: the listing shows it publicly. Do not change it to a personal address without William's agreement.

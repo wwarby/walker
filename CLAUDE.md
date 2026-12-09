@@ -10,7 +10,7 @@ Store: https://apps.garmin.com/apps/6cfd1ea6-e841-4c6a-98d2-b87a0b68ee74 (free, 
 - FIT `:units` strings must be at most 15 UTF-8 bytes; longer crashes the watch on start-up.
 - Keep memory use low: data fields on older watches have 32KB.
 - Changelogs and store notes describe user-facing benefits only.
-- Feature branches and conventional commits; never push to `master`. Store releases and replies to users happen in the daily maintenance sweep; outside it they need William's go-ahead.
+- Feature branches and conventional commits; never push to `master`. Merge your own PRs once ready (squash). Bug-fix releases ship without asking; a release with new features needs William's go-ahead (`release-process`). Replies to users happen in the daily maintenance sweep (`feedback-triage`).
 
 ## Disk hygiene
 
