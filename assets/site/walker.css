@@ -604,7 +604,7 @@ strong { font-weight: 650; }
 }
 [dir="rtl"] .contact-form select { background-position: left 14px center; }
 .contact-form option, .contact-form optgroup { background: var(--ink); color: var(--text-d); }
-.contact-form ::placeholder { color: rgba(226,240,230,.4); }
+.contact-form ::placeholder { color: var(--muted-d); }
 .contact-form input:hover, .contact-form select:hover, .contact-form textarea:hover { border-color: rgba(69,240,127,.4); }
 .contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { outline: none; border-color: var(--lime); box-shadow: 0 0 0 3px rgba(69,240,127,.18); }
 .contact-form [aria-invalid="true"], .contact-form [aria-invalid="true"]:focus { border-color: var(--heart); box-shadow: 0 0 0 3px rgba(255,61,61,.16); }
