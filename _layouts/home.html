@@ -430,12 +430,79 @@ layout: null
           <p class="lede">{{ t.cta_lede | default: e.cta_lede }}</p>
           <a class="store-badge store-badge--lg" href="{{ store_url }}" target="_blank" rel="noopener"><img src="/supporting-files/available-connect-iq-badge.svg" alt="{{ badge_alt }}" width="309" height="64"></a>
         </div>
-        {%- assign help_p = t.help_p | default: e.help_p %}
-        <div class="cards cards--3">
-          <article class="card">
-            <h3>{{ t.help_h | default: e.help_h }}</h3>
-            <p>{{ help_p | replace: '%store%', store_url }}</p>
-          </article>
+        {%- assign contact_store = t.contact_store | default: e.contact_store %}
+        {%- assign form_optional = t.form_optional | default: e.form_optional %}
+        <div class="contact" id="get-in-touch">
+          <div class="contact-intro">
+            <h3>{{ t.contact_h | default: e.contact_h }}</h3>
+            <p>{{ t.contact_p | default: e.contact_p }}</p>
+            <p class="contact-alt">{{ contact_store | replace: '%store%', store_url }}</p>
+          </div>
+          <div class="contact-body">
+            {%- comment -%} Posts to the contact Worker (contact-worker/) through assets/site/contact.js. {%- endcomment %}
+            <form class="contact-form" id="contact-form" method="post" action="https://walker-api.wwarby.com/contact" enctype="multipart/form-data" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="contact-name">{{ t.form_name | default: e.form_name }} <span class="opt">{{ form_optional }}</span></label>
+                  <input type="text" id="contact-name" name="name" autocomplete="name" maxlength="100">
+                </div>
+                <div class="form-field">
+                  <label for="contact-email">{{ t.form_email | default: e.form_email }}</label>
+                  <input type="email" id="contact-email" name="email" autocomplete="email" inputmode="email" maxlength="254" required>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="contact-watch">{{ t.guide_pick | default: e.guide_pick }} <span class="opt">{{ form_optional }}</span></label>
+                <select id="contact-watch" name="watch">
+                  <option value="">{{ t.guide_prompt | default: e.guide_prompt }}</option>
+                  <option value="Another watch or not sure" data-other>{{ t.form_watch_other | default: e.form_watch_other }}</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="contact-message">{{ t.form_message | default: e.form_message }}</label>
+                <textarea id="contact-message" name="message" rows="6" maxlength="10000" required placeholder="{{ t.form_message_hint | default: e.form_message_hint | escape }}"></textarea>
+              </div>
+              <div class="form-field">
+                <span class="label" id="contact-files-label">{{ t.form_files | default: e.form_files }} <span class="opt">{{ form_optional }}</span></span>
+                <label class="drop" for="contact-files">
+                  <input type="file" id="contact-files" multiple accept="image/*,video/mp4,video/quicktime,video/webm,.heic,.heif,.pdf,.txt,.log,.csv,.json,.fit,.gpx,.tcx,.zip" aria-describedby="contact-files-hint">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21.4 11.1-8.5 8.5a5.5 5.5 0 0 1-7.8-7.8l8.5-8.5a3.7 3.7 0 0 1 5.2 5.2l-8.5 8.5a1.8 1.8 0 0 1-2.6-2.6l7.8-7.8"/></svg>
+                  <span><strong>{{ t.form_files_add | default: e.form_files_add }}</strong> <span class="drop-or">{{ t.form_files_drop | default: e.form_files_drop }}</span></span>
+                </label>
+                <p class="form-hint" id="contact-files-hint">{{ t.form_files_hint | default: e.form_files_hint }}</p>
+                <ul class="file-list" id="contact-file-list" aria-labelledby="contact-files-label" hidden></ul>
+              </div>
+              <div class="honeypot" aria-hidden="true">
+                <label for="contact-website">Website</label>
+                <input type="text" id="contact-website" name="website" tabindex="-1" autocomplete="off">
+              </div>
+              <div class="turnstile" id="contact-turnstile"></div>
+              <p class="form-error" id="contact-error" role="alert" hidden></p>
+              <div class="form-actions">
+                <button class="btn btn--accent contact-send" type="submit" id="contact-send"><span class="send-idle">{{ t.form_send | default: e.form_send }}</span><span class="send-busy" aria-hidden="true">{{ t.form_sending | default: e.form_sending }}</span></button>
+                <p class="form-hint">{{ t.form_privacy | default: e.form_privacy }}</p>
+              </div>
+            </form>
+            <div class="contact-sent" id="contact-sent" tabindex="-1" hidden>
+              <span class="contact-tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>
+              <h4>{{ t.form_sent | default: e.form_sent }}</h4>
+              <p>{{ t.form_sent_p | default: e.form_sent_p }}</p>
+              <button class="btn btn--ghost btn--sm" type="button" id="contact-again">{{ t.form_again | default: e.form_again }}</button>
+            </div>
+            <div hidden id="contact-messages">
+              <span data-msg="required">{{ t.form_err_required | default: e.form_err_required }}</span>
+              <span data-msg="email">{{ t.form_err_email | default: e.form_err_email }}</span>
+              <span data-msg="too_big">{{ t.form_err_big | default: e.form_err_big }}</span>
+              <span data-msg="type">{{ t.form_err_type | default: e.form_err_type }}</span>
+              <span data-msg="captcha">{{ t.form_err_captcha | default: e.form_err_captcha }}</span>
+              <span data-msg="rate">{{ t.form_err_rate | default: e.form_err_rate }}</span>
+              <span data-msg="failed">{{ t.form_err_failed | default: e.form_err_failed }}</span>
+              <span data-msg="offline">{{ t.form_err_offline | default: e.form_err_offline }}</span>
+              <span data-msg="remove">{{ t.form_files_remove | default: e.form_files_remove }}</span>
+            </div>
+          </div>
+        </div>
+        <div class="cards cards--2">
           <article class="card">
             <h3>{{ t.bug_h | default: e.bug_h }}</h3>
             <p>{{ t.bug_p | default: e.bug_p }}</p>
@@ -465,5 +532,6 @@ layout: null
   </footer>
 
   <script src="/assets/site/walker.js" defer></script>
+  <script src="/assets/site/contact.js" defer></script>
 </body>
 </html>

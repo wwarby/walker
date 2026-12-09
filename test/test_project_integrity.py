@@ -87,6 +87,23 @@ class TestWalkerProjectIntegrity(unittest.TestCase):
         self.assertNotIn('"8:88:88"', no_comments, "Uncommented debug override 8:88:88 found in WalkerView.mc")
         self.assertNotIn('"12:15"', no_comments, "Uncommented screenshot override 12:15 found in WalkerView.mc")
 
+    def test_site_strings_exist_and_contact_form_is_translated(self):
+        """Every string the home page reads exists in English, and the contact form's text is in every language."""
+        i18n = ROOT / "_data" / "i18n"
+        keys = lambda path: set(re.findall(r"^([a-z][a-z0-9_]*):", path.read_text(encoding="utf-8"), re.M))
+        english = keys(i18n / "en.yml")
+        layout = (ROOT / "_layouts" / "home.html").read_text(encoding="utf-8")
+        used = set(re.findall(r"\be\.([a-z][a-z0-9_]*)", layout))
+        self.assertFalse(used - english, f"Keys used by home.html but missing from en.yml: {sorted(used - english)}")
+        form = {k for k in english if k.startswith(("contact_", "form_"))}
+        self.assertGreater(len(form), 20)
+        codes = re.findall(r"code: ([a-z-]+|\"no\")", (ROOT / "_data" / "languages.yml").read_text(encoding="utf-8"))
+        self.assertEqual(len(codes), 36)
+        for code in codes:
+            code = code.strip('"')
+            missing = form - keys(i18n / f"{code}.yml")
+            self.assertFalse(missing, f"{code}.yml is missing contact form strings: {sorted(missing)}")
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

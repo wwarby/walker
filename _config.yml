@@ -10,6 +10,7 @@ exclude:
   - RELEASE_CHECKLIST.md
   - README.md
   - app-uuids.txt
+  - contact-worker
   - manifest.xml
   - monkey.jungle
   - metadata

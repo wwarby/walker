@@ -573,6 +573,93 @@ strong { font-weight: 650; }
 .cta .lede { margin: 20px 0 36px; }
 .section--cta .cards { position: relative; }
 
+/* ───────── Contact form (assets/site/contact.js) ───────── */
+.contact {
+  position: relative; display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 64px);
+  margin-top: 72px; padding: clamp(26px, 4vw, 48px); border-radius: calc(var(--radius) + 8px);
+  background: linear-gradient(160deg, rgba(69,240,127,.07), transparent 45%), var(--ink-2); border: 1px solid var(--line-d);
+}
+.contact-intro h3 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); font-weight: 800; line-height: 1.02; letter-spacing: -0.03em; }
+.contact-intro p { color: var(--muted-d); margin-top: 16px; }
+.contact-intro .contact-alt { font-size: .92rem; padding-top: 16px; margin-top: 22px; border-top: 1px solid var(--line-d); }
+.contact-intro a { color: var(--lime); text-underline-offset: 3px; }
+.contact-form { display: grid; gap: 18px; }
+.contact-form[hidden] { display: none; }
+.form-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.form-field { min-width: 0; }
+.form-field > label, .form-field > .label { display: block; margin-bottom: 8px; font: 600 .95rem/1.3 var(--body); color: var(--text-d); }
+.form-field .opt { font-weight: 400; font-size: .85rem; color: var(--muted-d); }
+.form-field .opt::before { content: "· "; }
+.contact-form input[type="text"], .contact-form input[type="email"], .contact-form select, .contact-form textarea {
+  -webkit-appearance: none; appearance: none; display: block; width: 100%; margin: 0;
+  padding: 13px 15px; border-radius: 14px; border: 1px solid rgba(226,255,236,.16); background: var(--ink);
+  color: var(--text-d); font: 500 16px/1.4 var(--body); transition: border-color .2s, box-shadow .2s;
+}
+.contact-form textarea { resize: vertical; min-height: 150px; }
+/* Typed text and placeholders take their own direction, so English typed on a right-to-left page reads correctly */
+.contact-form input[type="text"], .contact-form input[type="email"], .contact-form textarea { unicode-bidi: plaintext; }
+.contact-form select {
+  cursor: pointer; padding-inline-end: 46px; text-overflow: ellipsis;
+  background: var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2345f07f' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") right 14px center / 20px no-repeat;
+}
+[dir="rtl"] .contact-form select { background-position: left 14px center; }
+.contact-form option, .contact-form optgroup { background: var(--ink); color: var(--text-d); }
+.contact-form ::placeholder { color: var(--muted-d); }
+.contact-form input:hover, .contact-form select:hover, .contact-form textarea:hover { border-color: rgba(69,240,127,.4); }
+.contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { outline: none; border-color: var(--lime); box-shadow: 0 0 0 3px rgba(69,240,127,.18); }
+.contact-form [aria-invalid="true"], .contact-form [aria-invalid="true"]:focus { border-color: var(--heart); box-shadow: 0 0 0 3px rgba(255,61,61,.16); }
+.drop {
+  position: relative; display: flex; align-items: center; gap: 12px; cursor: pointer;
+  padding: 15px 16px; border-radius: 14px; border: 1.5px dashed rgba(69,240,127,.35); background: rgba(69,240,127,.04);
+  color: var(--text-d); font-size: .95rem; line-height: 1.35; transition: border-color .2s, background .2s;
+}
+.drop:hover, .drop.is-over { border-color: var(--lime); background: rgba(69,240,127,.09); }
+.drop:focus-within { outline: 3px solid var(--lime); outline-offset: 3px; }
+.drop input { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.drop svg { flex: none; width: 22px; height: 22px; fill: none; stroke: var(--lime); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.drop strong { color: var(--lime); }
+.drop-or { color: var(--muted-d); }
+.form-hint { margin-top: 8px; font-size: .85rem; color: var(--muted-d); }
+.file-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 6px; }
+.file-list[hidden] { display: none; }
+.file-list li { display: flex; align-items: center; gap: 10px; min-width: 0; padding: 6px 6px 6px 14px; border-radius: 12px; background: var(--ink-3); font-size: .9rem; }
+[dir="rtl"] .file-list li { padding: 6px 14px 6px 6px; }
+.file-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.file-size { flex: none; color: var(--muted-d); font-variant-numeric: tabular-nums; }
+.file-remove { flex: none; display: grid; place-items: center; width: 32px; height: 32px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: var(--muted-d); cursor: pointer; }
+.file-remove:hover { background: rgba(255,255,255,.08); color: var(--text-d); }
+.file-remove svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+.honeypot { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.turnstile:empty { display: none; }
+.form-error { padding: 12px 16px; border-radius: 12px; background: rgba(255,61,61,.1); border: 1px solid rgba(255,61,61,.35); color: #ffc9c9; font-size: .93rem; }
+.form-error[hidden] { display: none; }
+.form-actions { display: flex; align-items: center; gap: 14px 20px; flex-wrap: wrap; }
+.form-actions .form-hint { flex: 1 1 220px; margin: 0; }
+.contact-send { display: inline-grid; justify-items: center; border: 0; cursor: pointer; }
+.contact-send > span { grid-area: 1 / 1; }
+.contact-send .send-busy, .contact-send.is-busy .send-idle { visibility: hidden; }
+.contact-send.is-busy .send-busy { visibility: visible; }
+.contact-send:disabled { cursor: progress; transform: none; opacity: .85; }
+.contact-sent { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 12px; min-height: 100%; padding: 8px 0; }
+.contact-sent[hidden] { display: none; }
+.contact-sent:focus { outline: none; }
+.contact-sent h4 { margin: 6px 0 0; font: 700 clamp(1.4rem, 2.6vw, 1.9rem)/1.15 var(--display); letter-spacing: -0.02em; }
+.contact-sent p { color: var(--muted-d); }
+.contact-sent .btn { margin-top: 10px; background: transparent; cursor: pointer; }
+.contact-tick { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--lime); }
+.contact-tick svg { width: 28px; height: 28px; fill: none; stroke: var(--ink); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.cards--2 { grid-template-columns: repeat(2, 1fr); margin-top: 18px; }
+@media (max-width: 860px) {
+  .contact { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .contact { margin-top: 56px; padding: 24px 22px; border-radius: var(--radius); }
+  .cards--2 .card { padding: 24px 22px; }
+  .form-row { grid-template-columns: 1fr; }
+  .form-actions .contact-send { width: 100%; }
+  .drop-or { display: none; }
+}
+
 /* ───────── Footer ───────── */
 .footer { background: #040906; border-top: 1px solid var(--line-d); padding: 48px 0 56px; color: var(--muted-d); font-size: .92rem; }
 .footer-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 32px; }
@@ -706,6 +793,9 @@ strong { font-weight: 650; }
   .cards { grid-template-columns: repeat(2, 1fr); }
   .cards--3 { grid-template-columns: 1fr; }
 }
+@media (max-width: 720px) {
+  .cards--2 { grid-template-columns: 1fr; }
+}
 @media (max-width: 860px) {
   /* Hero: headline, the watch, then the download button, so the watch is on the first screen.
      The release pill and the store proof move below the buttons. */
@@ -759,8 +849,9 @@ strong { font-weight: 650; }
   .section-head { margin-bottom: 36px; }
   /* Feature cards and setup steps: icon or number beside the heading instead of stacked above it */
   .cards { margin-top: 56px; gap: 12px; }
-  .cards:not(.cards--3) .card { display: grid; grid-template-columns: 40px 1fr; column-gap: 16px; align-items: center; padding: 20px; }
-  .cards:not(.cards--3) .card-ic { width: 40px; height: 40px; border-radius: 12px; margin: 0; }
+  .cards--2 { margin-top: 12px; }
+  .cards:not(.cards--3):not(.cards--2) .card { display: grid; grid-template-columns: 40px 1fr; column-gap: 16px; align-items: center; padding: 20px; }
+  .cards:not(.cards--3):not(.cards--2) .card-ic { width: 40px; height: 40px; border-radius: 12px; margin: 0; }
   .cards:not(.cards--3) .card p { grid-column: 1 / -1; margin-top: 12px; }
   .steps { gap: 14px; }
   .step { display: grid; grid-template-columns: 44px 1fr; column-gap: 16px; align-items: center; padding: 20px; }
