@@ -27,11 +27,34 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 LANE = pathlib.Path(__file__).resolve().parent / "lane.sh"
 LOGS = ROOT / "bin" / "cloud-sim"
 print_lock = threading.Lock()
+# Lanes still running, so a cancelled run can kill them (each is its own session, out of reach of Ctrl-C)
+lanes: set[subprocess.Popen] = set()
+lanes_lock = threading.Lock()
+stopping = threading.Event()
 
 
 def say(text: str) -> None:
     with print_lock:
         print(text, flush=True)
+
+
+def unique_devices(devices: list[str]) -> list[str]:
+    """Each watch once: two runs of one watch would share its build folder and log"""
+    return list(dict.fromkeys(devices))
+
+
+def stop_lanes() -> None:
+    """Stops new work and kills every running lane (unshare --kill-child takes the lane's processes with it)"""
+    stopping.set()
+    with lanes_lock:
+        running = list(lanes)
+        lanes.clear()
+    for process in running:
+        try:
+            os.killpg(process.pid, signal.SIGKILL)
+        except ProcessLookupError:
+            pass
+        process.wait()
 
 
 def test_prg(device: str) -> pathlib.Path:
@@ -72,12 +95,19 @@ def run(prg: pathlib.Path, device: str, tests: list[str], timeout: int) -> tuple
     with open(log_path, "w") as log:
         # Its own session, so a timeout can kill unshare, which takes the whole lane with it (--kill-child)
         process = subprocess.Popen(command, stdout=log, stderr=subprocess.STDOUT, start_new_session=True)
+        with lanes_lock:
+            lanes.add(process)
         try:
             process.wait(timeout=timeout)
         except subprocess.TimeoutExpired:
             os.killpg(process.pid, signal.SIGKILL)
             process.wait()
             return "TIMED OUT", f"after {timeout} s (see {log_path.relative_to(ROOT)})"
+        finally:
+            with lanes_lock:
+                lanes.discard(process)
+    if stopping.is_set():
+        return "CANCELLED", ""
     output = log_path.read_text(errors="replace")
     seconds = time.time() - started
     if "LANE ERROR" in output:
@@ -118,10 +148,13 @@ def main() -> None:
         if subprocess.run([sys.executable, str(ROOT / "test" / "test_project_integrity.py")], cwd=ROOT).returncode:
             sys.exit("Project integrity tests failed")
     LOGS.mkdir(parents=True, exist_ok=True)
-    jobs = args.jobs or min(len(args.devices), os.cpu_count() or 1)
+    devices = unique_devices(args.devices)
+    jobs = args.jobs or min(len(devices), os.cpu_count() or 1)
     started = time.time()
 
     def one(device: str) -> tuple[str, str, str]:
+        if stopping.is_set():
+            return device, "CANCELLED", ""
         if args.no_build:
             prg = test_prg(device)
             if not prg.exists():
@@ -132,16 +165,25 @@ def main() -> None:
             if prg is None:
                 (LOGS / f"{device}.log").write_text(errors + "\n")
                 return device, "BUILD FAILED", errors.splitlines()[-1] if errors else ""
+        if stopping.is_set():
+            return device, "CANCELLED", ""
         say(f"{device}: running tests")
         status, detail = run(prg, device, args.tests, args.timeout)
         say(f"{device}: {status}, {detail}")
         return device, status, detail
 
+    def cancel(signum, _frame) -> None:
+        say(f"=== {signal.Signals(signum).name}: stopping every lane")
+        stop_lanes()
+        sys.exit(128 + signum)
+
+    signal.signal(signal.SIGINT, cancel)
+    signal.signal(signal.SIGTERM, cancel)
     say("=== Monkey C unit tests")
     with concurrent.futures.ThreadPoolExecutor(max_workers=jobs) as pool:
-        results = list(pool.map(one, args.devices))
+        results = list(pool.map(one, devices))
 
-    print(f"\nWalker unit tests, {len(args.devices)} watches, {jobs} at once, {time.time() - started:.0f} s")
+    print(f"\nWalker unit tests, {len(devices)} watches, {jobs} at once, {time.time() - started:.0f} s")
     for device, status, detail in results:
         print(f"  {device:<14} {status:<12} {detail}")
         if status == "FAILED":
