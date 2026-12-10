@@ -8,6 +8,8 @@
 <a href="https://bestgarminapps.com/apps/walker/" target="_blank" class="download"><img src="https://bestgarminapps.com/badge/apps-walker.svg" width="240" height="60" alt="Featured on Best Garmin Apps" /></a>
 </p>
 
+**New:** [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) is out now. Over 100 fields, five layouts and a screen designer in your browser, for $1.99 once. Walker stays free.
+
 ## Table of Contents
 - [Donate](#donate)
 - [Features](#features)
@@ -210,6 +212,8 @@ On many newer watches you can also edit data screens from your phone, in the **G
   - *Note: Very old watches limited to 16KB of data field memory (e.g. Forerunner 230/235/630/920XT, fēnix 3, original vívoactive, D2 Bravo) and monochrome Instinct models are not supported. The last version supporting 16KB devices was v1.6.1.*
 - **Can you add elevation, cadence, or navigation fields?**
   - Feature suggestions are always welcome, though Walker is intentionally focused on casual walking rather than technical hiking or running.
+- **Is there a version with more fields?**
+  - Yes: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) is out now on the Connect IQ Store. It keeps Walker's look and lets you choose every number on the screen from over 100 fields, including ascent, grade and cadence, on five layouts, with heart rate zone bars, goal rings and a live graph. You set it up in your browser at [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Walker itself stays free.
 - **The translation in my language could be improved, or my language is missing.**
   - Corrections and native-speaker improvements are very welcome—please [get in touch](#contact) or open a pull request on GitHub.
 - **I think I've found a bug.**

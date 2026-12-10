@@ -1,5 +1,8 @@
 Walker is een gratis, open-source gegevensveld voor Garmin-horloges, speciaal ontworpen voor recreatief wandelen: stappentelling, afstand, tempo, hartslag en calorieën overzichtelijk samengebracht op één helder, goed leesbaar scherm.
 
+NIEUW: Walker Pro is nu beschikbaar. Kies elk getal op het scherm uit meer dan 100 velden in vijf indelingen, met hartslagzonebalken, doelringen en een live grafiek, alles ingesteld in je browser. Eenmalig $ 1,99, geen abonnement:
+https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002
+
 Weergave:
 - Kloktijd (12- of 24-uursweergave)
 - Gemiddeld tempo of gemiddelde snelheid van de huidige activiteit

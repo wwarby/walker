@@ -1,5 +1,8 @@
 Walker er et gratis open source-datafelt til Garmin-ure, designet specielt til hverdagsgåture – samler skridttal, distance, tempo, puls og kalorier på én overskuelig og letlæselig skærm.
 
+NYHED: Walker Pro er ude nu. Vælg hvert tal på skærmen blandt over 100 felter i fem layouts, med pulszonebjælker, målringe og en live-graf, alt sat op i din browser. 1,99 $ én gang, intet abonnement:
+https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002
+
 Viser:
 - Klokkeslæt (12- eller 24-timers visning)
 - Gennemsnitligt tempo eller hastighed for den aktuelle aktivitet

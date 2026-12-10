@@ -1,5 +1,8 @@
 Walker on tasuta avatud lähtekoodiga andmeväli Garmin kelladele, mis on loodud spetsiaalselt igapäevaseks kõndimiseks — see koondab sammude arvu, vahemaa, tempo, pulsi ja kalorid ühele selgele ja hõlpsasti loetavale ekraanile.
 
+UUS: Walker Pro on nüüd saadaval. Vali iga ekraanil olev number enam kui 100 välja seast viies paigutuses, koos pulsitsoonide ribade, eesmärgirõngaste ja reaalajas graafikuga, kõik seadistatud brauseris. 1,99 $ ühekordselt, tellimuseta:
+https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002
+
 Kuvab:
 - Kellaaeg (12 h või 24 h vormingus)
 - Praeguse tegevuse keskmine tempo või kiirus

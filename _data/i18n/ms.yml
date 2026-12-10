@@ -154,6 +154,7 @@ cl_earlier: "Tunjukkan versi terdahulu"
 
 cta_title: "Ikat tali kasut."
 cta_lede: "Walker percuma dan akan sentiasa percuma."
+cta_pro: "Mahu lebih banyak nombor? Walker Pro kini tersedia · %price% sekali bayar"
 contact_h: "Hubungi kami"
 contact_p: "Buntu, jumpa pepijat, atau ada idea? Hantar mesej dan anda akan menerima balasan melalui e-mel. Foto skrin jam anda atau tangkapan skrin selalunya menerangkan masalah lebih cepat daripada kata-kata."
 contact_store: "Anda juga boleh membuka <a href=\"%store%\" target=\"_blank\" rel=\"noopener\">halaman Walker di kedai</a> dan memilih <strong>Hubungi Pembangun</strong>."
@@ -333,6 +334,8 @@ faq:
       - *Nota: jam yang sangat lama dengan hanya 16 KB memori untuk medan data (cth. Forerunner 230/235/630/920XT, fēnix 3, vívoactive pertama, D2 Bravo) dan model Instinct monokrom tidak disokong. Versi terakhir untuk peranti 16 KB ialah v1.6.1.*
   - q: "Bolehkah anda menambah altitud, kadens atau navigasi?"
     a: "Cadangan sentiasa dialu-alukan, tetapi Walker sengaja memberi tumpuan kepada berjalan kaki setiap hari, bukan mendaki teknikal atau berlari."
+  - q: "Adakah versi dengan lebih banyak medan?"
+    a: "Ya: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) kini tersedia di Connect IQ Store. Ia mengekalkan rupa Walker dan membolehkan anda memilih setiap nombor pada skrin daripada lebih 100 medan, termasuk pendakian, kecerunan dan kadens, dalam lima susun atur, dengan bar zon kadar denyutan jantung, gelang matlamat dan graf langsung. Anda menetapkannya dalam pelayar di [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Walker sendiri kekal percuma."
   - q: "Terjemahan bahasa saya boleh diperbaiki, atau bahasa saya tiada."
     a: "Pembetulan dan penambahbaikan daripada penutur asli amat dialu-alukan: [hubungi saya](#contact) atau buka pull request di GitHub."
   - q: "Saya rasa saya menjumpai pepijat."

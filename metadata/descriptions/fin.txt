@@ -1,5 +1,8 @@
 Walker on ilmainen, avoimen lähdekoodin tietokenttä Garmin-kelloille, joka on suunniteltu erityisesti arkikävelyyn – se kokoaa askelmäärän, matkan, tahdin, sykkeen ja kalorit yhdelle selkeälle ja helppolukuiselle näytölle.
 
+UUTTA: Walker Pro on nyt saatavilla. Valitse jokainen näytön luku yli 100 kentästä viidellä asettelulla, sykealuepalkkien, tavoiterenkaiden ja reaaliaikaisen kaavion kera, kaikki määritettynä selaimessa. 1,99 $ kertamaksu, ei tilausta:
+https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002
+
 Näyttää:
 - Kellonaika (12 h tai 24 h)
 - Nykyisen suorituksen keskimääräinen tahti tai nopeus

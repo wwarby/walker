@@ -1,5 +1,8 @@
 „Walker“ yra nemokamas atvirojo kodo duomenų laukas „Garmin“ laikrodžiams, sukurtas specialiai kasdieniams pasivaikščiojimams — jis sujungia žingsnių skaičių, atstumą, tempą, širdies ritmą ir kalorijas viename aiškiame, lengvai skaitomame ekrane.
 
+NAUJIENA: Walker Pro jau galima įsigyti. Kiekvieną ekrano skaičių rinkitės iš daugiau nei 100 laukų penkiuose išdėstymuose, su pulso zonų juostomis, tikslų žiedais ir tiesioginiu grafiku, viską nustatydami naršyklėje. 1,99 $ vieną kartą, be prenumeratos:
+https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002
+
 Rodo:
 - Laikrodžio laiką (12 val. arba 24 val. formatu)
 - Vidutinį dabartinės veiklos tempą arba greitį

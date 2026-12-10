@@ -1,5 +1,8 @@
 Walker è un campo dati gratuito e open source per orologi Garmin, progettato appositamente per le camminate di tutti i giorni: racchiude passi, distanza, passo, frequenza cardiaca e calorie in un'unica schermata pulita e facile da leggere.
 
+NOVITÀ: Walker Pro è disponibile. Scegli ogni numero sullo schermo tra oltre 100 campi su cinque layout, con barre delle zone cardiache, anelli degli obiettivi e grafico in tempo reale, tutto configurato nel browser. 1,99 $ una tantum, senza abbonamento:
+https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002
+
 Visualizza:
 - Ora corrente (formato 12 h o 24 h)
 - Passo o velocità media dell'attività corrente

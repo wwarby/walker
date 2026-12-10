@@ -165,6 +165,7 @@ cl_earlier: "Show earlier releases"
 
 cta_title: "Lace up."
 cta_lede: "Walker is free, and always will be."
+cta_pro: "Want more numbers? Walker Pro is out now · %price% once"
 contact_h: "Get in touch"
 contact_p: "Stuck, found a bug, or have an idea? Send a message and you'll get a reply by email. A photo of your watch screen or a screenshot often explains a problem faster than words."
 contact_store: 'You can also open the <a href="%store%" target="_blank" rel="noopener">Walker store page</a> and choose <strong>Contact Developer</strong>.'

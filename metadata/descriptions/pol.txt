@@ -1,5 +1,8 @@
 Walker to darmowe pole danych open source dla zegarków Garmin, zaprojektowane specjalnie z myślą o codziennych spacerach — łączy liczbę kroków, dystans, tempo, tętno i spalone kalorie na jednym przejrzystym, łatwym do odczytania ekranie.
 
+NOWOŚĆ: Walker Pro już dostępny. Wybierz każdą liczbę na ekranie spośród ponad 100 pól w pięciu układach, z paskami stref tętna, pierścieniami celów i wykresem na żywo, wszystko ustawione w przeglądarce. 1,99 $ jednorazowo, bez subskrypcji:
+https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002
+
 Wyświetla:
 - Aktualną godzinę (format 12- lub 24-godzinny)
 - Średnie tempo lub prędkość dla bieżącej aktywności

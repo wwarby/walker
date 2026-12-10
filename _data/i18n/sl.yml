@@ -153,6 +153,7 @@ cl_earlier: "Prikaži starejše različice"
 
 cta_title: "Zavežite čevlje."
 cta_lede: "Walker je brezplačen in vedno bo."
+cta_pro: "Želite več številk? Walker Pro je na voljo · %price% enkrat"
 contact_h: "Pišite nam"
 contact_p: "Ste se zataknili, našli napako ali imate idejo? Pošljite sporočilo in odgovor boste dobili po e-pošti. Fotografija zaslona ure ali posnetek zaslona pogosto pojasni težavo hitreje kot besede."
 contact_store: "Lahko tudi odprete <a href=\"%store%\" target=\"_blank\" rel=\"noopener\">Walkerjevo stran v trgovini</a> in izberete <strong>Stik z razvijalcem</strong>."
@@ -332,6 +333,8 @@ faq:
       - *Opomba: zelo stare ure s samo 16 KB pomnilnika za podatkovna polja (npr. Forerunner 230/235/630/920XT, fēnix 3, prvi vívoactive, D2 Bravo) in enobarvni modeli Instinct niso podprti. Zadnja različica za naprave s 16 KB je bila v1.6.1.*
   - q: "Lahko dodate nadmorsko višino, kadenco ali navigacijo?"
     a: "Predlogi so vedno dobrodošli, vendar je Walker namenoma osredotočen na vsakodnevne sprehode, ne na zahtevno pohodništvo ali tek."
+  - q: "Ali obstaja različica z več polji?"
+    a: "Da: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) je zdaj na voljo v trgovini Connect IQ Store. Ohrani videz Walkerja in vam omogoča, da vsako številko na zaslonu izberete med več kot 100 polji, vključno z vzponom, naklonom in kadenco, v petih postavitvah, s pasovi srčnih con, obroči ciljev in grafom v živo. Nastavite ga v brskalniku na [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Sam Walker ostaja brezplačen."
   - q: "Prevod v moj jezik bi bil lahko boljši ali pa moj jezik manjka."
     a: "Popravki in izboljšave naravnih govorcev so zelo dobrodošli: [pišite mi](#contact) ali odprite pull request na GitHubu."
   - q: "Mislim, da sem našel napako."

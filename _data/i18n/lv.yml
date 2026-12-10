@@ -154,6 +154,7 @@ cl_earlier: "Rādīt agrākās versijas"
 
 cta_title: "Kājās apavus."
 cta_lede: "Walker ir bez maksas un tāds paliks."
+cta_pro: "Vēlies vairāk skaitļu? Walker Pro ir pieejams · %price% vienreiz"
 contact_h: "Sazinies ar mani"
 contact_p: "Iestrēgi, atradi kļūdu vai tev ir ideja? Nosūti ziņu, un atbildi saņemsi e-pastā. Pulksteņa ekrāna foto vai ekrānuzņēmums bieži izskaidro problēmu ātrāk nekā vārdi."
 contact_store: "Vari arī atvērt <a href=\"%store%\" target=\"_blank\" rel=\"noopener\">Walker veikala lapu</a> un izvēlēties <strong>Sazināties ar izstrādātāju</strong>."
@@ -333,6 +334,8 @@ faq:
       - *Piezīme: ļoti veci pulksteņi ar tikai 16 KB atmiņas datu laukiem (piem., Forerunner 230/235/630/920XT, fēnix 3, pirmais vívoactive, D2 Bravo) un vienkrāsainie Instinct modeļi netiek atbalstīti. Pēdējā versija 16 KB ierīcēm bija v1.6.1.*
   - q: "Vai vari pievienot augstumu, kadenci vai navigāciju?"
     a: "Ieteikumi vienmēr ir gaidīti, taču Walker apzināti koncentrējas uz ikdienas pastaigām, nevis tehniskiem pārgājieniem vai skriešanu."
+  - q: "Vai ir versija ar vairāk laukiem?"
+    a: "Jā: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) tagad ir pieejams Connect IQ Store. Tas saglabā Walker izskatu un ļauj izvēlēties katru skaitli ekrānā no vairāk nekā 100 laukiem, tostarp kāpumu, slīpumu un kadenci, piecos izkārtojumos, ar sirdsdarbības zonu joslām, mērķu gredzeniem un tiešsaistes grafiku. To iestata pārlūkā vietnē [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Pats Walker paliek bezmaksas."
   - q: "Tulkojums manā valodā varētu būt labāks, vai mana valoda trūkst."
     a: "Dzimtās valodas runātāju labojumi un uzlabojumi ir ļoti gaidīti: [raksti man](#contact) vai atver pull request GitHub."
   - q: "Šķiet, atradu kļūdu."

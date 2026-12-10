@@ -154,6 +154,7 @@ cl_earlier: "Prikaži starije verzije"
 
 cta_title: "Vežite tenisice."
 cta_lede: "Walker je besplatan i uvijek će biti."
+cta_pro: "Želite više brojeva? Walker Pro je dostupan · %price% jednokratno"
 contact_h: "Javite nam se"
 contact_p: "Zapeli ste, pronašli grešku ili imate ideju? Pošaljite poruku i odgovor ćete dobiti e-poštom. Fotografija zaslona sata ili snimka zaslona često objasni problem brže od riječi."
 contact_store: "Možete i otvoriti <a href=\"%store%\" target=\"_blank\" rel=\"noopener\">Walkerovu stranicu u trgovini</a> i odabrati <strong>Kontaktiraj razvojnog programera</strong>."
@@ -333,6 +334,8 @@ faq:
       - *Napomena: vrlo stari satovi sa samo 16 KB memorije za podatkovna polja (npr. Forerunner 230/235/630/920XT, fēnix 3, prvi vívoactive, D2 Bravo) i jednobojni modeli Instinct nisu podržani. Zadnja verzija za uređaje od 16 KB bila je v1.6.1.*
   - q: "Možete li dodati nadmorsku visinu, kadencu ili navigaciju?"
     a: "Prijedlozi su uvijek dobrodošli, ali Walker je namjerno usmjeren na svakodnevne šetnje, a ne na zahtjevno planinarenje ili trčanje."
+  - q: "Postoji li verzija s više polja?"
+    a: "Da: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) sada je dostupan u Connect IQ Storeu. Zadržava izgled Walkera i omogućuje vam da svaki broj na zaslonu odaberete između više od 100 polja, uključujući uspon, nagib i kadencu, u pet rasporeda, s trakama zona otkucaja srca, prstenovima ciljeva i grafom uživo. Postavljate ga u pregledniku na [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Sam Walker ostaje besplatan."
   - q: "Prijevod na moj jezik mogao bi biti bolji ili moj jezik nedostaje."
     a: "Ispravci i poboljšanja od izvornih govornika vrlo su dobrodošli: [javite mi se](#contact) ili otvorite pull request na GitHubu."
   - q: "Mislim da sam pronašao grešku."

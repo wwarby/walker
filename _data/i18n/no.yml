@@ -153,6 +153,7 @@ cl_earlier: "Vis tidligere versjoner"
 
 cta_title: "Knyt skoene."
 cta_lede: "Walker er gratis, og vil alltid være det."
+cta_pro: "Vil du ha flere tall? Walker Pro er ute nå · %price% én gang"
 contact_h: "Skriv til oss"
 contact_p: "Står du fast, har du funnet en feil, eller har du en idé? Send en melding, så får du svar på e-post. Et bilde av klokkeskjermen eller et skjermbilde forklarer ofte et problem raskere enn ord."
 contact_store: "Du kan også åpne <a href=\"%store%\" target=\"_blank\" rel=\"noopener\">Walker-siden i butikken</a> og velge <strong>Kontakt utvikler</strong>."
@@ -332,6 +333,8 @@ faq:
       - *Merk: svært gamle klokker med bare 16 KB minne for datafelt (f.eks. Forerunner 230/235/630/920XT, fēnix 3, den første vívoactive, D2 Bravo) og svart-hvite Instinct-modeller støttes ikke. Siste versjon for 16 KB-enheter var v1.6.1.*
   - q: "Kan du legge til høyde, kadens eller navigasjon?"
     a: "Forslag er alltid velkomne, men Walker er bevisst rettet mot hverdagslige gåturer og ikke teknisk fjelltur eller løping."
+  - q: "Finnes det en versjon med flere felt?"
+    a: "Ja: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) er ute nå i Connect IQ Store. Den beholder Walkers utseende og lar deg velge hvert tall på skjermen blant over 100 felt, blant annet stigning, helning og kadens, i fem oppsett, med pulssonestolper, målringer og en live-graf. Du setter den opp i nettleseren på [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Walker selv forblir gratis."
   - q: "Oversettelsen til mitt språk kan bli bedre, eller språket mitt mangler."
     a: "Rettelser og forbedringer fra morsmålsbrukere er svært velkomne: [ta kontakt](#contact) eller opprett en pull request på GitHub."
   - q: "Jeg tror jeg har funnet en feil."

@@ -429,6 +429,10 @@ layout: null
           <h2>{{ t.cta_title | default: e.cta_title }}</h2>
           <p class="lede">{{ t.cta_lede | default: e.cta_lede }}</p>
           <a class="store-badge store-badge--lg" href="{{ store_url }}" target="_blank" rel="noopener"><img src="/supporting-files/available-connect-iq-badge.svg" alt="{{ badge_alt }}" width="309" height="64"></a>
+          {%- if site.data.pro.released and site.data.pro.store_url != "" %}
+          {%- assign cta_pro = t.cta_pro | default: e.cta_pro %}
+          <a class="pill pill--pro cta-pro" href="{{ site.data.pro.store_url }}" target="_blank" rel="noopener"><span class="pill-dot"></span>{{ cta_pro | replace: '%price%', site.data.pro.price }} <span class="arrow" aria-hidden="true">→</span></a>
+          {%- endif %}
         </div>
         {%- assign contact_store = t.contact_store | default: e.contact_store %}
         {%- assign form_optional = t.form_optional | default: e.form_optional %}

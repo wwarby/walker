@@ -153,6 +153,7 @@ cl_earlier: "Ver versões anteriores"
 
 cta_title: "Bora caminhar."
 cta_lede: "Walker é gratuito, e sempre será."
+cta_pro: "Quer mais números? Walker Pro já disponível · %price%, pagamento único"
 contact_h: "Fale com a gente"
 contact_p: "Travou, encontrou um bug ou tem uma ideia? Mande uma mensagem e você recebe a resposta por e-mail. Uma foto da tela do relógio ou uma captura de tela costuma explicar um problema mais rápido que palavras."
 contact_store: "Você também pode abrir a <a href=\"%store%\" target=\"_blank\" rel=\"noopener\">página do Walker na loja</a> e escolher <strong>Contatar desenvolvedor</strong>."
@@ -332,6 +333,8 @@ faq:
       - *Observação: relógios muito antigos limitados a 16 KB de memória para campos de dados (ex.: Forerunner 230/235/630/920XT, fēnix 3, o primeiro vívoactive, D2 Bravo) e modelos Instinct monocromáticos não são compatíveis. A última versão para aparelhos de 16 KB foi a v1.6.1.*
   - q: "Você pode adicionar altitude, cadência ou navegação?"
     a: "Sugestões são sempre bem-vindas, mas o Walker é focado de propósito em caminhadas do dia a dia, e não em trilhas técnicas ou corrida."
+  - q: "Existe uma versão com mais campos?"
+    a: "Sim: o [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) já está disponível na Connect IQ Store. Ele mantém o visual do Walker e permite escolher cada número da tela entre mais de 100 campos, incluindo subida, inclinação e cadência, em cinco layouts, com barras de zonas de frequência cardíaca, anéis de meta e um gráfico ao vivo. Você configura no navegador em [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). O Walker continua gratuito."
   - q: "A tradução no meu idioma pode melhorar, ou meu idioma está faltando."
     a: "Correções e melhorias de falantes nativos são muito bem-vindas: [fale comigo](#contact) ou abra um pull request no GitHub."
   - q: "Acho que encontrei um bug."

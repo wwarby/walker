@@ -1,10 +1,10 @@
 # Walker Pro, the paid sibling app, promoted on the home page (_includes/pro.html).
 # Facts here are not translated; the words around them are in _data/i18n/<code>.yml (pro_* keys).
 #
-# At launch: set released to true and fill in store_url. The section then says
-# "Out now" and its main button goes to the Connect IQ Store instead of the Walker Pro site.
-released: false
-store_url: ""
+# Released on the Connect IQ Store in December 2026: the section says "Out now" and its main
+# button goes to the Store. Before launch (released: false) it said "Coming soon" and linked the Pro site.
+released: true
+store_url: "https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002"
 site_url: "https://walker-pro.wwarby.com/"
 setup_url: "https://walker-pro.wwarby.com/setup/"
 price: "$1.99"

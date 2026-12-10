@@ -153,6 +153,7 @@ cl_earlier: "Eerdere versies tonen"
 
 cta_title: "Veters strikken."
 cta_lede: "Walker is gratis, en dat blijft zo."
+cta_pro: "Meer getallen? Walker Pro is nu beschikbaar · eenmalig %price%"
 contact_h: "Neem contact op"
 contact_p: "Kom je er niet uit, heb je een bug gevonden of een idee? Stuur een bericht en je krijgt antwoord per e-mail. Een foto van je horlogescherm of een schermafbeelding legt een probleem vaak sneller uit dan woorden."
 contact_store: "Je kunt ook de <a href=\"%store%\" target=\"_blank\" rel=\"noopener\">Walker-pagina in de Store</a> openen en <strong>Contact opnemen met ontwikkelaar</strong> kiezen."
@@ -332,6 +333,8 @@ faq:
       - *Let op: heel oude horloges met maar 16 KB geheugen voor gegevensvelden (bijv. Forerunner 230/235/630/920XT, fēnix 3, de eerste vívoactive, D2 Bravo) en zwart-wit Instinct-modellen worden niet ondersteund. De laatste versie voor 16 KB-apparaten was v1.6.1.*
   - q: "Kun je hoogte, cadans of navigatie toevoegen?"
     a: "Suggesties zijn altijd welkom, al richt Walker zich bewust op ontspannen wandelen en niet op technisch bergwandelen of hardlopen."
+  - q: "Is er een versie met meer velden?"
+    a: "Ja: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) is nu verkrijgbaar in de Connect IQ Store. Het behoudt de look van Walker en laat je elk getal op het scherm kiezen uit meer dan 100 velden, waaronder stijging, helling en cadans, in vijf indelingen, met hartslagzonebalken, doelringen en een live grafiek. Je stelt het in je browser in op [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Walker zelf blijft gratis."
   - q: "De vertaling in mijn taal kan beter, of mijn taal ontbreekt."
     a: "Correcties en verbeteringen van moedertaalsprekers zijn heel welkom: [neem contact op](#contact) of open een pull request op GitHub."
   - q: "Ik denk dat ik een bug heb gevonden."

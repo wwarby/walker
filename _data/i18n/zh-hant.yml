@@ -153,6 +153,7 @@ cl_earlier: "查看舊版本"
 
 cta_title: "出發吧。"
 cta_lede: "Walker 免費，而且永遠免費。"
+cta_pro: "想要更多數據？Walker Pro 現已推出 · 一次買斷 %price%"
 contact_h: "聯絡"
 contact_p: "遇到問題、發現錯誤或有好點子？傳送訊息，你會透過電子郵件收到回覆。手錶照片或截圖往往比文字更快說明問題。"
 contact_store: "也可以開啟 <a href=\"%store%\" target=\"_blank\" rel=\"noopener\">Walker 商店頁面</a>，選擇<strong>聯絡開發人員</strong>。"
@@ -332,6 +333,8 @@ faq:
       - *注意：資料欄位記憶體只有 16 KB 的舊款手錶（如 Forerunner 230/235/630/920XT、fēnix 3、初代 vívoactive、D2 Bravo）以及黑白螢幕 Instinct 不在支援範圍內。16 KB 裝置的最後一個版本是 v1.6.1。*
   - q: "可以加入海拔、步頻或導航嗎？"
     a: "歡迎提出建議，但 Walker 刻意專注於日常步行，而不是專業健行或跑步。"
+  - q: "有欄位更多的版本嗎？"
+    a: "有：[Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) 現已在 Connect IQ 商店推出。它保留 Walker 的外觀，讓你從 100 多個欄位（包括爬升、坡度和步頻）中選擇螢幕上的每個數字，提供五種版面，還有心率區間條、目標環和即時圖表。在瀏覽器中透過 [walker-pro.wwarby.com](https://walker-pro.wwarby.com/) 設定。Walker 本身依然免費。"
   - q: "我的語言翻譯可以更好，或者沒有我的語言。"
     a: "非常歡迎母語人士修正和改進：請[聯絡我](#contact)，或在 GitHub 上提交 pull request。"
   - q: "我好像發現了一個問題。"

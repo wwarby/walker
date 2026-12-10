@@ -2,7 +2,7 @@
   Walker Pro, the paid sibling app. When the page has set t (this page's
   strings) and e (English), every string falls back key by key to English;
   otherwise English is used. Facts, links and the list of cards live in
-  _data/pro.yml: set released: true and store_url there at launch.
+  _data/pro.yml (released and store_url switch it between teaser and launch).
 {%- endcomment -%}
 {%- unless e -%}{%- assign e = site.data.i18n.en -%}{%- assign t = e -%}{%- endunless -%}
 {%- assign pro = site.data.pro -%}

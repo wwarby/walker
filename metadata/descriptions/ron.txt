@@ -1,5 +1,8 @@
 Walker este un câmp de date gratuit și open-source pentru ceasurile Garmin, conceput special pentru plimbări și mers pe jos — adună numărul de pași, distanța, ritmul, ritmul cardiac și caloriile pe un singur ecran clar și ușor de citit.
 
+NOU: Walker Pro este disponibil. Alege fiecare număr de pe ecran din peste 100 de câmpuri în cinci aranjamente, cu bare pentru zonele de puls, inele de obiectiv și grafic live, totul configurat în browser. 1,99 $ o singură dată, fără abonament:
+https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002
+
 Afișează:
 - Ora curentă (format 12h sau 24h)
 - Ritmul sau viteza medie pentru activitatea curentă

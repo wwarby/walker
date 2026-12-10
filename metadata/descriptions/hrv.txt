@@ -1,5 +1,8 @@
 Walker je besplatno podatkovno polje otvorenog koda za Garmin satove, posebno osmišljeno za svakodnevno hodanje i šetnje — objedinjuje broj koraka, udaljenost, tempo, puls i kalorije na jednom preglednom i lako čitljivom zaslonu.
 
+NOVO: Walker Pro je dostupan. Odaberite svaki broj na zaslonu između više od 100 polja u pet rasporeda, s trakama zona otkucaja srca, prstenovima ciljeva i grafom uživo, sve postavljeno u pregledniku. 1,99 $ jednokratno, bez pretplate:
+https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002
+
 Prikazuje:
 - Trenutno vrijeme (12-satni ili 24-satni prikaz)
 - Prosječni tempo ili brzinu trenutne aktivnosti

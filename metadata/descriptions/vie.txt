@@ -1,5 +1,8 @@
 Walker là trường dữ liệu miễn phí và mã nguồn mở dành cho đồng hồ Garmin, được thiết kế riêng cho việc đi bộ hằng ngày — hiển thị gọn gàng số bước chân, quãng đường, nhịp độ (pace), nhịp tim và lượng calo trên một màn hình rõ nét, dễ đọc.
 
+MỚI: Walker Pro đã ra mắt. Chọn mọi con số trên màn hình từ hơn 100 trường trên năm bố cục, kèm thanh vùng nhịp tim, vòng mục tiêu và biểu đồ trực tiếp, tất cả thiết lập trong trình duyệt. 1,99 $ trả một lần, không thuê bao:
+https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002
+
 Các thông số hiển thị:
 - Giờ hiện tại (định dạng 12 giờ hoặc 24 giờ)
 - Nhịp độ hoặc tốc độ trung bình của hoạt động hiện tại

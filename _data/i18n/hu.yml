@@ -154,6 +154,7 @@ cl_earlier: "Korábbi verziók"
 
 cta_title: "Fel a cipőt."
 cta_lede: "A Walker ingyenes, és az is marad."
+cta_pro: "Több számot szeretnél? Megjelent a Walker Pro · egyszeri %price%"
 contact_h: "Írj nekem"
 contact_p: "Elakadtál, hibát találtál, vagy van egy ötleted? Küldj üzenetet, és e-mailben válaszolok. Egy fotó az órád kijelzőjéről vagy egy képernyőkép gyakran gyorsabban elmagyarázza a gondot, mint a szavak."
 contact_store: "Megnyithatod a <a href=\"%store%\" target=\"_blank\" rel=\"noopener\">Walker áruházi oldalát</a> is, és ott a <strong>Kapcsolat a fejlesztővel</strong> lehetőséget választhatod."
@@ -333,6 +334,8 @@ faq:
       - *Megjegyzés: a nagyon régi, adatmezőknek mindössze 16 KB memóriát adó órák (pl. Forerunner 230/235/630/920XT, fēnix 3, az első vívoactive, D2 Bravo) és az egyszínű Instinct modellek nem támogatottak. A 16 KB-os eszközök utolsó verziója a v1.6.1 volt.*
   - q: "Hozzá tudnád adni a magasságot, a kadenciát vagy a navigációt?"
     a: "A javaslatokat mindig szívesen fogadom, de a Walker szándékosan a mindennapi sétákra összpontosít, nem a komoly túrázásra vagy a futásra."
+  - q: "Van több mezős változat?"
+    a: "Igen: a [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) már elérhető a Connect IQ Store-ban. Megtartja a Walker kinézetét, és a kijelző minden számát kiválaszthatod több mint 100 mező közül, például emelkedés, meredekség és kadencia, öt elrendezésben, pulzuszóna-sávokkal, célgyűrűkkel és élő grafikonnal. A böngésződben állíthatod be: [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Maga a Walker ingyenes marad."
   - q: "A fordítás az én nyelvemre jobb is lehetne, vagy hiányzik a nyelvem."
     a: "Az anyanyelvi beszélők javításait és fejlesztéseit nagyon szívesen fogadom: [írj nekem](#contact), vagy nyiss pull requestet a GitHubon."
   - q: "Azt hiszem, hibát találtam."

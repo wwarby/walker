@@ -153,6 +153,7 @@ cl_earlier: "Vis tidligere versioner"
 
 cta_title: "Snør skoene."
 cta_lede: "Walker er gratis, og det vil det altid være."
+cta_pro: "Vil du have flere tal? Walker Pro er ude nu · %price% én gang"
 contact_h: "Skriv til os"
 contact_p: "Sidder du fast, har du fundet en fejl, eller har du en idé? Send en besked, og du får svar på e-mail. Et foto af urets skærm eller et skærmbillede forklarer ofte et problem hurtigere end ord."
 contact_store: "Du kan også åbne <a href=\"%store%\" target=\"_blank\" rel=\"noopener\">Walkers side i butikken</a> og vælge <strong>Kontakt udvikler</strong>."
@@ -332,6 +333,8 @@ faq:
       - *Bemærk: meget gamle ure med kun 16 KB hukommelse til datafelter (fx Forerunner 230/235/630/920XT, fēnix 3, den første vívoactive, D2 Bravo) og sort-hvide Instinct-modeller understøttes ikke. Den sidste version til 16 KB-enheder var v1.6.1.*
   - q: "Kan du tilføje højde, kadence eller navigation?"
     a: "Forslag er altid velkomne, men Walker er bevidst rettet mod hverdagens gåture frem for teknisk vandring eller løb."
+  - q: "Findes der en version med flere felter?"
+    a: "Ja: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) er ude nu i Connect IQ Store. Den bevarer Walkers udseende og lader dig vælge hvert tal på skærmen blandt over 100 felter, bl.a. stigning, hældning og kadence, i fem layouts, med pulszonebjælker, målringe og en live-graf. Du sætter den op i din browser på [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Walker selv forbliver gratis."
   - q: "Oversættelsen til mit sprog kunne være bedre, eller mit sprog mangler."
     a: "Rettelser og forbedringer fra modersmålstalende er meget velkomne: [skriv til mig](#contact), eller opret en pull request på GitHub."
   - q: "Jeg tror, jeg har fundet en fejl."

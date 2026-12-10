@@ -153,6 +153,7 @@ cl_earlier: "Näita varasemaid versioone"
 
 cta_title: "Jalanõud jalga."
 cta_lede: "Walker on tasuta ja jääbki selleks."
+cta_pro: "Tahad rohkem numbreid? Walker Pro on nüüd saadaval · %price% ühekordselt"
 contact_h: "Võta ühendust"
 contact_p: "Jäid hätta, leidsid vea või on sul idee? Saada sõnum ja saad vastuse e-posti teel. Foto kella ekraanist või ekraanipilt selgitab probleemi sageli kiiremini kui sõnad."
 contact_store: "Võid ka avada <a href=\"%store%\" target=\"_blank\" rel=\"noopener\">Walkeri poelehe</a> ja valida <strong>Võta arendajaga ühendust</strong>."
@@ -332,6 +333,8 @@ faq:
       - *Märkus: väga vanu kellasid, kus andmeväljadele on vaid 16 KB mälu (nt Forerunner 230/235/630/920XT, fēnix 3, esimene vívoactive, D2 Bravo), ja ühevärvilisi Instincti mudeleid ei toetata. Viimane versioon 16 KB seadmetele oli v1.6.1.*
   - q: "Kas saad lisada kõrguse, kadentsi või navigeerimise?"
     a: "Ettepanekud on alati oodatud, kuid Walker keskendub teadlikult igapäevastele jalutuskäikudele, mitte tehnilisele matkamisele ega jooksule."
+  - q: "Kas on versioon, kus on rohkem välju?"
+    a: "Jah: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) on nüüd Connect IQ Store'is saadaval. See säilitab Walkeri välimuse ja laseb sul valida iga ekraanil oleva numbri enam kui 100 välja seast, sh tõus, kalle ja kadents, viies paigutuses, koos pulsitsoonide ribade, eesmärgirõngaste ja reaalajas graafikuga. Seadistad selle brauseris aadressil [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Walker ise jääb tasuta."
   - q: "Tõlge minu keelde võiks olla parem või mu keel puudub."
     a: "Emakeelsete kõnelejate parandused ja täiendused on väga oodatud: [kirjuta mulle](#contact) või ava GitHubis pull request."
   - q: "Arvan, et leidsin vea."
