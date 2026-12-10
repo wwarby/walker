@@ -154,6 +154,7 @@ cl_earlier: "Hiện các phiên bản trước"
 
 cta_title: "Xỏ giày thôi."
 cta_lede: "Walker miễn phí và sẽ luôn như vậy."
+cta_pro: "Muốn nhiều số liệu hơn? Walker Pro đã ra mắt · %price% trả một lần"
 contact_h: "Liên hệ"
 contact_p: "Bạn gặp khó khăn, phát hiện lỗi hay có ý tưởng? Hãy gửi tin nhắn và bạn sẽ nhận được phản hồi qua email. Một bức ảnh màn hình đồng hồ hoặc ảnh chụp màn hình thường giải thích vấn đề nhanh hơn lời nói."
 contact_store: "Bạn cũng có thể mở <a href=\"%store%\" target=\"_blank\" rel=\"noopener\">trang Walker trên cửa hàng</a> và chọn <strong>Liên hệ nhà phát triển</strong>."
@@ -333,6 +334,8 @@ faq:
       - *Lưu ý: đồng hồ rất cũ chỉ có 16 KB bộ nhớ cho trường dữ liệu (ví dụ Forerunner 230/235/630/920XT, fēnix 3, vívoactive đời đầu, D2 Bravo) và các mẫu Instinct đơn sắc không được hỗ trợ. Phiên bản cuối cho thiết bị 16 KB là v1.6.1.*
   - q: "Có thể thêm độ cao, nhịp bước hay dẫn đường không?"
     a: "Mọi góp ý đều được hoan nghênh, nhưng Walker cố ý tập trung vào đi bộ hằng ngày, không phải leo núi kỹ thuật hay chạy bộ."
+  - q: "Có phiên bản nhiều trường hơn không?"
+    a: "Có: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) đã ra mắt trên Connect IQ Store. Ứng dụng giữ giao diện của Walker và cho bạn chọn mọi con số trên màn hình từ hơn 100 trường, gồm độ cao leo, độ dốc và nhịp bước, trên năm bố cục, kèm thanh vùng nhịp tim, vòng mục tiêu và biểu đồ trực tiếp. Bạn thiết lập trong trình duyệt tại [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Walker vẫn miễn phí."
   - q: "Bản dịch ngôn ngữ của tôi có thể tốt hơn, hoặc chưa có ngôn ngữ của tôi."
     a: "Rất hoan nghênh các chỉnh sửa và cải thiện từ người bản ngữ: [liên hệ với tôi](#contact) hoặc tạo pull request trên GitHub."
   - q: "Tôi nghĩ mình đã tìm thấy lỗi."

@@ -154,6 +154,7 @@ cl_earlier: "Afficher les versions précédentes"
 
 cta_title: "En route."
 cta_lede: "Walker est gratuit, et le restera."
+cta_pro: "Envie de plus de données ? Walker Pro est disponible · %price%, une fois"
 contact_h: "Nous contacter"
 contact_p: "Bloqué, un bug, ou une idée ? Envoyez un message et vous recevrez une réponse par e-mail. Une photo de l'écran de votre montre ou une capture d'écran explique souvent un problème plus vite que des mots."
 contact_store: "Vous pouvez aussi ouvrir la <a href=\"%store%\" target=\"_blank\" rel=\"noopener\">page Walker du Store</a> et choisir <strong>Contacter le développeur</strong>."
@@ -333,6 +334,8 @@ faq:
       - *Remarque : les très anciennes montres limitées à 16 Ko de mémoire pour les champs de données (par ex. Forerunner 230/235/630/920XT, fēnix 3, la première vívoactive, D2 Bravo) et les modèles Instinct monochromes ne sont pas pris en charge. La dernière version compatible avec les appareils de 16 Ko était la v1.6.1.*
   - q: "Pouvez-vous ajouter l'altitude, la cadence ou la navigation ?"
     a: "Les suggestions sont toujours les bienvenues, même si Walker se concentre volontairement sur la marche du quotidien plutôt que sur la randonnée technique ou la course."
+  - q: "Existe-t-il une version avec plus de champs ?"
+    a: "Oui : [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) est disponible dès maintenant sur le Connect IQ Store. Il garde le style de Walker et vous laisse choisir chaque chiffre de l'écran parmi plus de 100 champs, dont le dénivelé, la pente et la cadence, sur cinq dispositions, avec des barres de zones cardiaques, des anneaux d'objectif et un graphique en direct. Il se configure dans votre navigateur sur [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Walker reste gratuit."
   - q: "La traduction dans ma langue pourrait être meilleure, ou ma langue manque."
     a: "Les corrections et améliorations par des locuteurs natifs sont les bienvenues : [contactez-moi](#contact) ou ouvrez une pull request sur GitHub."
   - q: "Je crois avoir trouvé un bug."

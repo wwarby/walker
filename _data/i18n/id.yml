@@ -154,6 +154,7 @@ cl_earlier: "Tampilkan versi sebelumnya"
 
 cta_title: "Ikat tali sepatu."
 cta_lede: "Walker gratis dan akan selalu gratis."
+cta_pro: "Ingin lebih banyak angka? Walker Pro sudah tersedia · %price% sekali bayar"
 contact_h: "Hubungi kami"
 contact_p: "Buntu, menemukan bug, atau punya ide? Kirim pesan dan kamu akan mendapat balasan lewat email. Foto layar jam tangan atau tangkapan layar sering menjelaskan masalah lebih cepat daripada kata-kata."
 contact_store: "Kamu juga bisa membuka <a href=\"%store%\" target=\"_blank\" rel=\"noopener\">halaman Walker di toko</a> dan memilih <strong>Hubungi Pengembang</strong>."
@@ -333,6 +334,8 @@ faq:
       - *Catatan: jam yang sangat lama dengan memori bidang data hanya 16 KB (mis. Forerunner 230/235/630/920XT, fēnix 3, vívoactive pertama, D2 Bravo) dan model Instinct monokrom tidak didukung. Versi terakhir untuk perangkat 16 KB adalah v1.6.1.*
   - q: "Bisakah menambahkan ketinggian, kadens, atau navigasi?"
     a: "Saran selalu diterima, tetapi Walker sengaja berfokus pada jalan kaki sehari-hari, bukan hiking teknis atau lari."
+  - q: "Apakah ada versi dengan lebih banyak bidang?"
+    a: "Ya: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) sudah tersedia di Connect IQ Store. Tampilannya tetap seperti Walker, dan Anda bisa memilih setiap angka di layar dari lebih dari 100 bidang, termasuk tanjakan, kemiringan, dan kadens, dalam lima tata letak, dengan bilah zona detak jantung, cincin target, dan grafik langsung. Pengaturannya lewat browser di [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Walker sendiri tetap gratis."
   - q: "Terjemahan untuk bahasa saya bisa lebih baik, atau bahasa saya belum ada."
     a: "Perbaikan dan penyempurnaan dari penutur asli sangat diterima: [hubungi saya](#contact) atau buka pull request di GitHub."
   - q: "Sepertinya saya menemukan bug."

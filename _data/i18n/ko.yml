@@ -154,6 +154,7 @@ cl_earlier: "이전 버전 보기"
 
 cta_title: "이제 걸어요."
 cta_lede: "Walker는 무료이며 앞으로도 무료입니다."
+cta_pro: "더 많은 숫자가 필요하세요? Walker Pro 지금 출시 · 한 번 결제 %price%"
 contact_h: "문의"
 contact_p: "막혔거나, 버그를 찾았거나, 아이디어가 있나요? 메시지를 보내면 이메일로 답장을 받습니다. 시계 사진이나 스크린샷이 말보다 문제를 빨리 설명할 때가 많습니다."
 contact_store: "<a href=\"%store%\" target=\"_blank\" rel=\"noopener\">Walker 스토어 페이지</a>를 열고 <strong>개발자에게 문의</strong>를 선택해도 됩니다."
@@ -333,6 +334,8 @@ faq:
       - *참고: 데이터 필드용 메모리가 16 KB뿐인 아주 오래된 시계(예: Forerunner 230/235/630/920XT, fēnix 3, 초기 vívoactive, D2 Bravo)와 흑백 Instinct 모델은 지원하지 않습니다. 16 KB 기기용 마지막 버전은 v1.6.1입니다.*
   - q: "고도, 케이던스, 내비게이션을 추가할 수 있나요?"
     a: "제안은 언제나 환영하지만, Walker는 전문적인 하이킹이나 달리기가 아니라 매일 걷기에 일부러 집중하고 있습니다."
+  - q: "필드가 더 많은 버전이 있나요?"
+    a: "네. [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002)가 지금 Connect IQ 스토어에 출시되었습니다. Walker의 디자인은 그대로 두고, 상승 고도, 경사, 케이던스를 포함한 100개 이상의 필드에서 화면의 모든 숫자를 고를 수 있으며, 5가지 레이아웃과 심박수 구간 막대, 목표 링, 실시간 그래프를 제공합니다. 설정은 브라우저에서 [walker-pro.wwarby.com](https://walker-pro.wwarby.com/)에서 합니다. Walker는 계속 무료입니다."
   - q: "내 언어 번역이 더 좋아질 수 있어요, 또는 내 언어가 없어요."
     a: "원어민의 수정과 개선은 언제나 환영합니다. [문의해 주시거나](#contact) GitHub에 pull request를 올려 주세요."
   - q: "버그를 찾은 것 같아요."

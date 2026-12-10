@@ -154,6 +154,7 @@ cl_earlier: "Rodyti ankstesnes versijas"
 
 cta_title: "Avėkitės batus."
 cta_lede: "Walker nemokamas ir toks liks."
+cta_pro: "Norite daugiau skaičių? Walker Pro jau galima įsigyti · %price% vieną kartą"
 contact_h: "Susisiekite"
 contact_p: "Įstrigote, radote klaidą ar turite idėją? Parašykite žinutę ir atsakymą gausite el. paštu. Laikrodžio ekrano nuotrauka ar ekrano kopija dažnai paaiškina problemą greičiau nei žodžiai."
 contact_store: "Taip pat galite atidaryti <a href=\"%store%\" target=\"_blank\" rel=\"noopener\">Walker puslapį parduotuvėje</a> ir pasirinkti <strong>Susisiekti su kūrėju</strong>."
@@ -333,6 +334,8 @@ faq:
       - *Pastaba: labai seni laikrodžiai, kuriuose duomenų laukams skirta tik 16 KB atminties (pvz., Forerunner 230/235/630/920XT, fēnix 3, pirmasis vívoactive, D2 Bravo), ir vienspalviai Instinct modeliai nepalaikomi. Paskutinė versija 16 KB įrenginiams buvo v1.6.1.*
   - q: "Ar galite pridėti aukštį, kadenciją ar navigaciją?"
     a: "Pasiūlymai visada laukiami, bet Walker sąmoningai skirtas kasdieniams pasivaikščiojimams, o ne techniniams žygiams ar bėgimui."
+  - q: "Ar yra versija su daugiau laukų?"
+    a: "Taip: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) jau galima įsigyti Connect IQ Store. Ji išlaiko Walker išvaizdą ir leidžia kiekvieną ekrano skaičių pasirinkti iš daugiau nei 100 laukų, įskaitant pakilimą, nuolydį ir kadenciją, penkiuose išdėstymuose, su pulso zonų juostomis, tikslų žiedais ir tiesioginiu grafiku. Ją nustatote naršyklėje adresu [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Pats Walker lieka nemokamas."
   - q: "Vertimas į mano kalbą galėtų būti geresnis arba mano kalbos nėra."
     a: "Gimtakalbių pataisos ir patobulinimai labai laukiami: [parašykite man](#contact) arba sukurkite pull request GitHub."
   - q: "Atrodo, radau klaidą."

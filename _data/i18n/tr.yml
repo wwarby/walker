@@ -153,6 +153,7 @@ cl_earlier: "Önceki sürümleri göster"
 
 cta_title: "Bağcıkları bağlayın."
 cta_lede: "Walker ücretsiz ve hep öyle kalacak."
+cta_pro: "Daha fazla sayı mı istiyorsunuz? Walker Pro çıktı · tek sefer %price%"
 contact_h: "Bana yazın"
 contact_p: "Takıldınız mı, bir hata mı buldunuz, yoksa bir fikriniz mi var? Bir mesaj gönderin, yanıtı e-postayla alın. Saat ekranınızın bir fotoğrafı ya da bir ekran görüntüsü, sorunu çoğu zaman kelimelerden daha hızlı anlatır."
 contact_store: "Dilerseniz <a href=\"%store%\" target=\"_blank\" rel=\"noopener\">Walker’ın mağaza sayfasını</a> açıp <strong>Geliştiriciyle iletişime geç</strong>’i de seçebilirsiniz."
@@ -332,6 +333,8 @@ faq:
       - *Not: veri alanları için yalnızca 16 KB belleği olan çok eski saatler (ör. Forerunner 230/235/630/920XT, fēnix 3, ilk vívoactive, D2 Bravo) ve tek renkli Instinct modelleri desteklenmez. 16 KB cihazlar için son sürüm v1.6.1 idi.*
   - q: "Rakım, kadans veya navigasyon ekleyebilir misiniz?"
     a: "Öneriler her zaman memnuniyetle karşılanır, ancak Walker bilinçli olarak teknik doğa yürüyüşü ya da koşuya değil, günlük yürüyüşlere odaklanır."
+  - q: "Daha fazla alanı olan bir sürüm var mı?"
+    a: "Evet: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) şimdi Connect IQ Store'da. Walker'ın görünümünü korur ve ekrandaki her sayıyı tırmanış, eğim ve kadans dahil 100'den fazla alan arasından, beş yerleşimde seçmenizi sağlar; nabız bölgesi çubukları, hedef halkaları ve canlı grafik de var. Kurulumu tarayıcınızda [walker-pro.wwarby.com](https://walker-pro.wwarby.com/) adresinden yaparsınız. Walker'ın kendisi ücretsiz kalır."
   - q: "Dilimdeki çeviri daha iyi olabilir ya da dilim yok."
     a: "Ana dili konuşanlardan düzeltme ve iyileştirmeler çok makbule geçer: [bana yazın](#contact) ya da GitHub’da pull request açın."
   - q: "Sanırım bir hata buldum."

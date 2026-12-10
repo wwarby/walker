@@ -154,6 +154,7 @@ cl_earlier: "Zobraziť staršie verzie"
 
 cta_title: "Zaviažte si topánky."
 cta_lede: "Walker je zadarmo a vždy bude."
+cta_pro: "Chcete viac čísel? Walker Pro je teraz dostupný · %price% jednorazovo"
 contact_h: "Napíšte nám"
 contact_p: "Neviete si rady, našli ste chybu alebo máte nápad? Pošlite správu a odpoveď dostanete e-mailom. Fotka displeja hodiniek alebo snímka obrazovky často vysvetlí problém rýchlejšie ako slová."
 contact_store: "Môžete tiež otvoriť <a href=\"%store%\" target=\"_blank\" rel=\"noopener\">stránku Walkera v obchode</a> a zvoliť <strong>Kontaktovať vývojára</strong>."
@@ -333,6 +334,8 @@ faq:
       - *Poznámka: veľmi staré hodinky s iba 16 KB pamäte pre dátové polia (napr. Forerunner 230/235/630/920XT, fēnix 3, pôvodný vívoactive, D2 Bravo) a jednofarebné modely Instinct podporované nie sú. Poslednou verziou pre zariadenia so 16 KB bola v1.6.1.*
   - q: "Môžete pridať nadmorskú výšku, kadenciu alebo navigáciu?"
     a: "Návrhy sú vždy vítané, ale Walker sa zámerne sústreďuje na každodenné prechádzky, nie na náročnú turistiku alebo beh."
+  - q: "Existuje verzia s viacerými poľami?"
+    a: "Áno: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) je teraz dostupný v Connect IQ Store. Zachováva vzhľad Walkera a umožní vám vybrať každé číslo na obrazovke z viac než 100 polí vrátane stúpania, sklonu a kadencie, v piatich rozloženiach, s pásmi tepových zón, kruhmi cieľov a živým grafom. Nastavíte ho v prehliadači na [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Samotný Walker zostáva zadarmo."
   - q: "Preklad do môjho jazyka by mohol byť lepší, alebo môj jazyk chýba."
     a: "Opravy a vylepšenia od rodených hovoriacich sú veľmi vítané: [napíšte mi](#contact) alebo založte pull request na GitHube."
   - q: "Myslím, že som našiel chybu."
