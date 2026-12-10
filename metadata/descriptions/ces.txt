@@ -1,5 +1,8 @@
 Walker je bezplatné open-source datové pole pro hodinky Garmin, navržené speciálně pro každodenní chůzi a procházky — přehledně zobrazuje počet kroků, vzdálenost, tempo, srdeční tep a kalorie na jedné čisté a snadno čitelné obrazovce.
 
+NOVINKA: Walker Pro je venku. Vyberte si každé číslo na obrazovce z více než 100 polí v pěti rozloženích, s pásy tepových zón, kruhy cílů a živým grafem, vše nastavené v prohlížeči. 1,99 $ jednorázově, bez předplatného:
+https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002
+
 Zobrazuje:
 - Aktuální čas (12h nebo 24h formát)
 - Průměrné tempo nebo rychlost aktuální aktivity

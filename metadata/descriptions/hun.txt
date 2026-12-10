@@ -1,5 +1,8 @@
 A Walker egy ingyenes, nyílt forráskódú adatmező Garmin órákhoz, kifejezetten mindennapi sétákhoz tervezve — egyetlen letisztult, könnyen olvasható képernyőn jeleníti meg a lépésszámot, a távolságot, a tempót, a pulzust és a kalóriákat.
 
+ÚJ: Megjelent a Walker Pro. A kijelző minden számát kiválaszthatod több mint 100 mező közül, öt elrendezésben, pulzuszóna-sávokkal, célgyűrűkkel és élő grafikonnal, mindezt a böngésződben beállítva. Egyszeri 1,99 $, előfizetés nélkül:
+https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002
+
 Megjelenített adatok:
 - Pontos idő (12 vagy 24 órás formátumban)
 - Az aktuális tevékenység átlagos tempója vagy sebessége

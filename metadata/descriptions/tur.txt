@@ -1,5 +1,8 @@
 Walker, Garmin saatler için özellikle günlük yürüyüşler düşünülerek tasarlanmış ücretsiz ve açık kaynaklı bir veri alanıdır — adım sayısı, mesafe, tempo, kalp atış hızı ve kalorileri tek bir sade ve okunaklı ekranda toplar.
 
+YENİ: Walker Pro çıktı. Ekrandaki her sayıyı beş yerleşimde 100'den fazla alan arasından seçin; nabız bölgesi çubukları, hedef halkaları ve canlı grafik de var, hepsi tarayıcıda ayarlanır. Tek sefer 1,99 $, abonelik yok:
+https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002
+
 Görüntülenen veriler:
 - Saat (12 veya 24 saat formatı)
 - Mevcut aktivite için ortalama tempo veya hız

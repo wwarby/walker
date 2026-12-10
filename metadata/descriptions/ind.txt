@@ -1,5 +1,8 @@
 Walker adalah bidang data (data field) gratis dan sumber terbuka untuk jam tangan Garmin yang dirancang khusus untuk jalan santai — merangkum jumlah langkah, jarak, pace, detak jantung, dan kalori dalam satu layar yang rapi dan mudah dibaca.
 
+BARU: Walker Pro sudah tersedia. Pilih setiap angka di layar dari lebih dari 100 bidang dalam lima tata letak, dengan bilah zona detak jantung, cincin target, dan grafik langsung, semuanya diatur lewat browser. $1,99 sekali bayar, tanpa langganan:
+https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002
+
 Menampilkan:
 - Waktu jam (format 12 jam atau 24 jam)
 - Rata-rata pace atau kecepatan untuk aktivitas saat ini

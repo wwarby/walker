@@ -1,5 +1,8 @@
 Walker je brezplačno odprtokodno podatkovno polje za ure Garmin, zasnovano posebej za vsakodnevno hojo in sprehode — združuje število korakov, razdaljo, tempo, srčni utrip in kalorije na enem preglednem in berljivem zaslonu.
 
+NOVO: Walker Pro je na voljo. Vsako številko na zaslonu izberite med več kot 100 polji v petih postavitvah, s pasovi srčnih con, obroči ciljev in grafom v živo, vse nastavljeno v brskalniku. 1,99 $ enkrat, brez naročnine:
+https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002
+
 Prikazuje:
 - Trenutni čas (12- ali 24-urni prikaz)
 - Povprečni tempo ali hitrost trenutne dejavnosti

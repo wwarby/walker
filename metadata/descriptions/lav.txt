@@ -1,5 +1,8 @@
 Walker ir bezmaksas atvērtā pirmkoda datu lauks Garmin pulksteņiem, kas radīts īpaši ikdienas pastaigām — tas apvieno soļu skaitu, attālumu, tempu, sirdsdarbības ātrumu un kalorijas vienā tīrā, viegli salasāmā ekrānā.
 
+JAUNUMS: Walker Pro ir pieejams. Izvēlies katru skaitli ekrānā no vairāk nekā 100 laukiem piecos izkārtojumos, ar sirdsdarbības zonu joslām, mērķu gredzeniem un tiešsaistes grafiku, visu iestatot pārlūkā. 1,99 $ vienreiz, bez abonementa:
+https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002
+
 Attēlo:
 - Pulksteņa laiku (12 vai 24 stundu formātā)
 - Pašreizējās aktivitātes vidējo tempu vai ātrumu
