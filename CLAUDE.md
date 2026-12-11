@@ -6,6 +6,8 @@ Store: https://apps.garmin.com/apps/6cfd1ea6-e841-4c6a-98d2-b87a0b68ee74 (free, 
 
 Phase: live
 
+Shared context: wwarby/claude-config, read live (never copied). Platform files: apps.md, garmin.md, web.md, macbook.md.
+
 - Tests: `./test/run_tests.sh` (needs the Connect IQ simulator). Structural checks only: `python3 test/test_project_integrity.py`.
   In a cloud container: `bash scripts/cloud_sim/setup.sh && source /root/ciq/env.sh && python3 scripts/cloud_sim/run_tests.py <devices>` (e.g. `venu3 fenix6pro`; see `scripts/cloud_sim/README.md`).
 - Skills in `.claude/skills/`: `release-process`, `add-device-support`, `functionality-test`, `feedback-triage`. `garmin-devices`, `garmin-simulator` and `disk-hygiene` are global.
@@ -14,7 +16,7 @@ Phase: live
 - Keep memory use low: data fields on older watches have 32KB.
 - Changelogs and store notes describe user-facing benefits only.
 - Contact form: the site's "Get in touch" form (`_layouts/home.html`, `assets/site/contact.js`, strings `contact_*`/`form_*` in every `_data/i18n/*.yml`) posts to the Cloudflare Worker `walker-contact` in `contact-worker/` at `walker-api.wwarby.com`, which checks invisible Turnstile and emails walker@wwarby.com through Resend. Deploy: `cd contact-worker && npx wrangler deploy` (secrets `TURNSTILE_SECRET`, `RESEND_API_KEY`); tests: `cd contact-worker && node --test`. Details in `contact-worker/README.md`.
-- Feature branches and conventional commits; never push to `master`. Merge your own PRs once ready (squash). Bug-fix releases ship without asking; a release with new features needs William's go-ahead (`release-process`). Replies to users happen in the daily maintenance sweep (`feedback-triage`). PRs here have no CI beyond Copilot's review; Pages deploys about a minute after merge.
+- Conventional commits. When a release may ship is in `release-process`. Replies to users happen in the daily maintenance sweep (`feedback-triage`). PRs here have no CI beyond Copilot's review; Pages deploys about a minute after merge.
 
 ## Website (walker.wwarby.com)
 
