@@ -192,6 +192,10 @@ byline: 'Direka dan dibina oleh <a href="https://wwarby.com" target="_blank" rel
 license: 'Sumber terbuka di bawah lesen MIT di <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Kod dan idea diilhamkan oleh <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> oleh kpaumann dan <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> oleh rgergely.'
 credits_icons: 'Ikon oleh <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, ikon api oleh <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, dari <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+privacy_p: "Privasi: laman ini mengira lawatan secara tanpa nama, tanpa kuki, untuk mengetahui halaman mana yang membantu. Tiada maklumat peribadi disimpan atau dikongsi."
+privacy_opt_out: "Jangan kira lawatan saya"
+privacy_opted_out: "Lawatan anda tidak dikira dalam penyemak imbas ini."
+privacy_opt_in: "Kira semula"
 
 install_md: |
   <a name="install-menu"></a>

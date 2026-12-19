@@ -203,3 +203,7 @@ byline: 'Designed and built by <a href="https://wwarby.com" target="_blank" rel=
 license: 'Open source under the MIT license at <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Code and ideas inspired by <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> by kpaumann and <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> by rgergely.'
 credits_icons: 'Icons by <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> and flame icon by <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, from <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+privacy_p: "Privacy: this site counts visits anonymously, without cookies, to learn which pages help. Nothing personal is kept or shared."
+privacy_opt_out: "Don't count my visits"
+privacy_opted_out: "Your visits aren't counted in this browser."
+privacy_opt_in: "Count them again"

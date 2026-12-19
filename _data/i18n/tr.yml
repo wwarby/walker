@@ -191,6 +191,10 @@ byline: '<a href="https://wwarby.com" target="_blank" rel="noopener">William War
 license: 'MIT lisanslı açık kaynak: <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Kod ve fikirler kpaumann’ın <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> ve rgergely’nin <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> projelerinden esinlendi.'
 credits_icons: 'Simgeler <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, alev simgesi <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a> tarafından, <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a> üzerinden.'
+privacy_p: "Gizlilik: bu site, hangi sayfaların yardımcı olduğunu öğrenmek için ziyaretleri çerez kullanmadan, anonim olarak sayar. Kişisel hiçbir veri saklanmaz veya paylaşılmaz."
+privacy_opt_out: "Ziyaretlerimi sayma"
+privacy_opted_out: "Ziyaretlerin bu tarayıcıda sayılmıyor."
+privacy_opt_in: "Yeniden say"
 
 install_md: |
   <a name="install-menu"></a>

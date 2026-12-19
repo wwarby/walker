@@ -191,6 +191,10 @@ byline: 'Designat och byggt av <a href="https://wwarby.com" target="_blank" rel=
 license: 'Öppen källkod under MIT-licensen på <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Kod och idéer inspirerade av <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> av kpaumann och <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> av rgergely.'
 credits_icons: 'Ikoner av <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> och flamikon av <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, från <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+privacy_p: "Integritet: den här webbplatsen räknar besök anonymt, utan cookies, för att se vilka sidor som hjälper. Inget personligt sparas eller delas."
+privacy_opt_out: "Räkna inte mina besök"
+privacy_opted_out: "Dina besök räknas inte i den här webbläsaren."
+privacy_opt_in: "Räkna dem igen"
 
 install_md: |
   <a name="install-menu"></a>

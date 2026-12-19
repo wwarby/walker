@@ -192,6 +192,10 @@ byline: 'Thiết kế và phát triển bởi <a href="https://wwarby.com" targe
 license: 'Mã nguồn mở theo giấy phép MIT tại <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Mã và ý tưởng lấy cảm hứng từ <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> của kpaumann và <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> của rgergely.'
 credits_icons: 'Biểu tượng của <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, biểu tượng ngọn lửa của <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, từ <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+privacy_p: "Quyền riêng tư: trang web này đếm lượt truy cập một cách ẩn danh, không dùng cookie, để biết trang nào hữu ích. Không lưu hay chia sẻ thông tin cá nhân nào."
+privacy_opt_out: "Đừng đếm lượt truy cập của tôi"
+privacy_opted_out: "Lượt truy cập của bạn không được đếm trên trình duyệt này."
+privacy_opt_in: "Đếm lại"
 
 install_md: |
   <a name="install-menu"></a>

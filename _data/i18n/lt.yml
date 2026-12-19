@@ -192,6 +192,10 @@ byline: 'Sukūrė <a href="https://wwarby.com" target="_blank" rel="noopener">Wi
 license: 'Atvirasis kodas pagal MIT licenciją: <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Kodą ir idėjas įkvėpė <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> (kpaumann) ir <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> (rgergely).'
 credits_icons: 'Piktogramos: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, liepsnos piktograma: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, iš <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+privacy_p: "Privatumas: ši svetainė anonimiškai skaičiuoja apsilankymus be slapukų, kad sužinotų, kurie puslapiai naudingi. Nieko asmeniško nesaugoma ir nedalijamasi."
+privacy_opt_out: "Neskaičiuoti mano apsilankymų"
+privacy_opted_out: "Tavo apsilankymai šioje naršyklėje neskaičiuojami."
+privacy_opt_in: "Skaičiuoti juos vėl"
 
 install_md: |
   <a name="install-menu"></a>

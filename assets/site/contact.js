@@ -244,8 +244,9 @@
     }, function () {
       return { ok: false, error: "captcha" };
     }).then(function (result) {
+      var known = { captcha: "captcha", too_big: "too_big", rate: "rate", invalid: "required", offline: "offline" };
+      if (window.usage) { window.usage.track("form_submit", { form: "contact", outcome: result.ok ? "sent" : known[result.error] ? result.error : "failed" }); }
       if (!result.ok) {
-        var known = { captcha: "captcha", too_big: "too_big", rate: "rate", invalid: "required", offline: "offline" };
         showError(known[result.error] || "failed");
         return;
       }

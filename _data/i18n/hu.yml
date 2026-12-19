@@ -192,6 +192,10 @@ byline: 'Tervezte és készítette: <a href="https://wwarby.com" target="_blank"
 license: 'Nyílt forráskód MIT licenccel: <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'A kódot és az ötleteket kpaumann <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> és rgergely <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> projektje ihlette.'
 credits_icons: 'Ikonok: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, láng ikon: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, forrás: <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+privacy_p: "Adatvédelem: ez az oldal névtelenül, sütik nélkül számolja a látogatásokat, hogy megtudja, mely oldalak hasznosak. Semmilyen személyes adat nem marad meg és nem kerül megosztásra."
+privacy_opt_out: "Ne számold a látogatásaimat"
+privacy_opted_out: "A látogatásaid nem számítanak ebben a böngészőben."
+privacy_opt_in: "Számold újra őket"
 
 install_md: |
   <a name="install-menu"></a>

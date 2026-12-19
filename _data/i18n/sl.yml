@@ -191,6 +191,10 @@ byline: 'Zasnoval in izdelal <a href="https://wwarby.com" target="_blank" rel="n
 license: 'Odprta koda z licenco MIT na <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Koda in ideje po zgledu projektov <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> avtorja kpaumann in <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> avtorja rgergely.'
 credits_icons: 'Ikone: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, ikona plamena: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, z <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+privacy_p: "Zasebnost: ta spletna stran anonimno šteje obiske brez piškotkov, da izve, katere strani so koristne. Nič osebnega se ne shranjuje in ne deli."
+privacy_opt_out: "Ne štej mojih obiskov"
+privacy_opted_out: "Tvoji obiski se v tem brskalniku ne štejejo."
+privacy_opt_in: "Znova jih štej"
 
 install_md: |
   <a name="install-menu"></a>

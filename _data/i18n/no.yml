@@ -191,6 +191,10 @@ byline: 'Designet og utviklet av <a href="https://wwarby.com" target="_blank" re
 license: 'Åpen kildekode under MIT-lisensen på <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Kode og idéer inspirert av <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> av kpaumann og <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> av rgergely.'
 credits_icons: 'Ikoner av <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> og flammeikon av <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, fra <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+privacy_p: "Personvern: denne siden teller besøk anonymt, uten informasjonskapsler, for å finne ut hvilke sider som hjelper. Ingen personlige opplysninger lagres eller deles."
+privacy_opt_out: "Ikke tell besøkene mine"
+privacy_opted_out: "Besøkene dine telles ikke i denne nettleseren."
+privacy_opt_in: "Tell dem igjen"
 
 install_md: |
   <a name="install-menu"></a>
