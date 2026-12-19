@@ -124,7 +124,7 @@ layout: null
         <a href="#changelog">{{ t.nav_changelog | default: e.nav_changelog }}</a>
       </nav>
       {% include lang-menu.html class="lang--nav" %}
-      <a class="btn btn--sm btn--accent" href="{{ store_url }}" target="_blank" rel="noopener">{{ t.get_free | default: e.get_free }}</a>
+      <a class="btn btn--sm btn--accent" href="{{ store_url }}" data-placement="nav" target="_blank" rel="noopener">{{ t.get_free | default: e.get_free }}</a>
       <button type="button" class="nav-menu" aria-expanded="false" aria-controls="nav-links" data-nav-menu><span class="visually-hidden">{{ t.menu | default: e.menu }}</span><span class="nav-menu-bars" aria-hidden="true"></span></button>
     </div>
   </header>
@@ -143,7 +143,7 @@ layout: null
           <h1 class="hero-title"{% if t.hero_scale %} style="--hero-scale: {{ t.hero_scale }}"{% endif %}>{{ t.hero_title_1 | default: e.hero_title_1 }}<br><span class="hl">{{ t.hero_title_2 | default: e.hero_title_2 }}</span></h1>
           <p class="hero-lede">{{ t.hero_lede | default: e.hero_lede }}</p>
           <div class="hero-cta" id="download">
-            <a class="store-badge" href="{{ store_url }}" target="_blank" rel="noopener"><img src="/supporting-files/available-connect-iq-badge.svg" alt="{{ badge_alt }}" width="270" height="56"></a>
+            <a class="store-badge" href="{{ store_url }}" data-placement="hero" target="_blank" rel="noopener"><img src="/supporting-files/available-connect-iq-badge.svg" alt="{{ badge_alt }}" width="270" height="56"></a>
             <a class="btn btn--ghost" href="#installation">{{ t.how_to | default: e.how_to }} <span class="arrow" aria-hidden="true">→</span></a>
           </div>
           <div class="hero-proof">
@@ -152,7 +152,7 @@ layout: null
             {%- capture rating_n %}{{ site.data.store.rating }}{% endcapture -%}
             {%- assign rating_n = rating_n | replace: '.', decimal -%}
             {%- assign downloads_k = site.data.store.downloads | divided_by: 1000 %}
-            <a class="rating" href="{{ store_url }}" target="_blank" rel="noopener"><span class="rating-stars" aria-hidden="true">★</span> {{ rating | replace: '%rating%', rating_n | replace: '%reviews%', site.data.store.reviews | replace: '%downloads%', downloads_k }}</a>
+            <a class="rating" href="{{ store_url }}" data-placement="hero-rating" target="_blank" rel="noopener"><span class="rating-stars" aria-hidden="true">★</span> {{ rating | replace: '%rating%', rating_n | replace: '%reviews%', site.data.store.reviews | replace: '%downloads%', downloads_k }}</a>
             <a class="bga" href="https://bestgarminapps.com/apps/walker/" target="_blank" rel="noopener"><img src="https://bestgarminapps.com/badge/apps-walker.svg" width="192" height="48" alt="{{ t.bga_alt | default: e.bga_alt }}" loading="lazy"></a>
           </div>
         </div>
@@ -428,10 +428,10 @@ layout: null
         <div class="cta">
           <h2>{{ t.cta_title | default: e.cta_title }}</h2>
           <p class="lede">{{ t.cta_lede | default: e.cta_lede }}</p>
-          <a class="store-badge store-badge--lg" href="{{ store_url }}" target="_blank" rel="noopener"><img src="/supporting-files/available-connect-iq-badge.svg" alt="{{ badge_alt }}" width="309" height="64"></a>
+          <a class="store-badge store-badge--lg" href="{{ store_url }}" data-placement="cta" target="_blank" rel="noopener"><img src="/supporting-files/available-connect-iq-badge.svg" alt="{{ badge_alt }}" width="309" height="64"></a>
           {%- if site.data.pro.released and site.data.pro.store_url != "" %}
           {%- assign cta_pro = t.cta_pro | default: e.cta_pro %}
-          <a class="pill pill--pro cta-pro" href="{{ site.data.pro.store_url }}" target="_blank" rel="noopener"><span class="pill-dot"></span>{{ cta_pro | replace: '%price%', site.data.pro.price }} <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="pill pill--pro cta-pro" href="{{ site.data.pro.store_url }}" data-placement="cta-pro" target="_blank" rel="noopener"><span class="pill-dot"></span>{{ cta_pro | replace: '%price%', site.data.pro.price }} <span class="arrow" aria-hidden="true">→</span></a>
           {%- endif %}
         </div>
         {%- assign contact_store = t.contact_store | default: e.contact_store %}
@@ -531,10 +531,15 @@ layout: null
       <div class="credits">
         <p>{{ t.credits_code | default: e.credits_code }}</p>
         <p>{{ t.credits_icons | default: e.credits_icons }}</p>
+        <p class="privacy" id="privacy" data-privacy>{{ t.privacy_p | default: e.privacy_p }}
+          <a href="#privacy" data-analytics-opt-out data-privacy-out>{{ t.privacy_opt_out | default: e.privacy_opt_out }}</a>
+          <span data-privacy-in hidden>{{ t.privacy_opted_out | default: e.privacy_opted_out }} <a href="#privacy" data-analytics-opt-in>{{ t.privacy_opt_in | default: e.privacy_opt_in }}</a></span>
+        </p>
       </div>
     </div>
   </footer>
 
+  <script src="https://i.wwarby.com/s.js" data-site="walker-site" defer></script>
   <script src="/assets/site/walker.js" defer></script>
   <script src="/assets/site/contact.js" defer></script>
 </body>

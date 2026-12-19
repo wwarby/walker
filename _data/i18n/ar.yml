@@ -192,6 +192,10 @@ byline: 'صمّمه وطوّره <a href="https://wwarby.com" target="_blank" re
 license: 'مفتوح المصدر بترخيص MIT على <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'الشيفرة والأفكار مستوحاة من <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> لـ kpaumann و<a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> لـ rgergely.'
 credits_icons: 'الأيقونات من <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>، وأيقونة اللهب من <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>، عبر <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+privacy_p: "الخصوصية: يحصي هذا الموقع الزيارات بشكل مجهول دون ملفات تعريف الارتباط، لمعرفة الصفحات المفيدة. لا يُحفظ شيء شخصي ولا يُشارك."
+privacy_opt_out: "لا تحسب زياراتي"
+privacy_opted_out: "لا تُحسب زياراتك في هذا المتصفح."
+privacy_opt_in: "احسبها مرة أخرى"
 
 install_md: |
   <a name="install-menu"></a>

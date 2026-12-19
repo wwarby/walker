@@ -192,6 +192,10 @@ byline: 'ออกแบบและพัฒนาโดย <a href="https://ww
 license: 'โอเพนซอร์สภายใต้สัญญาอนุญาต MIT ที่ <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>'
 credits_code: 'โค้ดและแนวคิดได้แรงบันดาลใจจาก <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> โดย kpaumann และ <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> โดย rgergely'
 credits_icons: 'ไอคอนโดย <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> ไอคอนเปลวไฟโดย <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a> จาก <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>'
+privacy_p: "ความเป็นส่วนตัว: เว็บไซต์นี้นับจำนวนการเข้าชมแบบไม่ระบุตัวตน โดยไม่ใช้คุกกี้ เพื่อดูว่าหน้าใดมีประโยชน์ ไม่มีข้อมูลส่วนตัวใดถูกเก็บหรือแชร์"
+privacy_opt_out: "ไม่ต้องนับการเข้าชมของฉัน"
+privacy_opted_out: "การเข้าชมของคุณจะไม่ถูกนับในเบราว์เซอร์นี้"
+privacy_opt_in: "นับใหม่อีกครั้ง"
 
 install_md: |
   <a name="install-menu"></a>

@@ -192,6 +192,10 @@ byline: 'Izstrādājis <a href="https://wwarby.com" target="_blank" rel="noopene
 license: 'Atvērtais kods ar MIT licenci: <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Kodu un idejas iedvesmojuši projekti <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> (kpaumann) un <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> (rgergely).'
 credits_icons: 'Ikonas: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, liesmas ikona: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, no <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+privacy_p: "Privātums: šī vietne anonīmi skaita apmeklējumus bez sīkdatnēm, lai uzzinātu, kuras lapas palīdz. Nekas personisks netiek glabāts vai kopīgots."
+privacy_opt_out: "Neskaitīt manus apmeklējumus"
+privacy_opted_out: "Tavi apmeklējumi šajā pārlūkprogrammā netiek skaitīti."
+privacy_opt_in: "Skaitīt tos atkal"
 
 install_md: |
   <a name="install-menu"></a>

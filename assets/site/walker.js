@@ -418,4 +418,21 @@
       empty.hidden = any;
     });
   }
+
+  /* ───────── Usage statistics opt-out ─────────
+     The analytics script (i.wwarby.com/s.js) handles the clicks itself; this
+     only shows which state the visitor is in. When that script is blocked,
+     nothing is counted, so there is nothing to opt out of. */
+  var privacy = $("[data-privacy]");
+  if (privacy) {
+    var showPrivacy = function () {
+      var usage = window.usage, out = !usage || usage.isOptedOut();
+      $("[data-privacy-out]", privacy).hidden = out;
+      $("[data-privacy-in]", privacy).hidden = !usage || !out;
+    };
+    privacy.addEventListener("click", function (e) {
+      if (e.target.closest("a[data-analytics-opt-out], a[data-analytics-opt-in]")) { e.preventDefault(); showPrivacy(); }
+    });
+    showPrivacy();
+  }
 })();

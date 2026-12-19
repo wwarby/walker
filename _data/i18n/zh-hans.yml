@@ -191,6 +191,10 @@ byline: '由 <a href="https://wwarby.com" target="_blank" rel="noopener">William
 license: '基于 MIT 许可开源：<a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>。'
 credits_code: '代码和思路受 kpaumann 的 <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> 和 rgergely 的 <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> 启发。'
 credits_icons: '图标来自 <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>，火焰图标来自 <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>，均取自 <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>。'
+privacy_p: "隐私：本站以匿名方式统计访问量，不使用 Cookie，以了解哪些页面有帮助。不保存也不分享任何个人信息。"
+privacy_opt_out: "不统计我的访问"
+privacy_opted_out: "此浏览器中不会统计您的访问。"
+privacy_opt_in: "重新统计"
 
 install_md: |
   <a name="install-menu"></a>

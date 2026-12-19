@@ -191,6 +191,10 @@ byline: 'Kujundanud ja loonud <a href="https://wwarby.com" target="_blank" rel="
 license: 'Avatud lähtekood MIT litsentsiga: <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Kood ja ideed said innustust projektidest <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> (kpaumann) ja <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> (rgergely).'
 credits_icons: 'Ikoonid: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, leegi ikoon: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, saidilt <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+privacy_p: "Privaatsus: see leht loeb külastusi anonüümselt ja küpsiseid kasutamata, et teada saada, millised lehed on abiks. Midagi isiklikku ei salvestata ega jagata."
+privacy_opt_out: "Ära loe minu külastusi"
+privacy_opted_out: "Sinu külastusi selles brauseris ei loeta."
+privacy_opt_in: "Loe need uuesti"
 
 install_md: |
   <a name="install-menu"></a>

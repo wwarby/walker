@@ -192,6 +192,10 @@ byline: 'Navrhol a vytvoril <a href="https://wwarby.com" target="_blank" rel="no
 license: 'Otvorený kód pod licenciou MIT na <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Kód a nápady inšpirované projektmi <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> od kpaumann a <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> od rgergely.'
 credits_icons: 'Ikony od <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, ikona plameňa od <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, z <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+privacy_p: "Súkromie: táto stránka anonymne počíta návštevy bez cookies, aby zistila, ktoré stránky pomáhajú. Nič osobné sa neukladá ani nezdieľa."
+privacy_opt_out: "Nepočítať moje návštevy"
+privacy_opted_out: "Tvoje návštevy sa v tomto prehliadači nepočítajú."
+privacy_opt_in: "Počítať ich znova"
 
 install_md: |
   <a name="install-menu"></a>

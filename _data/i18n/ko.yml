@@ -192,6 +192,10 @@ byline: '디자인·개발: <a href="https://wwarby.com" target="_blank" rel="no
 license: 'MIT 라이선스 오픈 소스: <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>'
 credits_code: '코드와 아이디어는 kpaumann의 <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a>와 rgergely의 <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a>에서 영감을 받았습니다.'
 credits_icons: '아이콘: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, 불꽃 아이콘: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, 출처 <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>'
+privacy_p: "개인정보: 이 사이트는 어떤 페이지가 도움이 되는지 알기 위해 쿠키 없이 방문을 익명으로 집계합니다. 개인 정보는 저장되거나 공유되지 않습니다."
+privacy_opt_out: "내 방문을 집계하지 않기"
+privacy_opted_out: "이 브라우저에서는 방문이 집계되지 않습니다."
+privacy_opt_in: "다시 집계하기"
 
 install_md: |
   <a name="install-menu"></a>

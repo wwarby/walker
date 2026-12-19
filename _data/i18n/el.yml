@@ -193,6 +193,10 @@ byline: 'Σχεδιασμός και ανάπτυξη: <a href="https://wwarby.c
 license: 'Ανοιχτός κώδικας με άδεια MIT στο <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Κώδικας και ιδέες εμπνευσμένα από το <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> του kpaumann και το <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> του rgergely.'
 credits_icons: 'Εικονίδια από <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, εικονίδιο φλόγας από <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, από το <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
+privacy_p: "Απόρρητο: αυτός ο ιστότοπος μετρά τις επισκέψεις ανώνυμα, χωρίς cookies, για να μάθει ποιες σελίδες βοηθούν. Τίποτα προσωπικό δεν αποθηκεύεται ούτε κοινοποιείται."
+privacy_opt_out: "Να μην μετράνε οι επισκέψεις μου"
+privacy_opted_out: "Οι επισκέψεις σου δεν μετράνε σε αυτό το πρόγραμμα περιήγησης."
+privacy_opt_in: "Μέτρησέ τες ξανά"
 
 install_md: |
   <a name="install-menu"></a>
