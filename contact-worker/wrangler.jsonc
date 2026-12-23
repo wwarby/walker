@@ -25,5 +25,6 @@
     // At most 5 messages a minute from one IP address, on top of Turnstile. Walker Pro's Worker uses 1001 and 1002.
     { "name": "LIMITER", "namespace_id": "1101", "simple": { "limit": 5, "period": 60 } }
   ],
+  "tail_consumers": [{ "service": "usage-analytics" }],
   "observability": { "enabled": true }
 }
