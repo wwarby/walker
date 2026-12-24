@@ -306,7 +306,8 @@ test("in every language, errors and thanks are in that language @once", async ({
     await form(page).send.click();
     await toldWhy(page, "required", code);
     await fill(page);
-    await form(page).send.click();
+    // By keyboard: the page is still gliding up to the empty field, faster than any hand could follow
+    await form(page).send.press("Enter");
     await expect(form(page).sent).toBeVisible();
     await expect(form(page).sent).toContainText(text(code, "form_sent"));
   }
