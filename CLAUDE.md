@@ -10,6 +10,7 @@ Shared context: wwarby/claude-config, read live (never copied). Platform files: 
 
 - Tests: `./test/run_tests.sh` (needs the Connect IQ simulator). Structural checks only: `python3 test/test_project_integrity.py`.
   In a cloud container: `bash scripts/cloud_sim/setup.sh && source /root/ciq/env.sh && python3 scripts/cloud_sim/run_tests.py <devices>` (e.g. `venu3 fenix6pro`; see `scripts/cloud_sim/README.md`).
+- Website tests: `test/site.sh` (`unit`, `browser`, `live`; see `test/site/README.md`). Run `unit` and the browser tests for what you touched while working, all of it once before merging any change to the site, and `live` after the deploy. Every site bug gets a failing test first.
 - Skills in `.claude/skills/`: `release-process`, `add-device-support`, `functionality-test`, `feedback-triage`. `garmin-devices`, `garmin-simulator` and `disk-hygiene` are global.
 - Never ship with the debug/screenshot overrides in `source/WalkerView.mc` uncommented.
 - FIT `:units` strings must be at most 15 UTF-8 bytes; longer crashes the watch on start-up.
@@ -27,7 +28,7 @@ Shared context: wwarby/claude-config, read live (never copied). Platform files: 
 - The long-form sections (setup guides, FAQ, devices, languages, changelog) are cut out of `README.md` at build time on its `<a name="...">` markers, so the README stays the single source: keep the markers (the Store description links to `/#installation` and `/#faq`).
 - Languages: every watch-app language (William's ask, Dec 2026, so the site is translated although open-source apps normally aren't), working like `rainbow-yatzy-site`: a home page per language at `/<slug>/` from `index.<code>.html` stubs, English at `/`; strings in `_data/i18n/<code>.yml` with key-by-key fallback to `en.yml`; languages in `_data/languages.yml`; browser language picks it, a choice saved in localStorage `lang` wins. Machine translations: when English copy changes, update every language. A translation's `install_md` must mirror the README install section exactly (same markers in order, one `####` heading and numbered list per family, same step counts), or be deleted so that language falls back to English. `hero_scale`/`pro_scale` shrink a language's headings to fit.
 - Setup guide: a "Your watch" picker shows one family's steps; families are README `####` sections after `<a name="install-<family>">`, and `_data/install_watches.yml` maps every watch to its family.
-- Usage analytics: every page loads the shared cookie-free script (`https://i.wwarby.com/s.js`, source `walker-site`); events, placements and the footer opt-out are in `docs/analytics.md`, kept in step with the site. No other visitor analytics.
+- Usage analytics: every page loads the shared cookie-free script (`https://i.wwarby.com/s.js`, source `walker-site`); events, placements and the footer opt-out are in `docs/analytics.md`, kept in step with the site. No other visitor analytics. The same script reports page errors (`data-errors`, with the early catcher first in `head.html` and `404.html`).
 - Walker Pro promotion (`_includes/pro.html`, `#pro`; facts in `_data/pro.yml`, strings `pro_*`): it must read as an ad for a separate product (William, Dec 2026): framed dark card, Walker Pro's own logo, Plus Jakarta Sans, amber. Keep that separation in any later Pro marketing.
 - William loves the desktop design: make phone changes inside the 860px and 560px media queries only. Toggles never change width when switched. Screenshot 360, 390, 430 and 1440 px with Playwright after any site change.
 - The hero's Store rating, reviews and downloads come from `_data/store.yml`, which `release-process` refreshes from the Store's public API. JSON-LD is in `_includes/structured-data.html`.
@@ -38,5 +39,6 @@ The generic rules, the end-of-task clean-up and the `scripts/clean.sh` contract 
 
 - Device builds go to `bin/walker-<device>.prg`, the release to `bin/walker.iq`, unit test builds to `/tmp/walker_tests_<device>.prg` (set by `test/run_tests.sh`), cloud test builds and logs to `bin/cloud-sim/` (set by `scripts/cloud_sim/run_tests.py`). No `bin2/`, `bin-pr16/` or similar.
 - The Connect IQ simulator is shared by every Garmin project (`garmin-simulator` skill). Once it has quit, `scripts/clean.sh --apply` also clears its Walker debug copies.
+- Website builds go to `_site`, test output to `bin/site-tests/`, test tools to `test/site/node_modules/`; `scripts/clean.sh` clears all three.
 - `scripts/clean.sh --apply --scratch` also deletes untracked `scratch/` files (`--scratch` alone is still a dry run). Check the list first: `scratch/` can hold scripts that exist nowhere else. `scratch/run_settings_tests_epix2.py` is tracked and stays.
 - Never delete `bin/walker.iq`, `bin/store/`, `bin/store_upload.json` or crash JSON.

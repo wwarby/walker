@@ -72,7 +72,10 @@
       if (watchSelect.options[i].value === name) { watchSelect.selectedIndex = i; return; }
     }
   }
-  try { preselect(localStorage.getItem(WATCH_KEY)); } catch (e) { /* private mode */ }
+  function preselectSaved() {
+    try { preselect(localStorage.getItem(WATCH_KEY)); } catch (e) { /* private mode */ }
+  }
+  preselectSaved();
   watchSelect.addEventListener("change", function () { touched = true; });
   document.addEventListener("change", function (event) {
     if (event.target && event.target.id === "guide-watch") { preselect(event.target.value); }
@@ -153,7 +156,11 @@
   function hideError() { errorBox.hidden = true; }
 
   /* ───────── Turnstile ───────── */
-  var turnstileReady = null;
+  var turnstileReady = null, patience = null;
+  function refuse() {
+    if (pendingToken) { pendingToken.reject(new Error("captcha")); }
+    return true;
+  }
   function loadTurnstile() {
     if (turnstileReady) { return turnstileReady; }
     turnstileReady = new Promise(function (resolve, reject) {
@@ -161,7 +168,7 @@
       var script = document.createElement("script");
       script.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onWalkerTurnstile";
       script.async = true;
-      script.onerror = function () { turnstileReady = null; reject(new Error("turnstile")); };
+      script.onerror = function () { reject(new Error("turnstile")); };
       document.head.appendChild(script);
     }).then(function () {
       widgetId = window.turnstile.render("#contact-turnstile", {
@@ -171,13 +178,15 @@
         appearance: "interaction-only",
         language: document.documentElement.lang || "auto",
         callback: function (token) { if (pendingToken) { pendingToken.resolve(token); } },
-        "error-callback": function () {
-          if (pendingToken) { pendingToken.reject(new Error("captcha")); }
-          return true;
-        },
+        "error-callback": refuse,
+        "timeout-callback": refuse,
+        "unsupported-callback": refuse,
+        // It wants a click after all, so they take as long as they need
+        "before-interactive-callback": function () { clearTimeout(patience); },
         "expired-callback": function () { window.turnstile.reset(widgetId); },
       });
     });
+    turnstileReady.catch(function () { turnstileReady = null; });
     return turnstileReady;
   }
   var warm = function () { loadTurnstile().catch(function () { /* retried on Send */ }); };
@@ -190,14 +199,18 @@
   form.addEventListener("focusin", warm, { once: true });
 
   function getToken() {
-    return loadTurnstile().then(function () {
+    // Some blockers leave the check loading for ever: give up on it, so the form can say so
+    var tooLong = new Promise(function (resolve, reject) {
+      patience = setTimeout(function () { reject(new Error("captcha")); }, 30000);
+    });
+    return Promise.race([tooLong, loadTurnstile().then(function () {
       var existing = window.turnstile.getResponse(widgetId);
       if (existing && !window.turnstile.isExpired(widgetId)) { return existing; }
       return new Promise(function (resolve, reject) {
         pendingToken = { resolve: resolve, reject: reject };
         window.turnstile.execute("#contact-turnstile");
       });
-    }).finally(function () { pendingToken = null; });
+    })]).finally(function () { clearTimeout(patience); pendingToken = null; });
   }
 
   /* ───────── Sending ─────────
@@ -252,6 +265,7 @@
       }
       form.reset();
       touched = false;
+      preselectSaved();
       files = [];
       renderFiles();
       form.hidden = true;

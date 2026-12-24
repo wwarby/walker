@@ -10,6 +10,7 @@ exclude:
   - RELEASE_CHECKLIST.md
   - README.md
   - app-uuids.txt
+  - bin
   - contact-worker
   - docs
   - manifest.xml

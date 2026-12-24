@@ -6,7 +6,8 @@
 # monkeyc, test/run_tests.sh or the Connect IQ simulator. The newest release
 # package and the newest device build are kept.
 #
-# Every path below is Walker's own: this repo (bin/cloud-sim/ is written by
+# Every path below is Walker's own: this repo (_site, bin/site-tests/ and
+# test/site/node_modules/ are written by test/site.sh, bin/cloud-sim/ by
 # scripts/cloud_sim/run_tests.py in cloud containers), /tmp/walker_tests_* (written by
 # test/run_tests.sh) and WALKER-* files in the shared simulator folder (never
 # WALKERPRO-* or other apps' files). Tracked files are never deleted.
@@ -191,6 +192,11 @@ if [ "$BUILD_RUNNING" -eq 0 ]; then
     remove "$item"
   done
 fi
+
+echo "  Website build, test output and test tools (rebuilt by test/site.sh):"
+for item in _site .jekyll-cache bin/site-tests test/site/node_modules; do
+  remove "$REPO_ROOT/$item"
+done
 
 echo "  Walker debug copies in the Connect IQ simulator (copied again on the next run):"
 sim_files=("$SIM_DEBUG"/WALKER-*.PRG.DEBUG.XML)
