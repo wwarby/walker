@@ -1,6 +1,6 @@
 # Malay website text. Keys and %placeholders% match en.yml.
-title: "Walker · Medan data Garmin percuma untuk berjalan di Connect IQ"
-description: "Walker ialah medan data Garmin percuma dan sumber terbuka, direka untuk berjalan kaki setiap hari. Langkah, jarak, rentak, kadar jantung dan kalori pada satu skrin yang jelas."
+title: "Walker · Medan data Garmin percuma untuk berjalan"
+description: "Walker ialah medan data Garmin percuma dan sumber terbuka untuk berjalan kaki. Langkah, jarak, rentak, kadar jantung dan kalori pada satu skrin."
 og_description: "Langkah, jarak, rentak, kadar jantung dan kalori pada satu skrin yang jelas. Percuma dan sumber terbuka."
 og_image_alt: "Medan data Walker pada jam Garmin, di atas dua orang di laluan hutan"
 
@@ -26,7 +26,6 @@ badge_alt: "Boleh didapati di Garmin Connect IQ"
 how_to: "Cara menyediakan"
 rating: '<strong>%rating%</strong>/5 daripada %reviews% ulasan <span aria-hidden="true">·</span> lebih %downloads% ribu muat turun di Connect IQ'
 decimal: "."
-bga_alt: "Dipaparkan di Best Garmin Apps"
 watch_aria: "Medan data Walker menunjukkan masa, rentak purata, jarak, rentak semasa, kadar jantung, pemasa, langkah, kalori dan bateri"
 watch_pace: "LAJU"
 watch_timer: "PEMASA"

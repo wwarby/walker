@@ -1,0 +1,39 @@
+  <footer class="footer" id="credits">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand" href="{{ home }}#top"><span class="brand-mark" aria-hidden="true"><img src="/assets/site/img/icon.png" alt="" width="28" height="28"></span><span>Walker</span></a>
+        <p class="byline">{{ t.byline | default: e.byline }}</p>
+        <p>{{ t.license | default: e.license }}</p>
+      </div>
+      <div class="credits">
+        <p>{{ t.credits_code | default: e.credits_code }}</p>
+        <p>{{ t.credits_icons | default: e.credits_icons }}</p>
+        <p class="privacy" id="privacy" data-privacy>{{ t.privacy_p | default: e.privacy_p }}
+          <a href="#privacy" data-analytics-opt-out data-privacy-out>{{ t.privacy_opt_out | default: e.privacy_opt_out }}</a>
+          <span data-privacy-in hidden>{{ t.privacy_opted_out | default: e.privacy_opted_out }} <a href="#privacy" data-analytics-opt-in>{{ t.privacy_opt_in | default: e.privacy_opt_in }}</a></span>
+        </p>
+      </div>
+    </div>
+    {%- assign g = site.data.guides[page.lang] | default: site.data.guides.en %}
+    <div class="wrap footer-links">
+      <nav aria-labelledby="footer-guides">
+        <h2 id="footer-guides">{{ g.label }}</h2>
+        <ul>
+          <li><a href="{{ lang_root }}garmin-walk-steps/">{{ g.steps.h1 }}</a></li>
+          <li><a href="{{ lang_root }}add-garmin-data-field/">{{ g.add.h1 }}</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-languages">
+        <h2 id="footer-languages">{{ t.language | default: e.language }}</h2>
+        {%- comment -%} Plain links to this page in every language: search engines can't follow the menu in the top bar. {%- endcomment %}
+        <ul class="footer-langs">
+          {%- for l in site.data.languages %}
+          <li><a href="/{% unless l.code == 'en' %}{{ l.code }}/{% endunless %}{{ page_slug }}" hreflang="{{ l.hreflang }}" lang="{{ l.hreflang }}" data-lang-link="{{ l.code }}"{% if l.code == page.lang %} aria-current="page"{% endif %}>{{ l.name }}</a></li>
+          {%- endfor %}
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="https://i.wwarby.com/s.js" data-site="walker-site" defer></script>
+  <script src="/assets/site/walker.js" defer></script>

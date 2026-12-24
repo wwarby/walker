@@ -1,6 +1,6 @@
 # Indonesian website text. Keys and %placeholders% match en.yml.
-title: "Walker · Bidang data Garmin gratis untuk jalan kaki di Connect IQ"
-description: "Walker adalah bidang data Garmin gratis dan sumber terbuka, dibuat untuk jalan kaki sehari-hari. Langkah, jarak, pace, detak jantung, dan kalori dalam satu layar yang jelas."
+title: "Walker · Bidang data Garmin gratis untuk jalan kaki"
+description: "Walker adalah bidang data Garmin gratis dan sumber terbuka untuk jalan kaki. Langkah, jarak, pace, detak jantung, dan kalori dalam satu layar yang jelas."
 og_description: "Langkah, jarak, pace, detak jantung, dan kalori dalam satu layar yang jelas. Gratis dan sumber terbuka."
 og_image_alt: "Bidang data Walker di jam Garmin, di atas dua orang yang berjalan di jalur hutan"
 
@@ -26,7 +26,6 @@ badge_alt: "Tersedia di Garmin Connect IQ"
 how_to: "Cara memasang"
 rating: '<strong>%rating%</strong>/5 dari %reviews% ulasan <span aria-hidden="true">·</span> lebih dari %downloads% ribu unduhan di Connect IQ'
 decimal: ","
-bga_alt: "Ditampilkan di Best Garmin Apps"
 watch_aria: "Bidang data Walker menampilkan waktu, pace rata-rata, jarak, pace saat ini, detak jantung, timer, langkah, kalori, dan baterai"
 watch_pace: "PACE"
 watch_timer: "WAKTU"

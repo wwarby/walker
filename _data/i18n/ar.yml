@@ -26,7 +26,6 @@ badge_alt: "متوفر على Garmin Connect IQ"
 how_to: "طريقة الإعداد"
 rating: '<strong>%rating%</strong>/5 من %reviews% تقييمًا <span aria-hidden="true">·</span> أكثر من %downloads% ألف تنزيل على Connect IQ'
 decimal: "."
-bga_alt: "ظهر في Best Garmin Apps"
 watch_aria: "حقل بيانات Walker يعرض الوقت ومتوسط الوتيرة والمسافة والوتيرة الحالية ونبض القلب والمؤقت والخطوات والسعرات والبطارية"
 watch_pace: "الوتيرة"
 watch_timer: "عداد"

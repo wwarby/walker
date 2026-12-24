@@ -1,6 +1,6 @@
 # Swedish website text. Keys and %placeholders% match en.yml.
-title: "Walker · Gratis Garmin-datafält för promenader i Connect IQ"
-description: "Walker är ett gratis datafält med öppen källkod för Garmin, gjort för vardagspromenader. Steg, sträcka, tempo, puls och kalorier på en ren och lättläst skärm."
+title: "Walker · Gratis Garmin-datafält för promenader"
+description: "Walker är ett gratis datafält med öppen källkod för Garmin, gjort för promenader. Steg, sträcka, tempo, puls och kalorier på en ren skärm."
 og_description: "Steg, sträcka, tempo, puls och kalorier på en ren och lättläst skärm. Gratis och med öppen källkod."
 og_image_alt: "Datafältet Walker på en Garmin-klocka, ovanför två personer som promenerar längs en skogsstig"
 
@@ -25,7 +25,6 @@ badge_alt: "Finns på Garmin Connect IQ"
 how_to: "Så kommer du igång"
 rating: '<strong>%rating%</strong>/5 av %reviews% omdömen <span aria-hidden="true">·</span> över %downloads% 000 nedladdningar på Connect IQ'
 decimal: ","
-bga_alt: "Utvald på Best Garmin Apps"
 watch_aria: "Datafältet Walker visar tid, medeltempo, sträcka, aktuellt tempo, puls, timer, steg, kalorier och batteri"
 watch_pace: "TEMPO"
 watch_timer: "TIMER"

@@ -1,6 +1,6 @@
 # Polish website text. Keys and %placeholders% match en.yml.
-title: "Walker · Darmowe pole danych Garmin do spacerów w Connect IQ"
-description: "Walker to darmowe pole danych Garmin z otwartym kodem, stworzone do codziennych spacerów. Kroki, dystans, tempo, tętno i kalorie na jednym czytelnym ekranie."
+title: "Walker · Darmowe pole danych Garmin do spacerów"
+description: "Walker to darmowe pole danych Garmin do spacerów, z otwartym kodem. Kroki, dystans, tempo, tętno i kalorie na jednym czytelnym ekranie."
 og_description: "Kroki, dystans, tempo, tętno i kalorie na jednym czytelnym ekranie. Za darmo i z otwartym kodem."
 og_image_alt: "Pole danych Walker na zegarku Garmin, nad dwiema osobami idącymi leśną ścieżką"
 
@@ -26,7 +26,6 @@ badge_alt: "Dostępne w Garmin Connect IQ"
 how_to: "Jak to ustawić"
 rating: '<strong>%rating%</strong>/5 z %reviews% opinii <span aria-hidden="true">·</span> ponad %downloads% tys. pobrań w Connect IQ'
 decimal: ","
-bga_alt: "Wyróżnione w Best Garmin Apps"
 watch_aria: "Pole danych Walker pokazujące godzinę, średnie tempo, dystans, bieżące tempo, tętno, stoper, kroki, kalorie i baterię"
 watch_pace: "TEMPO"
 watch_timer: "STOPER"

@@ -1,6 +1,6 @@
 # Vietnamese website text. Keys and %placeholders% match en.yml.
-title: "Walker · Trường dữ liệu Garmin miễn phí cho đi bộ trên Connect IQ"
-description: "Walker là trường dữ liệu Garmin miễn phí, mã nguồn mở, được tạo cho những buổi đi bộ hằng ngày. Số bước, quãng đường, tốc độ, nhịp tim và calo trên một màn hình rõ ràng."
+title: "Walker · Trường dữ liệu Garmin miễn phí cho đi bộ"
+description: "Walker là trường dữ liệu Garmin miễn phí, mã nguồn mở cho đi bộ hằng ngày. Số bước, quãng đường, tốc độ, nhịp tim và calo trên một màn hình."
 og_description: "Số bước, quãng đường, tốc độ, nhịp tim và calo trên một màn hình rõ ràng. Miễn phí và mã nguồn mở."
 og_image_alt: "Trường dữ liệu Walker trên đồng hồ Garmin, phía trên hai người đi bộ trên đường mòn trong rừng"
 
@@ -26,7 +26,6 @@ badge_alt: "Có trên Garmin Connect IQ"
 how_to: "Cách cài đặt"
 rating: '<strong>%rating%</strong>/5 từ %reviews% đánh giá <span aria-hidden="true">·</span> hơn %downloads% nghìn lượt tải trên Connect IQ'
 decimal: ","
-bga_alt: "Được giới thiệu trên Best Garmin Apps"
 watch_aria: "Trường dữ liệu Walker hiển thị giờ, tốc độ trung bình, quãng đường, tốc độ hiện tại, nhịp tim, bộ hẹn giờ, số bước, calo và pin"
 watch_pace: "TỐC ĐỘ"
 watch_timer: "HẸN GIỜ"

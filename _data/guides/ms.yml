@@ -1,0 +1,58 @@
+label: "Panduan"
+steps:
+  title: "Cara melihat langkah anda dalam berjalan Garmin · Walker"
+  description: "Tidak semua Garmin menunjukkan langkah anda semasa berjalan. Berikut cara melihatnya secara langsung pada jam dan cara menyimpannya dalam Garmin Connect."
+  h1: "Cara melihat langkah anda dalam berjalan Garmin"
+  lede: "Jam anda mengira langkah sepanjang hari, tetapi aktiviti Berjalan mungkin tidak menunjukkan nombor yang anda mahu: langkah dalam perjalanan ini. Berikut dua cara untuk memaparkannya pada skrin, dan cara menyimpannya selepas itu."
+  body: |
+    ## Tambah medan Langkah Garmin sendiri
+
+    Banyak jam Garmin mempunyai medan data **Langkah** terbina dalam yang mengira langkah dalam aktiviti semasa.
+
+    1. Buka tetapan aktiviti **Berjalan** anda dan pilih **Skrin Data**.
+    2. Pilih skrin, kemudian medan yang mahu anda gantikan.
+    3. Pilih **Langkah** daripada senarai.
+
+    Butang berbeza dari satu jam ke jam yang lain, jadi berikut ialah [menu tepat untuk jam anda](%add%). Anda mendapat satu nombor, untuk perjalanan ini sahaja, menggantikan medan lain.
+
+    ## Atau lihat semuanya pada satu skrin
+
+    [Walker](%home%) ialah medan data percuma yang direka untuk berjalan kaki. Satu skrin memaparkan langkah dalam perjalanan ini, jumlah anda untuk hari ini dan bar yang terisi ke arah sasaran harian, di sebelah jarak, rentak, kadar jantung, kalori dan masa.
+
+    1. Pasang [Walker daripada Connect IQ Store](%store%) dan segerakkan jam anda.
+    2. [Tambahkannya pada aktiviti Berjalan anda](%add%), pada skrin dengan satu medan.
+    3. Mulakan perjalanan anda.
+
+    ## Simpan langkah dalam Garmin Connect
+
+    Dengan Walker pada skrin data, setiap perjalanan disimpan dengan jumlah langkahnya, langkah bagi setiap pusingan, dan purata langkah setiap kilometer, batu dan jam. Selepas perjalanan disegerakkan, buka dalam Garmin Connect dan cari bahagian Connect IQ dalam statistiknya.
+
+    Langkah direkodkan bermula dari perjalanan pertama anda dengan Walker pada skrin itu. Perjalanan terdahulu tidak boleh diisi.
+
+    ## Jika kiraan kelihatan terlalu rendah
+
+    Jam di pergelangan tangan mengira langkah daripada ayunan lengan. Ia mungkin terlepas beberapa langkah apabila lengan itu kekal tidak bergerak: semasa menolak stroller atau troli membeli-belah, atau memegang pemegang tangan.
+
+    Jika boleh, tolak dengan tangan yang satu lagi, atau letakkan jam dalam poket seluar anda untuk bahagian itu. Ia tidak dapat membaca kadar jantung di situ, tetapi ia boleh mengesan langkah anda semula.
+add:
+  title: "Cara menambah medan data pada jam Garmin · Walker"
+  description: "Menu tepat untuk menambah medan data Connect IQ pada aktiviti di jam Garmin anda, dari fēnix dan Forerunner hingga Venu dan vívoactive."
+  h1: "Cara menambah medan data pada jam Garmin anda"
+  lede: "Medan data daripada Connect IQ Store tidak muncul dengan sendirinya. Anda memilih tempatnya dalam aktiviti. Langkah ini menambah Walker pada aktiviti Berjalan, dan cara yang sama berfungsi untuk mana-mana medan atau aktiviti lain."
+  body: |
+    ## Sebelum anda mula
+
+    1. Pasang medan data daripada aplikasi Connect IQ Store pada telefon anda. [Walker](%store%) adalah percuma.
+    2. Segerakkan jam anda dengan aplikasi Garmin Connect supaya medan itu sampai ke jam.
+    3. Semak berapa ruang yang diperlukannya. Medan yang memenuhi seluruh skrin, seperti Walker, diletakkan pada susun atur dengan **satu medan**.
+  after: |
+    ## Jika medan tidak ada dalam senarai
+
+    - Segerakkan jam sekali lagi dan tunggu seminit.
+    - Semak sama ada jam menyokong medan itu dan perisian jam sudah dikemas kini.
+    - Pastikan ia medan data. Aplikasi dan muka jam datang daripada kedai yang sama, tetapi dibuka dari tempat lain pada jam.
+    - Sesetengah jam hanya membenarkan dua medan Connect IQ dalam satu aktiviti. Buang satu yang anda tidak gunakan.
+
+    ## Apa yang perlu ditambah dahulu
+
+    Jika anda berjalan untuk langkah, mulakan dengan [melihat langkah anda semasa berjalan](%steps%).

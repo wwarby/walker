@@ -1,0 +1,58 @@
+label: "Ghiduri"
+steps:
+  title: "Cum îți vezi pașii la mers cu Garmin · Walker"
+  description: "Nu toate ceasurile Garmin arată pașii în timpul mersului. Iată cum îi vezi pe ceas, în timp real, și cum îi salvezi cu activitatea în Garmin Connect."
+  h1: "Cum îți vezi pașii în timpul mersului cu Garmin"
+  lede: "Ceasul îți numără pașii toată ziua, dar activitatea Mers pe jos poate să nu arate numărul pe care îl vrei: pașii din acest mers. Iată două moduri de a-i afișa pe ecran și cum îi păstrezi după aceea."
+  body: |
+    ## Adaugă câmpul Pași de la Garmin
+
+    Multe ceasuri Garmin au un câmp de date **Pași** integrat, care numără pașii din activitatea curentă.
+
+    1. Deschide setările activității **Mers pe jos** și selectează **Ecrane de date**.
+    2. Alege un ecran, apoi câmpul pe care vrei să-l înlocuiești.
+    3. Selectează **Pași** din listă.
+
+    Butoanele diferă de la un ceas la altul, așa că iată [meniurile exacte pentru al tău](%add%). Primești un singur număr, doar pentru acest mers, în locul unui alt câmp.
+
+    ## Sau vezi totul pe un singur ecran
+
+    [Walker](%home%) este un câmp de date gratuit, creat pentru mers. Un ecran arată pașii din acest mers, totalul zilei și o bară care se umple spre obiectivul zilnic, alături de distanță, ritm, puls, calorii și timp.
+
+    1. Instalează [Walker din Connect IQ Store](%store%) și sincronizează ceasul.
+    2. [Adaugă-l în activitatea Mers pe jos](%add%), pe un ecran cu un singur câmp.
+    3. Pornește mersul.
+
+    ## Păstrează pașii în Garmin Connect
+
+    Cu Walker pe un ecran de date, fiecare mers se salvează cu totalul de pași, pașii din fiecare tură și media de pași pe kilometru, milă și oră. Odată ce mersul s-a sincronizat, deschide-l în Garmin Connect și caută secțiunea Connect IQ din statistici.
+
+    Pașii se înregistrează de la primul mers făcut cu Walker pe ecran. Mersurile anterioare nu pot fi completate.
+
+    ## Dacă numărătoarea pare prea mică
+
+    Un ceas la încheietură numără pașii după mișcarea brațului. Poate ratea câțiva când brațul stă nemișcat: împingând un cărucior de copil sau de cumpărături, sau ținându-te de o bară.
+
+    Împinge cu cealaltă mână unde poți, sau pune ceasul în buzunarul pantalonilor pentru porțiunea respectivă. Acolo nu poate citi pulsul, dar își poate simți din nou pașii.
+add:
+  title: "Adaugă un câmp la un ceas Garmin · Walker"
+  description: "Meniurile exacte pentru a adăuga un câmp de date Connect IQ la o activitate de pe ceasul tău Garmin, de la fēnix și Forerunner până la Venu și vívoactive."
+  h1: "Cum adaugi un câmp de date pe ceasul tău Garmin"
+  lede: "Câmpurile de date din Connect IQ Store nu apar singure. Tu alegi unde se afișează, în interiorul unei activități. Acești pași adaugă Walker la activitatea Mers pe jos, iar funcționează la fel pentru orice alt câmp sau altă activitate."
+  body: |
+    ## Înainte de a începe
+
+    1. Instalează câmpul de date din aplicația Connect IQ Store de pe telefon. [Walker](%store%) este gratuit.
+    2. Sincronizează ceasul cu aplicația Garmin Connect, ca să ajungă câmpul pe el.
+    3. Verifică ce spațiu îi trebuie. Un câmp care ocupă tot ecranul, ca Walker, merge pe un aspect cu **un câmp**.
+  after: |
+    ## Dacă lipsește câmpul din listă
+
+    - Sincronizează din nou ceasul și așteaptă un minut.
+    - Verifică dacă ceasul acceptă câmpul și dacă software-ul ceasului este actualizat.
+    - Asigură-te că este un câmp de date. Aplicațiile și cadranele vin din același magazin, dar se deschid din alte locuri de pe ceas.
+    - Unele ceasuri acceptă doar două câmpuri Connect IQ într-o activitate. Scoate unul pe care nu-l folosești.
+
+    ## Ce să adaugi întâi
+
+    Dacă mergi pentru pași, începe cu [cum îți vezi pașii în timpul mersului](%steps%).

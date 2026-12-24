@@ -1,6 +1,6 @@
 # Ukrainian website text. Keys and %placeholders% match en.yml.
-title: "Walker · Безкоштовне поле даних Garmin для ходьби в Connect IQ"
-description: "Walker — безкоштовне поле даних Garmin з відкритим кодом, створене для щоденних прогулянок. Кроки, відстань, темп, пульс і калорії на одному зрозумілому екрані."
+title: "Walker · Безкоштовне поле даних Garmin для ходьби"
+description: "Walker, безкоштовне поле даних Garmin з відкритим кодом для ходьби. Кроки, відстань, темп, пульс і калорії на одному зрозумілому екрані."
 og_description: "Кроки, відстань, темп, пульс і калорії на одному зрозумілому екрані. Безкоштовно і з відкритим кодом."
 og_image_alt: "Поле даних Walker на годиннику Garmin над двома людьми на лісовій стежці"
 
@@ -26,7 +26,6 @@ badge_alt: "Доступно в Garmin Connect IQ"
 how_to: "Як налаштувати"
 rating: '<strong>%rating%</strong>/5 за %reviews% відгуками <span aria-hidden="true">·</span> понад %downloads% тис. завантажень у Connect IQ'
 decimal: ","
-bga_alt: "Представлено на Best Garmin Apps"
 watch_aria: "Поле даних Walker показує час, середній темп, відстань, поточний темп, пульс, таймер, кроки, калорії й заряд батареї"
 watch_pace: "ТЕМП"
 watch_timer: "ТАЙМЕР"

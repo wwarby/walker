@@ -25,7 +25,6 @@ badge_alt: "זמין ב-Garmin Connect IQ"
 how_to: "איך מתקינים"
 rating: '<strong>%rating%</strong>/5 מתוך %reviews% ביקורות <span aria-hidden="true">·</span> יותר מ-%downloads% אלף הורדות ב-Connect IQ'
 decimal: "."
-bga_alt: "מופיע ב-Best Garmin Apps"
 watch_aria: "שדה הנתונים Walker מציג שעה, קצב ממוצע, מרחק, קצב נוכחי, דופק, טיימר, צעדים, קלוריות וסוללה"
 watch_pace: "קצב"
 watch_timer: "זמן"

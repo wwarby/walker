@@ -1,0 +1,58 @@
+label: "Guider"
+steps:
+  title: "Se skritt på en gåtur med Garmin · Walker"
+  description: "Ikke alle Garmin-klokker viser skritt under en gåtur. Slik ser du dem live på klokken, og lagrer dem sammen med turen i Garmin Connect."
+  h1: "Slik ser du skrittene dine på en gåtur med Garmin"
+  lede: "Klokken teller skritt hele dagen, men aktiviteten Gå kan utelate tallet du vil ha: skrittene på denne turen. Her er to måter å få det opp på skjermen, og hvordan du beholder det etterpå."
+  body: |
+    ## Legg til Garmins eget Skritt-felt
+
+    Mange Garmin-klokker har et innebygd datafelt **Skritt** som teller skrittene i den aktuelle aktiviteten.
+
+    1. Åpne innstillingene for aktiviteten din **Gå** og velg **Dataskjermer**.
+    2. Velg en skjerm, og deretter feltet du vil erstatte.
+    3. Velg **Skritt** fra listen.
+
+    Knappene er forskjellige fra klokke til klokke, så her er [de nøyaktige menyene for din klokke](%add%). Du får ett tall, bare for denne turen, i stedet for et annet felt.
+
+    ## Eller se alt på én skjerm
+
+    [Walker](%home%) er et gratis datafelt laget for gåturer. Én skjerm viser skrittene på denne turen, totalen din for i dag og en stolpe som fylles mot dagsmålet ditt, ved siden av distanse, tempo, puls, kalorier og tid.
+
+    1. Installer [Walker fra Connect IQ Store](%store%) og synkroniser klokken.
+    2. [Legg det til i aktiviteten Gå](%add%), på en skjerm med ett felt.
+    3. Start turen.
+
+    ## Behold skrittene i Garmin Connect
+
+    Med Walker på en dataskjerm lagres hver tur med totalt antall skritt, skritt per runde og gjennomsnittlige skritt per kilometer, mile og time. Når turen er synkronisert, åpner du den i Garmin Connect og finner Connect IQ-delen i statistikken.
+
+    Skritt registreres fra den første turen du gjør med Walker på skjermen. Tidligere turer kan ikke fylles inn i ettertid.
+
+    ## Hvis tallet virker for lavt
+
+    En klokke på håndleddet teller skritt ut fra armbevegelsen. Den kan miste noen når armen står stille: når du skyver en barnevogn eller handlekurv, eller holder deg fast i et gjerde.
+
+    Skyv med den andre hånden der du kan, eller legg klokken i bukselomma for den strekningen. Der kan den ikke lese pulsen din, men den kan kjenne skrittene dine igjen.
+add:
+  title: "Legg til et datafelt på en Garmin-klokke · Walker"
+  description: "De nøyaktige menyene for å legge til et Connect IQ-datafelt i en aktivitet på Garmin-klokken din, fra fēnix og Forerunner til Venu og vívoactive."
+  h1: "Slik legger du til et datafelt på Garmin-klokken din"
+  lede: "Datafelt fra Connect IQ Store dukker ikke opp av seg selv. Du velger hvor de skal være, inne i en aktivitet. Disse trinnene legger Walker til i aktiviteten Gå, og de fungerer likt for alle andre felt eller aktiviteter."
+  body: |
+    ## Før du begynner
+
+    1. Installer datafeltet fra Connect IQ Store-appen på telefonen. [Walker](%store%) er gratis.
+    2. Synkroniser klokken med Garmin Connect-appen, så feltet kommer over til klokken.
+    3. Sjekk hvor mye plass det trenger. Et felt som fyller hele skjermen, som Walker, må ligge på et oppsett med **ett felt**.
+  after: |
+    ## Hvis feltet ikke står i listen
+
+    - Synkroniser klokken igjen, og gi den et minutt.
+    - Sjekk at feltet støtter klokken din, og at programvaren på klokken er oppdatert.
+    - Sørg for at det er et datafelt. Apper og urskiver kommer fra samme butikk, men de åpnes fra andre steder på klokken.
+    - Noen klokker tillater bare to Connect IQ-felt i én aktivitet. Ta ut ett du ikke bruker.
+
+    ## Hva du bør legge til først
+
+    Hvis du går for skrittene, start med [å se skrittene dine under en gåtur](%steps%).

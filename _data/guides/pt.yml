@@ -1,0 +1,58 @@
+label: "Guias"
+steps:
+  title: "Como ver seus passos em uma caminhada Garmin · Walker"
+  description: "Nem todos os relógios Garmin mostram seus passos na caminhada. Veja como acompanhá-los ao vivo no relógio e salvá-los com a atividade no Garmin Connect."
+  h1: "Como ver seus passos em uma caminhada Garmin"
+  lede: "Seu relógio conta os passos o dia todo, mas a atividade Caminhada pode não mostrar o número que você quer: os passos desta caminhada. Veja duas formas de exibi-lo na tela e como guardá-lo depois."
+  body: |
+    ## Adicione o campo Passos da Garmin
+
+    Muitos relógios Garmin têm um campo de dados **Passos** integrado, que conta os passos da atividade em andamento.
+
+    1. Abra as configurações da sua atividade **Caminhada** e selecione **Telas de dados**.
+    2. Escolha uma tela e depois o campo que quer substituir.
+    3. Selecione **Passos** na lista.
+
+    Os botões mudam de um relógio para outro, então veja [os menus exatos para o seu](%add%). Você obtém um único número, só para esta caminhada, no lugar de outro campo.
+
+    ## Ou veja tudo em uma só tela
+
+    [Walker](%home%) é um campo de dados gratuito feito para caminhadas. Uma tela mostra os passos desta caminhada, o seu total do dia e uma barra que enche até a sua meta diária, junto com distância, ritmo, frequência cardíaca, calorias e tempo.
+
+    1. Instale o [Walker pela Connect IQ Store](%store%) e sincronize o relógio.
+    2. [Adicione-o à sua atividade Caminhada](%add%), em uma tela com um único campo.
+    3. Comece a sua caminhada.
+
+    ## Guarde os passos no Garmin Connect
+
+    Com o Walker em uma tela de dados, cada caminhada é salva com o total de passos, os passos de cada volta e a sua média de passos por quilômetro, milha e hora. Depois que a caminhada sincronizar, abra-a no Garmin Connect e procure a seção do Connect IQ nas estatísticas.
+
+    Os passos são registrados a partir da primeira caminhada feita com o Walker na tela. Caminhadas anteriores não podem ser preenchidas.
+
+    ## Se a contagem parecer baixa
+
+    Um relógio no pulso conta os passos pelo balanço do braço. Ele pode perder alguns quando esse braço fica parado: empurrando um carrinho de bebê ou de compras, ou segurando um corrimão.
+
+    Empurre com a outra mão quando puder, ou coloque o relógio no bolso da calça nesse trecho. Ali ele não consegue ler a frequência cardíaca, mas volta a sentir os seus passos.
+add:
+  title: "Adicione um campo a um relógio Garmin · Walker"
+  description: "Os menus exatos para adicionar um campo de dados do Connect IQ a uma atividade no seu relógio Garmin, dos fēnix e Forerunner aos Venu e vívoactive."
+  h1: "Como adicionar um campo de dados ao seu relógio Garmin"
+  lede: "Os campos de dados da Connect IQ Store não aparecem sozinhos. Você escolhe onde eles ficam, dentro de uma atividade. Estes passos adicionam o Walker à atividade Caminhada, e funcionam do mesmo jeito para qualquer outro campo ou atividade."
+  body: |
+    ## Antes de começar
+
+    1. Instale o campo de dados pelo app Connect IQ Store no celular. O [Walker](%store%) é gratuito.
+    2. Sincronize o relógio com o app Garmin Connect para que o campo chegue até ele.
+    3. Confira quanto espaço ele precisa. Um campo que ocupa a tela inteira, como o Walker, vai em um layout de **um campo**.
+  after: |
+    ## Se o campo não estiver na lista
+
+    - Sincronize o relógio de novo e espere um minuto.
+    - Confira se o campo é compatível com o seu relógio e se o software dele está atualizado.
+    - Certifique-se de que é um campo de dados. Apps e mostradores vêm da mesma loja, mas se abrem em outros lugares do relógio.
+    - Alguns relógios aceitam só dois campos do Connect IQ na mesma atividade. Remova um que você não usa.
+
+    ## O que adicionar primeiro
+
+    Se você caminha para contar passos, comece por [ver seus passos durante uma caminhada](%steps%).

@@ -25,7 +25,6 @@ badge_alt: "可在 Garmin Connect IQ 取得"
 how_to: "如何設定"
 rating: '<strong>%rating%</strong>/5，共 %reviews% 則評價 <span aria-hidden="true">·</span> Connect IQ 下載次數超過 %downloads%K'
 decimal: "."
-bga_alt: "入選 Best Garmin Apps"
 watch_aria: "Walker 資料欄位，顯示時間、平均配速、距離、目前配速、心率、計時器、步數、卡路里和電量"
 watch_pace: "步伐"
 watch_timer: "計時器"

@@ -9,21 +9,17 @@
   {
     "@context": "https://schema.org",
     "@graph": [
+      {%- include structured-data-site.html %}
       {
-        "@type": "WebSite",
-        "@id": "{{ site_url }}#website",
-        "url": "{{ site_url }}",
-        "name": "Walker",
+        "@type": "WebPage",
+        "@id": "{{ page_url }}#page",
+        "url": "{{ page_url }}",
+        "name": {{ page_title | jsonify }},
         "description": {{ page_desc | jsonify }},
-        "inLanguage": {{ site.data.languages | map: 'hreflang' | jsonify }},
-        "publisher": { "@id": "{{ site_url }}#author" }
-      },
-      {
-        "@type": "Person",
-        "@id": "{{ site_url }}#author",
-        "name": "William Warby",
-        "url": "https://wwarby.com",
-        "sameAs": ["https://github.com/wwarby"]
+        "inLanguage": {{ lang.hreflang | jsonify }},
+        "isPartOf": { "@id": "{{ site_url }}#website" },
+        "about": { "@id": "{{ site_url }}#app" },
+        "primaryImageOfPage": "{{ site.url }}/assets/site/img/og.jpg"
       },
       {
         "@type": "SoftwareApplication",
@@ -32,7 +28,7 @@
         "alternateName": "Walker data field for Garmin",
         "description": {{ page_desc | jsonify }},
         "url": "{{ site_url }}",
-        "mainEntityOfPage": { "@id": "{{ site_url }}#website" },
+        "mainEntityOfPage": { "@id": "{{ page_url }}#page" },
         "image": "{{ site.url }}/assets/site/img/og.jpg",
         "screenshot": [
           {%- for i in (1..5) %}

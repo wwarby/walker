@@ -1,6 +1,6 @@
 # Thai website text. Keys and %placeholders% match en.yml.
 title: "Walker · ฟิลด์ข้อมูล Garmin ฟรีสำหรับการเดินใน Connect IQ"
-description: "Walker คือฟิลด์ข้อมูล Garmin ฟรีแบบโอเพนซอร์ส ออกแบบมาสำหรับการเดินในชีวิตประจำวัน จำนวนก้าว ระยะทาง เพซ อัตราการเต้นของหัวใจ และแคลอรี บนหน้าจอเดียวที่อ่านง่าย"
+description: "Walker คือฟิลด์ข้อมูล Garmin ฟรีแบบโอเพนซอร์สสำหรับการเดินในชีวิตประจำวัน จำนวนก้าว ระยะทาง เพซ อัตราการเต้นของหัวใจ และแคลอรี บนหน้าจอเดียว"
 og_description: "จำนวนก้าว ระยะทาง เพซ อัตราการเต้นของหัวใจ และแคลอรี บนหน้าจอเดียวที่อ่านง่าย ฟรีและโอเพนซอร์ส"
 og_image_alt: "ฟิลด์ข้อมูล Walker บนนาฬิกา Garmin เหนือภาพคนสองคนเดินบนทางเดินในป่า"
 
@@ -26,7 +26,6 @@ badge_alt: "มีให้ใช้งานบน Garmin Connect IQ"
 how_to: "วิธีตั้งค่า"
 rating: '<strong>%rating%</strong>/5 จาก %reviews% รีวิว <span aria-hidden="true">·</span> ดาวน์โหลดมากกว่า %downloads% พันครั้งบน Connect IQ'
 decimal: "."
-bga_alt: "แนะนำบน Best Garmin Apps"
 watch_aria: "ฟิลด์ข้อมูล Walker แสดงเวลา เพซเฉลี่ย ระยะทาง เพซปัจจุบัน อัตราการเต้นของหัวใจ ตัวจับเวลา จำนวนก้าว แคลอรี และแบตเตอรี่"
 watch_pace: "เพซ"
 watch_timer: "เวลา"

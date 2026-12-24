@@ -1,0 +1,58 @@
+label: "Guide"
+steps:
+  title: "Come vedere i passi in camminata con Garmin · Walker"
+  description: "Non tutti i Garmin mostrano i passi durante una camminata. Ecco come vederli in tempo reale sull'orologio e salvarli con l'attività in Garmin Connect."
+  h1: "Come vedere i passi durante una camminata Garmin"
+  lede: "L'orologio conta i passi tutto il giorno, ma l'attività Camminata può non mostrare il numero che ti serve: i passi di questa camminata. Ecco due modi per averlo sullo schermo e come conservarlo dopo."
+  body: |
+    ## Aggiungi il campo Passi di Garmin
+
+    Molti orologi Garmin hanno un campo dati **Passi** integrato che conta i passi dell'attività in corso.
+
+    1. Apri le impostazioni della tua attività **Camminata** e seleziona **Pagine dati**.
+    2. Scegli una pagina, poi il campo da sostituire.
+    3. Seleziona **Passi** dall'elenco.
+
+    I pulsanti cambiano da un orologio all'altro, quindi ecco [i menu esatti per il tuo](%add%). Ottieni un unico numero, solo per questa camminata, al posto di un altro campo.
+
+    ## Oppure vedi tutto in un'unica schermata
+
+    [Walker](%home%) è un campo dati gratuito pensato per camminare. Una schermata mostra i passi di questa camminata, il totale della giornata e una barra che si riempie verso il tuo obiettivo giornaliero, insieme a distanza, passo, frequenza cardiaca, calorie e tempo.
+
+    1. Installa [Walker dal Connect IQ Store](%store%) e sincronizza l'orologio.
+    2. [Aggiungilo alla tua attività Camminata](%add%), in una pagina con un solo campo.
+    3. Inizia la tua camminata.
+
+    ## Salva i passi in Garmin Connect
+
+    Con Walker su una pagina dati, ogni camminata viene salvata con il totale dei passi, i passi di ogni lap e la media di passi per chilometro, miglio e ora. Una volta sincronizzata la camminata, aprila in Garmin Connect e cerca la sezione Connect IQ nelle statistiche.
+
+    I passi vengono registrati dalla prima camminata fatta con Walker sulla pagina. Le camminate precedenti non si possono completare.
+
+    ## Se il conteggio sembra basso
+
+    Un orologio al polso conta i passi dal movimento del braccio. Può perderne alcuni quando quel braccio resta fermo: spingendo un passeggino o un carrello della spesa, o tenendosi a un corrimano.
+
+    Spingi con l'altra mano dove puoi, oppure metti l'orologio in tasca per quel tratto. Lì non può leggere la frequenza cardiaca, ma torna a sentire i tuoi passi.
+add:
+  title: "Aggiungi un campo a un orologio Garmin · Walker"
+  description: "I menu esatti per aggiungere un campo dati Connect IQ a un'attività sul tuo orologio Garmin, dai fēnix e Forerunner fino a Venu e vívoactive."
+  h1: "Come aggiungere un campo dati al tuo orologio Garmin"
+  lede: "I campi dati del Connect IQ Store non compaiono da soli. Scegli tu dove metterli, dentro un'attività. Questi passaggi aggiungono Walker all'attività Camminata, e funzionano allo stesso modo per qualsiasi altro campo o attività."
+  body: |
+    ## Prima di iniziare
+
+    1. Installa il campo dati dall'app Connect IQ Store sul telefono. [Walker](%store%) è gratuito.
+    2. Sincronizza l'orologio con l'app Garmin Connect, così il campo arriva sull'orologio.
+    3. Controlla quanto spazio richiede. Un campo che occupa tutto lo schermo, come Walker, va su un layout con **un campo**.
+  after: |
+    ## Se il campo non è nell'elenco
+
+    - Sincronizza di nuovo l'orologio e aspetta un minuto.
+    - Controlla che il campo supporti il tuo orologio e che il software dell'orologio sia aggiornato.
+    - Assicurati che sia un campo dati. App e quadranti arrivano dallo stesso store, ma si aprono da altri punti dell'orologio.
+    - Alcuni orologi permettono solo due campi Connect IQ in una stessa attività. Rimuovine uno che non usi.
+
+    ## Cosa aggiungere per primo
+
+    Se cammini per contare i passi, inizia da [vedere i passi durante una camminata](%steps%).

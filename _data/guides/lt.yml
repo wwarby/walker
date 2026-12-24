@@ -1,0 +1,58 @@
+label: "Vadovai"
+steps:
+  title: "Kaip matyti žingsnius pasivaikščiojimo metu · Walker"
+  description: "Ne kiekvienas Garmin rodo žingsnius ėjimo metu. Parodome, kaip juos matyti laikrodyje tiesiogiai ir išsaugoti su pasivaikščiojimu Garmin Connect."
+  h1: "Kaip matyti žingsnius Garmin pasivaikščiojimo metu"
+  lede: "Laikrodis skaičiuoja žingsnius visą dieną, bet veikla Ėjimas gali nerodyti skaičiaus, kurio norite: šio pasivaikščiojimo žingsnių. Štai du būdai, kaip juos parodyti ekrane, ir kaip išsaugoti juos vėliau."
+  body: |
+    ## Pridėkite Garmin žingsnių lauką
+
+    Daugelis Garmin laikrodžių turi įmontuotą duomenų lauką **Žingsniai**, kuris skaičiuoja dabartinės veiklos žingsnius.
+
+    1. Atidarykite **Ėjimo** veiklos nustatymus ir pasirinkite **Duomenų ekranai**.
+    2. Pasirinkite ekraną, tada lauką, kurį norite pakeisti.
+    3. Iš sąrašo pasirinkite **Žingsniai**.
+
+    Mygtukai skirtingų laikrodžių skiriasi, todėl štai [tikslūs meniu jūsų](%add%). Gausite vieną skaičių, tik šiam pasivaikščiojimui, vietoj kito lauko.
+
+    ## Arba matykite viską viename ekrane
+
+    [Walker](%home%) yra nemokamas duomenų laukas, sukurtas ėjimui. Viename ekrane rodomi šio pasivaikščiojimo žingsniai, jūsų šiandienos suma ir juosta, kuri pildosi link dienos tikslo, kartu su atstumu, tempu, pulsu, kalorijomis ir laiku.
+
+    1. Įdiekite [Walker iš Connect IQ Store](%store%) ir sinchronizuokite laikrodį.
+    2. [Pridėkite jį prie Ėjimo veiklos](%add%) ekrane su vienu lauku.
+    3. Pradėkite pasivaikščiojimą.
+
+    ## Išsaugokite žingsnius Garmin Connect
+
+    Kai duomenų ekrane yra Walker, kiekvienas pasivaikščiojimas įrašomas su bendru žingsnių skaičiumi, žingsniais kiekviename rate ir vidutiniu žingsnių skaičiumi per kilometrą, mylią ir valandą. Kai pasivaikščiojimas sinchronizuojamas, atidarykite jį Garmin Connect ir jo statistikoje ieškokite Connect IQ skilties.
+
+    Žingsniai įrašomi nuo pirmojo pasivaikščiojimo, kai ekrane turite Walker. Ankstesnių pasivaikščiojimų pildyti nebegalima.
+
+    ## Jei skaičius atrodo per mažas
+
+    Riešo laikrodis skaičiuoja žingsnius pagal rankos judesį. Jis gali kai kuriuos praleisti, kai ranka nejuda: stumiant vežimėlį ar pirkinių vežimėlį arba laikant turėklą.
+
+    Kur galite, stumkite kita ranka arba tam ruožui laikrodį įsidėkite į kelnių kišenę. Ten jis nenuskaitys pulso, bet vėl pajus žingsnius.
+add:
+  title: "Kaip pridėti duomenų lauką prie Garmin · Walker"
+  description: "Tikslūs meniu Connect IQ duomenų lauko pridėjimui prie veiklos Garmin laikrodyje, nuo fēnix ir Forerunner iki Venu ir vívoactive."
+  h1: "Kaip pridėti duomenų lauką prie Garmin laikrodžio"
+  lede: "Duomenų laukai iš Connect IQ Store patys nepasirodo. Pats pasirenkate, kur jie bus veikloje. Šie žingsniai prideda Walker prie veiklos Ėjimas, ir jie veikia taip pat bet kuriam kitam laukui ar veiklai."
+  body: |
+    ## Prieš pradėdami
+
+    1. Įdiekite duomenų lauką iš Connect IQ Store programėlės telefone. [Walker](%store%) nemokamas.
+    2. Sinchronizuokite laikrodį su Garmin Connect programėle, kad laukas į jį atkeliautų.
+    3. Patikrinkite, kiek vietos jam reikia. Lauką, kuris užpildo visą ekraną, kaip Walker, reikia dėti į išdėstymą su **vienu lauku**.
+  after: |
+    ## Jei lauko sąraše nėra
+
+    - Sinchronizuokite laikrodį dar kartą ir palaukite minutę.
+    - Patikrinkite, ar laukas palaiko jūsų laikrodį ir ar laikrodžio programinė įranga atnaujinta.
+    - Įsitikinkite, kad tai duomenų laukas. Programėlės ir ciferblatai ateina iš tos pačios parduotuvės, bet laikrodyje atsidaro iš kitų vietų.
+    - Kai kurie laikrodžiai vienoje veikloje leidžia tik du Connect IQ laukus. Pašalinkite tą, kurio nenaudojate.
+
+    ## Ką pridėti pirmiausia
+
+    Jei einate dėl žingsnių, pradėkite nuo [žingsnių stebėjimo pasivaikščiojimo metu](%steps%).
