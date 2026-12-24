@@ -1,0 +1,57 @@
+{%- comment -%}
+  Everything in <head> for every page. The layout sets first: lang, t, e, page_title, page_desc, og_desc, og_alt,
+  page_url and page_slug ("" on the home page, "garmin-walk-steps/" and so on for the guides).
+{%- endcomment -%}
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- comment -%} Keeps errors from before s.js loads for it to report. Must stay the first script on the page. {%- endcomment %}
+  <script>window.usageErrors=[];addEventListener('error',function(e){usageErrors.push(e)},true);addEventListener('unhandledrejection',function(e){usageErrors.push(e)})</script>
+  {%- comment -%} Without scripts, nothing is offered that needs one. The Store page's Contact Developer is still there. {%- endcomment %}
+  <noscript><style>.contact-body, .toggles, .search, .langs-pause, .lang, .nav-menu, [data-privacy-out] { display: none !important; }</style></noscript>
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ page_desc | escape }}">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="William Warby">
+  <meta name="theme-color" content="#07100b">
+  {%- include lang-detect.html %}
+  <link rel="canonical" href="{{ page_url }}">
+  {%- for l in site.data.languages %}
+  <link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ site.url }}/{% unless l.code == 'en' %}{{ l.code }}/{% endunless %}{{ page_slug }}">
+  {%- endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}/{{ page_slug }}">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/site/img/favicon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Walker">
+  <meta property="og:locale" content="{{ lang.locale }}">
+  {%- for l in site.data.languages %}{% unless l.code == page.lang %}
+  <meta property="og:locale:alternate" content="{{ l.locale }}">
+  {%- endunless %}{% endfor %}
+  <meta property="og:title" content="{{ page_title | escape }}">
+  <meta property="og:description" content="{{ og_desc | escape }}">
+  <meta property="og:url" content="{{ page_url }}">
+  <meta property="og:image" content="{{ site.url }}/assets/site/img/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="{{ og_alt | escape }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page_title | escape }}">
+  <meta name="twitter:description" content="{{ og_desc | escape }}">
+  <meta name="twitter:image" content="{{ site.url }}/assets/site/img/og.jpg">
+  <meta name="twitter:image:alt" content="{{ og_alt | escape }}">
+  {%- comment -%} The faces the first screen uses: Latin on every page, plus this language's own alphabet. {%- endcomment %}
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/site/fonts/inter-latin.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/site/fonts/bricolage-grotesque-latin.woff2">
+  {%- for f in lang.fonts %}
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/site/fonts/{{ f }}.woff2">
+  {%- endfor %}
+  <style>
+  {%- comment -%} walker.css without its comments and spare spaces. {%- endcomment -%}
+  {%- capture css -%}{%- include walker.css -%}{%- endcapture -%}
+  {%- assign css_parts = css | split: '/*' -%}
+  {%- capture css_min -%}{%- for part in css_parts -%}{%- if part contains '*/' -%}{{ part | split: '*/' | last }}{%- else -%}{{ part }}{%- endif -%}{%- endfor -%}{%- endcapture -%}
+  {{- css_min | normalize_whitespace | replace: '; ', ';' | replace: ': ', ':' -}}
+  </style>

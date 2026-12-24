@@ -1,0 +1,15 @@
+{%- comment -%}
+  "Step-by-step for your watch": the README's setup steps, one family of watches at a time. walker.js turns them into
+  the picker. The page sets steps_md (the steps as Markdown), t and e.
+{%- endcomment %}
+        <div class="guide" data-guide data-pick-label="{{ t.guide_pick | default: e.guide_pick }}" data-pick-prompt="{{ t.guide_prompt | default: e.guide_prompt }}" data-pick-result="{{ t.guide_result | default: e.guide_result }}">
+          <div class="guide-head">
+            <a id="install-classic-5button" aria-hidden="true"></a><a id="install-venu2-3-va5" aria-hidden="true"></a>
+            <h3>{{ t.guide_h | default: e.guide_h }}</h3>
+            <p>{{ t.guide_p | default: e.guide_p }}</p>
+          </div>
+          <script type="application/json" data-guide-watches>{{ site.data.install_watches | jsonify }}</script>
+          <div class="guide-body" data-guide-source>
+            {{ steps_md | markdownify }}
+          </div>
+        </div>

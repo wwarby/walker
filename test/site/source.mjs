@@ -12,6 +12,8 @@ export const read = (path) => readFileSync(join(ROOT, path), "utf8");
 
 export const languages = parse(read("_data/languages.yml"));
 export const strings = Object.fromEntries(languages.map(({ code }) => [code, parse(read(`_data/i18n/${code}.yml`))]));
+// The guide pages' text (/garmin-walk-steps/ and /add-garmin-data-field/)
+export const guides = Object.fromEntries(languages.map(({ code }) => [code, parse(read(`_data/guides/${code}.yml`))]));
 export const pro = parse(read("_data/pro.yml"));
 export const store = parse(read("_data/store.yml"));
 // Family of menus -> its watches

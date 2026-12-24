@@ -1,0 +1,58 @@
+label: "Panduan"
+steps:
+  title: "Cara melihat langkah Anda saat jalan kaki · Walker"
+  description: "Tidak semua jam Garmin menampilkan langkah saat jalan kaki. Berikut cara melihatnya langsung di jam dan menyimpannya bersama aktivitas di Garmin Connect."
+  h1: "Cara melihat langkah Anda saat jalan kaki dengan Garmin"
+  lede: "Jam Anda menghitung langkah sepanjang hari, tetapi aktivitas Jalan Kaki mungkin tidak menampilkan angka yang Anda inginkan: langkah dalam jalan kaki ini. Berikut dua cara untuk menampilkannya di layar, dan cara menyimpannya setelahnya."
+  body: |
+    ## Tambahkan bidang Langkah bawaan Garmin
+
+    Banyak jam Garmin memiliki bidang data **Langkah** bawaan yang menghitung langkah dalam aktivitas yang sedang berjalan.
+
+    1. Buka pengaturan aktivitas **Jalan Kaki** Anda dan pilih **Layar Data**.
+    2. Pilih sebuah layar, lalu bidang yang ingin diganti.
+    3. Pilih **Langkah** dari daftar.
+
+    Tombolnya berbeda di setiap jam, jadi ini [menu lengkap untuk jam Anda](%add%). Anda mendapat satu angka, khusus untuk jalan kaki ini, sebagai pengganti bidang lain.
+
+    ## Atau lihat semuanya di satu layar
+
+    [Walker](%home%) adalah bidang data gratis yang dibuat untuk jalan kaki. Satu layar menampilkan langkah dalam jalan kaki ini, total Anda hari ini, dan bilah yang terisi menuju target harian, bersama jarak, pace, detak jantung, kalori, dan waktu.
+
+    1. Pasang [Walker dari Connect IQ Store](%store%) dan sinkronkan jam Anda.
+    2. [Tambahkan ke aktivitas Jalan Kaki Anda](%add%), di layar dengan satu bidang.
+    3. Mulai jalan kaki Anda.
+
+    ## Simpan langkah di Garmin Connect
+
+    Dengan Walker di layar data, setiap jalan kaki tersimpan dengan total langkahnya, langkah di tiap lap, dan rata-rata langkah per kilometer, mil, dan jam Anda. Setelah jalan kaki tersinkronkan, buka di Garmin Connect dan cari bagian Connect IQ di statistiknya.
+
+    Langkah dicatat mulai dari jalan kaki pertama Anda dengan Walker di layar. Jalan kaki sebelumnya tidak bisa diisi.
+
+    ## Jika hitungannya terlihat terlalu rendah
+
+    Jam di pergelangan tangan menghitung langkah dari ayunan lengan. Jam bisa melewatkan sebagian langkah saat lengan itu diam: saat mendorong kereta bayi atau troli belanja, atau berpegangan pada pegangan tangga.
+
+    Dorong dengan tangan yang lain jika bisa, atau masukkan jam ke saku celana untuk bagian itu. Di sana jam tidak bisa membaca detak jantung, tetapi bisa merasakan langkah Anda lagi.
+add:
+  title: "Tambahkan bidang ke jam Garmin · Walker"
+  description: "Menu lengkap untuk menambahkan bidang data Connect IQ ke aktivitas di jam Garmin Anda, dari fēnix dan Forerunner hingga Venu dan vívoactive."
+  h1: "Cara menambahkan bidang data ke jam Garmin Anda"
+  lede: "Bidang data dari Connect IQ Store tidak muncul dengan sendirinya. Anda memilih di mana letaknya, di dalam sebuah aktivitas. Langkah-langkah ini menambahkan Walker ke aktivitas Jalan Kaki, dan caranya sama untuk bidang atau aktivitas lain."
+  body: |
+    ## Sebelum mulai
+
+    1. Pasang bidang data dari aplikasi Connect IQ Store di ponsel. [Walker](%store%) gratis.
+    2. Sinkronkan jam dengan aplikasi Garmin Connect agar bidangnya masuk ke jam.
+    3. Periksa berapa ruang yang dibutuhkannya. Bidang yang memenuhi seluruh layar, seperti Walker, cocok dengan tata letak **satu bidang**.
+  after: |
+    ## Jika bidangnya tidak ada dalam daftar
+
+    - Sinkronkan ulang jam dan tunggu sebentar.
+    - Pastikan bidangnya mendukung jam Anda dan perangkat lunak jam sudah diperbarui.
+    - Pastikan ini memang bidang data. Aplikasi dan muka jam berasal dari toko yang sama, tetapi dibuka dari tempat lain di jam.
+    - Beberapa jam hanya mengizinkan dua bidang Connect IQ dalam satu aktivitas. Hapus satu yang tidak Anda pakai.
+
+    ## Yang perlu ditambahkan dulu
+
+    Jika Anda berjalan kaki demi langkah, mulailah dengan [melihat langkah saat jalan kaki](%steps%).

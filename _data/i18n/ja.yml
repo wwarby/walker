@@ -26,7 +26,6 @@ badge_alt: "Garmin Connect IQ で入手"
 how_to: "設定方法"
 rating: '%reviews% 件のレビューで <strong>%rating%</strong>/5 <span aria-hidden="true">·</span> Connect IQ で %downloads%K 以上のダウンロード'
 decimal: "."
-bga_alt: "Best Garmin Apps で紹介"
 watch_aria: "時刻、平均ペース、距離、現在のペース、心拍数、タイマー、歩数、カロリー、バッテリーを表示する Walker データフィールド"
 watch_pace: "ペース"
 watch_timer: "タイマー"

@@ -1,6 +1,6 @@
 # Romanian website text. Keys and %placeholders% match en.yml.
-title: "Walker · Câmp de date Garmin gratuit pentru mers în Connect IQ"
-description: "Walker este un câmp de date Garmin gratuit și open source, creat pentru plimbările de zi cu zi. Pași, distanță, ritm, puls și calorii pe un singur ecran clar."
+title: "Walker · Câmp de date Garmin gratuit pentru mers"
+description: "Walker este un câmp de date Garmin gratuit și open source pentru mers. Pași, distanță, ritm, puls și calorii pe un singur ecran clar."
 og_description: "Pași, distanță, ritm, puls și calorii pe un singur ecran clar. Gratuit și open source."
 og_image_alt: "Câmpul de date Walker pe un ceas Garmin, deasupra a două persoane pe o potecă prin pădure"
 
@@ -25,7 +25,6 @@ badge_alt: "Disponibil în Garmin Connect IQ"
 how_to: "Cum îl configurezi"
 rating: '<strong>%rating%</strong>/5 din %reviews% recenzii <span aria-hidden="true">·</span> peste %downloads% mii de descărcări în Connect IQ'
 decimal: ","
-bga_alt: "Prezentat pe Best Garmin Apps"
 watch_aria: "Câmpul de date Walker afișând ora, ritmul mediu, distanța, ritmul curent, pulsul, cronometrul, pașii, caloriile și bateria"
 watch_pace: "RITM"
 watch_timer: "CRONO"

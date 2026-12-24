@@ -1,20 +1,23 @@
 ---
 layout: null
 ---
+{%- assign slugs = ',garmin-walk-steps/,add-garmin-data-field/' | split: ',' -%}
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  {%- for slug in slugs %}
   {%- for page_lang in site.data.languages %}
   <url>
-    <loc>{{ site.url }}/{% unless page_lang.code == 'en' %}{{ page_lang.code }}/{% endunless %}</loc>
-    <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
+    <loc>{{ site.url }}/{% unless page_lang.code == 'en' %}{{ page_lang.code }}/{% endunless %}{{ slug }}</loc>
+    <lastmod>{% if slug == '' %}{{ site.time | date_to_xmlschema }}{% else %}{{ site.data.guides.en.updated | date: '%Y-%m-%d' }}{% endif %}</lastmod>
     {%- for l in site.data.languages %}
-    <xhtml:link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ site.url }}/{% unless l.code == 'en' %}{{ l.code }}/{% endunless %}"/>
+    <xhtml:link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ site.url }}/{% unless l.code == 'en' %}{{ l.code }}/{% endunless %}{{ slug }}"/>
     {%- endfor %}
-    <xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/{{ slug }}"/>
     <image:image><image:loc>{{ site.url }}/assets/site/img/og.jpg</image:loc></image:image>
-    {%- for i in (1..5) %}
+    {%- if slug == '' %}{% for i in (1..5) %}
     <image:image><image:loc>{{ site.url }}/assets/site/img/watch-{{ i }}.webp</image:loc></image:image>
-    {%- endfor %}
+    {%- endfor %}{% endif %}
   </url>
+  {%- endfor %}
   {%- endfor %}
 </urlset>

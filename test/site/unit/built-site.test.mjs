@@ -98,6 +98,31 @@ test("every picture and font the styles use exists", () => {
   }
 });
 
+test("the page's own fonts have every letter it shows in their alphabets", () => {
+  const css = dom["index.html"].querySelector("style").textContent + dom["index.html"].querySelector("head").innerHTML;
+  const covered = new Set();
+  for (const [, face] of css.matchAll(/@font-face\s*\{([^}]*)\}/g)) {
+    if (!/"Inter"/.test(face)) continue;
+    for (const [, from, to] of face.matchAll(/U\+([0-9A-F]+)(?:-([0-9A-F]+))?/gi)) for (let c = parseInt(from, 16); c <= parseInt(to ?? from, 16); c++) covered.add(c);
+  }
+  assert.ok(covered.size > 500);
+  const missing = new Map();
+  for (const file of indexable) {
+    const copy = dom[file].body.cloneNode(true);
+    all(copy, "script, style, noscript").forEach((el) => el.remove());
+    for (const letter of copy.textContent.normalize("NFC")) if (/[\p{Script=Latin}\p{Script=Greek}\p{Script=Cyrillic}]/u.test(letter) && !covered.has(letter.codePointAt(0))) missing.set(letter, file);
+  }
+  assert.deepEqual([...missing], []);
+});
+
+test("nothing is loaded from another site but the usage script", () => {
+  for (const [file, doc] of Object.entries(dom)) {
+    const loaded = all(doc, "script[src], link[rel=stylesheet], link[rel=preload], link[rel=preconnect], img, source, iframe").map((el) => el.getAttribute("src") ?? el.getAttribute("href") ?? "");
+    assert.deepEqual(loaded.filter((a) => /^(?:https?:)?\/\//.test(a) && a !== "https://i.wwarby.com/s.js"), [], file);
+    assert.doesNotMatch(html[file], /fonts\.(?:googleapis|gstatic)\.com/, file);
+  }
+});
+
 test("each page says which language it's in, and which way it reads", () => {
   for (const file of indexable) {
     const { hreflang, dir } = languageOf(file);
@@ -135,7 +160,9 @@ test("every page has its own title, description, one main heading and readable s
   for (const file of indexable) {
     const title = dom[file].title.trim();
     assert.match(title, /Walker/, file);
-    assert.ok(dom[file].querySelector("meta[name=description]").content.length > 40, file);
+    assert.ok(title.length <= 60, `${file}: ${title.length} letters in the title`);
+    const about = dom[file].querySelector("meta[name=description]").content;
+    assert.ok(about.length > 40 && about.length <= 160, `${file}: ${about.length} letters in the description`);
     assert.equal(dom[file].querySelectorAll("h1").length, 1, file);
     const same = `${languageOf(file).code} ${title}`;
     assert.ok(!titles.has(same), `${file} has the same title as ${titles.get(same)}`);

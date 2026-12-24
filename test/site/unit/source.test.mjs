@@ -5,7 +5,7 @@ import assert from "node:assert/strict";
 import { existsSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { parse } from "yaml";
-import { ROOT, devices, faq, guideFamilies, installGuide, languages, pro, read, releases, store, strings, watchFamilies, watches } from "../source.mjs";
+import { ROOT, devices, faq, guideFamilies, guides, installGuide, languages, pro, read, releases, store, strings, watchFamilies, watches } from "../source.mjs";
 
 const OPTIONAL = ["hero_scale", "pro_scale"]; // shrink a language's headings to fit
 const LONG = ["install_md", "faq", "changelog"]; // English comes from the README
@@ -68,6 +68,30 @@ for (const { code } of languages.filter((l) => l.code !== "en")) {
     for (const version of Object.keys(own.changelog ?? {})) assert.ok(releases.includes(version), `${version} isn't in the README's changelog`);
   });
 }
+
+const leaves = (value, path = "") => (value && typeof value === "object" && !(value instanceof Date) ? Object.entries(value).flatMap(([k, v]) => leaves(v, path ? `${path}.${k}` : k)) : [[path, value]]);
+// What a guide's text is made of: its headings, steps, bullets and links, in order
+const shape = (markdown) => [...String(markdown).matchAll(/^(#{2,4}) |^(\d+)\. |^(- )|\]\((%\w+%[^)]*|[^)]+)\)/gm)].map((m) => m[1] ?? m[4] ?? (m[2] ? "step" : "bullet"));
+
+for (const { code } of languages.filter((l) => l.code !== "en")) {
+  test(`${code}: the guides have everything the English ones have`, () => {
+    const english = Object.fromEntries(leaves(guides.en)), own = Object.fromEntries(leaves(guides[code]));
+    assert.deepEqual(Object.keys(own).filter((k) => k !== "updated").sort(), Object.keys(english).filter((k) => k !== "updated").sort());
+    for (const [key, value] of Object.entries(english)) {
+      if (key === "updated") continue;
+      assert.ok(own[key].trim(), key);
+      assert.deepEqual(holes(own[key]), holes(value), key);
+      assert.deepEqual(shape(own[key]).sort(), shape(value).sort(), key);
+    }
+  });
+}
+
+test("each guide has its page in every language", () => {
+  const stubs = ["add-garmin-data-field.html", ...readdirSync(join(ROOT, "guides")).map((f) => `guides/${f}`)].map((f) => parse(read(f).split("---")[1]));
+  const addresses = { steps: "garmin-walk-steps/", add: "add-garmin-data-field/" };
+  const wanted = Object.entries(addresses).flatMap(([guide, slug]) => languages.map(({ code }) => `${guide} ${code} ${code === "en" ? "/" : `/${code}/`}${slug}`));
+  assert.deepEqual(stubs.map((s) => `${s.guide} ${s.lang} ${s.permalink}`).sort(), wanted.sort());
+});
 
 test("the README has what the pages cut out of it", () => {
   assert.ok(guideFamilies(installGuide).length > 10);

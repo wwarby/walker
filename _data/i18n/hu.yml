@@ -1,6 +1,6 @@
 # Hungarian website text. Keys and %placeholders% match en.yml.
-title: "Walker · Ingyenes Garmin adatmező gyalogláshoz a Connect IQ-ban"
-description: "A Walker ingyenes, nyílt forráskódú Garmin adatmező a mindennapi sétákhoz. Lépések, táv, tempó, pulzus és kalória egyetlen áttekinthető képernyőn."
+title: "Walker · Ingyenes Garmin adatmező gyalogláshoz"
+description: "A Walker ingyenes, nyílt forráskódú Garmin adatmező gyalogláshoz. Lépések, táv, tempó, pulzus és kalória egyetlen áttekinthető képernyőn."
 og_description: "Lépések, táv, tempó, pulzus és kalória egyetlen áttekinthető képernyőn. Ingyenes és nyílt forráskódú."
 og_image_alt: "A Walker adatmező egy Garmin órán, két erdei ösvényen sétáló ember felett"
 
@@ -26,7 +26,6 @@ badge_alt: "Elérhető a Garmin Connect IQ-ban"
 how_to: "Beállítás"
 rating: '<strong>%rating%</strong>/5 %reviews% értékelés alapján <span aria-hidden="true">·</span> több mint %downloads% ezer letöltés a Connect IQ-ban'
 decimal: ","
-bga_alt: "Bemutatva a Best Garmin Apps oldalon"
 watch_aria: "A Walker adatmező az időt, az átlagtempót, a távot, az aktuális tempót, a pulzust, a stoppert, a lépéseket, a kalóriát és az akkumulátort mutatja"
 watch_pace: "TEMPÓ"
 watch_timer: "IDŐ"

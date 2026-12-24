@@ -1,0 +1,58 @@
+label: "Poradniki"
+steps:
+  title: "Jak zobaczyć kroki podczas spaceru z Garminem · Walker"
+  description: "Nie każdy zegarek Garmin pokazuje kroki podczas spaceru. Oto jak widzieć je na żywo na zegarku i zapisać razem ze spacerem w Garmin Connect."
+  h1: "Jak zobaczyć kroki podczas spaceru z Garminem"
+  lede: "Zegarek liczy kroki przez cały dzień, ale aktywność Chód może nie pokazywać liczby, której potrzebujesz: kroków z tego spaceru. Oto dwa sposoby, by wyświetlić je na ekranie, i jak zachować je na później."
+  body: |
+    ## Dodaj pole Kroki Garmina
+
+    Wiele zegarków Garmin ma wbudowane pole danych **Kroki**, które liczy kroki w bieżącej aktywności.
+
+    1. Otwórz ustawienia aktywności **Chód** i wybierz **Ekrany danych**.
+    2. Wybierz ekran, a potem pole, które chcesz zastąpić.
+    3. Z listy wybierz **Kroki**.
+
+    Przyciski różnią się w zależności od zegarka, więc oto [dokładne menu dla twojego](%add%). Dostajesz jedną liczbę, tylko dla tego spaceru, zamiast innego pola.
+
+    ## Albo zobacz wszystko na jednym ekranie
+
+    [Walker](%home%) to darmowe pole danych stworzone do chodzenia. Jeden ekran pokazuje kroki z tego spaceru, sumę z dzisiaj i pasek, który wypełnia się w stronę dziennego celu, obok dystansu, tempa, tętna, kalorii i czasu.
+
+    1. Zainstaluj [Walkera z Connect IQ Store](%store%) i zsynchronizuj zegarek.
+    2. [Dodaj go do aktywności Chód](%add%), na ekranie z jednym polem.
+    3. Rozpocznij spacer.
+
+    ## Zapisz kroki w Garmin Connect
+
+    Z Walkerem na ekranie danych każdy spacer zapisuje się z łączną liczbą kroków, krokami na każdym okrążeniu i średnią liczbą kroków na kilometr, milę i godzinę. Gdy spacer się zsynchronizuje, otwórz go w Garmin Connect i poszukaj w jego statystykach sekcji Connect IQ.
+
+    Kroki są zapisywane od pierwszego spaceru z Walkerem na ekranie. Wcześniejszych spacerów nie da się uzupełnić.
+
+    ## Jeśli liczba wydaje się za niska
+
+    Zegarek na nadgarstku liczy kroki z ruchu ręki. Może pominąć część, gdy ręka jest nieruchoma: podczas pchania wózka lub wózka na zakupy albo trzymania poręczy.
+
+    Tam, gdzie możesz, pchaj drugą ręką albo na ten odcinek włóż zegarek do kieszeni spodni. Nie odczyta tam tętna, ale znowu wyczuje kroki.
+add:
+  title: "Jak dodać pole danych do zegarka Garmin · Walker"
+  description: "Dokładne menu dodawania pola danych Connect IQ do aktywności na zegarku Garmin, od fēnix i Forerunner po Venu i vívoactive."
+  h1: "Jak dodać pole danych do zegarka Garmin"
+  lede: "Pola danych z Connect IQ Store nie pojawiają się same. Sam wybierasz, gdzie się znajdą, w aktywności. Te kroki dodają Walkera do aktywności Chód, a działają tak samo dla każdego innego pola i aktywności."
+  body: |
+    ## Zanim zaczniesz
+
+    1. Zainstaluj pole danych z aplikacji Connect IQ Store w telefonie. [Walker](%store%) jest darmowy.
+    2. Zsynchronizuj zegarek z aplikacją Garmin Connect, aby pole na nim trafiło.
+    3. Sprawdź, ile miejsca potrzebuje. Pole, które zajmuje cały ekran, jak Walker, trafia na układ z **jednym polem**.
+  after: |
+    ## Jeśli pola nie ma na liście
+
+    - Zsynchronizuj zegarek jeszcze raz i daj mu minutę.
+    - Sprawdź, czy pole obsługuje twój zegarek i czy jego oprogramowanie jest aktualne.
+    - Upewnij się, że to pole danych. Aplikacje i tarcze zegarka pochodzą z tego samego sklepu, ale otwierają się z innych miejsc w zegarku.
+    - Niektóre zegarki pozwalają na tylko dwa pola Connect IQ w jednej aktywności. Usuń to, którego nie używasz.
+
+    ## Co dodać najpierw
+
+    Jeśli chodzisz dla kroków, zacznij od [oglądania kroków podczas spaceru](%steps%).

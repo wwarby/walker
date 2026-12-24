@@ -1,0 +1,58 @@
+label: "Guider"
+steps:
+  title: "Se dina steg på en promenad med Garmin · Walker"
+  description: "Inte alla Garmin-klockor visar steg under en promenad. Så här ser du dem live på klockan och sparar dem med promenaden i Garmin Connect."
+  h1: "Så ser du dina steg på en promenad med Garmin"
+  lede: "Klockan räknar steg hela dagen, men aktiviteten Promenad kan utelämna siffran du vill ha: stegen på just den här promenaden. Här är två sätt att få upp den på skärmen, och hur du behåller den efteråt."
+  body: |
+    ## Lägg till Garmins eget fält för steg
+
+    Många Garmin-klockor har ett inbyggt datafält **Steg** som räknar stegen i den aktuella aktiviteten.
+
+    1. Öppna inställningarna för din aktivitet **Promenad** och välj **Datasidor**.
+    2. Välj en sida och sedan fältet du vill ersätta.
+    3. Välj **Steg** i listan.
+
+    Knapparna skiljer sig mellan klockorna, så här är [de exakta menyerna för din klocka](%add%). Du får ett tal, bara för den här promenaden, i stället för ett annat fält.
+
+    ## Eller se allt på en skärm
+
+    [Walker](%home%) är ett gratis datafält gjort för promenader. En skärm visar stegen på den här promenaden, din totalsumma för idag och en stapel som fylls mot ditt dagsmål, bredvid distans, tempo, puls, kalorier och tid.
+
+    1. Installera [Walker från Connect IQ Store](%store%) och synkronisera klockan.
+    2. [Lägg till det i din aktivitet Promenad](%add%), på en skärm med ett fält.
+    3. Starta din promenad.
+
+    ## Behåll stegen i Garmin Connect
+
+    Med Walker på en datasida sparas varje promenad med dess totala steg, stegen i varje varv och dina genomsnittliga steg per kilometer, mile och timme. När promenaden har synkroniserats öppnar du den i Garmin Connect och letar efter avsnittet Connect IQ i dess statistik.
+
+    Steg registreras från den första promenaden du gör med Walker på skärmen. Tidigare promenader går inte att fylla i i efterhand.
+
+    ## Om räkningen verkar för låg
+
+    En klocka på handleden räknar steg utifrån armens svängningar. Den kan missa några när armen står still: när du skjuter en barnvagn eller en kundvagn, eller håller i ett räcke.
+
+    Skjut med din andra hand där du kan, eller lägg klockan i byxfickan för den sträckan. Där kan den inte läsa av pulsen, men den kan känna dina steg igen.
+add:
+  title: "Lägg till ett datafält i en Garmin-klocka · Walker"
+  description: "De exakta menyerna för att lägga till ett Connect IQ-datafält i en aktivitet på din Garmin-klocka, från fēnix och Forerunner till Venu och vívoactive."
+  h1: "Så lägger du till ett datafält i din Garmin-klocka"
+  lede: "Datafält från Connect IQ Store dyker inte upp av sig själva. Du väljer var de ska vara, inne i en aktivitet. Dessa steg lägger till Walker i aktiviteten Promenad, och de fungerar likadant för alla andra fält eller aktiviteter."
+  body: |
+    ## Innan du börjar
+
+    1. Installera datafältet från appen Connect IQ Store i telefonen. [Walker](%store%) är gratis.
+    2. Synkronisera klockan med appen Garmin Connect så att fältet kommer till klockan.
+    3. Kolla hur mycket plats det behöver. Ett fält som fyller hela skärmen, som Walker, hamnar på en layout med **ett fält**.
+  after: |
+    ## Om fältet inte finns i listan
+
+    - Synkronisera klockan igen och ge den en minut.
+    - Kontrollera att fältet stöder din klocka och att klockans programvara är uppdaterad.
+    - Se till att det är ett datafält. Appar och urtavlor kommer från samma butik, men de öppnas från andra ställen på klockan.
+    - Vissa klockor tillåter bara två Connect IQ-fält i en aktivitet. Ta bort ett du inte använder.
+
+    ## Vad du ska lägga till först
+
+    Om du går för stegens skull, börja med [att se dina steg under en promenad](%steps%).

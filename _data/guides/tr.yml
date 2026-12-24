@@ -1,0 +1,58 @@
+label: "Rehberler"
+steps:
+  title: "Yürüyüşte adımlarınızı nasıl görürsünüz · Walker"
+  description: "Her Garmin saat yürüyüşte adımları göstermez. Adımları saatte canlı görmenin ve Garmin Connect'te yürüyüşle kaydetmenin yolunu anlatıyoruz."
+  h1: "Garmin ile yürüyüşte adımlarınızı nasıl görürsünüz"
+  lede: "Saatiniz gün boyu adımları sayar, ancak Yürüyüş aktivitesi istediğiniz sayıyı, yani bu yürüyüşteki adımları gösteremeyebilir. İşte bunu ekranda görmenin iki yolu ve sonrasında saklamanın yolu."
+  body: |
+    ## Garmin'in kendi Adım alanını ekleyin
+
+    Birçok Garmin saatte, mevcut aktivitedeki adımları sayan yerleşik bir **Adım** veri alanı bulunur.
+
+    1. **Yürüyüş** aktivitenizin ayarlarını açın ve **Veri ekranları** seçeneğini belirleyin.
+    2. Bir ekran seçin, ardından değiştirmek istediğiniz alanı seçin.
+    3. Listeden **Adım** seçin.
+
+    Düğmeler saatten saate değişir, bu yüzden [kendi saatinizin tam menüleri](%add%) burada. Başka bir alanın yerine yalnızca bu yürüyüş için tek bir sayı elde edersiniz.
+
+    ## Ya da hepsini tek ekranda görün
+
+    [Walker](%home%), yürüyüş için tasarlanmış ücretsiz bir veri alanıdır. Tek bir ekranda bu yürüyüşteki adımlarınız, gün toplamınız ve günlük hedefinize doğru dolan bir çubuk, bunların yanında mesafe, tempo, nabız, kalori ve süre gösterilir.
+
+    1. [Walker'ı Connect IQ Store'dan yükleyin](%store%) ve saatinizi eşitleyin.
+    2. [Yürüyüş aktivitenize ekleyin](%add%), tek alanlı bir ekrana.
+    3. Yürüyüşünüze başlayın.
+
+    ## Adımları Garmin Connect'te saklayın
+
+    Walker bir veri ekranındayken her yürüyüş; toplam adım sayısı, her turdaki adımlar ve kilometre, mil ve saat başına ortalama adım sayınızla birlikte kaydedilir. Yürüyüş eşitlendikten sonra onu Garmin Connect'te açın ve istatistiklerinde Connect IQ bölümünü arayın.
+
+    Adımlar, ekranda Walker ile yaptığınız ilk yürüyüşten itibaren kaydedilir. Daha önceki yürüyüşler sonradan doldurulamaz.
+
+    ## Sayı düşük görünüyorsa
+
+    Bilekteki bir saat, kolun sallanmasından adımları sayar. Kol hareketsiz kaldığında bazı adımları kaçırabilir: bebek arabası ya da market arabası iterken veya bir tutamağa tutunurken.
+
+    Mümkünse diğer elinizle itin ya da o bölüm için saati pantolonunuzun cebine koyun. Orada kalp atış hızınızı okuyamaz, ama adımlarınızı yeniden algılayabilir.
+add:
+  title: "Garmin saatine veri alanı ekleme · Walker"
+  description: "Connect IQ veri alanını Garmin saatinizdeki bir aktiviteye eklemek için tam menüler; fēnix ve Forerunner'dan Venu ve vívoactive'e kadar."
+  h1: "Garmin saatinize veri alanı nasıl eklenir"
+  lede: "Connect IQ Store'daki veri alanları kendiliğinden görünmez. Bir aktivite içinde nereye ekleneceğini siz seçersiniz. Bu adımlar Walker'ı Yürüyüş aktivitesine ekler ve diğer her alan ya da aktivite için de aynı şekilde çalışır."
+  body: |
+    ## Başlamadan önce
+
+    1. Telefonunuzdaki Connect IQ Store uygulamasından veri alanını yükleyin. [Walker](%store%) ücretsizdir.
+    2. Veri alanının saatinize gelmesi için saatinizi Garmin Connect uygulamasıyla eşitleyin.
+    3. Alanın ne kadar yer gerektirdiğini kontrol edin. Walker gibi tüm ekranı kaplayan bir alan, **tek alanlı** bir düzene konur.
+  after: |
+    ## Alan listede yoksa
+
+    - Saatinizi yeniden eşitleyin ve bir dakika bekleyin.
+    - Alanın saatinizi desteklediğini ve saatin yazılımının güncel olduğunu kontrol edin.
+    - Gerçekten bir veri alanı olduğundan emin olun. Uygulamalar ve saat yüzleri aynı mağazadan gelir ama saatte farklı yerlerden açılır.
+    - Bazı saatler, aynı aktivitede yalnızca iki Connect IQ alanına izin verir. Kullanmadığınız birini kaldırın.
+
+    ## Önce neyi ekleyin
+
+    Adım saymak için yürüyorsanız [yürüyüş sırasında adımlarınızı görmekle](%steps%) başlayın.

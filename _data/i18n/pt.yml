@@ -1,6 +1,6 @@
 # Portuguese website text (Brazilian usage, like the watch app). Keys and %placeholders% match en.yml.
-title: "Walker · Campo de dados Garmin gratuito para caminhada no Connect IQ"
-description: "Walker é um campo de dados gratuito e de código aberto para Garmin, feito para caminhadas do dia a dia. Passos, distância, ritmo, frequência cardíaca e calorias em uma única tela limpa e fácil de ler."
+title: "Walker · Campo de dados Garmin gratuito para caminhada"
+description: "Walker é um campo de dados Garmin gratuito e de código aberto para caminhadas. Passos, distância, ritmo, frequência cardíaca e calorias em uma única tela."
 og_description: "Passos, distância, ritmo, frequência cardíaca e calorias em uma única tela limpa e fácil de ler. Gratuito e de código aberto."
 og_image_alt: "O campo de dados Walker em um relógio Garmin, sobre duas pessoas caminhando por uma trilha na floresta"
 
@@ -25,7 +25,6 @@ badge_alt: "Disponível no Garmin Connect IQ"
 how_to: "Como instalar"
 rating: '<strong>%rating%</strong>/5 de %reviews% avaliações <span aria-hidden="true">·</span> mais de %downloads% mil downloads no Connect IQ'
 decimal: ","
-bga_alt: "Em destaque no Best Garmin Apps"
 watch_aria: "O campo de dados Walker mostrando hora, ritmo médio, distância, ritmo atual, frequência cardíaca, cronômetro, passos, calorias e bateria"
 watch_pace: "RITMO"
 watch_timer: "CRONÔ"

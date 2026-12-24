@@ -1,6 +1,6 @@
 # Estonian website text. Keys and %placeholders% match en.yml.
-title: "Walker · Tasuta Garmini andmeväli kõndimiseks Connect IQ-s"
-description: "Walker on tasuta avatud lähtekoodiga Garmini andmeväli igapäevasteks jalutuskäikudeks. Sammud, vahemaa, tempo, pulss ja kalorid ühel selgel ekraanil."
+title: "Walker · Tasuta Garmini andmeväli kõndimiseks"
+description: "Walker on tasuta avatud lähtekoodiga Garmini andmeväli kõndimiseks. Sammud, vahemaa, tempo, pulss ja kalorid ühel selgel ekraanil."
 og_description: "Sammud, vahemaa, tempo, pulss ja kalorid ühel selgel ekraanil. Tasuta ja avatud lähtekoodiga."
 og_image_alt: "Walkeri andmeväli Garmini kellal, all kaks inimest metsarajal"
 
@@ -25,7 +25,6 @@ badge_alt: "Saadaval Garmin Connect IQ-s"
 how_to: "Kuidas seadistada"
 rating: '<strong>%rating%</strong>/5 %reviews% arvustuse põhjal <span aria-hidden="true">·</span> üle %downloads% tuhande allalaadimise Connect IQ-s'
 decimal: ","
-bga_alt: "Esitletud Best Garmin Appsis"
 watch_aria: "Walkeri andmeväli näitab kellaaega, keskmist tempot, vahemaad, praegust tempot, pulssi, taimerit, samme, kaloreid ja akut"
 watch_pace: "TEMPO"
 watch_timer: "TAIMER"

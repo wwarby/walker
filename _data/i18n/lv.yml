@@ -1,6 +1,6 @@
 # Latvian website text. Keys and %placeholders% match en.yml.
-title: "Walker · Bezmaksas Garmin datu lauks iešanai Connect IQ"
-description: "Walker ir bezmaksas atvērtā koda Garmin datu lauks ikdienas pastaigām. Soļi, attālums, temps, pulss un kalorijas vienā skaidrā ekrānā."
+title: "Walker · Bezmaksas Garmin datu lauks iešanai"
+description: "Walker ir bezmaksas Garmin datu lauks iešanai ar atvērtu kodu. Soļi, attālums, temps, pulss un kalorijas vienā skaidrā ekrānā."
 og_description: "Soļi, attālums, temps, pulss un kalorijas vienā skaidrā ekrānā. Bezmaksas un atvērtā koda."
 og_image_alt: "Walker datu lauks Garmin pulkstenī virs diviem cilvēkiem uz meža takas"
 
@@ -26,7 +26,6 @@ badge_alt: "Pieejams Garmin Connect IQ"
 how_to: "Kā iestatīt"
 rating: '<strong>%rating%</strong>/5 no %reviews% atsauksmēm <span aria-hidden="true">·</span> vairāk nekā %downloads% tūkst. lejupielāžu Connect IQ'
 decimal: ","
-bga_alt: "Iekļauts Best Garmin Apps"
 watch_aria: "Walker datu lauks rāda laiku, vidējo tempu, attālumu, pašreizējo tempu, pulsu, taimeri, soļus, kalorijas un akumulatoru"
 watch_pace: "TEMPS"
 watch_timer: "HRONO"

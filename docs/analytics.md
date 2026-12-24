@@ -8,7 +8,7 @@ The watch app sends nothing (Connect IQ apps are out of scope for usage analytic
 | --- | --- | --- |
 | `page_view` | Every page load (all languages, `/404.html`) | `path`, `title`, `w` (width class); referrer host and UTM added by the script |
 | `page_leave` | Page hidden or closed | `path`, `scroll` (0/25/50/75/100 bucket); visible time in `duration_ms` |
-| `store_click` | Any link to `apps.garmin.com` (Walker or Walker Pro) | `store` (`garmin`), `placement`: `nav`, `hero`, `hero-rating`, `cta`, `cta-pro`, or the section id (`pro`, `installation`, `contact`, …) |
+| `store_click` | Any link to `apps.garmin.com` (Walker or Walker Pro) | `store` (`garmin`), `placement`: `nav`, `hero`, `hero-rating`, `cta`, `cta-pro`, `guide-cta` (the guide pages), or the section id (`pro`, `installation`, `contact`, …) |
 | `outbound_click` | Any other external link | `host` |
 | `support_click` | A `mailto:` link | `via` (`email`), `placement` |
 | `form_submit` | The "Get in touch" form gets an answer (`assets/site/contact.js`) | `form` (`contact`), `outcome` (`sent`, `captcha`, `too_big`, `rate`, `invalid`, `offline`, `failed`) |

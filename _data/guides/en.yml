@@ -1,0 +1,65 @@
+# The guide pages' text: /garmin-walk-steps/ (steps) and /add-garmin-data-field/ (add), in _layouts/guide.html.
+# Every other _data/guides/<code>.yml uses the same keys; change them all when the English changes.
+# title: under 60 characters. description: 110 to 160. body and after are Markdown.
+# %home%, %store%, %add% and %steps% are filled in with links by the layout; keep them as they are.
+# Watch menu names match install_md in _data/i18n/<code>.yml.
+# updated: the day the English last changed, for search engines (English only).
+updated: 2026-12-24
+label: "Guides"
+steps:
+  title: "How to see your steps on a Garmin walk · Walker"
+  description: "Not every Garmin shows your steps during a walk. Here's how to see them live on your watch, and how to save them with the walk in Garmin Connect."
+  h1: "How to see your steps on a Garmin walk"
+  lede: "Your watch counts steps all day, but the Walk activity can leave out the number you want: the steps in this walk. Here are two ways to put it on the screen, and how to keep it afterwards."
+  body: |
+    ## Add Garmin's own Steps field
+
+    Many Garmin watches have a built-in **Steps** data field that counts the steps in the current activity.
+
+    1. Open the settings of your **Walk** activity and select **Data Screens**.
+    2. Choose a screen, then the field you want to replace.
+    3. Pick **Steps** from the list.
+
+    The buttons differ from watch to watch, so here are [the exact menus for yours](%add%). You get one number, for this walk only, in place of another field.
+
+    ## Or see everything on one screen
+
+    [Walker](%home%) is a free data field made for walking. One screen shows the steps in this walk, your total for today and a bar that fills towards your daily goal, next to distance, pace, heart rate, calories and time.
+
+    1. Install [Walker from the Connect IQ Store](%store%) and sync your watch.
+    2. [Add it to your Walk activity](%add%), on a screen with one field.
+    3. Start your walk.
+
+    ## Keep the steps in Garmin Connect
+
+    With Walker on a data screen, every walk is saved with its total steps, the steps in each lap, and your average steps per kilometre, mile and hour. Once the walk has synced, open it in Garmin Connect and look for the Connect IQ section in its stats.
+
+    Steps are recorded from the first walk you do with Walker on the screen. Earlier walks can't be filled in.
+
+    ## If the count looks too low
+
+    A watch on your wrist counts steps from the swing of your arm. It can miss some when that arm stays still: pushing a pushchair or a shopping trolley, or holding a handrail.
+
+    Push with your other hand where you can, or put the watch in your trouser pocket for that stretch. It can't read your heart rate there, but it can feel your steps again.
+add:
+  title: "How to add a data field to a Garmin watch · Walker"
+  description: "The exact menus for adding a Connect IQ data field to an activity on your Garmin watch, from fēnix and Forerunner to Venu and vívoactive."
+  h1: "How to add a data field to your Garmin watch"
+  lede: "Data fields from the Connect IQ Store don't appear on their own. You choose where they go, inside an activity. These steps add Walker to the Walk activity, and they work the same way for any other field or activity."
+  body: |
+    ## Before you start
+
+    1. Install the data field from the Connect IQ Store app on your phone. [Walker](%store%) is free.
+    2. Sync your watch with the Garmin Connect app, so the field arrives on it.
+    3. Check how much room it needs. A field that fills the whole screen, like Walker, goes on a layout with **one field**.
+  after: |
+    ## If the field isn't in the list
+
+    - Sync your watch again and give it a minute.
+    - Check that the field supports your watch, and that the watch's software is up to date.
+    - Make sure it's a data field. Apps and watch faces come from the same store, but they open from other places on the watch.
+    - Some watches allow only two Connect IQ fields in one activity. Take out one you don't use.
+
+    ## What to add first
+
+    If you walk for the steps, start with [seeing your steps during a walk](%steps%).

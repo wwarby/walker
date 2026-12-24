@@ -1,0 +1,58 @@
+label: "Hướng dẫn"
+steps:
+  title: "Cách xem số bước khi đi bộ với Garmin · Walker"
+  description: "Không phải Garmin nào cũng hiển thị số bước khi đi bộ. Đây là cách xem trực tiếp trên đồng hồ và cách lưu số bước cùng buổi đi bộ trong Garmin Connect."
+  h1: "Cách xem số bước khi đi bộ với Garmin"
+  lede: "Đồng hồ đếm bước cả ngày, nhưng hoạt động Đi bộ có thể không hiển thị con số bạn cần: số bước trong buổi đi bộ này. Dưới đây là hai cách đưa số bước lên màn hình, và cách giữ lại sau đó."
+  body: |
+    ## Thêm trường Bước của Garmin
+
+    Nhiều đồng hồ Garmin có sẵn trường dữ liệu **Bước** đếm số bước trong hoạt động hiện tại.
+
+    1. Mở cài đặt hoạt động **Đi bộ** và chọn **Màn hình dữ liệu**.
+    2. Chọn một màn hình, rồi chọn trường bạn muốn thay thế.
+    3. Chọn **Bước** trong danh sách.
+
+    Các nút khác nhau giữa các đồng hồ, nên đây là [menu chính xác cho đồng hồ của bạn](%add%). Bạn chỉ nhận được một con số, cho buổi đi bộ này, thay cho trường khác.
+
+    ## Hoặc xem tất cả trên một màn hình
+
+    [Walker](%home%) là trường dữ liệu miễn phí được tạo cho đi bộ. Một màn hình hiển thị số bước trong buổi đi bộ, tổng số của bạn trong ngày và thanh đầy dần theo mục tiêu hằng ngày, cùng với quãng đường, tốc độ, nhịp tim, calo và thời gian.
+
+    1. Cài [Walker từ Connect IQ Store](%store%) và đồng bộ đồng hồ.
+    2. [Thêm vào hoạt động Đi bộ](%add%), trên một màn hình có một trường.
+    3. Bắt đầu buổi đi bộ.
+
+    ## Giữ số bước trong Garmin Connect
+
+    Khi Walker nằm trên màn hình dữ liệu, mỗi buổi đi bộ được lưu cùng tổng số bước, số bước trong từng vòng và số bước trung bình mỗi km, dặm và giờ. Sau khi buổi đi bộ được đồng bộ, hãy mở nó trong Garmin Connect và tìm mục Connect IQ trong số liệu thống kê.
+
+    Số bước được ghi từ buổi đi bộ đầu tiên bạn thực hiện với Walker trên màn hình. Các buổi đi bộ trước đó không thể bổ sung.
+
+    ## Nếu số đếm có vẻ quá thấp
+
+    Đồng hồ đeo tay đếm bước dựa trên chuyển động của cánh tay. Nó có thể bỏ sót khi cánh tay đứng yên: khi đẩy xe em bé hoặc xe đẩy mua hàng, hoặc khi vịn tay vịn.
+
+    Nếu có thể, hãy đẩy bằng tay kia, hoặc bỏ đồng hồ vào túi quần trong đoạn đó. Khi ấy đồng hồ không đo được nhịp tim, nhưng sẽ đếm bước trở lại.
+add:
+  title: "Cách thêm trường dữ liệu vào đồng hồ Garmin · Walker"
+  description: "Menu chính xác để thêm trường dữ liệu Connect IQ vào hoạt động trên đồng hồ Garmin, từ fēnix và Forerunner đến Venu và vívoactive."
+  h1: "Cách thêm trường dữ liệu vào đồng hồ Garmin"
+  lede: "Trường dữ liệu từ Connect IQ Store không tự xuất hiện. Bạn chọn vị trí của nó trong một hoạt động. Các bước này thêm Walker vào hoạt động Đi bộ, và cách làm tương tự với mọi trường hoặc hoạt động khác."
+  body: |
+    ## Trước khi bắt đầu
+
+    1. Cài trường dữ liệu từ ứng dụng Connect IQ Store trên điện thoại. [Walker](%store%) miễn phí.
+    2. Đồng bộ đồng hồ với ứng dụng Garmin Connect để trường dữ liệu được chuyển sang đồng hồ.
+    3. Kiểm tra trường đó cần bao nhiêu chỗ. Trường lấp đầy màn hình, như Walker, sẽ đặt trên bố cục **một trường**.
+  after: |
+    ## Nếu không thấy trường trong danh sách
+
+    - Đồng bộ lại đồng hồ và đợi một phút.
+    - Kiểm tra đồng hồ có hỗ trợ trường này không và phần mềm đồng hồ đã được cập nhật chưa.
+    - Chắc chắn đây là trường dữ liệu. Ứng dụng và mặt đồng hồ đều đến từ cùng một cửa hàng, nhưng chúng mở từ những nơi khác nhau trên đồng hồ.
+    - Một số đồng hồ chỉ cho phép hai trường Connect IQ trong một hoạt động. Hãy bỏ bớt một trường bạn không dùng.
+
+    ## Nên thêm gì trước
+
+    Nếu bạn đi bộ để đếm bước, hãy bắt đầu với [xem số bước trong lúc đi bộ](%steps%).

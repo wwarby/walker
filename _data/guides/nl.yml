@@ -1,0 +1,58 @@
+label: "Gidsen"
+steps:
+  title: "Stappen zien tijdens een wandeling met Garmin · Walker"
+  description: "Niet elke Garmin toont je stappen tijdens het wandelen. Zo zie je ze live op je horloge en bewaar je ze met de wandeling in Garmin Connect."
+  h1: "Zo zie je je stappen tijdens een wandeling met Garmin"
+  lede: "Je horloge telt de hele dag stappen, maar de activiteit Wandelen kan het getal missen dat je wilt: de stappen in deze wandeling. Hier zijn twee manieren om het op het scherm te krijgen, en hoe je het daarna bewaart."
+  body: |
+    ## Het eigen veld Stappen van Garmin toevoegen
+
+    Veel Garmin-horloges hebben een ingebouwd gegevensveld **Stappen** dat de stappen van de huidige activiteit telt.
+
+    1. Open de instellingen van je activiteit **Wandelen** en selecteer **Gegevensschermen**.
+    2. Kies een scherm en daarna het veld dat je wilt vervangen.
+    3. Kies **Stappen** uit de lijst.
+
+    De knoppen verschillen per horloge, dus hier zijn [de exacte menu's voor jouw horloge](%add%). Je krijgt één getal, alleen voor deze wandeling, in plaats van een ander veld.
+
+    ## Of zie alles op één scherm
+
+    [Walker](%home%) is een gratis gegevensveld dat is gemaakt voor wandelen. Op één scherm zie je de stappen in deze wandeling, je totaal voor vandaag en een balk die zich vult richting je dagdoel, naast afstand, tempo, hartslag, calorieën en tijd.
+
+    1. Installeer [Walker uit de Connect IQ Store](%store%) en synchroniseer je horloge.
+    2. [Voeg het toe aan je activiteit Wandelen](%add%), op een scherm met één veld.
+    3. Start je wandeling.
+
+    ## De stappen bewaren in Garmin Connect
+
+    Met Walker op een gegevensscherm wordt elke wandeling opgeslagen met het totaal aantal stappen, de stappen per ronde en je gemiddelde stappen per kilometer, mijl en uur. Zodra de wandeling is gesynchroniseerd, open je hem in Garmin Connect en zoek je in de statistieken naar het Connect IQ-gedeelte.
+
+    Stappen worden vastgelegd vanaf de eerste wandeling die je met Walker op het scherm doet. Eerdere wandelingen kunnen niet worden aangevuld.
+
+    ## Als het aantal te laag lijkt
+
+    Een horloge om je pols telt stappen aan de hand van de zwaai van je arm. Het kan er een paar missen als die arm stil blijft: bij het duwen van een kinderwagen of boodschappenkar, of als je je aan een leuning vasthoudt.
+
+    Duw waar je kunt met je andere hand, of doe het horloge voor dat stuk in je broekzak. Daar kan het je hartslag niet lezen, maar het kan je stappen weer voelen.
+add:
+  title: "Gegevensveld toevoegen aan een Garmin-horloge · Walker"
+  description: "De exacte menu's om een Connect IQ-gegevensveld aan een activiteit op je Garmin-horloge toe te voegen, van fēnix en Forerunner tot Venu en vívoactive."
+  h1: "Zo voeg je een gegevensveld toe aan je Garmin-horloge"
+  lede: "Gegevensvelden uit de Connect IQ Store verschijnen niet vanzelf. Jij kiest waar ze komen, binnen een activiteit. Met deze stappen voeg je Walker toe aan de activiteit Wandelen, en het werkt hetzelfde voor elk ander veld of elke andere activiteit."
+  body: |
+    ## Voordat je begint
+
+    1. Installeer het gegevensveld via de app Connect IQ Store op je telefoon. [Walker](%store%) is gratis.
+    2. Synchroniseer je horloge met de app Garmin Connect, zodat het veld op je horloge komt.
+    3. Controleer hoeveel ruimte het nodig heeft. Een veld dat het hele scherm vult, zoals Walker, hoort op een indeling met **één veld**.
+  after: |
+    ## Als het veld niet in de lijst staat
+
+    - Synchroniseer je horloge opnieuw en geef het een minuut.
+    - Controleer of het veld je horloge ondersteunt en of de software van het horloge bijgewerkt is.
+    - Zorg dat het een gegevensveld is. Apps en wijzerplaten komen uit dezelfde store, maar ze openen op het horloge vanaf andere plekken.
+    - Sommige horloges staan maar twee Connect IQ-velden in één activiteit toe. Haal er een weg die je niet gebruikt.
+
+    ## Wat je als eerste moet toevoegen
+
+    Als je wandelt voor de stappen, begin dan met [je stappen tijdens een wandeling zien](%steps%).

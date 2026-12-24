@@ -5,7 +5,6 @@
 <a name="download"></a>
 <p>
 <a href="https://apps.garmin.com/apps/6cfd1ea6-e841-4c6a-98d2-b87a0b68ee74" target="_blank" class="download"><img src="supporting-files/available-connect-iq-badge.svg" height="60" alt="Download on Garmin Connect IQ" /></a>
-<a href="https://bestgarminapps.com/apps/walker/" target="_blank" class="download"><img src="https://bestgarminapps.com/badge/apps-walker.svg" width="240" height="60" alt="Featured on Best Garmin Apps" /></a>
 </p>
 
 **New:** [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) is out now. Over 100 fields, five layouts and a screen designer in your browser, for $1.99 once. Walker stays free.

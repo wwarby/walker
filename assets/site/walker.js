@@ -21,6 +21,12 @@
     });
   });
 
+  $$("[data-lang-link]").forEach(function (link) {
+    link.addEventListener("click", function () {
+      try { localStorage.setItem("lang", link.getAttribute("data-lang-link")); } catch (e) { /* private mode */ }
+    });
+  });
+
   /* ───────── Nav background on scroll ───────── */
   var nav = $("[data-nav]");
   var onScroll = function () { nav.classList.toggle("is-scrolled", window.scrollY > 24); };

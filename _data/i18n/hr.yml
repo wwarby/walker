@@ -1,6 +1,6 @@
 # Croatian website text. Keys and %placeholders% match en.yml.
-title: "Walker · Besplatno Garmin podatkovno polje za hodanje u Connect IQ"
-description: "Walker je besplatno Garmin podatkovno polje otvorenog koda, osmišljeno za svakodnevne šetnje. Koraci, udaljenost, tempo, puls i kalorije na jednom preglednom zaslonu."
+title: "Walker · Besplatno Garmin podatkovno polje za hodanje"
+description: "Walker je besplatno Garmin podatkovno polje za hodanje otvorenog koda. Koraci, udaljenost, tempo, puls i kalorije na jednom preglednom zaslonu."
 og_description: "Koraci, udaljenost, tempo, puls i kalorije na jednom preglednom zaslonu. Besplatno i otvorenog koda."
 og_image_alt: "Podatkovno polje Walker na Garmin satu iznad dvoje ljudi na šumskoj stazi"
 
@@ -26,7 +26,6 @@ badge_alt: "Dostupno na Garmin Connect IQ"
 how_to: "Kako postaviti"
 rating: '<strong>%rating%</strong>/5 iz %reviews% recenzija <span aria-hidden="true">·</span> više od %downloads% tis. preuzimanja na Connect IQ'
 decimal: ","
-bga_alt: "Predstavljeno na Best Garmin Apps"
 watch_aria: "Podatkovno polje Walker prikazuje vrijeme, prosječni tempo, udaljenost, trenutni tempo, puls, štopericu, korake, kalorije i bateriju"
 watch_pace: "TEMPO"
 watch_timer: "KRONO"

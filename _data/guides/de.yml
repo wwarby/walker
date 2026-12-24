@@ -1,0 +1,58 @@
+label: "Anleitungen"
+steps:
+  title: "Schritte beim Gehen mit Garmin sehen · Walker"
+  description: "Nicht jede Garmin-Uhr zeigt beim Gehen deine Schritte. So siehst du sie live auf deiner Uhr und speicherst sie mit dem Spaziergang in Garmin Connect."
+  h1: "So siehst du deine Schritte bei einem Garmin-Spaziergang"
+  lede: "Deine Uhr zählt den ganzen Tag Schritte, aber die Aktivität Gehen kann genau die Zahl auslassen, die du willst: die Schritte in diesem Spaziergang. Hier sind zwei Wege, sie auf den Bildschirm zu holen, und wie du sie danach behältst."
+  body: |
+    ## Garmins eigenes Feld „Schritte“ hinzufügen
+
+    Viele Garmin-Uhren haben ein eingebautes Datenfeld **Schritte**, das die Schritte der aktuellen Aktivität zählt.
+
+    1. Öffne die Einstellungen deiner Aktivität **Gehen** und wähle **Datenseiten**.
+    2. Wähle eine Seite und dann das Feld, das du ersetzen willst.
+    3. Wähle **Schritte** aus der Liste.
+
+    Die Tasten unterscheiden sich von Uhr zu Uhr, deshalb hier [die genauen Menüs für deine Uhr](%add%). Du bekommst eine Zahl, nur für diesen Spaziergang, anstelle eines anderen Feldes.
+
+    ## Oder alles auf einem Bildschirm sehen
+
+    [Walker](%home%) ist ein kostenloses Datenfeld zum Gehen. Ein Bildschirm zeigt die Schritte in diesem Spaziergang, deine Tagessumme und einen Balken, der sich dem Tagesziel nähert, neben Distanz, Pace, Herzfrequenz, Kalorien und Zeit.
+
+    1. Installiere [Walker aus dem Connect IQ Store](%store%) und synchronisiere deine Uhr.
+    2. [Füge es deiner Aktivität Gehen hinzu](%add%), auf einer Seite mit einem Feld.
+    3. Starte deinen Spaziergang.
+
+    ## Die Schritte in Garmin Connect behalten
+
+    Mit Walker auf einer Datenseite wird jeder Spaziergang mit den Gesamtschritten, den Schritten pro Runde und deinen durchschnittlichen Schritten pro Kilometer, Meile und Stunde gespeichert. Sobald der Spaziergang synchronisiert ist, öffne ihn in Garmin Connect und suche in seiner Statistik den Bereich Connect IQ.
+
+    Schritte werden ab dem ersten Spaziergang mit Walker auf der Seite erfasst. Frühere Spaziergänge lassen sich nicht nachtragen.
+
+    ## Wenn die Zählung zu niedrig wirkt
+
+    Eine Uhr am Handgelenk zählt Schritte anhand der Armbewegung. Sie kann einige verpassen, wenn dieser Arm stillhält: beim Schieben eines Kinderwagens oder Einkaufswagens oder beim Festhalten an einem Handlauf.
+
+    Schiebe wenn möglich mit der anderen Hand, oder steck die Uhr für diese Strecke in die Hosentasche. Dort kann sie deine Herzfrequenz nicht messen, aber sie kann deine Schritte wieder spüren.
+add:
+  title: "Datenfeld auf einer Garmin-Uhr hinzufügen · Walker"
+  description: "Die genauen Menüs, um ein Connect IQ-Datenfeld zu einer Aktivität auf deiner Garmin-Uhr hinzuzufügen, von fēnix und Forerunner bis Venu und vívoactive."
+  h1: "So fügst du ein Datenfeld zu deiner Garmin-Uhr hinzu"
+  lede: "Datenfelder aus dem Connect IQ Store erscheinen nicht von allein. Du wählst in einer Aktivität, wo sie stehen. Diese Schritte fügen Walker zur Aktivität Gehen hinzu, und sie funktionieren genauso bei jedem anderen Feld und jeder anderen Aktivität."
+  body: |
+    ## Bevor du anfängst
+
+    1. Installiere das Datenfeld über die App Connect IQ Store auf deinem Smartphone. [Walker](%store%) ist kostenlos.
+    2. Synchronisiere deine Uhr mit der App Garmin Connect, damit das Feld auf die Uhr kommt.
+    3. Prüfe, wie viel Platz es braucht. Ein Feld, das den ganzen Bildschirm füllt, wie Walker, kommt auf ein Layout mit **einem Feld**.
+  after: |
+    ## Wenn das Feld nicht in der Liste steht
+
+    - Synchronisiere deine Uhr erneut und gib ihr eine Minute.
+    - Prüfe, ob das Feld deine Uhr unterstützt und die Software der Uhr auf dem neuesten Stand ist.
+    - Achte darauf, dass es ein Datenfeld ist. Apps und Watch-Faces kommen aus demselben Store, öffnen sich auf der Uhr aber von anderen Stellen aus.
+    - Manche Uhren erlauben nur zwei Connect IQ-Felder in einer Aktivität. Entferne eins, das du nicht brauchst.
+
+    ## Was du zuerst hinzufügen solltest
+
+    Wenn du wegen der Schritte gehst, beginne mit [dem Sehen deiner Schritte beim Gehen](%steps%).

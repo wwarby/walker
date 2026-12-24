@@ -1,0 +1,120 @@
+---
+layout: null
+---
+{%- comment -%}
+  The guide pages: /garmin-walk-steps/ (guide: steps) and /add-garmin-data-field/ (guide: add), in every language.
+  Text: _data/guides/<lang>.yml. The English "add" page sits in the repository root, because include_relative below
+  looks for README.md next to the page; the rest are in guides/.
+{%- endcomment -%}
+{%- assign e = site.data.i18n.en -%}
+{%- assign t = site.data.i18n[page.lang] | default: e -%}
+{%- assign lang = site.data.languages | where: "code", page.lang | first -%}
+{%- assign all = site.data.guides[page.lang] | default: site.data.guides.en -%}
+{%- assign guide = all[page.guide] -%}
+{%- if page.lang == 'en' -%}{%- assign lang_root = '/' -%}{%- else -%}{%- assign lang_root = '/' | append: page.lang | append: '/' -%}{%- endif -%}
+{%- assign home = lang_root -%}
+{%- if page.guide == 'add' -%}
+  {%- assign page_slug = 'add-garmin-data-field/' -%}{%- assign other = all.steps -%}{%- assign other_slug = 'garmin-walk-steps/' -%}
+{%- else -%}
+  {%- assign page_slug = 'garmin-walk-steps/' -%}{%- assign other = all.add -%}{%- assign other_slug = 'add-garmin-data-field/' -%}
+{%- endif -%}
+{%- assign page_url = site.url | append: lang_root | append: page_slug -%}
+{%- assign store_url = 'https://apps.garmin.com/apps/6cfd1ea6-e841-4c6a-98d2-b87a0b68ee74' -%}
+{%- assign add_url = lang_root | append: 'add-garmin-data-field/' -%}
+{%- assign steps_url = lang_root | append: 'garmin-walk-steps/' -%}
+{%- assign page_title = guide.title -%}
+{%- assign page_desc = guide.description -%}
+{%- assign og_desc = guide.description -%}
+{%- assign og_alt = t.og_image_alt | default: e.og_image_alt -%}
+{%- assign badge_alt = t.badge_alt | default: e.badge_alt -%}
+{%- assign site_url = site.url | append: '/' -%}
+<!doctype html>
+<html lang="{{ lang.hreflang }}"{% if lang.dir %} dir="{{ lang.dir }}"{% endif %}>
+{% include head.html %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {%- include structured-data-site.html %}
+      {
+        "@type": "TechArticle",
+        "@id": "{{ page_url }}#article",
+        "url": "{{ page_url }}",
+        "mainEntityOfPage": "{{ page_url }}",
+        "headline": {{ guide.h1 | jsonify }},
+        "description": {{ page_desc | jsonify }},
+        "inLanguage": {{ lang.hreflang | jsonify }},
+        "image": "{{ site.url }}/assets/site/img/og.jpg",
+        "datePublished": "2026-12-24",
+        "dateModified": "{{ site.data.guides.en.updated | date: '%Y-%m-%d' }}",
+        "author": { "@id": "{{ site_url }}#author" },
+        "publisher": { "@id": "{{ site_url }}#author" },
+        "isPartOf": { "@id": "{{ site_url }}#website" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Walker", "item": "{{ site.url }}{{ lang_root }}" },
+          { "@type": "ListItem", "position": 2, "name": {{ guide.h1 | jsonify }} }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#guide">{{ t.skip | default: e.skip }}</a>
+{% include site-header.html %}
+  <main id="top">
+    <section class="hero hero--guide">
+      <div class="topo" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div>
+          <p class="crumb"><a href="{{ lang_root }}">Walker</a> <span aria-hidden="true">/</span> {{ all.label }}</p>
+          <h1 class="guide-title">{{ guide.h1 }}</h1>
+          <p class="hero-lede">{{ guide.lede }}</p>
+        </div>
+        <div class="hero-visual">
+          {% if page.guide == 'steps' %}{% include watch.html id="guide" class="watch--hero watch--steps" %}{% else %}{% include watch.html id="guide" class="watch--hero" %}{% endif %}
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--light" id="guide">
+      <div class="wrap">
+        <div class="prose">
+{{ guide.body | replace: '%home%', lang_root | replace: '%store%', store_url | replace: '%add%', add_url | replace: '%steps%', steps_url | markdownify }}
+        </div>
+        {%- if page.guide == 'add' -%}
+          {%- if page.lang == 'en' or t.install_md == nil -%}
+            {%- capture readme -%}{% include_relative README.md %}{%- endcapture -%}
+            {%- assign steps_md = readme | split: '<a name="install-watches"></a>' | last | split: '<a name="faq"></a>' | first -%}
+          {%- else -%}
+            {%- assign steps_md = t.install_md -%}
+          {%- endif -%}
+          {%- assign home_anchor = '](' | append: home | append: '#' -%}
+          {%- assign steps_md = steps_md | replace: '](#', home_anchor %}
+{% include watch-picker.html %}
+        <div class="prose">
+{{ guide.after | replace: '%home%', lang_root | replace: '%store%', store_url | replace: '%add%', add_url | replace: '%steps%', steps_url | markdownify }}
+        </div>
+        {%- endif %}
+        <p class="guide-more"><a href="{{ lang_root }}{{ other_slug }}">{{ other.h1 }} <span class="arrow" aria-hidden="true">→</span></a></p>
+      </div>
+    </section>
+
+    <section class="section section--dark section--cta" id="download">
+      <div class="topo topo--soft" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="cta">
+          <h2>{{ t.cta_title | default: e.cta_title }}</h2>
+          <p class="lede">{{ t.cta_lede | default: e.cta_lede }}</p>
+          <a class="store-badge store-badge--lg" href="{{ store_url }}" data-placement="guide-cta" target="_blank" rel="noopener"><img src="/supporting-files/available-connect-iq-badge.svg" alt="{{ badge_alt }}" width="309" height="64" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+{% include site-footer.html %}
+</body>
+</html>

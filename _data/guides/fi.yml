@@ -1,0 +1,58 @@
+label: "Oppaat"
+steps:
+  title: "Askeleet kävelyllä Garminilla · Walker"
+  description: "Kaikki Garmin-kellot eivät näytä askeleita kävelyn aikana. Näin näet ne suoraan kellosta ja tallennat ne kävelyn mukana Garmin Connectiin."
+  h1: "Näin näet askeleesi Garmin-kävelyllä"
+  lede: "Kello laskee askeleet koko päivän, mutta Kävely-suoritus voi jättää pois juuri sen luvun, jota haluat: tämän kävelyn askeleet. Tässä on kaksi tapaa saada ne näytölle ja tapa säilyttää ne myöhemmin."
+  body: |
+    ## Lisää Garminin oma Askeleet-kenttä
+
+    Monissa Garmin-kelloissa on sisäänrakennettu **Askeleet**-tietokenttä, joka laskee nykyisen suorituksen askeleet.
+
+    1. Avaa suorituksesi **Kävely** asetukset ja valitse **Datasivut**.
+    2. Valitse sivu ja sitten kenttä, jonka haluat korvata.
+    3. Valitse **Askeleet** listalta.
+
+    Painikkeet vaihtelevat kellosta toiseen, joten tässä ovat [oman kellosi tarkat valikot](%add%). Saat yhden luvun, vain tälle kävelylle, toisen kentän tilalle.
+
+    ## Tai näe kaikki yhdellä näytöllä
+
+    [Walker](%home%) on ilmainen kävelyyn tehty tietokenttä. Yksi näyttö näyttää tämän kävelyn askeleet, tämän päivän yhteissumman ja palkin, joka täyttyy kohti päivätavoitettasi. Sen vieressä näkyvät matka, vauhti, syke, kalorit ja aika.
+
+    1. Asenna [Walker Connect IQ Storesta](%store%) ja synkronoi kellosi.
+    2. [Lisää se Kävely-suoritukseesi](%add%) näytölle, jolla on yksi kenttä.
+    3. Aloita kävelysi.
+
+    ## Pidä askeleet Garmin Connectissa
+
+    Kun Walker on datanäytöllä, jokainen kävely tallentuu kokonaisaskelineen, kierroksen askeleineen sekä keskimääräisine askeleineen kilometriä, mailia ja tuntia kohden. Kun kävely on synkronoitu, avaa se Garmin Connectissa ja etsi tilastoista Connect IQ -osio.
+
+    Askeleet tallentuvat ensimmäisestä kävelystä, jonka teet Walkerin kanssa näytöllä. Aiempia kävelyjä ei voi täydentää jälkikäteen.
+
+    ## Jos määrä näyttää liian pieneltä
+
+    Ranteessa oleva kello laskee askeleet käsivarren heilumisen perusteella. Se voi jättää osan laskematta, kun käsi pysyy paikallaan: kun työnnät lastenvaunuja tai ostoskärryä tai pidät kiinni kaiteesta.
+
+    Työnnä toisella kädellä aina kun voit, tai laita kello housun taskuun sillä osuudella. Siellä se ei lue sykettäsi, mutta se voi taas tuntea askeleesi.
+add:
+  title: "Tietokentän lisääminen Garmin-kelloon · Walker"
+  description: "Tarkat valikot Connect IQ -tietokentän lisäämiseen Garmin-kellon suoritukseen, fēnix- ja Forerunner-malleista Venu- ja vívoactive-malleihin."
+  h1: "Näin lisäät tietokentän Garmin-kelloon"
+  lede: "Connect IQ Storen tietokentät eivät ilmesty itsestään. Valitset itse, minne ne menevät suorituksen sisällä. Nämä vaiheet lisäävät Walkerin Kävely-suoritukseen, ja ne toimivat samoin minkä tahansa muun kentän tai suorituksen kanssa."
+  body: |
+    ## Ennen aloittamista
+
+    1. Asenna tietokenttä puhelimesi Connect IQ Store -sovelluksesta. [Walker](%store%) on ilmainen.
+    2. Synkronoi kello Garmin Connect -sovelluksen kanssa, jotta kenttä siirtyy kelloon.
+    3. Tarkista, kuinka paljon tilaa se tarvitsee. Koko näytön täyttävä kenttä, kuten Walker, menee asetteluun, jossa on **yksi kenttä**.
+  after: |
+    ## Jos kenttä ei ole listassa
+
+    - Synkronoi kello uudelleen ja anna sille hetki aikaa.
+    - Tarkista, että kenttä tukee kelloasi ja että kellon ohjelmisto on ajan tasalla.
+    - Varmista, että kyseessä on tietokenttä. Sovellukset ja kellotaulut tulevat samasta kaupasta, mutta ne avautuvat kellossa eri paikoista.
+    - Jotkin kellot sallivat vain kaksi Connect IQ -kenttää yhdessä suorituksessa. Poista käyttämäsi kenttä.
+
+    ## Mitä lisätä ensimmäiseksi
+
+    Jos kävelet askelten vuoksi, aloita [askeleiden näkemisestä kävelyn aikana](%steps%).

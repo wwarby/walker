@@ -231,9 +231,12 @@ test("every old link into the setup guide opens the right steps", async ({ page 
   }
 });
 
-test("a link into the setup guide works from a cold start, and a mangled one does no harm", async ({ page }) => {
+test("a link into the setup guide works from a cold start, even for someone with another watch, and a mangled one does no harm", async ({ page }) => {
+  await page.addInitScript(() => { try { localStorage.setItem("walker.watch", "Venu 3"); } catch { /* about:blank has none */ } });
   await open(page, "/#install-va4");
-  await expect(page.locator("#install-va4").locator("xpath=ancestor-or-self::details")).toHaveAttribute("open", "");
+  const steps = page.locator("#install-va4").locator("xpath=ancestor-or-self::details");
+  await expect(steps).toBeVisible();
+  await expect(steps).toHaveAttribute("open", "");
   await page.goto("about:blank");
   await open(page, "/#50%-off-%E0%A4%A");
   await expect(page.locator("h1")).toBeVisible();

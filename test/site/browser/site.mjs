@@ -140,9 +140,6 @@ export const test = base.extend({
         if (worker.answer) return worker.answer(route);
         return route.fetch({ url: `http://127.0.0.1:${worker.port}/contact` }).then((response) => route.fulfill({ response }));
       }
-      if (url.host === "bestgarminapps.com") return route.fulfill({ contentType: "image/svg+xml", body: '<svg xmlns="http://www.w3.org/2000/svg" width="192" height="48"/>' });
-      if (url.host === "fonts.googleapis.com") return route.fulfill({ contentType: "text/css", body: "" });
-      if (url.host === "fonts.gstatic.com") return route.abort();
       seen.strangers.push(url.href);
       return route.abort();
     });
@@ -166,7 +163,7 @@ export const test = base.extend({
   }, { auto: true }],
 });
 
-// Straight to a page as someone who has chosen its language, so nothing sends them elsewhere
+// Opens a page that has the setup guide's picker (every home page, and the guide to adding a data field)
 export async function open(page, path = "/") {
   await page.goto(path);
   // walker.js has run once the setup guide has its picker

@@ -36,7 +36,6 @@ badge_alt: "Available on Garmin Connect IQ"
 how_to: "How to set it up"
 rating: '<strong>%rating%</strong>/5 from %reviews% reviews <span aria-hidden="true">·</span> %downloads%K+ downloads on Connect IQ'
 decimal: "."
-bga_alt: "Featured on Best Garmin Apps"
 watch_aria: "The Walker data field showing time, average pace, distance, current pace, heart rate, timer, steps, calories and battery"
 watch_pace: "PACE"
 watch_timer: "TIMER"
