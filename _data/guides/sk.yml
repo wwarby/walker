@@ -1,0 +1,58 @@
+label: "Návody"
+steps:
+  title: "Ako vidieť kroky na prechádzke s Garminom · Walker"
+  description: "Nie každé hodinky Garmin ukazujú kroky počas chôdze. Ukážeme, ako ich vidieť na hodinkách naživo a uložiť s chôdzou do Garmin Connect."
+  h1: "Ako vidieť kroky na prechádzke s Garminom"
+  lede: "Hodinky počítajú kroky celý deň, ale aktivita Chôdza nemusí ukázať číslo, ktoré chcete: kroky z tejto chôdze. Sú dva spôsoby, ako ich zobraziť na obrazovke, a ako si ich uchovať."
+  body: |
+    ## Pridajte vlastné pole Kroky od Garminu
+
+    Mnohé hodinky Garmin majú vstavané dátové pole **Kroky**, ktoré počíta kroky v aktuálnej aktivite.
+
+    1. Otvorte nastavenia aktivity **Chôdza** a vyberte **Dátové obrazovky**.
+    2. Vyberte obrazovku a potom pole, ktoré chcete nahradiť.
+    3. Zo zoznamu vyberte **Kroky**.
+
+    Tlačidlá sa na jednotlivých hodinkách líšia, preto tu sú [presné menu pre vaše](%add%). Dostanete jedno číslo, len pre túto chôdzu, namiesto iného poľa.
+
+    ## Alebo vidíte všetko na jednej obrazovke
+
+    [Walker](%home%) je bezplatné dátové pole určené na chôdzu. Jedna obrazovka ukazuje kroky z tejto chôdze, váš súčet za dnešok a lištu, ktorá sa napĺňa k vášmu dennému cieľu, vedľa vzdialenosti, tempa, tepu, kalórií a času.
+
+    1. Nainštalujte [Walker z Connect IQ Store](%store%) a synchronizujte hodinky.
+    2. [Pridajte ho do aktivity Chôdza](%add%) na obrazovku s jedným poľom.
+    3. Začnite chodiť.
+
+    ## Uložte kroky v Garmin Connect
+
+    S Walkerom na dátovej obrazovke sa každá chôdza uloží s celkovým počtom krokov, krokmi na každom kole a priemerným počtom krokov na kilometer, míľu a hodinu. Keď sa chôdza synchronizuje, otvorte ju v Garmin Connect a v jej štatistikách nájdite sekciu Connect IQ.
+
+    Kroky sa zaznamenávajú od prvej chôdze, pri ktorej máte Walker na obrazovke. Staršie chôdze sa nedajú doplniť.
+
+    ## Ak je počet nízky
+
+    Hodinky na zápästí počítajú kroky z pohybu ruky. Môžu niektoré vynechať, keď ruka zostáva v pokoji: pri tlačení kočíka alebo nákupného vozíka, alebo pri držaní madla.
+
+    Kde môžete, tlačte druhou rukou, alebo na tento úsek dajte hodinky do vrecka nohavíc. Tam nemôžu merať tep, ale kroky zase zachytia.
+add:
+  title: "Ako pridať dátové pole do hodiniek Garmin · Walker"
+  description: "Presné menu na pridanie dátového poľa Connect IQ k aktivite na hodinkách Garmin, od fēnix a Forerunner po Venu a vívoactive."
+  h1: "Ako pridať dátové pole do hodiniek Garmin"
+  lede: "Dátové polia z Connect IQ Store sa samy neobjavia. Vy vyberiete, kam patria, vnútri aktivity. Tieto kroky pridajú Walker do aktivity Chôdza a fungujú rovnako pre každé iné pole alebo aktivitu."
+  body: |
+    ## Pred začatím
+
+    1. Nainštalujte dátové pole z aplikácie Connect IQ Store v telefóne. [Walker](%store%) je zadarmo.
+    2. Synchronizujte hodinky s aplikáciou Garmin Connect, aby sa pole dostalo do hodiniek.
+    3. Skontrolujte, koľko miesta potrebuje. Pole, ktoré zaplní celú obrazovku, ako Walker, patrí na rozloženie s **jedným poľom**.
+  after: |
+    ## Ak pole v zozname nie je
+
+    - Synchronizujte hodinky znova a dajte im minútu.
+    - Overte, že pole podporuje vaše hodinky a že ich softvér je aktuálny.
+    - Uistite sa, že ide o dátové pole. Aplikácie a ciferníky pochádzajú z rovnakého obchodu, ale v hodinkách sa otvárajú z iných miest.
+    - Niektoré hodinky povoľujú v jednej aktivite len dve polia Connect IQ. Odstráňte to, ktoré nepoužívate.
+
+    ## Čo pridať ako prvé
+
+    Ak chodíte kvôli krokom, začnite [sledovaním krokov počas chôdze](%steps%).

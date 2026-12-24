@@ -1,6 +1,6 @@
 # Finnish website text. Keys and %placeholders% match en.yml.
-title: "Walker · Ilmainen Garmin-tietokenttä kävelyyn Connect IQ:ssa"
-description: "Walker on ilmainen avoimen lähdekoodin tietokenttä Garmin-kelloihin, tehty arjen kävelyihin. Askeleet, matka, vauhti, syke ja kalorit yhdellä selkeällä ja helposti luettavalla näytöllä."
+title: "Walker · Ilmainen Garmin-tietokenttä kävelyyn"
+description: "Walker on ilmainen avoimen lähdekoodin tietokenttä Garmin-kelloihin kävelyyn. Askeleet, matka, vauhti, syke ja kalorit yhdellä selkeällä näytöllä."
 og_description: "Askeleet, matka, vauhti, syke ja kalorit yhdellä selkeällä ja helposti luettavalla näytöllä. Ilmainen ja avointa lähdekoodia."
 og_image_alt: "Walker-tietokenttä Garmin-kellossa, taustalla kaksi ihmistä kävelemässä metsäpolulla"
 
@@ -26,7 +26,6 @@ badge_alt: "Saatavilla Garmin Connect IQ:sta"
 how_to: "Näin otat sen käyttöön"
 rating: '<strong>%rating%</strong>/5, %reviews% arvostelua <span aria-hidden="true">·</span> yli %downloads% 000 latausta Connect IQ:ssa'
 decimal: ","
-bga_alt: "Esillä Best Garmin Apps -sivustolla"
 watch_aria: "Walker-tietokenttä näyttää ajan, keskivauhdin, matkan, nykyisen vauhdin, sykkeen, ajastimen, askeleet, kalorit ja akun"
 watch_pace: "VAUHTI"
 watch_timer: "KRONO"

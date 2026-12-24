@@ -1,0 +1,58 @@
+label: "Vodiči"
+steps:
+  title: "Kako vidjeti korake na šetnji s Garminom · Walker"
+  description: "Ne prikazuje svaki Garmin korake tijekom hodanja. Pokazujemo kako ih vidjeti na satu uživo i spremiti uz šetnju u Garmin Connect."
+  h1: "Kako vidjeti korake na šetnji s Garminom"
+  lede: "Sat broji korake cijeli dan, ali aktivnost Hodanje možda neće prikazati broj koji želite: korake ove šetnje. Evo dva načina da ih prikažete na zaslonu i kako ih zadržati poslije."
+  body: |
+    ## Dodajte Garminovo polje Koraci
+
+    Mnogi Garmin satovi imaju ugrađeno podatkovno polje **Koraci** koje broji korake u trenutnoj aktivnosti.
+
+    1. Otvorite postavke aktivnosti **Hodanje** i odaberite **Zasloni s podacima**.
+    2. Odaberite zaslon, a zatim polje koje želite zamijeniti.
+    3. S popisa odaberite **Koraci**.
+
+    Gumbi se razlikuju od sata do sata, pa su evo [točni izbornici za vaš](%add%). Dobivate jedan broj, samo za ovu šetnju, umjesto drugog polja.
+
+    ## Ili vidite sve na jednom zaslonu
+
+    [Walker](%home%) je besplatno podatkovno polje osmišljeno za hodanje. Jedan zaslon prikazuje korake ove šetnje, vaš ukupni broj za danas i traku koja se puni prema dnevnom cilju, uz udaljenost, tempo, puls, kalorije i vrijeme.
+
+    1. Instalirajte [Walker iz Connect IQ Store](%store%) i sinkronizirajte sat.
+    2. [Dodajte ga u aktivnost Hodanje](%add%), na zaslon s jednim poljem.
+    3. Započnite šetnju.
+
+    ## Spremite korake u Garmin Connect
+
+    S Walkerom na zaslonu s podacima svaka šetnja se sprema s ukupnim brojem koraka, koracima po krugu i prosječnim brojem koraka po kilometru, milji i satu. Kad se šetnja sinkronizira, otvorite je u Garmin Connect i u njezinim statistikama potražite odjeljak Connect IQ.
+
+    Koraci se bilježe od prve šetnje s Walkerom na zaslonu. Ranije šetnje se ne mogu naknadno dopuniti.
+
+    ## Ako se broj čini premalim
+
+    Sat na zapešću broji korake iz zamaha ruke. Može ih propustiti kad ruka miruje: pri guranju kolica ili kolica za kupnju ili kad držite rukohvat.
+
+    Gdje možete, gurajte drugom rukom ili stavite sat u džep hlača za taj dio. Tamo ne može očitati puls, ali opet može osjetiti korake.
+add:
+  title: "Kako dodati podatkovno polje na Garmin sat · Walker"
+  description: "Točni izbornici za dodavanje Connect IQ podatkovnog polja aktivnosti na Garmin satu, od fēnix i Forerunner do Venu i vívoactive."
+  h1: "Kako dodati podatkovno polje na Garmin sat"
+  lede: "Podatkovna polja iz Connect IQ Store ne pojavljuju se sama. Vi birate gdje će biti, unutar aktivnosti. Ovi koraci dodaju Walker aktivnosti Hodanje i rade isto za svako drugo polje ili aktivnost."
+  body: |
+    ## Prije nego počnete
+
+    1. Instalirajte podatkovno polje iz aplikacije Connect IQ Store na telefonu. [Walker](%store%) je besplatan.
+    2. Sinkronizirajte sat s aplikacijom Garmin Connect da bi polje stiglo na njega.
+    3. Provjerite koliko mu treba prostora. Polje koje ispunjava cijeli zaslon, poput Walkera, ide na izgled s **jednim poljem**.
+  after: |
+    ## Ako polja nema na popisu
+
+    - Ponovno sinkronizirajte sat i pričekajte minutu.
+    - Provjerite podržava li polje vaš sat i je li softver sata ažuriran.
+    - Provjerite je li riječ o podatkovnom polju. Aplikacije i brojčanici dolaze iz iste trgovine, ali se na satu otvaraju s drugih mjesta.
+    - Neki satovi u jednoj aktivnosti dopuštaju samo dva polja Connect IQ. Uklonite ono koje ne koristite.
+
+    ## Što prvo dodati
+
+    Ako hodate zbog koraka, počnite s [praćenjem koraka tijekom šetnje](%steps%).

@@ -1,6 +1,6 @@
 # Czech website text. Keys and %placeholders% match en.yml.
-title: "Walker · Bezplatné datové pole Garmin pro chůzi v Connect IQ"
-description: "Walker je bezplatné datové pole Garmin s otevřeným kódem, navržené pro každodenní procházky. Kroky, vzdálenost, tempo, tep a kalorie na jedné přehledné obrazovce."
+title: "Walker · Bezplatné datové pole Garmin pro chůzi"
+description: "Walker je bezplatné datové pole Garmin pro chůzi s otevřeným kódem. Kroky, vzdálenost, tempo, tep a kalorie na jedné přehledné obrazovce."
 og_description: "Kroky, vzdálenost, tempo, tep a kalorie na jedné přehledné obrazovce. Zdarma a s otevřeným kódem."
 og_image_alt: "Datové pole Walker na hodinkách Garmin nad dvěma lidmi na lesní cestě"
 
@@ -26,7 +26,6 @@ badge_alt: "Dostupné v Garmin Connect IQ"
 how_to: "Jak to nastavit"
 rating: '<strong>%rating%</strong>/5 z %reviews% hodnocení <span aria-hidden="true">·</span> přes %downloads% tis. stažení v Connect IQ'
 decimal: ","
-bga_alt: "Uvedeno na Best Garmin Apps"
 watch_aria: "Datové pole Walker zobrazující čas, průměrné tempo, vzdálenost, aktuální tempo, tep, stopky, kroky, kalorie a baterii"
 watch_pace: "TEMPO"
 watch_timer: "ČAS"

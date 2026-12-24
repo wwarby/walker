@@ -1,6 +1,6 @@
 # Greek website text. Keys and %placeholders% match en.yml.
-title: "Walker · Δωρεάν πεδίο δεδομένων Garmin για περπάτημα στο Connect IQ"
-description: "Το Walker είναι ένα δωρεάν πεδίο δεδομένων Garmin ανοιχτού κώδικα, φτιαγμένο για τις καθημερινές βόλτες. Βήματα, απόσταση, ρυθμός, παλμοί και θερμίδες σε μία καθαρή οθόνη."
+title: "Walker · Δωρεάν πεδίο δεδομένων Garmin για περπάτημα"
+description: "Το Walker είναι δωρεάν πεδίο δεδομένων Garmin ανοιχτού κώδικα για περπάτημα. Βήματα, απόσταση, ρυθμός, παλμοί και θερμίδες σε μία καθαρή οθόνη."
 og_description: "Βήματα, απόσταση, ρυθμός, παλμοί και θερμίδες σε μία καθαρή οθόνη. Δωρεάν και ανοιχτού κώδικα."
 og_image_alt: "Το πεδίο δεδομένων Walker σε ρολόι Garmin, πάνω από δύο ανθρώπους σε δασικό μονοπάτι"
 
@@ -26,7 +26,6 @@ badge_alt: "Διαθέσιμο στο Garmin Connect IQ"
 how_to: "Πώς ρυθμίζεται"
 rating: '<strong>%rating%</strong>/5 από %reviews% κριτικές <span aria-hidden="true">·</span> πάνω από %downloads% χιλ. λήψεις στο Connect IQ'
 decimal: ","
-bga_alt: "Προβλήθηκε στο Best Garmin Apps"
 watch_aria: "Το πεδίο δεδομένων Walker δείχνει ώρα, μέσο ρυθμό, απόσταση, τρέχοντα ρυθμό, παλμούς, χρονόμετρο, βήματα, θερμίδες και μπαταρία"
 watch_pace: "Ρυθμός"
 watch_timer: "Χρόνο"

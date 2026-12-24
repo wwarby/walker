@@ -3,7 +3,7 @@
   in <head>, before anything renders:
   - A language the visitor picked from the menu (saved in localStorage "lang")
     always wins, on every page.
-  - Otherwise, only the English home page redirects, and only when the visitor
+  - Otherwise, only English pages redirect, and only when the visitor
     arrives from outside the site: to the first language in the browser's
     preferred languages that the site has, unless English comes first. Translated pages never redirect on their own, so shared links work.
   - Search engine and link-preview bots are never redirected; they follow the
@@ -46,7 +46,7 @@
       }
     }
     if (target && target !== here) {
-      location.replace((target === 'en' ? '' : '/' + target) + '/' + location.hash);
+      location.replace((target === 'en' ? '' : '/' + target) + '/{{ page_slug }}' + location.hash);
     }
   } catch (e) { /* stay on this page */ }
 })();

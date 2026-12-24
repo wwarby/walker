@@ -1,0 +1,58 @@
+label: "Ceļveži"
+steps:
+  title: "Kā redzēt soļus Garmin pastaigā · Walker"
+  description: "Ne visi Garmin rāda soļus pastaigas laikā. Šeit ir, kā tos redzēt tiešraidē pulkstenī un kā saglabāt tos kopā ar pastaigu Garmin Connect."
+  h1: "Kā redzēt soļus Garmin pastaigā"
+  lede: "Pulkstenis skaita soļus visu dienu, taču aktivitāte Iešana var neparādīt skaitli, kuru vēlies: šīs pastaigas soļus. Šeit ir divi veidi, kā tos parādīt ekrānā, un kā tos saglabāt pēc tam."
+  body: |
+    ## Pievieno Garmin pašu lauku Soļi
+
+    Daudziem Garmin pulksteņiem ir iebūvēts datu lauks **Soļi**, kas skaita soļus pašreizējā aktivitātē.
+
+    1. Atver aktivitātes **Iešana** iestatījumus un izvēlies **Datu ekrāni**.
+    2. Izvēlies ekrānu, pēc tam lauku, ko vēlies aizstāt.
+    3. Sarakstā izvēlies **Soļi**.
+
+    Pogas atšķiras no pulksteņa uz pulksteni, tāpēc šeit ir [precīzās izvēlnes tavam](%add%). Tu saņem vienu skaitli tikai šai pastaigai vietā citam laukam.
+
+    ## Vai redzi visu vienā ekrānā
+
+    [Walker](%home%) ir bezmaksas datu lauks, kas veidots pastaigām. Viens ekrāns rāda šīs pastaigas soļus, tavu kopējo skaitu šodien un joslu, kas piepildās līdz dienas mērķim, blakus attālumam, tempam, pulsam, kalorijām un laikam.
+
+    1. Instalē [Walker no Connect IQ Store](%store%) un sinhronizē pulksteni.
+    2. [Pievieno to savai Iešanas aktivitātei](%add%) ekrānā ar vienu lauku.
+    3. Sāc pastaigu.
+
+    ## Saglabā soļus Garmin Connect
+
+    Kad Walker atrodas datu ekrānā, katra pastaiga tiek saglabāta ar kopējo soļu skaitu, soļiem katrā aplī un vidējiem soļiem uz kilometru, jūdzi un stundu. Kad pastaiga ir sinhronizēta, atver to Garmin Connect un atrodi statistikā sadaļu Connect IQ.
+
+    Soļi tiek ierakstīti no pirmās pastaigas, ko veic ar Walker ekrānā. Iepriekšējās pastaigas nevar aizpildīt.
+
+    ## Ja skaits šķiet pārāk mazs
+
+    Pulkstenis uz plaukstas skaita soļus pēc rokas kustības. Tas var nepamanīt dažus soļus, kad roka paliek nekustīga: stumjot bērnu ratiņus vai iepirkumu ratiņus vai turoties pie margām.
+
+    Kur vari, stumj ar otru roku vai šajā posmā ieliec pulksteni bikšu kabatā. Tur tas nevar nolasīt pulsu, bet var atkal sākt skaitīt soļus.
+add:
+  title: "Kā pievienot datu lauku Garmin pulkstenim · Walker"
+  description: "Precīzas izvēlnes, lai Connect IQ datu lauku pievienotu aktivitātei Garmin pulkstenī: no fēnix un Forerunner līdz Venu un vívoactive."
+  h1: "Kā pievienot datu lauku Garmin pulkstenim"
+  lede: "Datu lauki no Connect IQ Store paši neparādās. Tu izvēlies, kur tie būs, aktivitātes ietvaros. Šie soļi pievieno Walker aktivitātei Iešana, un tas pats darbojas ar jebkuru citu lauku vai aktivitāti."
+  body: |
+    ## Pirms sākšanas
+
+    1. Instalē datu lauku telefona lietotnē Connect IQ Store. [Walker](%store%) ir bezmaksas.
+    2. Sinhronizē pulksteni ar lietotni Garmin Connect, lai lauks tajā nonāktu.
+    3. Pārbaudi, cik daudz vietas tam vajag. Lauks, kas aizpilda visu ekrānu, kā Walker, ieliekams izkārtojumā ar **vienu lauku**.
+  after: |
+    ## Ja lauka nav sarakstā
+
+    - Sinhronizē pulksteni vēlreiz un pagaidi minūti.
+    - Pārbaudi, vai pulkstenis atbalsta šo lauku un vai tā programmatūra ir atjaunota.
+    - Pārliecinies, ka tas ir datu lauks. Lietotnes un ciparnīcas nāk no tā paša veikala, taču pulkstenī atveras no citām vietām.
+    - Daži pulksteņi ļauj vienā aktivitātē izmantot tikai divus Connect IQ laukus. Izņem vienu, ko neizmanto.
+
+    ## Ko pievienot pirmo
+
+    Ja ej pastaigā pēc soļiem, sāc ar [soļu redzēšanu pastaigas laikā](%steps%).

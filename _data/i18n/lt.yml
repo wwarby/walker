@@ -1,6 +1,6 @@
 # Lithuanian website text. Keys and %placeholders% match en.yml.
-title: "Walker · Nemokamas Garmin duomenų laukas vaikščiojimui Connect IQ"
-description: "Walker – nemokamas atvirojo kodo Garmin duomenų laukas kasdieniams pasivaikščiojimams. Žingsniai, atstumas, tempas, pulsas ir kalorijos viename aiškiame ekrane."
+title: "Walker · Nemokamas Garmin duomenų laukas ėjimui"
+description: "Walker yra nemokamas atvirojo kodo Garmin duomenų laukas ėjimui. Žingsniai, atstumas, tempas, pulsas ir kalorijos viename aiškiame ekrane."
 og_description: "Žingsniai, atstumas, tempas, pulsas ir kalorijos viename aiškiame ekrane. Nemokamas ir atvirojo kodo."
 og_image_alt: "Walker duomenų laukas Garmin laikrodyje virš dviejų žmonių miško takelyje"
 
@@ -26,7 +26,6 @@ badge_alt: "Galima rasti Garmin Connect IQ"
 how_to: "Kaip nustatyti"
 rating: '<strong>%rating%</strong>/5 iš %reviews% atsiliepimų <span aria-hidden="true">·</span> daugiau nei %downloads% tūkst. atsisiuntimų Connect IQ'
 decimal: ","
-bga_alt: "Pristatyta Best Garmin Apps"
 watch_aria: "Walker duomenų laukas rodo laiką, vidutinį tempą, atstumą, dabartinį tempą, pulsą, laikmatį, žingsnius, kalorijas ir bateriją"
 watch_pace: "TEMPAS"
 watch_timer: "CHRONO"

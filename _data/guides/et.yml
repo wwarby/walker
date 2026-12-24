@@ -1,0 +1,58 @@
+label: "Juhendid"
+steps:
+  title: "Sammud kõndimisel Garminiga · Walker"
+  description: "Kõik Garmini kellad ei näita kõndimise ajal samme. Siit näed, kuidas neid kellal reaalajas vaadata ja salvestada koos kõnnikäiguga Garmin Connectis."
+  h1: "Kuidas näha oma samme Garmini kõnnikäigul"
+  lede: "Kell loeb samme terve päeva, kuid tegevus Kõndimine võib jätta välja just numbri, mida soovid: selle kõnnikäigu sammud. Siin on kaks viisi see ekraanile tuua ja kuidas seda hiljem alles hoida."
+  body: |
+    ## Lisa Garmini enda Sammud-väli
+
+    Paljudel Garmini kelladel on sisseehitatud andmeväli **Sammud**, mis loeb praeguse tegevuse samme.
+
+    1. Ava oma tegevuse **Kõndimine** seaded ja vali **Andmeekraanid**.
+    2. Vali ekraan ja seejärel väli, mida soovid asendada.
+    3. Vali loendist **Sammud**.
+
+    Kellade nupud erinevad, seega siin on [sinu kella täpsed menüüd](%add%). Saad ühe numbri, ainult selle kõnnikäigu jaoks, teise välja asemel.
+
+    ## Või vaata kõike ühel ekraanil
+
+    [Walker](%home%) on tasuta andmeväli kõndimiseks. Üks ekraan näitab selle kõnnikäigu samme, sinu tänast koguarvu ja riba, mis täitub igapäevase eesmärgi suunas. Kõrval on vahemaa, tempo, pulss, kalorid ja aeg.
+
+    1. Installi [Walker Connect IQ poest](%store%) ja sünkrooni kell.
+    2. [Lisa see oma kõndimise tegevusele](%add%) ekraanile, millel on üks väli.
+    3. Alusta kõndimist.
+
+    ## Hoia sammud Garmin Connectis
+
+    Kui Walker on andmeekraanil, salvestatakse iga kõnnikäik koos koguarvu sammudega, iga ringi sammudega ning sinu keskmiste sammudega kilomeetri, miili ja tunni kohta. Kui käik on sünkroonitud, ava see Garmin Connectis ja leia statistikast Connect IQ osa.
+
+    Samme salvestatakse alates esimesest kõnnikäigust, mille teed Walkeriga ekraanil. Varasemaid käike ei saa hiljem täita.
+
+    ## Kui arv tundub liiga madal
+
+    Randmel olev kell loeb samme käe liigutuste järgi. See võib mõned vahele jätta, kui käsi seisab paigal: lapsevankri või ostukäru lükkamisel või käsipuust kinnihoidmisel.
+
+    Lükka teise käega, kui saad, või pane sel lõigul kell püksitaskusse. Seal ei saa ta su pulssi lugeda, kuid suudab taas su samme tunda.
+add:
+  title: "Andmevälja lisamine Garmini kellale · Walker"
+  description: "Täpsed menüüd Connect IQ andmevälja lisamiseks Garmini kella tegevusele, fēnix- ja Forerunner-mudelitest kuni Venu- ja vívoactive-mudeliteni."
+  h1: "Kuidas lisada andmeväli oma Garmini kellale"
+  lede: "Connect IQ poe andmeväljad ei ilmu ise. Sina valid, kuhu need tegevuse sees paigutuvad. Need sammud lisavad Walkeri tegevusele Kõndimine ja toimivad samamoodi iga teise välja või tegevuse puhul."
+  body: |
+    ## Enne alustamist
+
+    1. Installi andmeväli telefonis rakendusest Connect IQ Store. [Walker](%store%) on tasuta.
+    2. Sünkrooni kell rakendusega Garmin Connect, et väli kellale jõuaks.
+    3. Vaata, kui palju ruumi see vajab. Kogu ekraani täitev väli, nagu Walker, läheb paigutusele, millel on **üks väli**.
+  after: |
+    ## Kui väli loendis ei ole
+
+    - Sünkrooni kell uuesti ja anna sellele minut aega.
+    - Kontrolli, et väli toetab sinu kella ja kella tarkvara on ajakohane.
+    - Veendu, et see on andmeväli. Rakendused ja kellataustad tulevad samast poest, kuid avanevad kellal teistest kohtadest.
+    - Mõned kellad lubavad ühes tegevuses ainult kaks Connect IQ välja. Eemalda kasutamata väli.
+
+    ## Mida esimesena lisada
+
+    Kui kõnnid sammude pärast, alusta [sammude vaatamisest kõndimise ajal](%steps%).

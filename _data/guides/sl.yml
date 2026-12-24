@@ -1,0 +1,58 @@
+label: "Vodniki"
+steps:
+  title: "Kako videti korake na sprehodu z Garminom · Walker"
+  description: "Ne vsaka ura Garmin med hojo prikazuje korake. Pokažemo, kako jih vidite na uri v živo in shranite s sprehodom v Garmin Connect."
+  h1: "Kako videti korake na sprehodu z Garminom"
+  lede: "Ura šteje korake ves dan, vendar dejavnost Hoja morda ne prikaže številke, ki jo želite: korakov tega sprehoda. Tukaj sta dva načina, kako jo prikazati na zaslonu, in kako jo ohraniti za pozneje."
+  body: |
+    ## Dodajte Garminovo podatkovno polje Koraki
+
+    Mnoge ure Garmin imajo vgrajeno podatkovno polje **Koraki**, ki šteje korake v trenutni dejavnosti.
+
+    1. Odprite nastavitve dejavnosti **Hoja** in izberite **Podatkovni zasloni**.
+    2. Izberite zaslon in nato polje, ki ga želite nadomestiti.
+    3. S seznama izberite **Koraki**.
+
+    Gumbi se pri posameznih urah razlikujejo, zato so tukaj [natančni meniji za vašo](%add%). Dobite eno število, samo za ta sprehod, namesto drugega polja.
+
+    ## Ali pa vidite vse na enem zaslonu
+
+    [Walker](%home%) je brezplačno podatkovno polje, zasnovano za hojo. En zaslon prikazuje korake tega sprehoda, vaš skupni seštevek za danes in vrstico, ki se polni proti vašemu dnevnemu cilju, poleg razdalje, tempa, srčnega utripa, kalorij in časa.
+
+    1. Namestite [Walker iz Connect IQ Store](%store%) in uro sinhronizirajte.
+    2. [Dodajte ga k dejavnosti Hoja](%add%) na zaslon z enim poljem.
+    3. Začnite sprehod.
+
+    ## Shranite korake v Garmin Connect
+
+    Z Walkerjem na podatkovnem zaslonu se vsak sprehod shrani s skupnim številom korakov, koraki na vsakem krogu ter povprečnim številom korakov na kilometer, miljo in uro. Ko se sprehod sinhronizira, ga odprite v Garmin Connect in v njegovih statistikah poiščite razdelek Connect IQ.
+
+    Koraki se beležijo od prvega sprehoda, na katerem imate Walker na zaslonu. Prejšnjih sprehodov ni mogoče dopolniti.
+
+    ## Če se število zdi prenizko
+
+    Ura na zapestju šteje korake po gibanju roke. Nekatere lahko zgreši, ko roka miruje: med potiskanjem vozička ali nakupovalnega voziča ali ob držanju ročaja.
+
+    Kjer je mogoče, potiskajte z drugo roko ali pa uro za ta odsek dajte v žep hlač. Tam ne more meriti srčnega utripa, lahko pa spet zazna korake.
+add:
+  title: "Kako dodati podatkovno polje na Garmin uro · Walker"
+  description: "Natančni meniji za dodajanje podatkovnega polja Connect IQ k dejavnosti na uri Garmin, od fēnix in Forerunner do Venu in vívoactive."
+  h1: "Kako dodati podatkovno polje na Garmin uro"
+  lede: "Podatkovna polja iz Connect IQ Store se ne prikažejo sama. Sami izberete, kam sodijo, znotraj dejavnosti. Ti koraki dodajo Walker k dejavnosti Hoja, delujejo pa enako za vsako drugo polje ali dejavnost."
+  body: |
+    ## Preden začnete
+
+    1. Podatkovno polje namestite iz aplikacije Connect IQ Store v telefonu. [Walker](%store%) je brezplačen.
+    2. Uro sinhronizirajte z aplikacijo Garmin Connect, da polje pride nanjo.
+    3. Preverite, koliko prostora potrebuje. Polje, ki zapolni cel zaslon, kot Walker, sodi na postavitev z **enim poljem**.
+  after: |
+    ## Če polja ni na seznamu
+
+    - Uro znova sinhronizirajte in ji dajte minuto.
+    - Preverite, ali polje podpira vašo uro in ali je programska oprema ure posodobljena.
+    - Prepričajte se, da gre za podatkovno polje. Aplikacije in številčnice prihajajo iz iste trgovine, vendar se na uri odpirajo z drugih mest.
+    - Nekatere ure v eni dejavnosti dovolijo samo dve polji Connect IQ. Odstranite tisto, ki ga ne uporabljate.
+
+    ## Kaj dodati najprej
+
+    Če hodite zaradi korakov, začnite z [spremljanjem korakov med hojo](%steps%).

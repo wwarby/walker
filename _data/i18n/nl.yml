@@ -1,6 +1,6 @@
 # Dutch website text. Keys and %placeholders% match en.yml.
-title: "Walker · Gratis Garmin-gegevensveld om te wandelen voor Connect IQ"
-description: "Walker is een gratis, open-source gegevensveld voor Garmin, gemaakt voor ontspannen wandelen. Stappen, afstand, tempo, hartslag en calorieën op één helder, goed leesbaar scherm."
+title: "Walker · Gratis Garmin-gegevensveld om te wandelen"
+description: "Walker is een gratis, open-source gegevensveld voor Garmin om te wandelen. Stappen, afstand, tempo, hartslag en calorieën op één helder scherm."
 og_description: "Stappen, afstand, tempo, hartslag en calorieën op één helder, goed leesbaar scherm. Gratis en open source."
 og_image_alt: "Het Walker-gegevensveld op een Garmin-horloge, boven twee mensen die over een bospad wandelen"
 
@@ -25,7 +25,6 @@ badge_alt: "Beschikbaar in Garmin Connect IQ"
 how_to: "Zo stel je het in"
 rating: '<strong>%rating%</strong>/5 uit %reviews% beoordelingen <span aria-hidden="true">·</span> meer dan %downloads%K downloads in Connect IQ'
 decimal: ","
-bga_alt: "Uitgelicht op Best Garmin Apps"
 watch_aria: "Het Walker-gegevensveld met tijd, gemiddeld tempo, afstand, huidig tempo, hartslag, timer, stappen, calorieën en batterij"
 watch_pace: "TEMPO"
 watch_timer: "TIMER"

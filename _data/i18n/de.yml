@@ -1,6 +1,6 @@
 # German website text. Keys and %placeholders% match en.yml.
-title: "Walker · Kostenloses Garmin-Datenfeld zum Gehen für Connect IQ"
-description: "Walker ist ein kostenloses Open-Source-Datenfeld für Garmin, gemacht für entspannte Spaziergänge. Schritte, Distanz, Pace, Herzfrequenz und Kalorien auf einem klaren, gut lesbaren Bildschirm."
+title: "Walker · Kostenloses Garmin-Datenfeld zum Gehen"
+description: "Walker ist ein kostenloses Open-Source-Datenfeld für Garmin zum Gehen. Schritte, Distanz, Pace, Herzfrequenz und Kalorien auf einem klaren Bildschirm."
 og_description: "Schritte, Distanz, Pace, Herzfrequenz und Kalorien auf einem klaren, gut lesbaren Bildschirm. Kostenlos und Open Source."
 og_image_alt: "Das Walker-Datenfeld auf einer Garmin-Uhr, vor zwei Menschen auf einem Waldweg"
 
@@ -26,7 +26,6 @@ badge_alt: "Erhältlich bei Garmin Connect IQ"
 how_to: "So richtest du es ein"
 rating: '<strong>%rating%</strong>/5 aus %reviews% Bewertungen <span aria-hidden="true">·</span> über %downloads% Tsd. Downloads bei Connect IQ'
 decimal: ","
-bga_alt: "Vorgestellt bei Best Garmin Apps"
 watch_aria: "Das Walker-Datenfeld mit Uhrzeit, Durchschnittspace, Distanz, aktueller Pace, Herzfrequenz, Timer, Schritten, Kalorien und Akku"
 watch_pace: "TEMPO"
 watch_timer: "TIMER"

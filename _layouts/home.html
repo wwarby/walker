@@ -19,8 +19,10 @@ layout: null
 {%- assign e = site.data.i18n.en -%}
 {%- assign t = site.data.i18n[page.lang] | default: e -%}
 {%- assign lang = site.data.languages | where: "code", page.lang | first -%}
-{%- if page.lang == 'en' -%}{%- assign page_path = '/' -%}{%- else -%}{%- assign page_path = '/' | append: page.lang | append: '/' -%}{%- endif -%}
-{%- assign page_url = site.url | append: page_path -%}
+{%- if page.lang == 'en' -%}{%- assign lang_root = '/' -%}{%- else -%}{%- assign lang_root = '/' | append: page.lang | append: '/' -%}{%- endif -%}
+{%- assign page_slug = '' -%}
+{%- assign home = '' -%}
+{%- assign page_url = site.url | append: lang_root -%}
 {%- capture readme -%}{% include_relative README.md %}{%- endcapture -%}
 {%- assign install_md = readme | split: '<a name="install-watches"></a>' | last | split: '<a name="faq"></a>' | first -%}
 {%- assign faq_md = readme | split: '<a name="faq"></a>' | last | split: '<a name="contact"></a>' | first -%}
@@ -58,78 +60,12 @@ layout: null
 {%- assign badge_alt = t.badge_alt | default: e.badge_alt -%}
 <!doctype html>
 <html lang="{{ lang.hreflang }}"{% if lang.dir %} dir="{{ lang.dir }}"{% endif %}>
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page_title }}</title>
-  <meta name="description" content="{{ page_desc | escape }}">
-  <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="author" content="William Warby">
-  <meta name="theme-color" content="#07100b">
-  {%- include lang-detect.html %}
-  <link rel="canonical" href="{{ page_url }}">
-  {%- for l in site.data.languages %}
-  <link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ site.url }}/{% unless l.code == 'en' %}{{ l.code }}/{% endunless %}">
-  {%- endfor %}
-  <link rel="alternate" hreflang="x-default" href="{{ site.url }}/">
-  <link rel="icon" href="/favicon.ico" sizes="32x32">
-  <link rel="icon" type="image/png" sizes="192x192" href="/assets/site/img/favicon-192.png">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Walker">
-  <meta property="og:locale" content="{{ lang.locale }}">
-  {%- for l in site.data.languages %}{% unless l.code == page.lang %}
-  <meta property="og:locale:alternate" content="{{ l.locale }}">
-  {%- endunless %}{% endfor %}
-  <meta property="og:title" content="{{ page_title | escape }}">
-  <meta property="og:description" content="{{ og_desc | escape }}">
-  <meta property="og:url" content="{{ page_url }}">
-  <meta property="og:image" content="{{ site.url }}/assets/site/img/og.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="600">
-  <meta property="og:image:alt" content="{{ og_alt | escape }}">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{{ page_title | escape }}">
-  <meta name="twitter:description" content="{{ og_desc | escape }}">
-  <meta name="twitter:image" content="{{ site.url }}/assets/site/img/og.jpg">
-  <meta name="twitter:image:alt" content="{{ og_alt | escape }}">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&display=swap&text=0123456789:%25/.kmiaphPACETIMRSD" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&display=swap&text=0123456789:%25/.kmiaphPACETIMRSD">
-  </noscript>
+{%- include head.html %}
   {%- include structured-data.html %}
-  <link rel="stylesheet" href="/assets/site/walker.css">
 </head>
 <body>
   <a class="skip" href="#features">{{ t.skip | default: e.skip }}</a>
-
-  <header class="nav" data-nav>
-    <div class="wrap nav-inner">
-      <a class="brand" href="#top" aria-label="{{ t.home_label | default: e.home_label }}">
-        <span class="brand-mark" aria-hidden="true"><img src="/assets/site/img/icon.png" alt="" width="28" height="28"></span>
-        <span>Walker</span>
-      </a>
-      <nav class="nav-links" id="nav-links" aria-label="{{ t.nav_label | default: e.nav_label }}">
-        <a href="#features">{{ t.nav_features | default: e.nav_features }}</a>
-        <a class="nav-pro" href="#pro">Pro</a>
-        <a href="#screenshots">{{ t.nav_screens | default: e.nav_screens }}</a>
-        <a href="#installation">{{ t.nav_setup | default: e.nav_setup }}</a>
-        <a href="#faq">{{ t.nav_faq | default: e.nav_faq }}</a>
-        <a href="#devices">{{ t.nav_devices | default: e.nav_devices }}</a>
-        <a href="#changelog">{{ t.nav_changelog | default: e.nav_changelog }}</a>
-      </nav>
-      {% include lang-menu.html class="lang--nav" %}
-      <a class="btn btn--sm btn--accent" href="{{ store_url }}" data-placement="nav" target="_blank" rel="noopener">{{ t.get_free | default: e.get_free }}</a>
-      <button type="button" class="nav-menu" aria-expanded="false" aria-controls="nav-links" data-nav-menu><span class="visually-hidden">{{ t.menu | default: e.menu }}</span><span class="nav-menu-bars" aria-hidden="true"></span></button>
-    </div>
-  </header>
-
-  <main id="top">
+{% include site-header.html %}  <main id="top">
     <!-- ───────────── HERO ───────────── -->
     <section class="hero">
       <div class="topo" aria-hidden="true"></div>
@@ -153,7 +89,6 @@ layout: null
             {%- assign rating_n = rating_n | replace: '.', decimal -%}
             {%- assign downloads_k = site.data.store.downloads | divided_by: 1000 %}
             <a class="rating" href="{{ store_url }}" data-placement="hero-rating" target="_blank" rel="noopener"><span class="rating-stars" aria-hidden="true">★</span> {{ rating | replace: '%rating%', rating_n | replace: '%reviews%', site.data.store.reviews | replace: '%downloads%', downloads_k }}</a>
-            <a class="bga" href="https://bestgarminapps.com/apps/walker/" target="_blank" rel="noopener"><img src="https://bestgarminapps.com/badge/apps-walker.svg" width="192" height="48" alt="{{ t.bga_alt | default: e.bga_alt }}" loading="lazy"></a>
           </div>
         </div>
         <div class="hero-visual">
@@ -229,7 +164,7 @@ layout: null
 
     <!-- ───────────── PHOTO BAND ───────────── -->
     <section class="band">
-      <picture><img class="band-img" src="/assets/site/img/walk.webp" srcset="/assets/site/img/walk-480.webp 480w, /assets/site/img/walk.webp 840w" sizes="(max-width: 860px) 100vw, 53vw" alt="{{ t.band_alt | default: e.band_alt }}" loading="lazy" width="840" height="720"></picture>
+      <picture><source type="image/avif" srcset="/assets/site/img/walk-480.avif 480w, /assets/site/img/walk-640.avif 640w, /assets/site/img/walk-840.avif 840w" sizes="(max-width: 860px) 100vw, 53vw"><img class="band-img" src="/assets/site/img/walk.webp" srcset="/assets/site/img/walk-480.webp 480w, /assets/site/img/walk.webp 840w" sizes="(max-width: 860px) 100vw, 53vw" alt="{{ t.band_alt | default: e.band_alt }}" loading="lazy" width="840" height="720"></picture>
       <div class="band-copy">
         <p class="eyebrow">{{ t.band_eyebrow | default: e.band_eyebrow }}</p>
         <h2>{{ t.band_title | default: e.band_title }}</h2>
@@ -285,21 +220,10 @@ layout: null
           </li>
         </ol>
 
-        <div class="guide" data-guide data-pick-label="{{ t.guide_pick | default: e.guide_pick }}" data-pick-prompt="{{ t.guide_prompt | default: e.guide_prompt }}" data-pick-result="{{ t.guide_result | default: e.guide_result }}">
-          <div class="guide-head">
-            <a id="install-classic-5button" aria-hidden="true"></a><a id="install-venu2-3-va5" aria-hidden="true"></a>
-            <h3>{{ t.guide_h | default: e.guide_h }}</h3>
-            <p>{{ t.guide_p | default: e.guide_p }}</p>
-          </div>
-          <script type="application/json" data-guide-watches>{{ site.data.install_watches | jsonify }}</script>
-          <div class="guide-body" data-guide-source>
-            {%- if t.install_md %}
-            {{ t.install_md | markdownify }}
-            {%- else %}
-            {{ install_md | markdownify }}
-            {%- endif %}
-          </div>
-        </div>
+        {%- if page.lang == 'en' or t.install_md == nil -%}{%- assign steps_md = install_md -%}{%- else -%}{%- assign steps_md = t.install_md -%}{%- endif %}
+{% include watch-picker.html %}
+        {%- assign g = site.data.guides[page.lang] | default: site.data.guides.en %}
+        <p class="guide-more"><a href="{{ lang_root }}garmin-walk-steps/">{{ g.steps.h1 }} <span class="arrow" aria-hidden="true">→</span></a></p>
       </div>
     </section>
 
@@ -520,27 +444,7 @@ layout: null
     </section>
   </main>
 
-  <footer class="footer" id="credits">
-    <div class="wrap footer-grid">
-      <div>
-        <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><img src="/assets/site/img/icon.png" alt="" width="28" height="28"></span><span>Walker</span></a>
-        <p class="byline">{{ t.byline | default: e.byline }}</p>
-        <p>{{ t.license | default: e.license }}</p>
-        {% include lang-menu.html class="lang--footer" %}
-      </div>
-      <div class="credits">
-        <p>{{ t.credits_code | default: e.credits_code }}</p>
-        <p>{{ t.credits_icons | default: e.credits_icons }}</p>
-        <p class="privacy" id="privacy" data-privacy>{{ t.privacy_p | default: e.privacy_p }}
-          <a href="#privacy" data-analytics-opt-out data-privacy-out>{{ t.privacy_opt_out | default: e.privacy_opt_out }}</a>
-          <span data-privacy-in hidden>{{ t.privacy_opted_out | default: e.privacy_opted_out }} <a href="#privacy" data-analytics-opt-in>{{ t.privacy_opt_in | default: e.privacy_opt_in }}</a></span>
-        </p>
-      </div>
-    </div>
-  </footer>
-
-  <script src="https://i.wwarby.com/s.js" data-site="walker-site" defer></script>
-  <script src="/assets/site/walker.js" defer></script>
+{% include site-footer.html %}
   <script src="/assets/site/contact.js" defer></script>
 </body>
 </html>

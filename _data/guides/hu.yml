@@ -1,0 +1,58 @@
+label: "Útmutatók"
+steps:
+  title: "Hogyan lásd a lépéseidet a Garminnal sétálva · Walker"
+  description: "Nem minden Garmin mutatja a lépéseket séta közben. Megmutatjuk, hogyan láthatod őket élőben az órádon, és hogyan mentheted el a Garmin Connectben."
+  h1: "Hogyan lásd a lépéseidet a Garminnal sétálva"
+  lede: "Az órád egész nap számolja a lépéseket, de a Gyaloglás tevékenység nem biztos, hogy azt a számot mutatja, amelyre szükséged van: ennek a sétának a lépéseit. Két módot mutatunk, hogyan jeleníthetők meg a képernyőn, és hogyan őrizhetők meg utólag."
+  body: |
+    ## Add hozzá a Garmin saját Lépések mezőjét
+
+    Sok Garmin órának van beépített **Lépések** adatmezője, amely a jelenlegi tevékenység lépéseit számolja.
+
+    1. Nyisd meg a **Gyaloglás** tevékenység beállításait, és válaszd az **Adatképernyők** lehetőséget.
+    2. Válassz egy képernyőt, majd a mezőt, amelyet le szeretnél cserélni.
+    3. A listából válaszd a **Lépések** lehetőséget.
+
+    A gombok óránként eltérnek, ezért itt vannak [a te órádhoz tartozó pontos menük](%add%). Csak erre a sétára kapsz egy számot, egy másik mező helyett.
+
+    ## Vagy lásd mindent egy képernyőn
+
+    A [Walker](%home%) a sétára készült ingyenes adatmező. Egyetlen képernyő mutatja ennek a sétának a lépéseit, a mai összesítésedet és egy sávot, amely a napi célod felé töltődik, a távolság, a tempó, a pulzus, a kalória és az idő mellett.
+
+    1. Telepítsd a [Walkert a Connect IQ Store-ból](%store%), és szinkronizáld az órát.
+    2. [Add hozzá a Gyaloglás tevékenységhez](%add%), egy egymezős képernyőre.
+    3. Indítsd el a sétát.
+
+    ## A lépések megtartása a Garmin Connectben
+
+    Ha a Walker adatképernyőn van, minden séta elmentődik a teljes lépésszámmal, a körönkénti lépésekkel, valamint a kilométerenkénti, mérföldenkénti és óránkénti átlagos lépésszámmal. Miután a séta szinkronizálódott, nyisd meg a Garmin Connectben, és keresd a statisztikái között a Connect IQ részt.
+
+    A lépések attól a sétától kezdve rögzülnek, amikor először van rajta a Walker a képernyőn. A korábbi sétákat nem lehet utólag kitölteni.
+
+    ## Ha a szám túl alacsonynak tűnik
+
+    A csuklón viselt óra a kar lengéséből számolja a lépéseket. Kihagyhat néhányat, ha a kar mozdulatlan: amikor babakocsit vagy bevásárlókocsit tolsz, vagy egy kapaszkodót fogsz.
+
+    Ahol lehet, tolj a másik kezeddel, vagy arra a szakaszra tedd az órát a nadrágzsebedbe. Ott nem tudja mérni a pulzusodat, de újra érzékeli a lépéseidet.
+add:
+  title: "Hogyan adj adatmezőt a Garmin órádhoz · Walker"
+  description: "A pontos menük egy Connect IQ adatmező hozzáadásához a Garmin órád tevékenységéhez, a fēnixtől és a Forerunnertől a Venuig és a vívoactive-ig."
+  h1: "Hogyan adj adatmezőt a Garmin órádhoz"
+  lede: "A Connect IQ Store adatmezői nem jelennek meg maguktól. Te választod ki, hová kerüljenek egy tevékenységen belül. Ezek a lépések hozzáadják a Walkert a Gyaloglás tevékenységhez, és ugyanígy működnek bármely más mezőnél vagy tevékenységnél."
+  body: |
+    ## Mielőtt elkezdenéd
+
+    1. Telepítsd az adatmezőt a Connect IQ Store alkalmazásból a telefonodon. A [Walker](%store%) ingyenes.
+    2. Szinkronizáld az órát a Garmin Connect alkalmazással, hogy a mező megérkezzen rá.
+    3. Nézd meg, mennyi helyre van szüksége. Az egész képernyőt kitöltő mező, mint a Walker, egy **egy mezős** elrendezésre való.
+  after: |
+    ## Ha a mező nincs a listában
+
+    - Szinkronizáld újra az órát, és adj neki egy percet.
+    - Ellenőrizd, hogy a mező támogatja-e az órádat, és hogy naprakész-e az óra szoftvere.
+    - Győződj meg róla, hogy adatmezőről van szó. Az alkalmazások és az óralapok ugyanabból az áruházból származnak, de az órán más helyről nyílnak meg.
+    - Egyes órák egy tevékenységben csak két Connect IQ mezőt engedélyeznek. Vedd ki azt, amelyet nem használsz.
+
+    ## Mit adj hozzá először
+
+    Ha a lépésekért sétálsz, kezdd a [lépések követésével séta közben](%steps%).

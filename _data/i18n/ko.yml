@@ -26,7 +26,6 @@ badge_alt: "Garmin Connect IQ에서 받기"
 how_to: "설정 방법"
 rating: '리뷰 %reviews%개 평균 <strong>%rating%</strong>/5 <span aria-hidden="true">·</span> Connect IQ 다운로드 %downloads%K 이상'
 decimal: "."
-bga_alt: "Best Garmin Apps 소개"
 watch_aria: "시간, 평균 페이스, 거리, 현재 페이스, 심박수, 타이머, 걸음 수, 칼로리, 배터리를 보여 주는 Walker 데이터 필드"
 watch_pace: "페이스"
 watch_timer: "타이머"

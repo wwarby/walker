@@ -1,6 +1,6 @@
 # Danish website text. Keys and %placeholders% match en.yml.
-title: "Walker · Gratis Garmin-datafelt til gåture i Connect IQ"
-description: "Walker er et gratis datafelt med åben kildekode til Garmin, lavet til hverdagens gåture. Skridt, distance, tempo, puls og kalorier på én klar og letlæselig skærm."
+title: "Walker · Gratis Garmin-datafelt til gåture"
+description: "Walker er et gratis datafelt med åben kildekode til Garmin, lavet til gåture. Skridt, distance, tempo, puls og kalorier på én klar skærm."
 og_description: "Skridt, distance, tempo, puls og kalorier på én klar og letlæselig skærm. Gratis og med åben kildekode."
 og_image_alt: "Datafeltet Walker på et Garmin-ur, over to personer der går ad en skovsti"
 
@@ -25,7 +25,6 @@ badge_alt: "Fås i Garmin Connect IQ"
 how_to: "Sådan sætter du det op"
 rating: '<strong>%rating%</strong>/5 fra %reviews% anmeldelser <span aria-hidden="true">·</span> over %downloads% 000 downloads i Connect IQ'
 decimal: ","
-bga_alt: "Fremhævet på Best Garmin Apps"
 watch_aria: "Datafeltet Walker viser tid, gennemsnitstempo, distance, aktuelt tempo, puls, timer, skridt, kalorier og batteri"
 watch_pace: "TEMPO"
 watch_timer: "TIMER"

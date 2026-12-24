@@ -1,0 +1,58 @@
+label: "Guides"
+steps:
+  title: "Comment voir vos pas pendant une marche Garmin · Walker"
+  description: "Toutes les montres Garmin n'affichent pas vos pas pendant une marche. Voici comment les voir en direct et les garder dans Garmin Connect."
+  h1: "Comment voir vos pas pendant une marche Garmin"
+  lede: "Votre montre compte vos pas toute la journée, mais l'activité Marche peut ne pas afficher le chiffre voulu : les pas de cette marche. Voici deux façons de l'afficher à l'écran, et comment le garder ensuite."
+  body: |
+    ## Ajouter le champ Pas de Garmin
+
+    Beaucoup de montres Garmin ont un champ de données **Pas** intégré qui compte les pas de l'activité en cours.
+
+    1. Ouvrez les paramètres de votre activité **Marche** et sélectionnez **Écrans de données**.
+    2. Choisissez un écran, puis le champ à remplacer.
+    3. Sélectionnez **Pas** dans la liste.
+
+    Les boutons varient d'une montre à l'autre, alors voici [les menus exacts pour la vôtre](%add%). Vous obtenez un seul chiffre, pour cette marche seulement, à la place d'un autre champ.
+
+    ## Ou tout voir sur un seul écran
+
+    [Walker](%home%) est un champ de données gratuit conçu pour la marche. Un écran affiche les pas de cette marche, votre total du jour et une barre qui se remplit vers votre objectif quotidien, à côté de la distance, de l'allure, de la fréquence cardiaque, des calories et du temps.
+
+    1. Installez [Walker depuis le Connect IQ Store](%store%) et synchronisez votre montre.
+    2. [Ajoutez-le à votre activité Marche](%add%), sur un écran à un seul champ.
+    3. Démarrez votre marche.
+
+    ## Garder les pas dans Garmin Connect
+
+    Avec Walker sur un écran de données, chaque marche est enregistrée avec son total de pas, les pas de chaque tour, et votre moyenne de pas par kilomètre, mile et heure. Une fois la marche synchronisée, ouvrez-la dans Garmin Connect et cherchez la section Connect IQ dans ses statistiques.
+
+    Les pas sont enregistrés à partir de la première marche faite avec Walker sur l'écran. Les marches précédentes ne peuvent pas être rattrapées.
+
+    ## Si le compte semble trop bas
+
+    Une montre au poignet compte les pas grâce au mouvement du bras. Elle peut en manquer quand ce bras reste immobile : en poussant une poussette ou un caddie, ou en tenant une main courante.
+
+    Poussez avec l'autre main si vous le pouvez, ou mettez la montre dans votre poche de pantalon pour ce trajet. Elle ne peut pas lire votre fréquence cardiaque là-bas, mais elle peut à nouveau sentir vos pas.
+add:
+  title: "Ajouter un champ à une montre Garmin · Walker"
+  description: "Les menus exacts pour ajouter un champ de données Connect IQ à une activité sur votre montre Garmin, des fēnix et Forerunner aux Venu et vívoactive."
+  h1: "Comment ajouter un champ de données à votre montre Garmin"
+  lede: "Les champs de données du Connect IQ Store n'apparaissent pas d'eux-mêmes. Vous choisissez où ils s'affichent, dans une activité. Ces étapes ajoutent Walker à l'activité Marche, et la méthode est la même pour tout autre champ ou activité."
+  body: |
+    ## Avant de commencer
+
+    1. Installez le champ de données depuis l'appli Connect IQ Store sur votre téléphone. [Walker](%store%) est gratuit.
+    2. Synchronisez votre montre avec l'appli Garmin Connect pour que le champ y arrive.
+    3. Vérifiez la place qu'il lui faut. Un champ qui occupe tout l'écran, comme Walker, va sur une disposition à **un champ**.
+  after: |
+    ## Si le champ n'est pas dans la liste
+
+    - Synchronisez de nouveau votre montre et attendez une minute.
+    - Vérifiez que le champ prend en charge votre montre et que son logiciel est à jour.
+    - Assurez-vous qu'il s'agit d'un champ de données. Les applis et les cadrans viennent du même magasin, mais ils s'ouvrent depuis d'autres endroits de la montre.
+    - Certaines montres n'acceptent que deux champs Connect IQ dans une même activité. Retirez-en un que vous n'utilisez pas.
+
+    ## Quoi ajouter en premier
+
+    Si vous marchez pour les pas, commencez par [voir vos pas pendant une marche](%steps%).

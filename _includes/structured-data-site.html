@@ -1,0 +1,17 @@
+{%- comment -%} The JSON-LD nodes every page shares: the site and its author. Needs site_url and e. {%- endcomment %}
+      {
+        "@type": "WebSite",
+        "@id": "{{ site_url }}#website",
+        "url": "{{ site_url }}",
+        "name": "Walker",
+        "description": {{ e.description | jsonify }},
+        "inLanguage": {{ site.data.languages | map: 'hreflang' | jsonify }},
+        "publisher": { "@id": "{{ site_url }}#author" }
+      },
+      {
+        "@type": "Person",
+        "@id": "{{ site_url }}#author",
+        "name": "William Warby",
+        "url": "https://wwarby.com",
+        "sameAs": ["https://github.com/wwarby"]
+      },

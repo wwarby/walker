@@ -1,5 +1,5 @@
 # Turkish website text. Keys and %placeholders% match en.yml.
-title: "Walker · Connect IQ için ücretsiz Garmin yürüyüş veri alanı"
+title: "Walker · Ücretsiz Garmin yürüyüş veri alanı"
 description: "Walker, günlük yürüyüşler için tasarlanmış ücretsiz ve açık kaynaklı bir Garmin veri alanıdır. Adım, mesafe, tempo, nabız ve kalori tek bir net ekranda."
 og_description: "Adım, mesafe, tempo, nabız ve kalori tek bir net ekranda. Ücretsiz ve açık kaynak."
 og_image_alt: "Bir Garmin saatte Walker veri alanı, orman patikasında yürüyen iki kişinin üzerinde"
@@ -25,7 +25,6 @@ badge_alt: "Garmin Connect IQ’da mevcut"
 how_to: "Nasıl kurulur"
 rating: '%reviews% yorumdan <strong>%rating%</strong>/5 <span aria-hidden="true">·</span> Connect IQ’da %downloads% binden fazla indirme'
 decimal: ","
-bga_alt: "Best Garmin Apps’te yer aldı"
 watch_aria: "Walker veri alanı saati, ortalama tempoyu, mesafeyi, anlık tempoyu, nabzı, süreyi, adımları, kaloriyi ve pili gösteriyor"
 watch_pace: "HIZ"
 watch_timer: "KRONO"
