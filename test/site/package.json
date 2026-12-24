@@ -1,0 +1,18 @@
+{
+  "name": "walker-site-tests",
+  "private": true,
+  "type": "module",
+  "description": "Test tools for walker.wwarby.com only. The site itself has no npm build.",
+  "scripts": {
+    "unit": "node --test \"unit/*.test.mjs\" \"../../contact-worker/*.test.mjs\"",
+    "browser": "playwright test --config browser/playwright.config.mjs",
+    "live": "LIVE=1 playwright test --config browser/playwright.config.mjs --grep @live"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.1",
+    "html-validate": "11.30.0",
+    "jsdom": "31.3.0",
+    "yaml": "2.9.1"
+  }
+}

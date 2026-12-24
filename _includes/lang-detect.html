@@ -46,7 +46,7 @@
       }
     }
     if (target && target !== here) {
-      location.replace((target === 'en' ? '' : '/' + target) + '/' + location.hash);
+      location.replace((target === 'en' ? '' : '/' + target) + '/' + location.search + location.hash);
     }
   } catch (e) { /* stay on this page */ }
 })();

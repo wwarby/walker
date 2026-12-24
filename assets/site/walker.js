@@ -14,6 +14,12 @@
       window.location.href = menu.value + location.hash;
     });
   });
+  // The back button can bring this page back with the menu still on the language they left for.
+  window.addEventListener("pageshow", function () {
+    $$("[data-lang-menu]").forEach(function (menu) {
+      $$("option", menu).forEach(function (opt) { if (opt.defaultSelected) { menu.value = opt.value; } });
+    });
+  });
 
   /* ───────── Nav background on scroll ───────── */
   var nav = $("[data-nav]");
@@ -375,6 +381,13 @@
     var fold = function (s) {
       return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
     };
+    // How people write watches: "fenix7", "venu3s", "fr965", "Garmin fenix 8".
+    var wordsOf = function (s) {
+      return fold(s).replace(/\bfr(?=\s?\d)/g, "forerunner ").replace(/([a-z]{3,})(?=\d)/g, "$1 ").split(" ")
+        .filter(function (w) { return w && w !== "garmin"; });
+    };
+    // A word finds what it starts, but "4" on its own is a model, never the size in "47mm".
+    var starts = function (token, word) { return token.indexOf(word) === 0 && !(word.length === 1 && /^\d+mm$/.test(token)); };
     var families = $$("[data-family]").map(function (f) {
       var name = fold(f.getAttribute("data-family"));
       return {
@@ -396,9 +409,8 @@
     more.addEventListener("click", function () { expanded = true; deviceList.classList.remove("is-collapsed"); });
 
     search.addEventListener("input", function () {
-      var q = fold(search.value);
-      deviceList.classList.toggle("is-collapsed", !expanded && !q);
-      var words = q ? q.split(" ") : [];
+      var typed = !!search.value.trim(), words = wordsOf(search.value);
+      deviceList.classList.toggle("is-collapsed", !expanded && !typed);
       var any = false;
       families.forEach(function (fam) {
         var famHit = 0;
@@ -406,7 +418,7 @@
           // Every search word must start one of the words in "family model".
           var tokens = (fam.name + " " + it.text).split(" ");
           var hit = words.length > 0 && words.every(function (w) {
-            return tokens.some(function (t) { return t.indexOf(w) === 0; });
+            return tokens.some(function (t) { return starts(t, w); });
           });
           it.el.classList.toggle("is-match", hit);
           it.el.hidden = words.length > 0 && !hit;

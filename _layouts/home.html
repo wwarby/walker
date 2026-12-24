@@ -61,6 +61,10 @@ layout: null
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- comment -%} Keeps errors from before s.js loads for it to report. Must stay the first script on the page. {%- endcomment %}
+  <script>window.usageErrors=[];addEventListener('error',function(e){usageErrors.push(e)},true);addEventListener('unhandledrejection',function(e){usageErrors.push(e)})</script>
+  {%- comment -%} Without scripts, nothing is offered that needs one. The Store page's Contact Developer is still there. {%- endcomment %}
+  <noscript><style>.contact-body, .toggles, .search, .langs-pause, .lang, .nav-menu, [data-privacy-out] { display: none !important; }</style></noscript>
   <title>{{ page_title }}</title>
   <meta name="description" content="{{ page_desc | escape }}">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -539,7 +543,7 @@ layout: null
     </div>
   </footer>
 
-  <script src="https://i.wwarby.com/s.js" data-site="walker-site" defer></script>
+  <script src="https://i.wwarby.com/s.js" data-site="walker-site" data-errors data-version="{{ site.time | date: '%Y%m%d' }}" defer></script>
   <script src="/assets/site/walker.js" defer></script>
   <script src="/assets/site/contact.js" defer></script>
 </body>

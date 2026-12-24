@@ -7,6 +7,7 @@ permalink: /404.html
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>window.usageErrors=[];addEventListener('error',function(e){usageErrors.push(e)},true);addEventListener('unhandledrejection',function(e){usageErrors.push(e)})</script>
   <title>Page not found · Walker</title>
   <meta name="robots" content="noindex">
   <meta name="analytics-page" content="not_found">
@@ -31,6 +32,6 @@ permalink: /404.html
     <p>This page doesn't exist. Head back to the Walker home page.</p>
     <a href="/">Back to Walker</a>
   </main>
-  <script src="https://i.wwarby.com/s.js" data-site="walker-site" defer></script>
+  <script src="https://i.wwarby.com/s.js" data-site="walker-site" data-errors data-version="{{ site.time | date: '%Y%m%d' }}" defer></script>
 </body>
 </html>

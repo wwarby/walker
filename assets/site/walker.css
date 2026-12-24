@@ -312,7 +312,8 @@ strong { font-weight: 650; }
 .stat { padding: 30px 20px; display: flex; flex-direction: column; gap: 4px; border-left: 1.5px solid rgba(7,16,11,.16); }
 .stat:first-child { border-left: 0; padding-left: 0; }
 .stat-n { font: 800 clamp(2.2rem, 4.4vw, 3.6rem)/1 var(--display); letter-spacing: -0.04em; }
-.stat-l { font-weight: 600; font-size: .95rem; opacity: .75; }
+.stat-l { font-weight: 600; font-size: .95rem; opacity: .75; -webkit-hyphens: auto; hyphens: auto; overflow-wrap: break-word; }
+@media (max-width: 340px) { .stat-n { font-size: 1.6rem; } .toggles .toggle-k { font-size: .6rem; white-space: normal; } }
 
 /* ───────── Sections ───────── */
 .section { position: relative; padding: clamp(80px, 11vw, 140px) 0; overflow: clip; }
