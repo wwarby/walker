@@ -542,6 +542,58 @@ function testFitContributorFailureResilience(logger as Test.Logger) as Boolean {
 	return true;
 }
 
+// A field too many ends the app with an error try/catch can't stop. Leaving "fp" behind is what that looks like
+// to the next start.
+(:test)
+function testFitFieldsCutBackAfterAStartThatDied(logger as Test.Logger) as Boolean {
+	TestHelpers.resetProps();
+	App.Storage.deleteValue("fp");
+	App.Storage.deleteValue("fl");
+
+	// A normal start asks for every field and leaves no mark
+	var view = new TestableWalkerView();
+	Test.assertEqual(view.createdFields.size(), 6);
+	Test.assert(App.Storage.getValue("fp") == null);
+	Test.assert(App.Storage.getValue("fl") == null);
+
+	// The start after one that died asks for the activity and lap steps only, and so do the ones after it
+	App.Storage.setValue("fp", true);
+	for (var i = 0; i < 2; i++) {
+		view = new TestableWalkerView();
+		Test.assertEqual(view.createdFields.size(), 2);
+		Test.assert(view.stepsActivityField != null);
+		Test.assert(view.stepsLapField != null);
+		Test.assert(view.stepsPerHourField == null);
+		Test.assert(App.Storage.getValue("fp") == null);
+	}
+
+	// Dying again, there is no room at all: Walker still runs, without FIT fields
+	App.Storage.setValue("fp", true);
+	for (var i = 0; i < 2; i++) {
+		view = new TestableWalkerView();
+		Test.assertEqual(view.createdFields.size(), 0);
+		Test.assert(App.Storage.getValue("fp") == null);
+	}
+	view.onTimerStart();
+	var info = new MockActivityInfo();
+	info.elapsedDistance = 200.0f;
+	info.timerTime = 30000;
+	TestHelpers.callCompute(view, info);
+	view.onTimerLap();
+
+	// Changing a setting tries every field again
+	var app = new WalkerApp();
+	app.mainView = view;
+	app.onSettingsChanged();
+	view = new TestableWalkerView();
+	Test.assertEqual(view.createdFields.size(), 6);
+
+	App.Storage.deleteValue("fp");
+	App.Storage.deleteValue("fl");
+	TestHelpers.resetProps();
+	return true;
+}
+
 (:test)
 function testWalkerAppLifecycle(logger as Test.Logger) as Boolean {
 	TestHelpers.resetProps();
