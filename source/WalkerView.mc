@@ -64,6 +64,9 @@ class WalkerView extends Ui.DataField {
 	var dayCalories;
 	var stepGoalProgress;
 	
+	// How many FIT fields to ask for, fewer after a start that died asking (see beginFitFields)
+	enum { FIT_ALL, FIT_STEPS_ONLY, FIT_NONE }
+
 	// FIT contributor fields
 	var stepsActivityField;
 	var stepsLapField;
@@ -99,58 +102,92 @@ class WalkerView extends Ui.DataField {
 		
 		var stepsUnits = Ui.loadResource(Rez.Strings.stepsUnits);
 		
-		// Create FIT contributor fields
-		try {
-			stepsActivityField = createField("steps", 0, Fit.DATA_TYPE_UINT32, { :mesgType => Fit.MESG_TYPE_SESSION, :units => stepsUnits });
-		} catch (e) {
-			stepsActivityField = null;
-		}
-		try {
-			stepsLapField = createField("steps", 1, Fit.DATA_TYPE_UINT32, { :mesgType => Fit.MESG_TYPE_LAP, :units => stepsUnits });
-		} catch (e) {
-			stepsLapField = null;
-		}
-
-		// Set initial steps FIT contributions to zero
-		if (stepsActivityField != null) { stepsActivityField.setData(0); }
-		if (stepsLapField != null) { stepsLapField.setData(0); }
-
-		// Create the rest of the FIT fields
 		var deviceSettings = System.getDeviceSettings();
 		var unitsMode = getPropertySafe("u");
 		var useMetricDistance = unitsMode == 1 ? true : (unitsMode == 2 ? false : deviceSettings.distanceUnits == System.UNIT_METRIC);
 		fitKmOrMileInMetersDistance = useMetricDistance ? 1000.0f : 1609.34f;
-		try {
-			stepsPerKmOrMileField = createField(
-				useMetricDistance ? "stepsPerKm" : "stepsPerMile",
-				useMetricDistance ? 2 : 3,	Fit.DATA_TYPE_FLOAT, { :mesgType => Fit.MESG_TYPE_RECORD, :units => stepsUnits });
-		} catch (e) {
-			stepsPerKmOrMileField = null;
-		}
-		try {
-			stepsPerHourField = createField("stepsPerHour", 4, Fit.DATA_TYPE_FLOAT, { :mesgType => Fit.MESG_TYPE_RECORD, :units => stepsUnits });
-		} catch (e) {
-			stepsPerHourField = null;
-		}
-		try {
-			averageStepsPerKmOrMileField = createField(
-				useMetricDistance ? "avgStepsPerKm" : "avgStepsPerMile",
-				useMetricDistance ? 5 : 6, Fit.DATA_TYPE_FLOAT, { :mesgType => Fit.MESG_TYPE_SESSION, :units => stepsUnits });
-		} catch (e) {
-			averageStepsPerKmOrMileField = null;
-		}
-		try {
-			averageStepsPerHourField = createField("avgStepsPerHour", 7, Fit.DATA_TYPE_FLOAT, { :mesgType => Fit.MESG_TYPE_SESSION, :units => stepsUnits });
-		} catch (e) {
-			averageStepsPerHourField = null;
-		}
 
+		// Create FIT contributor fields, the most valuable first
+		var fitLevel = beginFitFields();
+		if (fitLevel < FIT_NONE) {
+			stepsActivityField = createFieldSafe("steps", 0, Fit.DATA_TYPE_UINT32, Fit.MESG_TYPE_SESSION, stepsUnits);
+			stepsLapField = createFieldSafe("steps", 1, Fit.DATA_TYPE_UINT32, Fit.MESG_TYPE_LAP, stepsUnits);
+		}
+		if (fitLevel < FIT_STEPS_ONLY) {
+			stepsPerKmOrMileField = createFieldSafe(
+				useMetricDistance ? "stepsPerKm" : "stepsPerMile",
+				useMetricDistance ? 2 : 3, Fit.DATA_TYPE_FLOAT, Fit.MESG_TYPE_RECORD, stepsUnits);
+			stepsPerHourField = createFieldSafe("stepsPerHour", 4, Fit.DATA_TYPE_FLOAT, Fit.MESG_TYPE_RECORD, stepsUnits);
+			averageStepsPerKmOrMileField = createFieldSafe(
+				useMetricDistance ? "avgStepsPerKm" : "avgStepsPerMile",
+				useMetricDistance ? 5 : 6, Fit.DATA_TYPE_FLOAT, Fit.MESG_TYPE_SESSION, stepsUnits);
+			averageStepsPerHourField = createFieldSafe("avgStepsPerHour", 7, Fit.DATA_TYPE_FLOAT, Fit.MESG_TYPE_SESSION, stepsUnits);
+		}
+		setStorage("fp", null);
+
+		// Set initial FIT contributions to zero
+		if (stepsActivityField != null) { stepsActivityField.setData(0); }
+		if (stepsLapField != null) { stepsLapField.setData(0); }
 		if (stepsPerKmOrMileField != null) { stepsPerKmOrMileField.setData(0); }
 		if (stepsPerHourField != null) { stepsPerHourField.setData(0); }
 		if (averageStepsPerKmOrMileField != null) { averageStepsPerKmOrMileField.setData(0); }
 		if (averageStepsPerHourField != null) { averageStepsPerHourField.setData(0); }
 	}
 	
+	// A watch has a fixed number of FIT developer fields (about 16), shared by every data field in the activity.
+	// Asking for one more ends the app with a System Error that try/catch can't stop. So "fp" is stored while the
+	// fields are being made: finding it at the next start means the last start died there, and Walker asks for fewer.
+	// Returns the level to use: FIT_ALL, FIT_STEPS_ONLY or FIT_NONE.
+	function beginFitFields() {
+		var level = getStorage("fl");
+		if (level == null) { level = FIT_ALL; }
+		if (getStorage("fp") != null && level < FIT_NONE) {
+			level++;
+			setStorage("fl", level);
+		}
+		if (level < FIT_NONE) { setStorage("fp", true); }
+		return level;
+	}
+
+	// Ask for every field again at the next start (from a hook in WalkerApp.mc, when the user changes a setting)
+	function resetFitLevel() {
+		setStorage("fl", null);
+	}
+
+	function createFieldSafe(name, id, type, mesgType, units) {
+		try {
+			return createField(name, id, type, { :mesgType => mesgType, :units => units });
+		} catch (e) {
+			return null;
+		}
+	}
+
+	function getStorage(key) {
+		if (Application has :Storage) {
+			try {
+				return Application.Storage.getValue(key);
+			} catch (e) {
+				// ignore
+			}
+		}
+		return null;
+	}
+
+	// Null removes the key
+	function setStorage(key, value) {
+		if (Application has :Storage) {
+			try {
+				if (value == null) {
+					Application.Storage.deleteValue(key);
+				} else {
+					Application.Storage.setValue(key, value);
+				}
+			} catch (e) {
+				// ignore
+			}
+		}
+	}
+
 	// Called on initialization and when settings change (from a hook in WalkerApp.mc)
 	function readSettings() {
 		
