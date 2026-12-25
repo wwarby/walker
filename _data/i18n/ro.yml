@@ -346,6 +346,8 @@ faq:
     a: "Da! Walker este open source sub licența MIT. Pull request-urile care se potrivesc cu ideea Walker de mers zilnic (și păstrează compatibilitatea cu toate ceasurile suportate) sunt binevenite. Dacă publici un fork, păstrează-l open source și nu-l numi *Walker 2* sau *Walker Pro*."
 
 changelog:
+  "1.9.1": |
+    - Remediată o posibilă blocare la pornire când se folosesc și alte câmpuri de date
   "1.9.0": |
     - Suport pentru 30 de ceasuri Garmin noi, printre care fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 și 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 și S72 și Descent Mk3 și G2
     - Setare nouă Unități, pentru a alege Setarea ceasului, Kilometri (km) sau Mile (mi) direct din setările aplicației

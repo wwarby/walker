@@ -264,6 +264,8 @@ Code and ideas inspired by [RunnersField by kpaumann](https://github.com/kopa/Ru
 
 <a name="changelog"></a>
 ## Changelog
+- 1.9.1
+    - Fixed a crash that could stop Walker starting when other data fields are recording to the same activity
 - 1.9.0
     - Added support for 30 new Garmin watch models including fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570, and 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 and S72, and Descent Mk3 and G2
     - Added a Units setting to choose Watch setting, Kilometres (km), or Miles (mi) directly in app settings

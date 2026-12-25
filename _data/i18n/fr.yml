@@ -347,6 +347,8 @@ faq:
     a: "Oui ! Walker est open source sous licence MIT. Les pull requests fidèles à l'esprit de Walker, la marche du quotidien (et qui préservent la compatibilité avec toutes les montres prises en charge), sont les bienvenues. Si vous publiez un fork, gardez-le open source et évitez de l'appeler *Walker 2* ou *Walker Pro*."
 
 changelog:
+  "1.9.1": |
+    - Correction d'un plantage possible au démarrage lorsque d'autres champs de données sont utilisés
   "1.9.0": |
     - Prise en charge de 30 nouvelles montres Garmin, dont fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 et 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 et S72, et Descent Mk3 et G2
     - Nouveau réglage Unités pour choisir Réglage de la montre, Kilomètres (km) ou Miles (mi) directement dans les réglages de l'appli

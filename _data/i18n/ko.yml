@@ -347,6 +347,8 @@ faq:
     a: "네! Walker는 MIT 라이선스의 오픈 소스입니다. 매일 걷기라는 Walker의 방향에 맞고 모든 지원 시계와의 호환성을 지키는 pull request를 환영합니다. 포크를 공개한다면 오픈 소스로 유지하고 *Walker 2*나 *Walker Pro* 같은 이름은 쓰지 말아 주세요."
 
 changelog:
+  "1.9.1": |
+    - 다른 데이터 필드를 함께 사용할 때 시작 시 생길 수 있는 충돌 수정
   "1.9.0": |
     - fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70·170·570·970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50·S72, Descent Mk3·G2 등 Garmin 시계 30종 새로 지원
     - 앱 설정에서 시계 설정, 킬로미터 (km), 마일 (mi)을 바로 고르는 새 단위 설정

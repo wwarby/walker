@@ -347,6 +347,8 @@ faq:
     a: "はい。Walker は MIT ライセンスのオープンソースです。毎日のウォーキングという Walker の方向性に合い、すべての対応機種との互換性を保つ pull request を歓迎します。フォークを公開する場合はオープンソースのままにし、*Walker 2* や *Walker Pro* といった名前は付けないでください。"
 
 changelog:
+  "1.9.1": |
+    - ほかのデータフィールドも使用しているとき、起動時に起こりうるクラッシュを修正
   "1.9.0": |
     - fēnix 9、fēnix 9 Pro、fēnix 8 Pro、Forerunner 70・170・570・970、Venu 4、Venu X1、vívoactive 6、Enduro 4、Instinct 3 AMOLED、MARQ (Gen 3)、D2 Mach 2、Approach S50・S72、Descent Mk3・G2 など、30 機種の Garmin ウォッチに新たに対応
     - アプリの設定から「ウォッチの設定」「キロメートル (km)」「マイル (mi)」を直接選べる単位設定を追加

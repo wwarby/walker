@@ -347,6 +347,8 @@ faq:
     a: "نعم! Walker مفتوح المصدر بترخيص MIT. طلبات pull request التي تناسب تركيز Walker على المشي اليومي (وتحافظ على التوافق مع كل الساعات المدعومة) مرحّب بها. إن نشرت fork فأبقه مفتوح المصدر ولا تسمّه *Walker 2* أو *Walker Pro*."
 
 changelog:
+  "1.9.1": |
+    - إصلاح تعطل محتمل عند البدء مع استخدام حقول بيانات أخرى
   "1.9.0": |
     - دعم 30 ساعة Garmin جديدة، منها fēnix 9 وfēnix 9 Pro وfēnix 8 Pro وForerunner 70 و170 و570 و970 وVenu 4 وVenu X1 وvívoactive 6 وEnduro 4 وInstinct 3 AMOLED وMARQ (Gen 3) وD2 Mach 2 وApproach S50 وS72 وDescent Mk3 وG2
     - إعداد جديد للوحدات لاختيار إعداد الساعة أو كيلومتر (km) أو ميل (mi) مباشرة من إعدادات التطبيق

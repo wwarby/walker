@@ -347,6 +347,8 @@ faq:
     a: "Da! Walker je otvorenog koda pod MIT licencom. Pull requestovi koji odgovaraju Walkerovoj usmjerenosti na svakodnevno hodanje (i čuvaju kompatibilnost sa svim podržanim satovima) dobrodošli su. Ako objavite fork, neka ostane otvorenog koda i nemojte ga nazvati *Walker 2* ili *Walker Pro*."
 
 changelog:
+  "1.9.1": |
+    - Ispravljeno moguće rušenje pri pokretanju kada se koriste i druga podatkovna polja
   "1.9.0": |
     - Podrška za 30 novih Garmin satova, među njima fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 i 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 i S72 te Descent Mk3 i G2
     - Nova postavka Jedinice za izbor Postavka sata, Kilometri (km) ili Milje (mi) izravno u postavkama aplikacije

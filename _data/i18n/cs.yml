@@ -347,6 +347,8 @@ faq:
     a: "Ano! Walker má otevřený kód pod licencí MIT. Pull requesty, které odpovídají zaměření Walkeru na každodenní chůzi (a zachovají kompatibilitu se všemi podporovanými hodinkami), jsou vítány. Pokud zveřejníte fork, ponechte ho s otevřeným kódem a nepojmenujte ho *Walker 2* ani *Walker Pro*."
 
 changelog:
+  "1.9.1": |
+    - Opraven možný pád při spuštění, když se používají i jiná datová pole
   "1.9.0": |
     - Podpora 30 nových hodinek Garmin, mimo jiné fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 a 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 a S72 a Descent Mk3 a G2
     - Nové nastavení Jednotky, kde lze přímo v nastavení aplikace zvolit Nastavení hodinek, Kilometry (km) nebo Míle (mi)

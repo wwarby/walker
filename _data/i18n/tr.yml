@@ -346,6 +346,8 @@ faq:
     a: "Evet! Walker MIT lisanslı açık kaynaktır. Walker’ın günlük yürüyüş odağına uyan (ve desteklenen tüm saatlerle uyumluluğu koruyan) pull request’ler memnuniyetle karşılanır. Bir fork yayınlarsanız açık kaynak tutun ve adını *Walker 2* ya da *Walker Pro* koymayın."
 
 changelog:
+  "1.9.1": |
+    - Başka veri alanları da kullanılırken başlangıçta olası bir çökme düzeltildi
   "1.9.0": |
     - Aralarında fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 ve 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 ve S72 ile Descent Mk3 ve G2’nin de olduğu 30 yeni Garmin saat desteği
     - Uygulama ayarlarından doğrudan Saat ayarı, Kilometre (km) veya Mil (mi) seçmek için yeni Birim ayarı

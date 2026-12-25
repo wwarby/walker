@@ -346,6 +346,8 @@ faq:
     a: "可以！Walker 基于 MIT 许可开源。欢迎符合 Walker 日常步行定位（并保持与所有支持手表兼容）的 pull request。如果发布 fork，请保持开源，也不要命名为 *Walker 2* 或 *Walker Pro*。"
 
 changelog:
+  "1.9.1": |
+    - 修复同时使用其他数据字段时启动可能出现的崩溃
   "1.9.0": |
     - 新增支持 30 款 Garmin 手表，包括 fēnix 9、fēnix 9 Pro、fēnix 8 Pro、Forerunner 70、170、570 和 970、Venu 4、Venu X1、vívoactive 6、Enduro 4、Instinct 3 AMOLED、MARQ (Gen 3)、D2 Mach 2、Approach S50 和 S72，以及 Descent Mk3 和 G2
     - 新增单位设置，可在应用设置中直接选择手表设置、公里 (km) 或英里 (mi)
