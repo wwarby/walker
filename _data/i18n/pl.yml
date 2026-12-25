@@ -347,6 +347,8 @@ faq:
     a: "Tak! Walker ma otwarty kod na licencji MIT. Pull requesty zgodne z ideą Walkera, czyli codziennymi spacerami (i zachowujące zgodność ze wszystkimi obsługiwanymi zegarkami), są mile widziane. Jeśli publikujesz fork, zachowaj otwarty kod i nie nazywaj go *Walker 2* ani *Walker Pro*."
 
 changelog:
+  "1.9.1": |
+    - Naprawiono możliwą awarię przy uruchamianiu, gdy używane są też inne pola danych
   "1.9.0": |
     - Obsługa 30 nowych zegarków Garmin, m.in. fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 i 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 i S72 oraz Descent Mk3 i G2
     - Nowe ustawienie Jednostki, pozwalające wybrać Ustawienie zegarka, Kilometry (km) lub Mile (mi) bezpośrednio w ustawieniach aplikacji

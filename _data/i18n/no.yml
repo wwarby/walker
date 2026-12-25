@@ -346,6 +346,8 @@ faq:
     a: "Ja! Walker har åpen kildekode under MIT-lisensen. Pull requests som passer Walkers fokus på hverdagslige gåturer (og beholder støtten for alle klokkene) er velkomne. Publiserer du en fork, hold den åpen og ikke kall den *Walker 2* eller *Walker Pro*."
 
 changelog:
+  "1.9.1": |
+    - Rettet et mulig krasj ved oppstart når andre datafelt også er i bruk
   "1.9.0": |
     - Støtte for 30 nye Garmin-klokker, blant annet fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 og 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 og S72 og Descent Mk3 og G2
     - Ny innstilling Enheter for å velge Klokkens innstilling, Kilometer (km) eller Miles (mi) direkte i appinnstillingene

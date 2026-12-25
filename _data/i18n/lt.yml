@@ -347,6 +347,8 @@ faq:
     a: "Taip! Walker yra atvirojo kodo pagal MIT licenciją. Pull request, atitinkantys Walker kasdienio ėjimo idėją (ir išlaikantys suderinamumą su visais palaikomais laikrodžiais), laukiami. Jei skelbiate fork, palikite jį atvirojo kodo ir nevadinkite jo *Walker 2* ar *Walker Pro*."
 
 changelog:
+  "1.9.1": |
+    - Ištaisytas galimas strigimas paleidžiant, kai naudojami ir kiti duomenų laukai
   "1.9.0": |
     - 30 naujų Garmin laikrodžių palaikymas, tarp jų fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 ir 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 ir S72 bei Descent Mk3 ir G2
     - Naujas nustatymas Vienetai: programėlės nustatymuose tiesiai pasirinkite Laikrodžio nustatymas, Kilometrai (km) arba Mylios (mi)

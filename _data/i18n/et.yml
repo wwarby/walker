@@ -346,6 +346,8 @@ faq:
     a: "Jah! Walker on avatud lähtekoodiga MIT litsentsi all. Pull requestid, mis sobivad Walkeri igapäevase kõndimise ideega (ja säilitavad ühilduvuse kõigi toetatud kelladega), on oodatud. Kui avaldad forki, hoia see avatud lähtekoodiga ja ära nimeta seda *Walker 2* ega *Walker Pro*."
 
 changelog:
+  "1.9.1": |
+    - Parandatud võimalik krahh käivitamisel, kui kasutusel on ka teisi andmevälju
   "1.9.0": |
     - Tugi 30 uuele Garmini kellale, sealhulgas fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 ja 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 ja S72 ning Descent Mk3 ja G2
     - Uus seade Ühikud, et valida rakenduse seadetes otse Kella seade, Kilomeetrid (km) või Miilid (mi)

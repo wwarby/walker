@@ -346,6 +346,8 @@ faq:
     a: "Da! Walker je odprtokoden z licenco MIT. Pull requesti, ki ustrezajo Walkerjevi usmeritvi v vsakodnevno hojo (in ohranijo združljivost z vsemi podprtimi urami), so dobrodošli. Če objavite fork, naj ostane odprtokoden in ga ne poimenujte *Walker 2* ali *Walker Pro*."
 
 changelog:
+  "1.9.1": |
+    - Odpravljeno morebitno sesutje ob zagonu, ko so v uporabi tudi druga podatkovna polja
   "1.9.0": |
     - Podpora za 30 novih ur Garmin, med njimi fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 in 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 in S72 ter Descent Mk3 in G2
     - Nova nastavitev Enote za izbiro Nastavitev ure, Kilometri (km) ali Milje (mi) neposredno v nastavitvah aplikacije

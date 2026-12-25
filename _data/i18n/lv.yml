@@ -347,6 +347,8 @@ faq:
     a: "Jā! Walker ir atvērtā koda ar MIT licenci. Pull request, kas atbilst Walker ikdienas iešanas idejai (un saglabā saderību ar visiem atbalstītajiem pulksteņiem), ir gaidīti. Ja publicē fork, saglabā to atvērtā koda un nenosauc to par *Walker 2* vai *Walker Pro*."
 
 changelog:
+  "1.9.1": |
+    - Novērsta iespējama avārija palaišanas brīdī, ja tiek izmantoti arī citi datu lauki
   "1.9.0": |
     - Atbalsts 30 jauniem Garmin pulksteņiem, tostarp fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 un 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 un S72 un Descent Mk3 un G2
     - Jauns iestatījums Vienības, lai lietotnes iestatījumos tieši izvēlētos Pulksteņa iestatījums, Kilometri (km) vai Jūdzes (mi)

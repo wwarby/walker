@@ -347,6 +347,8 @@ faq:
     a: "Bisa! Walker adalah sumber terbuka dengan lisensi MIT. Pull request yang sesuai dengan fokus Walker pada jalan kaki sehari-hari (dan tetap kompatibel dengan semua jam yang didukung) sangat diterima. Jika Anda menerbitkan fork, biarkan tetap sumber terbuka dan jangan beri nama *Walker 2* atau *Walker Pro*."
 
 changelog:
+  "1.9.1": |
+    - Memperbaiki kemungkinan crash saat mulai ketika bidang data lain juga digunakan
   "1.9.0": |
     - Dukungan untuk 30 jam Garmin baru, termasuk fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 dan 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 dan S72, serta Descent Mk3 dan G2
     - Pengaturan Satuan baru untuk memilih Pengaturan jam, Kilometer (km), atau Mil (mi) langsung dari pengaturan aplikasi

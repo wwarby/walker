@@ -346,6 +346,8 @@ faq:
     a: "Ja! Walker har åben kildekode under MIT-licensen. Pull requests, der passer til Walkers fokus på hverdagens gåture (og bevarer kompatibiliteten med alle understøttede ure), er velkomne. Hvis du udgiver en fork, så hold den åben, og kald den ikke *Walker 2* eller *Walker Pro*."
 
 changelog:
+  "1.9.1": |
+    - Rettet et muligt nedbrud ved start, når andre datafelter også er i brug
   "1.9.0": |
     - Understøttelse af 30 nye Garmin-ure, blandt andet fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 og 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 og S72 samt Descent Mk3 og G2
     - Ny indstilling Enheder til at vælge Urets indstilling, Kilometer (km) eller Miles (mi) direkte i appens indstillinger

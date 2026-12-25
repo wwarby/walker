@@ -347,6 +347,8 @@ faq:
     a: "Igen! A Walker nyílt forráskódú, MIT licenccel. A Walker mindennapi gyaloglásra fókuszáló céljához illő pull requesteket (amelyek megtartják a kompatibilitást minden támogatott órával) szívesen fogadom. Ha forkot teszel közzé, maradjon nyílt forráskódú, és ne nevezd *Walker 2*-nek vagy *Walker Pro*-nak."
 
 changelog:
+  "1.9.1": |
+    - Javítva egy lehetséges összeomlás indításkor, ha más adatmezők is használatban vannak
   "1.9.0": |
     - 30 új Garmin óra támogatása, köztük a fēnix 9, fēnix 9 Pro, fēnix 8 Pro, Forerunner 70, 170, 570 és 970, Venu 4, Venu X1, vívoactive 6, Enduro 4, Instinct 3 AMOLED, MARQ (Gen 3), D2 Mach 2, Approach S50 és S72, valamint a Descent Mk3 és G2
     - Új Mértékegység beállítás: Óra beállítása, Kilométer (km) vagy Mérföld (mi) közvetlenül az alkalmazás beállításaiban
