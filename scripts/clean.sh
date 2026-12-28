@@ -111,7 +111,7 @@ remove() {
   [ -e "$path" ] || return 0
   case "$path" in
     "$REPO_ROOT"/.worktrees/*/*|"$CLAUDE_TMP"/*)
-      if [ -L "$path" ] || recent "$path"; then
+      if [ -L "$path" ] || via_symlink "$path" || recent "$path"; then
         SKIPPED+=("${path#"$REPO_ROOT"/} (written to in the last hour or a symlink)")
         return 0
       fi
@@ -140,6 +140,20 @@ running() { pgrep -f "$1" >/dev/null 2>&1; }
 
 # Written to in the last hour: another thread may be using it.
 recent() { [ -n "$(find "$1" -mmin -60 -print 2>/dev/null | head -n 1)" ]; }
+
+# True if any folder between the repo (or $HOME) and the path is a symlink, which could lead outside it.
+via_symlink() {
+  local d
+  d="$(dirname "$1")"
+  while [ "$d" != "$REPO_ROOT" ] && [ "$d" != "$HOME" ] && [ "$d" != "/" ] && [ "$d" != "." ]; do
+    [ -L "$d" ] && return 0
+    d="$(dirname "$d")"
+  done
+  return 1
+}
+
+# Worktrees registered with this repository (an unrelated checkout under .worktrees/ is not one).
+REGISTERED_WORKTREES="$(git worktree list --porcelain | sed -n 's/^worktree //p')"
 
 FREE_BEFORE="$(free_space)"
 if [ "$APPLY" -eq 1 ]; then
@@ -244,6 +258,7 @@ for wt in "$REPO_ROOT"/.worktrees/*/; do
   [ ! -L "$REPO_ROOT/.worktrees" ] || { SKIPPED+=(".worktrees (a symlink; its contents are left alone)"); break; }
   wt="${wt%/}"
   [ -e "$wt/.git" ] && [ ! -L "$wt" ] && [ ! -L "$wt/bin" ] || continue
+  printf '%s\n' "$REGISTERED_WORKTREES" | grep -Fqx -- "$(cd "$wt" && pwd -P)" || continue
   WORKTREES+=("$wt")
 done
 if [ "${#WORKTREES[@]}" -gt 0 ]; then
