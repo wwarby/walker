@@ -42,3 +42,4 @@ The generic rules, the end-of-task clean-up and the `scripts/clean.sh` contract 
 - Website builds go to `_site`, test output to `bin/site-tests/`, test tools to `test/site/node_modules/`; `scripts/clean.sh` clears all three.
 - `scripts/clean.sh --apply --scratch` also deletes untracked `scratch/` files (`--scratch` alone is still a dry run). Check the list first: `scratch/` can hold scripts that exist nowhere else. `scratch/run_settings_tests_epix2.py` is tracked and stays.
 - Never delete `bin/walker.iq`, `bin/store/`, `bin/store_upload.json` or crash JSON.
+- Claude's temp folders are `~/claude-tmp/walker-*`, but `walker-pro*` and `walker-apple*` belong to those repos. `scripts/clean.sh` deletes Walker's, and the build and test output in `.worktrees/*` (never the worktrees, whose `scratch/` it only lists), skipping anything written to in the last hour.

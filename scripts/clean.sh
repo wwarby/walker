@@ -11,6 +11,12 @@
 # scripts/cloud_sim/run_tests.py in cloud containers), /tmp/walker_tests_* (written by
 # test/run_tests.sh) and WALKER-* files in the shared simulator folder (never
 # WALKERPRO-* or other apps' files). Tracked files are never deleted.
+#
+# Also Walker's own Claude temp folders, ~/claude-tmp/walker-* (never walker-pro*
+# or walker-apple*, which belong to those repos), and the same build output inside
+# each worktree under .worktrees/ (never the worktree itself, whose scratch/ is
+# only listed, as here). In worktrees and ~/claude-tmp, anything written to in the
+# last hour, or a symlink, is left alone so another thread's work is never hit.
 set -euo pipefail
 
 usage() {
@@ -55,6 +61,7 @@ USER_TMP="$(getconf DARWIN_USER_TEMP_DIR 2>/dev/null || true)"
 USER_TMP="${USER_TMP:-${TMPDIR:-/tmp/}}"
 SIM_DEBUG="${USER_TMP%/}/com.garmin.connectiq/GARMIN/Debug"
 CIQ_HOME="$HOME/Library/Application Support/Garmin/ConnectIQ"
+CLAUDE_TMP="$HOME/claude-tmp"
 DISK="/System/Volumes/Data"
 [ -d "$DISK" ] || DISK="/"
 
@@ -76,8 +83,17 @@ human() {
 # True if git tracks the path or anything under it. Stops the whole run if git
 # can't answer, so a failed lookup is never taken as "untracked".
 is_tracked() {
-  local out
+  local out rel wt
   case "$1" in
+    "$REPO_ROOT"/.worktrees/*/*)
+      # Another worktree: ask its own git
+      rel="${1#"$REPO_ROOT"/.worktrees/*/}"; wt="${1%/"$rel"}"
+      if ! out="$(git -C "$wt" ls-files -- "$rel")"; then
+        echo "clean.sh: git ls-files failed for $1; stopping without deleting anything else." >&2
+        exit 1
+      fi
+      [ -n "$out" ]
+      ;;
     "$REPO_ROOT"/*)
       if ! out="$(git ls-files -- "${1#"$REPO_ROOT"/}")"; then
         echo "clean.sh: git ls-files failed for $1; stopping without deleting anything else." >&2
@@ -93,6 +109,14 @@ is_tracked() {
 remove() {
   local path="$1" kb
   [ -e "$path" ] || return 0
+  case "$path" in
+    "$REPO_ROOT"/.worktrees/*/*|"$CLAUDE_TMP"/*)
+      if [ -L "$path" ] || via_symlink "$path" || recent "$path"; then
+        SKIPPED+=("${path#"$REPO_ROOT"/} (written to in the last hour or a symlink)")
+        return 0
+      fi
+      ;;
+  esac
   if is_tracked "$path"; then
     SKIPPED+=("$path (tracked by git)")
     return 0
@@ -113,6 +137,23 @@ note() {
 }
 
 running() { pgrep -f "$1" >/dev/null 2>&1; }
+
+# Written to in the last hour: another thread may be using it.
+recent() { [ -n "$(find "$1" -mmin -60 -print 2>/dev/null | head -n 1)" ]; }
+
+# True if any folder between the repo (or $HOME) and the path is a symlink, which could lead outside it.
+via_symlink() {
+  local d
+  d="$(dirname "$1")"
+  while [ "$d" != "$REPO_ROOT" ] && [ "$d" != "$HOME" ] && [ "$d" != "/" ] && [ "$d" != "." ]; do
+    [ -L "$d" ] && return 0
+    d="$(dirname "$d")"
+  done
+  return 1
+}
+
+# Worktrees registered with this repository (an unrelated checkout under .worktrees/ is not one).
+REGISTERED_WORKTREES="$(git worktree list --porcelain | sed -n 's/^worktree //p')"
 
 FREE_BEFORE="$(free_space)"
 if [ "$APPLY" -eq 1 ]; then
@@ -211,6 +252,36 @@ if [ "${#sim_files[@]}" -gt 0 ]; then
   fi
 fi
 
+# Worktrees should build into their own bin/ only briefly; none of it is kept.
+WORKTREES=()
+for wt in "$REPO_ROOT"/.worktrees/*/; do
+  [ ! -L "$REPO_ROOT/.worktrees" ] || { SKIPPED+=(".worktrees (a symlink; its contents are left alone)"); break; }
+  wt="${wt%/}"
+  [ -e "$wt/.git" ] && [ ! -L "$wt" ] && [ ! -L "$wt/bin" ] || continue
+  printf '%s\n' "$REGISTERED_WORKTREES" | grep -Fqx -- "$(cd "$wt" && pwd -P)" || continue
+  WORKTREES+=("$wt")
+done
+if [ "${#WORKTREES[@]}" -gt 0 ]; then
+  echo "  Build and test output in other worktrees (the worktrees themselves are never deleted):"
+  for wt in "${WORKTREES[@]}"; do
+    if [ "$BUILD_RUNNING" -eq 0 ]; then
+      for item in "$wt"/bin/*.prg "$wt"/bin/*.prg.debug.xml "$wt"/bin/*-settings.json "$wt"/bin/*-fit_contributions.json \
+          "$wt"/bin/gen "$wt"/bin/mir "$wt"/bin/internal-mir "$wt"/bin/external-mir "$wt"/bin/cloud-sim; do
+        remove "$item"
+      done
+    fi
+    for item in _site .jekyll-cache bin/site-tests test/site/node_modules; do
+      remove "$wt/$item"
+    done
+  done
+fi
+
+echo "  Walker's Claude temp folders in ~/claude-tmp:"
+for item in "$CLAUDE_TMP"/walker-*; do
+  case "${item##*/}" in walker-pro*|walker-apple*) continue ;; esac   # other repos'
+  remove "$item"
+done
+
 echo
 if [ "$SCRATCH" -eq 1 ]; then
   echo "  Untracked files in scratch/ (--scratch):"
@@ -227,6 +298,17 @@ for item in scratch/* scratch/.[!.]*; do
     note "$REPO_ROOT/$item" "untracked"
   fi
 done
+if [ "${#WORKTREES[@]}" -gt 0 ]; then
+  echo
+  echo "Needs your call: other worktrees (never deleted here; git worktree remove each once its task is done):"
+  for wt in "${WORKTREES[@]}"; do
+    note "$wt" "worktree on $(git -C "$wt" branch --show-current 2>/dev/null || true)"
+    for item in "$wt"/scratch/* "$wt"/scratch/.[!.]*; do
+      is_tracked "$item" && continue
+      if [ "$SCRATCH" -eq 1 ]; then remove "$item"; else note "$item" "untracked, in the worktree's scratch/"; fi
+    done
+  done
+fi
 
 shopt -u nullglob
 
