@@ -262,7 +262,7 @@ fi
 
 echo "  Walker's Claude temp folders in ~/claude-tmp:"
 for item in "$CLAUDE_TMP"/walker-*; do
-  case "${item##*/}" in walker-pro|walker-pro-*|walker-apple|walker-apple-*) continue ;; esac   # other repos'
+  case "${item##*/}" in walker-pro*|walker-apple*) continue ;; esac   # other repos'
   remove "$item"
 done
 
