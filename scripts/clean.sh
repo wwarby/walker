@@ -241,6 +241,7 @@ fi
 # Worktrees should build into their own bin/ only briefly; none of it is kept.
 WORKTREES=()
 for wt in "$REPO_ROOT"/.worktrees/*/; do
+  [ ! -L "$REPO_ROOT/.worktrees" ] || { SKIPPED+=(".worktrees (a symlink; its contents are left alone)"); break; }
   wt="${wt%/}"
   [ -e "$wt/.git" ] && [ ! -L "$wt" ] && [ ! -L "$wt/bin" ] || continue
   WORKTREES+=("$wt")
