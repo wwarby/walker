@@ -346,6 +346,8 @@ faq:
     a: "Ja! Walker har åben kildekode under MIT-licensen. Pull requests, der passer til Walkers fokus på hverdagens gåture (og bevarer kompatibiliteten med alle understøttede ure), er velkomne. Hvis du udgiver en fork, så hold den åben, og kald den ikke *Walker 2* eller *Walker Pro*."
 
 changelog:
+  "1.9.2": |
+    - Hurtigere gendannelse efter et nedbrud ved start, når andre datafelter også er i brug
   "1.9.1": |
     - Rettet et muligt nedbrud ved start, når andre datafelter også er i brug
   "1.9.0": |

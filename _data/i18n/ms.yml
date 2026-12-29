@@ -347,6 +347,8 @@ faq:
     a: "Boleh! Walker ialah sumber terbuka di bawah lesen MIT. Pull request yang sesuai dengan tumpuan Walker pada berjalan kaki harian (dan kekal serasi dengan semua jam yang disokong) dialu-alukan. Jika anda menerbitkan fork, kekalkannya sumber terbuka dan jangan namakannya *Walker 2* atau *Walker Pro*."
 
 changelog:
+  "1.9.2": |
+    - Pemulihan lebih pantas selepas ranap semasa bermula apabila medan data lain turut digunakan
   "1.9.1": |
     - Membetulkan kemungkinan ranap semasa bermula apabila medan data lain turut digunakan
   "1.9.0": |

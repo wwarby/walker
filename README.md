@@ -264,6 +264,8 @@ Code and ideas inspired by [RunnersField by kpaumann](https://github.com/kopa/Ru
 
 <a name="changelog"></a>
 ## Changelog
+- 1.9.2
+    - Walker recovers sooner from a crash at start when other data fields are recording to the same activity, and keeps recording as much as there is room for
 - 1.9.1
     - Fixed a crash that could stop Walker starting when other data fields are recording to the same activity
 - 1.9.0

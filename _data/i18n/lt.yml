@@ -347,6 +347,8 @@ faq:
     a: "Taip! Walker yra atvirojo kodo pagal MIT licenciją. Pull request, atitinkantys Walker kasdienio ėjimo idėją (ir išlaikantys suderinamumą su visais palaikomais laikrodžiais), laukiami. Jei skelbiate fork, palikite jį atvirojo kodo ir nevadinkite jo *Walker 2* ar *Walker Pro*."
 
 changelog:
+  "1.9.2": |
+    - Greitesnis atsigavimas po strigties paleidžiant, kai naudojami ir kiti duomenų laukai
   "1.9.1": |
     - Ištaisytas galimas strigimas paleidžiant, kai naudojami ir kiti duomenų laukai
   "1.9.0": |

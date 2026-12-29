@@ -347,6 +347,8 @@ faq:
     a: "Jā! Walker ir atvērtā koda ar MIT licenci. Pull request, kas atbilst Walker ikdienas iešanas idejai (un saglabā saderību ar visiem atbalstītajiem pulksteņiem), ir gaidīti. Ja publicē fork, saglabā to atvērtā koda un nenosauc to par *Walker 2* vai *Walker Pro*."
 
 changelog:
+  "1.9.2": |
+    - Ātrāka atkopšanās pēc avārijas palaišanas brīdī, ja tiek izmantoti arī citi datu lauki
   "1.9.1": |
     - Novērsta iespējama avārija palaišanas brīdī, ja tiek izmantoti arī citi datu lauki
   "1.9.0": |

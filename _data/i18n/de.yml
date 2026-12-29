@@ -347,6 +347,8 @@ faq:
     a: "Ja! Walker ist Open Source unter der MIT-Lizenz. Pull Requests, die zum Fokus auf entspanntes Gehen passen (und die Kompatibilität mit allen unterstützten Geräten erhalten), sind willkommen. Wenn du einen Fork veröffentlichst, halte ihn bitte Open Source und nenne ihn nicht *Walker 2* oder *Walker Pro*."
 
 changelog:
+  "1.9.2": |
+    - Schnellere Wiederherstellung nach einem Absturz beim Start, wenn weitere Datenfelder verwendet werden
   "1.9.1": |
     - Möglichen Absturz beim Start behoben, wenn weitere Datenfelder verwendet werden
   "1.9.0": |

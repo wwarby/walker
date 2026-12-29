@@ -347,6 +347,8 @@ faq:
     a: "Bisa! Walker adalah sumber terbuka dengan lisensi MIT. Pull request yang sesuai dengan fokus Walker pada jalan kaki sehari-hari (dan tetap kompatibel dengan semua jam yang didukung) sangat diterima. Jika Anda menerbitkan fork, biarkan tetap sumber terbuka dan jangan beri nama *Walker 2* atau *Walker Pro*."
 
 changelog:
+  "1.9.2": |
+    - Pemulihan lebih cepat setelah crash saat mulai ketika bidang data lain juga digunakan
   "1.9.1": |
     - Memperbaiki kemungkinan crash saat mulai ketika bidang data lain juga digunakan
   "1.9.0": |

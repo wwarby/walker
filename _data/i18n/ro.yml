@@ -346,6 +346,8 @@ faq:
     a: "Da! Walker este open source sub licența MIT. Pull request-urile care se potrivesc cu ideea Walker de mers zilnic (și păstrează compatibilitatea cu toate ceasurile suportate) sunt binevenite. Dacă publici un fork, păstrează-l open source și nu-l numi *Walker 2* sau *Walker Pro*."
 
 changelog:
+  "1.9.2": |
+    - Revenire mai rapidă după o blocare la pornire când se folosesc și alte câmpuri de date
   "1.9.1": |
     - Remediată o posibilă blocare la pornire când se folosesc și alte câmpuri de date
   "1.9.0": |
