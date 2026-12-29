@@ -31,7 +31,7 @@ class WalkerApp extends App.AppBase {
 	function onSettingsChanged() {
 		if (mainView != null) {
 			mainView.readSettings();
-			mainView.resetFitLevel();
+			mainView.resetFitLimit();
 			Ui.requestUpdate();
 		}
 	}

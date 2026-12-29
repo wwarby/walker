@@ -37,6 +37,8 @@ class MockFitField {
 (:test)
 class TestableWalkerView extends WalkerView {
 	var createdFields as Array = [];
+	// The stored mark as each field was asked for: what the next start finds if the watch had no room for that one
+	var marksWhenAsked as Array = [];
 	var bgColorOverride = Gfx.COLOR_WHITE;
 	var failCreateField = false;
 
@@ -50,6 +52,7 @@ class TestableWalkerView extends WalkerView {
 		}
 		var f = new MockFitField(name, fieldId, type, options);
 		createdFields.add(f);
+		marksWhenAsked.add(App.Storage.getValue("fp"));
 		return f as Fit.Field;
 	}
 
@@ -542,38 +545,63 @@ function testFitContributorFailureResilience(logger as Test.Logger) as Boolean {
 	return true;
 }
 
-// A field too many ends the app with an error try/catch can't stop. Leaving "fp" behind is what that looks like
-// to the next start.
+// A field too many ends the app with an error try/catch can't stop, and the simulator has no such limit. So a start
+// on a watch with room for fewer fields than Walker asks for is played out here: everything Walker stored up to the
+// fatal request stays, nothing after it happens.
 (:test)
-function testFitFieldsCutBackAfterAStartThatDied(logger as Test.Logger) as Boolean {
+module CrowdedWatch {
+	function clear() {
+		App.Storage.deleteValue("fp");
+		App.Storage.deleteValue("fn");
+		App.Storage.deleteValue("fl");
+	}
+
+	// Starts Walker until it survives. Returns [starts that died, the view that runs]
+	function startUntilAlive(room) {
+		for (var died = 0; died < 10; died++) {
+			var view = new TestableWalkerView();
+			if (view.createdFields.size() <= room) { return [died, view]; }
+			App.Storage.setValue("fp", view.marksWhenAsked[room]);
+		}
+		throw new Test.AssertException("Walker never starts with room for " + room);
+	}
+}
+
+(:test)
+function testCrowdedWatchDiesOnceAtMostAndKeepsWhatFits(logger as Test.Logger) as Boolean {
 	TestHelpers.resetProps();
-	App.Storage.deleteValue("fp");
-	App.Storage.deleteValue("fl");
-
-	// A normal start asks for every field and leaves no mark
-	var view = new TestableWalkerView();
-	Test.assertEqual(view.createdFields.size(), 6);
-	Test.assert(App.Storage.getValue("fp") == null);
-	Test.assert(App.Storage.getValue("fl") == null);
-
-	// The start after one that died asks for the activity and lap steps only, and so do the ones after it
-	App.Storage.setValue("fp", true);
-	for (var i = 0; i < 2; i++) {
-		view = new TestableWalkerView();
-		Test.assertEqual(view.createdFields.size(), 2);
-		Test.assert(view.stepsActivityField != null);
-		Test.assert(view.stepsLapField != null);
-		Test.assert(view.stepsPerHourField == null);
+	for (var room = 0; room <= 6; room++) {
+		CrowdedWatch.clear();
+		var result = CrowdedWatch.startUntilAlive(room);
+		var view = result[1] as TestableWalkerView;
+		logger.debug("room " + room + ": died " + result[0] + ", recording " + view.createdFields.size());
+		Test.assertEqual(result[0], room < 6 ? 1 : 0);
+		Test.assertEqual(view.createdFields.size(), room);
 		Test.assert(App.Storage.getValue("fp") == null);
+
+		// And every start after it runs, with the same fields
+		result = CrowdedWatch.startUntilAlive(room);
+		Test.assertEqual(result[0], 0);
+		Test.assertEqual((result[1] as TestableWalkerView).createdFields.size(), room);
 	}
 
-	// Dying again, there is no room at all: Walker still runs, without FIT fields
-	App.Storage.setValue("fp", true);
-	for (var i = 0; i < 2; i++) {
-		view = new TestableWalkerView();
-		Test.assertEqual(view.createdFields.size(), 0);
-		Test.assert(App.Storage.getValue("fp") == null);
-	}
+	// Another activity can have even less room
+	CrowdedWatch.clear();
+	CrowdedWatch.startUntilAlive(4);
+	var tighter = CrowdedWatch.startUntilAlive(1);
+	Test.assertEqual(tighter[0], 1);
+	Test.assertEqual((tighter[1] as TestableWalkerView).createdFields.size(), 1);
+
+	CrowdedWatch.clear();
+	TestHelpers.resetProps();
+	return true;
+}
+
+(:test)
+function testWalkerRunsWithoutFitFields(logger as Test.Logger) as Boolean {
+	TestHelpers.resetProps();
+	CrowdedWatch.clear();
+	var view = CrowdedWatch.startUntilAlive(0)[1] as TestableWalkerView;
 	view.onTimerStart();
 	var info = new MockActivityInfo();
 	info.elapsedDistance = 200.0f;
@@ -588,8 +616,29 @@ function testFitFieldsCutBackAfterAStartThatDied(logger as Test.Logger) as Boole
 	view = new TestableWalkerView();
 	Test.assertEqual(view.createdFields.size(), 6);
 
-	App.Storage.deleteValue("fp");
-	App.Storage.deleteValue("fl");
+	CrowdedWatch.clear();
+	TestHelpers.resetProps();
+	return true;
+}
+
+// 1.9.1 stored "fp" as true and a level in "fl" (1: activity and lap steps only, 2: none). Updating must not crash
+// a watch that had already settled.
+(:test)
+function testCrowdedWatchKeepsWhat191Learnt(logger as Test.Logger) as Boolean {
+	TestHelpers.resetProps();
+	// [fp, fl, fields expected]
+	var cases = [[null, 1, 2], [null, 2, 0], [true, null, 2], [true, 1, 0]];
+	for (var i = 0; i < cases.size(); i++) {
+		CrowdedWatch.clear();
+		if (cases[i][0] != null) { App.Storage.setValue("fp", cases[i][0]); }
+		if (cases[i][1] != null) { App.Storage.setValue("fl", cases[i][1]); }
+		for (var start = 0; start < 2; start++) {
+			var view = new TestableWalkerView();
+			Test.assertEqual(view.createdFields.size(), cases[i][2]);
+		}
+		Test.assert(App.Storage.getValue("fl") == null);
+	}
+	CrowdedWatch.clear();
 	TestHelpers.resetProps();
 	return true;
 }
