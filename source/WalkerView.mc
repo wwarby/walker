@@ -64,8 +64,9 @@ class WalkerView extends Ui.DataField {
 	var dayCalories;
 	var stepGoalProgress;
 	
-	// How many FIT fields to ask for, fewer after a start that died asking (see beginFitFields)
-	enum { FIT_ALL, FIT_STEPS_ONLY, FIT_NONE }
+	// How many FIT fields to ask for (null: all of them) and how many have been asked for so far (see beginFitFields)
+	var fitLimit;
+	var fitAsked = 0;
 
 	// FIT contributor fields
 	var stepsActivityField;
@@ -108,21 +109,17 @@ class WalkerView extends Ui.DataField {
 		fitKmOrMileInMetersDistance = useMetricDistance ? 1000.0f : 1609.34f;
 
 		// Create FIT contributor fields, the most valuable first
-		var fitLevel = beginFitFields();
-		if (fitLevel < FIT_NONE) {
-			stepsActivityField = createFieldSafe("steps", 0, Fit.DATA_TYPE_UINT32, Fit.MESG_TYPE_SESSION, stepsUnits);
-			stepsLapField = createFieldSafe("steps", 1, Fit.DATA_TYPE_UINT32, Fit.MESG_TYPE_LAP, stepsUnits);
-		}
-		if (fitLevel < FIT_STEPS_ONLY) {
-			stepsPerKmOrMileField = createFieldSafe(
-				useMetricDistance ? "stepsPerKm" : "stepsPerMile",
-				useMetricDistance ? 2 : 3, Fit.DATA_TYPE_FLOAT, Fit.MESG_TYPE_RECORD, stepsUnits);
-			stepsPerHourField = createFieldSafe("stepsPerHour", 4, Fit.DATA_TYPE_FLOAT, Fit.MESG_TYPE_RECORD, stepsUnits);
-			averageStepsPerKmOrMileField = createFieldSafe(
-				useMetricDistance ? "avgStepsPerKm" : "avgStepsPerMile",
-				useMetricDistance ? 5 : 6, Fit.DATA_TYPE_FLOAT, Fit.MESG_TYPE_SESSION, stepsUnits);
-			averageStepsPerHourField = createFieldSafe("avgStepsPerHour", 7, Fit.DATA_TYPE_FLOAT, Fit.MESG_TYPE_SESSION, stepsUnits);
-		}
+		beginFitFields();
+		stepsActivityField = createFieldSafe("steps", 0, Fit.DATA_TYPE_UINT32, Fit.MESG_TYPE_SESSION, stepsUnits);
+		stepsLapField = createFieldSafe("steps", 1, Fit.DATA_TYPE_UINT32, Fit.MESG_TYPE_LAP, stepsUnits);
+		stepsPerKmOrMileField = createFieldSafe(
+			useMetricDistance ? "stepsPerKm" : "stepsPerMile",
+			useMetricDistance ? 2 : 3, Fit.DATA_TYPE_FLOAT, Fit.MESG_TYPE_RECORD, stepsUnits);
+		stepsPerHourField = createFieldSafe("stepsPerHour", 4, Fit.DATA_TYPE_FLOAT, Fit.MESG_TYPE_RECORD, stepsUnits);
+		averageStepsPerKmOrMileField = createFieldSafe(
+			useMetricDistance ? "avgStepsPerKm" : "avgStepsPerMile",
+			useMetricDistance ? 5 : 6, Fit.DATA_TYPE_FLOAT, Fit.MESG_TYPE_SESSION, stepsUnits);
+		averageStepsPerHourField = createFieldSafe("avgStepsPerHour", 7, Fit.DATA_TYPE_FLOAT, Fit.MESG_TYPE_SESSION, stepsUnits);
 		setStorage("fp", null);
 
 		// Set initial FIT contributions to zero
@@ -135,26 +132,38 @@ class WalkerView extends Ui.DataField {
 	}
 	
 	// A watch has a fixed number of FIT developer fields (about 16), shared by every data field in the activity.
-	// Asking for one more ends the app with a System Error that try/catch can't stop. So "fp" is stored while the
-	// fields are being made: finding it at the next start means the last start died there, and Walker asks for fewer.
-	// Returns the level to use: FIT_ALL, FIT_STEPS_ONLY or FIT_NONE.
+	// Asking for one more ends the app with a System Error that try/catch can't stop, and there is no way to ask how
+	// many are left. So "fp" holds how many Walker already has while it asks for the next. Finding it at the next start
+	// means the last start died there: that many fit, and Walker stops at that number ("fn") from then on.
 	function beginFitFields() {
+		fitLimit = getStorage("fn");
+
+		// 1.9.1 kept a level instead: 1 for the activity and lap steps only, 2 for nothing
 		var level = getStorage("fl");
-		if (level == null) { level = FIT_ALL; }
-		if (getStorage("fp") != null && level < FIT_NONE) {
-			level++;
-			setStorage("fl", level);
+		if (level != null) {
+			if (fitLimit == null) { fitLimit = level == 1 ? 2 : 0; }
+			setStorage("fn", fitLimit);
+			setStorage("fl", null);
 		}
-		if (level < FIT_NONE) { setStorage("fp", true); }
-		return level;
+
+		var made = getStorage("fp");
+		if (made != null) {
+			// 1.9.1 stored true, which doesn't say how far it got
+			if (made instanceof Lang.Boolean) { made = fitLimit == null ? 2 : 0; }
+			fitLimit = made;
+			setStorage("fn", fitLimit);
+		}
 	}
 
 	// Ask for every field again at the next start (from a hook in WalkerApp.mc, when the user changes a setting)
-	function resetFitLevel() {
-		setStorage("fl", null);
+	function resetFitLimit() {
+		setStorage("fn", null);
 	}
 
 	function createFieldSafe(name, id, type, mesgType, units) {
+		if (fitLimit != null && fitAsked >= fitLimit) { return null; }
+		setStorage("fp", fitAsked);
+		fitAsked++;
 		try {
 			return createField(name, id, type, { :mesgType => mesgType, :units => units });
 		} catch (e) {
