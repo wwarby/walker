@@ -1,5 +1,8 @@
 Need help setting up Walker on your watch? See https://walker.wwarby.com/#installation
 
+1.9.2
+    - Walker recovers sooner from a crash at start when other data fields are recording to the same activity, and keeps recording as much as there is room for
+
 1.9.1
     - Fixed a crash that could stop Walker starting when other data fields are recording to the same activity
 

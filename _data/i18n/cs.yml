@@ -347,6 +347,8 @@ faq:
     a: "Ano! Walker má otevřený kód pod licencí MIT. Pull requesty, které odpovídají zaměření Walkeru na každodenní chůzi (a zachovají kompatibilitu se všemi podporovanými hodinkami), jsou vítány. Pokud zveřejníte fork, ponechte ho s otevřeným kódem a nepojmenujte ho *Walker 2* ani *Walker Pro*."
 
 changelog:
+  "1.9.2": |
+    - Rychlejší zotavení po pádu při spuštění, když se používají i jiná datová pole
   "1.9.1": |
     - Opraven možný pád při spuštění, když se používají i jiná datová pole
   "1.9.0": |

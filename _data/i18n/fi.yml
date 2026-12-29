@@ -347,6 +347,8 @@ faq:
     a: "Kyllä! Walker on avointa lähdekoodia MIT-lisenssillä. Pull requestit, jotka sopivat Walkerin arjen kävelyyn keskittyvään ajatukseen (ja säilyttävät yhteensopivuuden kaikkien tuettujen kellojen kanssa), ovat tervetulleita. Jos julkaiset forkin, pidä se avoimena äläkä nimeä sitä *Walker 2* tai *Walker Pro*."
 
 changelog:
+  "1.9.2": |
+    - Nopeampi palautuminen käynnistyksen kaatumisesta, kun käytössä on muita tietokenttiä
   "1.9.1": |
     - Korjattu mahdollinen kaatuminen käynnistyksessä, kun käytössä on muita tietokenttiä
   "1.9.0": |

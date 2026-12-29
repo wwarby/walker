@@ -346,6 +346,8 @@ faq:
     a: "Ja! Walker is open source onder de MIT-licentie. Pull requests die passen bij Walkers focus op ontspannen wandelen (en de compatibiliteit met alle ondersteunde horloges behouden) zijn welkom. Publiceer je een fork, houd hem dan open source en noem hem geen *Walker 2* of *Walker Pro*."
 
 changelog:
+  "1.9.2": |
+    - Sneller herstel na een crash bij het starten wanneer ook andere gegevensvelden worden gebruikt
   "1.9.1": |
     - Mogelijke crash bij het starten opgelost wanneer ook andere gegevensvelden worden gebruikt
   "1.9.0": |

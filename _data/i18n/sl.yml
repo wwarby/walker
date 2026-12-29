@@ -346,6 +346,8 @@ faq:
     a: "Da! Walker je odprtokoden z licenco MIT. Pull requesti, ki ustrezajo Walkerjevi usmeritvi v vsakodnevno hojo (in ohranijo združljivost z vsemi podprtimi urami), so dobrodošli. Če objavite fork, naj ostane odprtokoden in ga ne poimenujte *Walker 2* ali *Walker Pro*."
 
 changelog:
+  "1.9.2": |
+    - Hitrejša obnovitev po sesutju ob zagonu, ko so v uporabi tudi druga podatkovna polja
   "1.9.1": |
     - Odpravljeno morebitno sesutje ob zagonu, ko so v uporabi tudi druga podatkovna polja
   "1.9.0": |

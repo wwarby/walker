@@ -346,6 +346,8 @@ faq:
     a: "Pode! O Walker é de código aberto sob a licença MIT. Pull requests alinhados ao foco do Walker em caminhadas do dia a dia (e que mantenham a compatibilidade com todos os relógios) são bem-vindos. Se publicar um fork, mantenha o código aberto e evite chamá-lo de *Walker 2* ou *Walker Pro*."
 
 changelog:
+  "1.9.2": |
+    - Recuperação mais rápida após um travamento ao iniciar quando outros campos de dados estão em uso
   "1.9.1": |
     - Corrigido um possível travamento ao iniciar quando outros campos de dados estão em uso
   "1.9.0": |

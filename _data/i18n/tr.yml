@@ -346,6 +346,8 @@ faq:
     a: "Evet! Walker MIT lisanslı açık kaynaktır. Walker’ın günlük yürüyüş odağına uyan (ve desteklenen tüm saatlerle uyumluluğu koruyan) pull request’ler memnuniyetle karşılanır. Bir fork yayınlarsanız açık kaynak tutun ve adını *Walker 2* ya da *Walker Pro* koymayın."
 
 changelog:
+  "1.9.2": |
+    - Başka veri alanları da kullanılırken başlangıçtaki çökmeden daha hızlı kurtulma
   "1.9.1": |
     - Başka veri alanları da kullanılırken başlangıçta olası bir çökme düzeltildi
   "1.9.0": |

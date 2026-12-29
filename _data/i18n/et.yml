@@ -346,6 +346,8 @@ faq:
     a: "Jah! Walker on avatud lähtekoodiga MIT litsentsi all. Pull requestid, mis sobivad Walkeri igapäevase kõndimise ideega (ja säilitavad ühilduvuse kõigi toetatud kelladega), on oodatud. Kui avaldad forki, hoia see avatud lähtekoodiga ja ära nimeta seda *Walker 2* ega *Walker Pro*."
 
 changelog:
+  "1.9.2": |
+    - Kiirem taastumine pärast krahhi käivitamisel, kui kasutusel on ka teisi andmevälju
   "1.9.1": |
     - Parandatud võimalik krahh käivitamisel, kui kasutusel on ka teisi andmevälju
   "1.9.0": |

@@ -347,6 +347,8 @@ faq:
     a: "Có! Walker là mã nguồn mở theo giấy phép MIT. Pull request phù hợp với định hướng đi bộ hằng ngày của Walker (và giữ tương thích với mọi đồng hồ được hỗ trợ) đều được hoan nghênh. Nếu bạn phát hành fork, hãy giữ nó là mã nguồn mở và đừng đặt tên là *Walker 2* hay *Walker Pro*."
 
 changelog:
+  "1.9.2": |
+    - Khôi phục nhanh hơn sau lỗi treo khi khởi động nếu dùng cùng các trường dữ liệu khác
   "1.9.1": |
     - Sửa lỗi treo có thể xảy ra khi khởi động nếu dùng cùng các trường dữ liệu khác
   "1.9.0": |
