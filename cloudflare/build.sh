@@ -7,7 +7,7 @@ site="." # The folder that holds the site
 rm -rf _site
 if [ -f "$site/.nojekyll" ]; then
   mkdir _site
-  git -C "$site" ls-files -z | grep -zvE '^(cloudflare|contact-worker|tests|scripts)/|^(README|CLAUDE)\.md$|^\.(gitignore|github/)' | (cd "$site" && xargs -0 cp --parents -t "$OLDPWD/_site")
+  git -C "$site" ls-files -z | grep -zvE '^(cloudflare|contact-worker|tests|scripts)/|^[A-Z]+\.md$|^\.(gitignore|github/)' | (cd "$site" && xargs -0 cp --parents -t "$OLDPWD/_site")
 else
   for ruby in /opt/homebrew/opt/ruby/bin /usr/local/opt/ruby/bin; do [ -d "$ruby" ] && PATH="$ruby:$PATH"; done
   work="${TMPDIR:-/tmp}/site-build"
