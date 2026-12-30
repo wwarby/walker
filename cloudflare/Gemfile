@@ -1,0 +1,4 @@
+# What build.sh needs: the Jekyll and plugins GitHub Pages used, and the gems newer Rubies no longer bundle
+source "https://rubygems.org"
+gem "github-pages", group: :jekyll_plugins
+%w[csv base64 bigdecimal logger ostruct webrick].each { |name| gem name }

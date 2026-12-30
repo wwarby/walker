@@ -1,0 +1,4 @@
+# What GitHub Pages sent with every file while it served this site. build.sh puts this in _site, where Cloudflare reads it
+/*
+  Cache-Control: max-age=600
+  Access-Control-Allow-Origin: *

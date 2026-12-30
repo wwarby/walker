@@ -10,8 +10,7 @@
   "compatibility_date": "2026-12-01",
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": false,
-  // Not api.walker.wwarby.com: walker.wwarby.com is a CNAME to GitHub Pages, so certificate authorities follow it
-  // to github.io's CAA records, which block Cloudflare's certificate. A first-level name uses wwarby.com's certificate.
+  // A first-level name, so wwarby.com's own certificate covers it.
   "routes": [{ "pattern": "walker-api.wwarby.com", "custom_domain": true }],
   "vars": {
     "APP_NAME": "Walker",
