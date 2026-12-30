@@ -106,7 +106,8 @@ gh release create vX.Y.Z bin/walker.iq --title "vX.Y.Z" --notes "Release notes f
 Open `https://apps.garmin.com/developer/965352cf-b6f0-4c7b-948a-89e949ed1d8f/apps/6cfd1ea6-e841-4c6a-98d2-b87a0b68ee74/edit`, upload `bin/walker.iq`, and update Description and What's New from `metadata/description.txt` and `metadata/whatsnew.txt`.
 
 - **No API**: drive the dashboard with Claude in Chrome. The file input can't be filled by typing a path: use the `postMessage` upload recipe in the `store-release` skill (Garmin Connect IQ section). "Trouble communicating with our servers" means the upload failed: retry once.
-- **New version**: on the app page choose **Upload New Version**, attach `bin/walker.iq`, enter the version, then **Upload and publish**. Upload to the production listing only, never Beta.
+- **New version**: on the app page choose **Upload New Version**, attach `bin/walker.iq`, enter the version, then **Upload and publish**. A release goes to the production listing only, never Beta.
+- **Private beta** ("Walker BETA", https://apps.garmin.com/apps/c63bae40-b84e-4175-883b-0b7046041cd9, only William sees it): `scripts/package_beta.sh` makes `bin/walker-beta.iq` under the beta's own app id, for every watch (his epix 2 and Forerunner 970 at least). No go-ahead needed. The version is typed on the form: `<version>.BETA<n>`.
 - **Details**: **Edit Details** for the description, What's New, the per-language descriptions (`metadata/descriptions/`) and the five screen images (`supporting-files/screenshots/screenshot-1..5.png`).
 - **Developer email**: the listing shows it publicly. Do not change it to a personal address without William's agreement.
 - Confirm the Store shows the new version before replying to anyone.
