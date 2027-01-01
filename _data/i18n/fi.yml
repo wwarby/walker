@@ -188,6 +188,7 @@ coffee_h: "Tarjoa minulle kahvi"
 coffee_p: 'Jos Walker on sinulle hyödyllinen, pienet lahjoitukset ylläpitoon ovat tervetulleita osoitteessa <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>. Ei koskaan pakollista.'
 
 byline: 'Suunnitellut ja toteuttanut <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+footer_more_apps: "Lisää Unreasonably Popularin sovelluksia"
 license: 'Avointa lähdekoodia MIT-lisenssillä: <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Koodi ja ideat saivat innoituksensa projekteista <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> (kpaumann) ja <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> (rgergely).'
 credits_icons: 'Kuvakkeet: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, liekkikuvake: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, lähde <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'

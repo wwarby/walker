@@ -187,6 +187,7 @@ coffee_h: "קנו לי קפה"
 coffee_p: 'אם Walker מועיל לכם, תרומות קטנות לתחזוקה יתקבלו בתודה ב-<a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>. אף פעם לא חובה.'
 
 byline: 'עוצב ונבנה על ידי <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+footer_more_apps: "עוד אפליקציות של Unreasonably Popular"
 license: 'קוד פתוח ברישיון MIT ב-<a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'קוד ורעיונות בהשראת <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> של kpaumann ו-<a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> של rgergely.'
 credits_icons: 'סמלים מאת <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> וסמל הלהבה מאת <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, מתוך <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'

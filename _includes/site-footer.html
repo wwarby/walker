@@ -3,6 +3,7 @@
       <div>
         <a class="brand" href="{{ home }}#top"><span class="brand-mark" aria-hidden="true"><img src="/assets/site/img/icon.png" alt="" width="28" height="28"></span><span>Walker</span></a>
         <p class="byline">{{ t.byline | default: e.byline }}</p>
+        <p><a href="https://unreasonablypopular.com/{% if page.lang == 'pt' %}pt-br/{% elsif page.lang != 'en' %}{{ page.lang }}/{% endif %}?utm_source=walker&amp;utm_medium=website&amp;utm_campaign=footer">{{ t.footer_more_apps | default: e.footer_more_apps }}</a></p>
         <p>{{ t.license | default: e.license }}</p>
       </div>
       <div class="credits">

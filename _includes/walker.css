@@ -726,6 +726,7 @@ strong { font-weight: 650; }
 .credits p + p { margin-top: 8px; }
 .footer .byline { color: var(--text-d); margin-bottom: 8px; }
 .footer .byline a { font-weight: 600; }
+.footer .byline + p { margin-bottom: 8px; }
 
 .footer-links { display: grid; grid-template-columns: 1fr 1.4fr; gap: 32px; margin-top: 40px; }
 .footer-links nav { padding-top: 28px; border-top: 1px solid var(--line-d); }

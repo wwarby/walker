@@ -187,6 +187,7 @@ coffee_h: "请我喝杯咖啡"
 coffee_p: '如果 Walker 对你有帮助，欢迎通过 <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a> 小额支持维护。完全自愿。'
 
 byline: '由 <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a> 设计和开发。'
+footer_more_apps: "更多 Unreasonably Popular 应用"
 license: '基于 MIT 许可开源：<a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>。'
 credits_code: '代码和思路受 kpaumann 的 <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> 和 rgergely 的 <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> 启发。'
 credits_icons: '图标来自 <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>，火焰图标来自 <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>，均取自 <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>。'

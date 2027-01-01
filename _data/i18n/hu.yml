@@ -188,6 +188,7 @@ coffee_h: "Hívj meg egy kávéra"
 coffee_p: 'Ha hasznos számodra a Walker, egy kis támogatást a karbantartásra szívesen fogadok a <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a> címen. Soha nem kötelező.'
 
 byline: 'Tervezte és készítette: <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+footer_more_apps: "További appok az Unreasonably Populartól"
 license: 'Nyílt forráskód MIT licenccel: <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'A kódot és az ötleteket kpaumann <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> és rgergely <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> projektje ihlette.'
 credits_icons: 'Ikonok: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, láng ikon: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, forrás: <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'

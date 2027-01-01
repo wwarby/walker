@@ -189,6 +189,7 @@ coffee_h: "Пригостіть мене кавою"
 coffee_p: 'Якщо Walker вам корисний, невелику підтримку можна надіслати на <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>. Це ніколи не обов’язково.'
 
 byline: 'Дизайн і розробка: <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+footer_more_apps: "Інші застосунки Unreasonably Popular"
 license: 'Відкритий код за ліцензією MIT на <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Код та ідеї натхненні проєктами <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> від kpaumann і <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> від rgergely.'
 credits_icons: 'Значки: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, значок полум’я: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, з <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'

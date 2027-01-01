@@ -188,6 +188,7 @@ coffee_h: "커피 한 잔 사 주기"
 coffee_p: 'Walker가 도움이 된다면 유지 관리를 위한 작은 후원을 <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>에서 받고 있습니다. 물론 필수는 아닙니다.'
 
 byline: '디자인·개발: <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>'
+footer_more_apps: "Unreasonably Popular의 다른 앱"
 license: 'MIT 라이선스 오픈 소스: <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>'
 credits_code: '코드와 아이디어는 kpaumann의 <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a>와 rgergely의 <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a>에서 영감을 받았습니다.'
 credits_icons: '아이콘: <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, 불꽃 아이콘: <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, 출처 <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>'
