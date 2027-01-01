@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Every test of the website (walker.wwarby.com), on this computer or in a cloud container:
+# Every test of the website (walker.unreasonablypopular.com), on this computer or in a cloud container:
 #   test/site.sh                     builds the site, then all of it (a few minutes)
 #   test/site.sh unit                no browsers: strings, links, HTML, the contact Worker (seconds)
 #   test/site.sh browser [options]   the browser tests; options go to Playwright, e.g. --project=iphone -g "menu"

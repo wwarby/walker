@@ -62,8 +62,8 @@ class TestWalkerProjectIntegrity(unittest.TestCase):
         langs = sorted(l.text for l in manifest.findall(".//iq:language", NS))
         required_urls = [
             "https://paypal.me/wwarby",
-            "https://walker.wwarby.com/#installation",
-            "https://walker.wwarby.com/#faq",
+            "https://walker.unreasonablypopular.com/#installation",
+            "https://walker.unreasonablypopular.com/#faq",
             "https://bestgarminapps.com/apps/walker/",
             "https://github.com/wwarby/walker",
         ]

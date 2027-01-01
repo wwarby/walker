@@ -23,10 +23,10 @@ Walker juga mencatat total langkah, langkah per putaran (lap), dan rata-rata lan
 Donasi ke https://paypal.me/wwarby sangat dihargai dan diterima dengan senang hati, tetapi tidak pernah diwajibkan.
 
 Panduan Instalasi & Pengaturan (lengkap dengan langkah per model jam):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 Pertanyaan Umum (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 Masukan, ide fitur, dan perbaikan terjemahan selalu kami sambut baik!
 

@@ -23,10 +23,10 @@ Walker lagrer også totale skritt, rundeskritt og gjennomsnittlig antall skritt 
 Donasjoner til https://paypal.me/wwarby tas imot med takk, men er aldri nødvendige.
 
 Installasjons- og oppsettsguide (med modellspesifikke trinn):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 Ofte stilte spørsmål (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 Tilbakemeldinger, forslag til funksjoner og oversettelsesforbedringer er alltid velkomne!
 

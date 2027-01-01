@@ -23,10 +23,10 @@ Walker registrerer også samlede skridt, omgangsskridt og gennemsnitligt antal s
 Donationer via https://paypal.me/wwarby er velkomne og påskønnede, men aldrig påkrævede.
 
 Installations- og opsætningsvejledning (med modelspecifikke trin):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 Ofte stillede spørgsmål (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 Feedback, funktionsforslag og forbedringer af oversættelser er altid velkomne!
 

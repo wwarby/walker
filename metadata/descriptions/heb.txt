@@ -23,10 +23,10 @@ Walker גם מתעד את סך הצעדים, הצעדים להקפה וממוצ�
 תרומות בכתובת https://paypal.me/wwarby מתקבלות בברכה ומוערכות מאוד, אך לעולם אינן נדרשות.
 
 מדריך התקנה והגדרה (כולל הוראות לפי דגם):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 שאלות נפוצות (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 משוב, הצעות לתכונות חדשות ושיפורי תרגום תמיד מתקבלים בברכה!
 

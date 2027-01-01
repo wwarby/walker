@@ -23,10 +23,10 @@ Walker записва също общия брой крачки, крачкит�
 Дарения на https://paypal.me/wwarby са добре дошли и високо ценени, но никога не са задължителни.
 
 Ръководство за инсталиране и настройка (със стъпки за различните модели):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 Често задавани въпроси (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 Отзиви, идеи за нови функции и подобрения на преводите са винаги добре дошли!
 

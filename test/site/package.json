@@ -2,7 +2,7 @@
   "name": "walker-site-tests",
   "private": true,
   "type": "module",
-  "description": "Test tools for walker.wwarby.com only. The site itself has no npm build.",
+  "description": "Test tools for walker.unreasonablypopular.com only. The site itself has no npm build.",
   "scripts": {
     "unit": "node --test \"unit/*.test.mjs\" \"../../contact-worker/*.test.mjs\"",
     "browser": "playwright test --config browser/playwright.config.mjs",

@@ -23,10 +23,10 @@ Walker ayrıca toplam adımları, tur adımlarını ve km/mil/saat başına orta
 https://paypal.me/wwarby üzerinden yapılan bağışlar her zaman memnuniyetle karşılanır ve takdir edilir, ancak hiçbir zaman zorunlu değildir.
 
 Kurulum ve Ayar Kılavuzu (modele özel adımlarla):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 Sık Sorulan Sorular (SSS / FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 Geri bildirimler, özellik önerileri ve çeviri iyileştirmeleri her zaman memnuniyetle karşılanır!
 

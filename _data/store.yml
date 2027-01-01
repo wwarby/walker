@@ -1,4 +1,4 @@
-# Connect IQ Store figures shown on walker.wwarby.com and in its structured data
+# Connect IQ Store figures shown on walker.unreasonablypopular.com and in its structured data
 # (aggregateRating). Refresh them at each release; see the release-process skill:
 #   curl -s https://apps.garmin.com/api/appsLibraryExternalServices/api/asw/apps/6cfd1ea6-e841-4c6a-98d2-b87a0b68ee74 \
 #     | python3 -c "import json,sys; d=json.load(sys.stdin); print(d['averageRating'], d['reviewCount'], d['downloadCount'])"

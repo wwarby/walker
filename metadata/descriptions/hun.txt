@@ -23,10 +23,10 @@ A Walker rögzíti az összes lépést, a körönkénti lépéseket és a km/mé
 A https://paypal.me/wwarby oldalon küldött adományokat hálásan köszönöm, de soha nem kötelezőek.
 
 Telepítési és beállítási útmutató (modellspecifikus lépésekkel):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 Gyakori kérdések (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 Visszajelzések, funkcióötletek és fordítási javítások mindig szívesen látottak!
 

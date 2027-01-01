@@ -23,10 +23,10 @@ Walker tallentaa lisäksi kokonaisaskeleet, kierrosaskeleet ja keskimääräiset
 Lahjoitukset osoitteessa https://paypal.me/wwarby ovat tervetulleita ja arvostettuja, mutta eivät koskaan pakollisia.
 
 Asennus- ja käyttöönotto-opas (mallikohtaiset ohjeet):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 Usein kysytyt kysymykset (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 Palaute, ominaisuusideat ja käännösparannukset ovat aina tervetulleita!
 

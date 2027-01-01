@@ -23,10 +23,10 @@ Walker slaat ook het totale aantal stappen, de stappen per ronde en het gemiddel
 Donaties via https://paypal.me/wwarby zijn welkom en worden zeer gewaardeerd, maar zijn nooit verplicht.
 
 Installatie- en configuratiehandleiding (met stappen per model):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 Veelgestelde vragen (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 Feedback, functie-ideeën en vertaalverbeteringen zijn altijd welkom!
 

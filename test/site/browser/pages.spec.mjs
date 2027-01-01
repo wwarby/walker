@@ -95,7 +95,7 @@ test("an address that doesn't exist gets a way back", async ({ page, seen }) => 
   const response = await page.goto("/nothing/here");
   expect(response.status()).toBe(404);
   await expect(page.locator("h1")).toBeVisible();
-  seen.problems = seen.problems.filter((p) => !p.startsWith("404 https://walker.wwarby.com/nothing"));
+  seen.problems = seen.problems.filter((p) => !p.startsWith("404 https://walker.unreasonablypopular.com/nothing"));
   await page.locator('a[href="/"]').click();
   await expect(page.locator("#guide-watch")).toBeAttached();
 });

@@ -23,10 +23,10 @@ Walker ยังบันทึกจำนวนก้าวรวม ก้า
 ยินดีรับการบริจาคสนับสนุนที่ https://paypal.me/wwarby และขอขอบคุณเป็นอย่างยิ่ง แต่ไม่จำเป็นต้องบริจาคแต่อย่างใด
 
 คู่มือการติดตั้งและตั้งค่า (พร้อมขั้นตอนแยกตามรุ่นนาฬิกา):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 คำถามที่พบบ่อย (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 ยินดีรับคำติชม ข้อเสนอแนะฟีเจอร์ใหม่ และการปรับปรุงคำแปลเสมอ!
 

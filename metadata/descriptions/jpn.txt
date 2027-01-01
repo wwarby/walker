@@ -23,10 +23,10 @@ Walkerはさらに、合計歩数、ラップ歩数、1km・1マイル・1時間
 https://paypal.me/wwarby への寄付はいつでも歓迎・感謝しておりますが、必須ではありません。
 
 インストール・設定ガイド（モデル別手順付き）:
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 よくある質問（FAQ）:
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 ご感想、機能のリクエスト、翻訳の改善提案はいつでも歓迎しています！
 

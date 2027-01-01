@@ -5,7 +5,7 @@
 # locale    Open Graph locale.
 # fonts     extra files in assets/site/fonts to load early, beyond the basic Latin ones, because the first screen uses them.
 # dir       rtl for right-to-left scripts.
-# English first, then by code, as on rainbow-yatzy.wwarby.com (which also puts Norwegian at /no/ with hreflang nb).
+# English first, then by code, as on rainbowyatzy.unreasonablypopular.com (which also puts Norwegian at /no/ with hreflang nb).
 - { code: en, hreflang: en, name: English, english: English, locale: en_GB, res: eng }
 - { code: ar, hreflang: ar, name: العربية, english: Arabic, locale: ar_AR, res: ara, dir: rtl }
 - { code: bg, hreflang: bg, name: Български, english: Bulgarian, locale: bg_BG, res: bul, fonts: [inter-cyrillic] }

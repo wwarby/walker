@@ -21,7 +21,7 @@ test("every language, the sitemap and robots.txt answer, and a wrong address say
   }
   for (const path of ["/sitemap.xml", "/robots.txt"]) expect((await request.get(ORIGIN + path)).status(), path).toBe(200);
   expect((await request.get(`${ORIGIN}/not-a-page`)).status()).toBe(404);
-  const plain = await request.get("http://walker.wwarby.com/", { maxRedirects: 0 });
+  const plain = await request.get("http://walker.unreasonablypopular.com/", { maxRedirects: 0 });
   expect(plain.headers().location).toBe(`${ORIGIN}/`);
 });
 

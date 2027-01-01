@@ -1,6 +1,6 @@
 # Website tests
 
-Tests for walker.wwarby.com. They build the site and test that build, so they need no network beyond installing tools.
+Tests for walker.unreasonablypopular.com. They build the site and test that build, so they need no network beyond installing tools.
 
 ```
 test/site.sh                     builds the site, then everything (about ten minutes on four cores)

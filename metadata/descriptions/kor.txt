@@ -23,10 +23,10 @@ Walker는 또한 총 걸음 수, 랩별 걸음 수, km/마일/시간당 평균 �
 https://paypal.me/wwarby 를 통한 후원은 언제나 감사히 받지만, 절대 필수는 아닙니다.
 
 설치 및 설정 가이드 (모델별 안내 포함):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 자주 묻는 질문 (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 피드백, 기능 제안, 번역 개선 의견은 언제나 환영합니다!
 

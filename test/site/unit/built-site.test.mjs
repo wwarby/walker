@@ -70,7 +70,7 @@ test("every link, script, style and picture on every page exists, and so does ev
   for (const [file, doc] of Object.entries(dom)) {
     const addresses = all(doc, "[href], [src]").map((el) => el.getAttribute("href") ?? el.getAttribute("src"));
     for (const el of all(doc, "[srcset], [imagesrcset]")) addresses.push(...(el.getAttribute("srcset") ?? el.getAttribute("imagesrcset")).split(",").map((s) => s.trim().split(/\s+/)[0]));
-    for (const el of all(doc, "meta[content^='https://walker.wwarby.com']")) addresses.push(el.content);
+    for (const el of all(doc, "meta[content^='https://walker.unreasonablypopular.com']")) addresses.push(el.content);
     for (const el of all(doc, "option[value^='/']")) addresses.push(el.value);
     for (const address of addresses) {
       assert.ok(address, `${file} has an empty address`);
@@ -138,7 +138,7 @@ test("each page says which language it's in, and which way it reads", () => {
 test("search engines are told one address per page, and each language's version of it", () => {
   const listed = [...readFileSync(join(BUILT, "sitemap.xml"), "utf8").matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
   assert.deepEqual([...new Set(listed)].sort(), indexable.map((f) => ORIGIN + pathOf(f)).sort());
-  assert.match(readFileSync(join(BUILT, "robots.txt"), "utf8"), /^Sitemap: https:\/\/walker\.wwarby\.com\/sitemap\.xml$/m);
+  assert.match(readFileSync(join(BUILT, "robots.txt"), "utf8"), /^Sitemap: https:\/\/walker\.unreasonablypopular\.com\/sitemap\.xml$/m);
   for (const file of indexable) {
     const own = ORIGIN + pathOf(file);
     assert.deepEqual(all(dom[file], "link[rel=canonical]").map((l) => l.href), [own], file);

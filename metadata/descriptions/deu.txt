@@ -23,10 +23,10 @@ Walker speichert außerdem die Gesamtschritte, Rundenschritte und durchschnittli
 Spenden unter https://paypal.me/wwarby sind jederzeit willkommen und geschätzt, aber niemals erforderlich.
 
 Installations- und Einrichtungsanleitung (mit modellspezifischen Schritten):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 Häufige Fragen (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 Feedback, Funktionsvorschläge und Verbesserungsvorschläge für Übersetzungen sind jederzeit willkommen!
 

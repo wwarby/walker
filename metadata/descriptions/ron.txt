@@ -23,10 +23,10 @@ Walker înregistrează, de asemenea, numărul total de pași, pașii pe tur și 
 Donațiile la https://paypal.me/wwarby sunt binevenite și apreciate, dar nu sunt niciodată obligatorii.
 
 Ghid de instalare și configurare (cu pași pentru fiecare model):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 Întrebări frecvente (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 Feedback-ul, ideile de funcții și îmbunătățirile pentru traduceri sunt întotdeauna binevenite!
 

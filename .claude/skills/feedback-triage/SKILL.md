@@ -20,7 +20,7 @@ After handling a thread (reply sent, or nothing to send), label it `Support/Repl
 |---|---|
 | Better translation | Apply, test, PR, resolve every review thread, merge, release, then thank the sender |
 | Clear, safe bug fix | Fix with a test, PR, resolve every review thread, merge, release, then reply |
-| Support question | Personal reply with specific steps and a link to https://walker.wwarby.com/#faq or #installation, plus the disclaimer |
+| Support question | Personal reply with specific steps and a link to https://walker.unreasonablypopular.com/#faq or #installation, plus the disclaimer |
 | Vague one-liner or insult | Short, courteous reply asking for the watch model and more detail |
 | Feature request worth considering | Reply non-committally (the feature-idea rule and the check before sending in the global `support-and-maintenance` Replies; a bug gets an intent to fix instead), label the thread `Support/Needs William`, and put it on the report's decisions list in English with a feasibility note and a recommendation. Never open a GitHub issue |
 

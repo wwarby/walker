@@ -23,10 +23,10 @@ Walker tiež zaznamenáva celkový počet krokov, kroky na okruh a priemerný po
 Príspevky na https://paypal.me/wwarby sú vítané a veľmi cenené, ale nikdy nie sú povinné.
 
 Návod na inštaláciu a nastavenie (s postupom podľa modelu hodiniek):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 Často kladené otázky (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 Spätná väzba, návrhy funkcií a vylepšenia prekladov sú vždy vítané!
 
