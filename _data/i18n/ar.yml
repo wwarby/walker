@@ -188,6 +188,7 @@ coffee_h: "ادعمني بفنجان قهوة"
 coffee_p: 'إن كان Walker مفيدًا لك، فدعم صغير للصيانة مرحّب به على <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>. ليس إلزاميًا أبدًا.'
 
 byline: 'صمّمه وطوّره <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+footer_more_apps: "المزيد من تطبيقات Unreasonably Popular"
 license: 'مفتوح المصدر بترخيص MIT على <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'الشيفرة والأفكار مستوحاة من <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> لـ kpaumann و<a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> لـ rgergely.'
 credits_icons: 'الأيقونات من <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>، وأيقونة اللهب من <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>، عبر <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'

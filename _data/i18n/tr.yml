@@ -187,6 +187,7 @@ coffee_h: "Bana bir kahve ısmarlayın"
 coffee_p: 'Walker işinize yarıyorsa, bakım için küçük bir destek <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a> üzerinden memnuniyetle karşılanır. Asla zorunlu değildir.'
 
 byline: '<a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a> tarafından tasarlandı ve geliştirildi.'
+footer_more_apps: "Diğer Unreasonably Popular uygulamaları"
 license: 'MIT lisanslı açık kaynak: <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Kod ve fikirler kpaumann’ın <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> ve rgergely’nin <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> projelerinden esinlendi.'
 credits_icons: 'Simgeler <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>, alev simgesi <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a> tarafından, <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a> üzerinden.'

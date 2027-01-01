@@ -188,6 +188,7 @@ coffee_h: "เลี้ยงกาแฟฉันสักแก้ว"
 coffee_p: 'หาก Walker มีประโยชน์กับคุณ การสนับสนุนเล็กน้อยเพื่อการดูแลยินดีรับที่ <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a> ไม่บังคับเลย'
 
 byline: 'ออกแบบและพัฒนาโดย <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>'
+footer_more_apps: "แอปอื่น ๆ จาก Unreasonably Popular"
 license: 'โอเพนซอร์สภายใต้สัญญาอนุญาต MIT ที่ <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>'
 credits_code: 'โค้ดและแนวคิดได้แรงบันดาลใจจาก <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> โดย kpaumann และ <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> โดย rgergely'
 credits_icons: 'ไอคอนโดย <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> ไอคอนเปลวไฟโดย <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a> จาก <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>'

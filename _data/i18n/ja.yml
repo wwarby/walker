@@ -188,6 +188,7 @@ coffee_h: "コーヒーをおごる"
 coffee_p: 'Walker が役に立ったら、保守のためのささやかな支援を <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a> で受け付けています。もちろん任意です。'
 
 byline: 'デザイン・開発：<a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>'
+footer_more_apps: "Unreasonably Popularのほかのアプリ"
 license: 'MIT ライセンスのオープンソース：<a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>'
 credits_code: 'コードとアイデアは kpaumann の <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> と rgergely の <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> に着想を得ています。'
 credits_icons: 'アイコン：<a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a>、炎アイコン：<a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>（<a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>）'

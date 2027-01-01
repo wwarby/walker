@@ -188,6 +188,7 @@ coffee_h: "Offrimi un caffè"
 coffee_p: 'Se Walker ti è utile, piccole donazioni per la manutenzione sono apprezzate su <a href="https://paypal.me/wwarby" target="_blank" rel="noopener">paypal.me/wwarby</a>. Mai obbligatorie.'
 
 byline: 'Progettato e sviluppato da <a href="https://wwarby.com" target="_blank" rel="noopener">William Warby</a>.'
+footer_more_apps: "Altre app di Unreasonably Popular"
 license: 'Open source con licenza MIT su <a href="https://github.com/wwarby/walker" target="_blank" rel="noopener">github.com/wwarby/walker</a>.'
 credits_code: 'Codice e idee ispirati a <a href="https://github.com/kopa/RunnersField" target="_blank" rel="noopener">RunnersField</a> di kpaumann e <a href="https://github.com/rgergely/steps2fit" target="_blank" rel="noopener">steps2fit</a> di rgergely.'
 credits_icons: 'Icone di <a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener">Freepik</a> e icona della fiamma di <a href="https://www.flaticon.com/free-icon/fire_483675" target="_blank" rel="noopener">Those Icons</a>, da <a href="https://www.flaticon.com" target="_blank" rel="noopener">flaticon.com</a>.'
