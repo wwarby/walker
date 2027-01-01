@@ -157,7 +157,7 @@ strong { font-weight: 650; }
 .nav-links a:hover { color: var(--text-d); background: rgba(255,255,255,.06); }
 .nav-menu { display: none; }
 
-/* ───────── Language menus (same pattern as rainbow-yatzy.wwarby.com) ───────── */
+/* ───────── Language menus (same pattern as rainbowyatzy.unreasonablypopular.com) ───────── */
 .lang { position: relative; display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; color: var(--muted-d); box-shadow: inset 0 0 0 1px var(--line-d); transition: color .2s, box-shadow .2s; }
 .lang:hover { color: var(--text-d); box-shadow: inset 0 0 0 1px rgba(226, 255, 236, .28); }
 .lang:focus-within { outline: 3px solid var(--lime); outline-offset: 2px; }

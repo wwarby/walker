@@ -23,10 +23,10 @@ Walker također bilježi ukupan broj koraka, korake po krugu i prosječan broj k
 Donacije na https://paypal.me/wwarby su dobrodošle i cijenjene, ali nikada nisu obavezne.
 
 Vodič za instalaciju i postavljanje (s koracima po modelu):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 Česta pitanja (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 Povratne informacije, prijedlozi značajki i poboljšanja prijevoda uvijek su dobrodošli!
 

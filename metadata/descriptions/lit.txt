@@ -23,10 +23,10 @@ Rodo:
 Aukos svetainėje https://paypal.me/wwarby yra visada laukiamos ir vertinamos, tačiau niekada neprivalomos.
 
 Diegimo ir nustatymo vadovas (su instrukcijomis pagal modelį):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 Dažniausiai užduodami klausimai (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 Atsiliepimai, funkcijų pasiūlymai ir vertimų patobulinimai visada laukiami!
 

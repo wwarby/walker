@@ -17,8 +17,8 @@
     "TO_EMAIL": "walker@wwarby.com",
     "FROM_EMAIL": "Walker website <walker-site@wwarby.com>",
     // Pages allowed to post to the form (browsers send the Origin header), and the hostnames Turnstile must report
-    "ALLOWED_ORIGINS": "https://walker.wwarby.com",
-    "TURNSTILE_HOSTNAMES": "walker.wwarby.com"
+    "ALLOWED_ORIGINS": "https://walker.unreasonablypopular.com",
+    "TURNSTILE_HOSTNAMES": "walker.unreasonablypopular.com"
   },
   "ratelimits": [
     // At most 5 messages a minute from one IP address, on top of Turnstile. Walker Pro's Worker uses 1001 and 1002.

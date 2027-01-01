@@ -23,10 +23,10 @@ Walker zapisuje również łączną liczbę kroków, kroki na okrążenie oraz �
 Darowizny na stronie https://paypal.me/wwarby są mile widziane i bardzo doceniane, ale nigdy nie są wymagane.
 
 Instrukcja instalacji i konfiguracji (z krokami dla poszczególnych modeli):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 Najczęściej zadawane pytania (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 Opinie, pomysły na funkcje i poprawki tłumaczeń są zawsze mile widziane!
 

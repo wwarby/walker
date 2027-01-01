@@ -66,7 +66,7 @@ const USAGE = `(function () {
 
 const ENV = {
   APP_NAME: "Walker", TO_EMAIL: "walker@wwarby.com", FROM_EMAIL: "Walker website <walker-site@wwarby.com>", ALLOWED_ORIGINS: ORIGIN,
-  TURNSTILE_HOSTNAMES: "walker.wwarby.com", TURNSTILE_SECRET: "secret", RESEND_API_KEY: "test",
+  TURNSTILE_HOSTNAMES: "walker.unreasonablypopular.com", TURNSTILE_SECRET: "secret", RESEND_API_KEY: "test",
 };
 
 export const test = base.extend({
@@ -83,7 +83,7 @@ export const test = base.extend({
     const fetcher = async (url, init) => {
       if (url.includes("siteverify")) {
         worker.tokens.push(init.body.get("response"));
-        return Response.json({ success: true, hostname: "walker.wwarby.com" });
+        return Response.json({ success: true, hostname: "walker.unreasonablypopular.com" });
       }
       worker.emails.push(JSON.parse(init.body));
       return new Response("{}");

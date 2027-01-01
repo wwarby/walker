@@ -1,4 +1,4 @@
-# Website usage analytics (walker.wwarby.com)
+# Website usage analytics (walker.unreasonablypopular.com)
 
 The site sends anonymous, cookie-free usage events to the shared `usage-analytics` Worker (`https://i.wwarby.com/s.js`, source `walker-site`). Design and privacy rules: `wwarby/claude-config` → `skills/app-telemetry/references/usage-analytics.md`; integration and queries: `wwarby/usage-analytics` README.
 

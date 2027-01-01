@@ -23,10 +23,10 @@ Walker también guarda los pasos totales, los pasos por vuelta y el promedio de 
 Las donaciones en https://paypal.me/wwarby son bienvenidas y muy agradecidas, pero nunca obligatorias.
 
 Guía de instalación y configuración (con pasos por modelo):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 Preguntas frecuentes (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 ¡Comentarios, ideas de funciones y mejoras en las traducciones son siempre bienvenidos!
 

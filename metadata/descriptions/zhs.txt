@@ -23,10 +23,10 @@ Walker 还会将总步数、计圈步数以及每公里/每英里/每小时平�
 欢迎通过 https://paypal.me/wwarby 捐赠支持，非常感谢，但绝非必需。
 
 安装与配置指南（含各型号步骤）：
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 常见问题（FAQ）：
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 随时欢迎反馈意见、功能建议和翻译改进！
 

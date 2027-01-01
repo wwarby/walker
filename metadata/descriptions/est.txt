@@ -23,10 +23,10 @@ Walker salvestab Garmin Connecti tegevuse kokkuvõttesse ka sammude koguarvu, ri
 Annetused aadressil https://paypal.me/wwarby on alati teretulnud ja hinnatud, kuid mitte kunagi kohustuslikud.
 
 Paigaldus- ja seadistusjuhend (mudelipõhiste sammudega):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 Korduma kippuvad küsimused (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 Tagasiside, funktsiooniideed ja tõlkeparandused on alati oodatud!
 

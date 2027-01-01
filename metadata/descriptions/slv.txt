@@ -23,10 +23,10 @@ Walker v povzetku dejavnosti v aplikaciji Garmin Connect beleži tudi skupno št
 Donacije na https://paypal.me/wwarby so dobrodošle in cenjene, vendar nikoli obvezne.
 
 Navodila za namestitev in nastavitev (s koraki po modelih):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 Pogosta vprašanja (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 Povratne informacije, predlogi funkcij in izboljšave prevodov so vedno dobrodošli!
 

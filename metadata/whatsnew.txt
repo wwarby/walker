@@ -1,4 +1,4 @@
-Need help setting up Walker on your watch? See https://walker.wwarby.com/#installation
+Need help setting up Walker on your watch? See https://walker.unreasonablypopular.com/#installation
 
 1.9.2
     - Walker recovers sooner from a crash at start when other data fields are recording to the same activity, and keeps recording as much as there is room for
@@ -95,4 +95,4 @@ Need help setting up Walker on your watch? See https://walker.wwarby.com/#instal
     - Memory optimisation
     - Add language support for all remaining languages supported by Garmin
 
-For earlier 0.x release history, see https://walker.wwarby.com/#changelog
+For earlier 0.x release history, see https://walker.unreasonablypopular.com/#changelog

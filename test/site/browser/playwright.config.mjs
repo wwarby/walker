@@ -1,5 +1,5 @@
 // Browser tests: the built site in real browsers, as people use it. Run them with test/site.sh browser.
-// LIVE=1 runs the @live tests against https://walker.wwarby.com itself.
+// LIVE=1 runs the @live tests against https://walker.unreasonablypopular.com itself.
 import { defineConfig, devices } from "@playwright/test";
 import { ORIGIN } from "../source.mjs";
 

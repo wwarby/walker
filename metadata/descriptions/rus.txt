@@ -23,10 +23,10 @@ Walker также сохраняет общее число шагов, шаги 
 Пожертвования на https://paypal.me/wwarby всегда приветствуются и очень ценятся, но никогда не являются обязательными.
 
 Руководство по установке и настройке (с инструкциями для разных моделей):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 Часто задаваемые вопросы (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 Отзывы, идеи новых функций и исправления переводов всегда приветствуются!
 

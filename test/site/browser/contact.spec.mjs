@@ -43,7 +43,7 @@ test("everything filled in arrives, attachments and all", async ({ page, worker 
   expect(email.reply_to).toBe("zoe+walks@example.co.uk");
   expect(email.subject).toBe("Walker: Zoë <b>Walker</b> (fēnix 7 Pro)");
   expect(email.text).toContain("Line one\nLine two & <script>alert(1)</script> 日本語 🚶");
-  expect(email.text).toContain("Page: https://walker.wwarby.com/");
+  expect(email.text).toContain("Page: https://walker.unreasonablypopular.com/");
   expect(email.html).not.toContain("<script>");
   expect(email.attachments.map((a) => [a.filename, Buffer.from(a.content, "base64").length])).toEqual([["photo 1.JPG", 3000], ["über-walk.fit", 200]]);
   expect(worker.tokens).toEqual(["token-1"]);

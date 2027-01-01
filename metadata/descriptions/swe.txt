@@ -23,10 +23,10 @@ Walker registrerar även totalt antal steg, varvsteg och genomsnittligt antal st
 Donationer via https://paypal.me/wwarby är välkomna och uppskattade, men aldrig obligatoriska.
 
 Installations- och konfigurationsguide (med modellspecifika steg):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 Vanliga frågor (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 Feedback, funktionsförslag och förbättringar av översättningar är alltid välkomna!
 

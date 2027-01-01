@@ -1,6 +1,6 @@
 # Walker
 
-Garmin Connect IQ data field (Monkey C). `master` is the default branch; `README.md` is also the docs site (walker.wwarby.com).
+Garmin Connect IQ data field (Monkey C). `master` is the default branch; `README.md` is also the docs site (walker.unreasonablypopular.com).
 
 Store: https://apps.garmin.com/apps/6cfd1ea6-e841-4c6a-98d2-b87a0b68ee74 (free, open source: support stays as email, handled by `feedback-triage` in the daily maintenance sweep).
 
@@ -19,9 +19,9 @@ Shared context: wwarby/claude-config, read live (never copied). Platform files: 
 - Contact form: the site's "Get in touch" form (`_layouts/home.html`, `assets/site/contact.js`, strings `contact_*`/`form_*` in every `_data/i18n/*.yml`) posts to the Cloudflare Worker `walker-contact` in `contact-worker/` at `walker-api.wwarby.com`, which checks invisible Turnstile and emails walker@wwarby.com through Resend. Deploy: `cd contact-worker && npx wrangler deploy` (secrets `TURNSTILE_SECRET`, `RESEND_API_KEY`); tests: `cd contact-worker && node --test`. Details in `contact-worker/README.md`.
 - Conventional commits. When a release may ship is in `release-process`. Replies to users happen in the daily maintenance sweep (`feedback-triage`). PRs here have no CI beyond Copilot's review; Pages deploys about a minute after merge.
 
-## Website (walker.wwarby.com)
+## Website (walker.unreasonablypopular.com)
 
-- The Cloudflare Worker `walker-site` (`cloudflare/`) builds Jekyll from the root of `master` on every push and serves it at walker.wwarby.com. `_config.yml` keeps internal files (this file, `README.md`, app source) out of the build. Local preview in a cloud container: `gem install 'jekyll:3.10.0' kramdown-parser-gfm webrick`, then `jekyll build -d <out>`.
+- The Cloudflare Worker `walker-site` (`cloudflare/`) builds Jekyll from the root of `master` on every push and serves it at walker.unreasonablypopular.com. `_config.yml` keeps internal files (this file, `README.md`, app source) out of the build. Local preview in a cloud container: `gem install 'jekyll:3.10.0' kramdown-parser-gfm webrick`, then `jekyll build -d <out>`.
 - `_layouts/home.html` renders the home page, `_layouts/guide.html` the two guide pages (`/garmin-walk-steps/`, `/add-garmin-data-field/`), each in every language. They share `_includes/head.html`, `site-header.html`, `site-footer.html` and `watch-picker.html`. Guide text is `_data/guides/<code>.yml`, page stubs are in `guides/` (English "add" is in the root, because it reads `README.md`). A new guide needs its text and stubs in every language, a slug in `sitemap.xml`, and a footer link.
 - Speed: `_includes/walker.css` is the stylesheet's source and is built into every page's `<head>`, so its URLs are absolute (`assets/site/walker.css` only republishes it). Fonts are self-hosted, cut down by `scripts/site_fonts.py`, one file per alphabet; `fonts` in `_data/languages.yml` lists what each language preloads. No third-party images, fonts or styles. Check changes with Lighthouse on mobile (98 to 100 in Dec 2026).
 - Search: titles under 60 characters and descriptions 110 to 160 (45 to 110 in Japanese, Korean and Chinese). The footer's plain language links are how search engines reach the translations, so keep them as links.

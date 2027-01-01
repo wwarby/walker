@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 import { join } from "node:path";
 import { parse } from "yaml";
 
-export const ORIGIN = "https://walker.wwarby.com";
+export const ORIGIN = "https://walker.unreasonablypopular.com";
 export const ROOT = fileURLToPath(new URL("../../", import.meta.url));
 export const BUILT = join(ROOT, "_site");
 export const read = (path) => readFileSync(join(ROOT, path), "utf8");

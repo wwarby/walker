@@ -3,19 +3,19 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import worker, { handleContact, LIMITS } from "./src/index.js";
 
-const SITE = "https://walker.wwarby.com";
+const SITE = "https://walker.unreasonablypopular.com";
 const API = "https://walker-api.wwarby.com/contact";
 const env = {
   APP_NAME: "Walker",
   TO_EMAIL: "walker@wwarby.com",
   FROM_EMAIL: "Walker website <walker-site@wwarby.com>",
   ALLOWED_ORIGINS: SITE,
-  TURNSTILE_HOSTNAMES: "walker.wwarby.com",
+  TURNSTILE_HOSTNAMES: "walker.unreasonablypopular.com",
   TURNSTILE_SECRET: "secret",
   RESEND_API_KEY: "re_test",
 };
 
-function fakes({ captcha = true, hostname = "walker.wwarby.com", resendOk = true } = {}) {
+function fakes({ captcha = true, hostname = "walker.unreasonablypopular.com", resendOk = true } = {}) {
   const calls = [];
   const fetcher = async (url, init) => {
     calls.push({ url, init });
@@ -49,7 +49,7 @@ test("sends the message with attachments to Resend, with the sender as Reply-To"
   assert.equal(email.subject, "Walker: Ann Walker (fēnix 7)");
   assert.match(email.text, /^From: Ann Walker <ann@example.com>$/m);
   assert.match(email.text, /Hello\nthere/);
-  assert.match(email.text, /Page: https:\/\/walker.wwarby.com\/de\//);
+  assert.match(email.text, /Page: https:\/\/walker.unreasonablypopular.com\/de\//);
   assert.deepEqual(email.attachments, [{ filename: "screen shot.png", content: "iVBORw==" }]);
   assert.equal(res.headers.get("Access-Control-Allow-Origin"), SITE);
 });

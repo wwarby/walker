@@ -23,10 +23,10 @@ Walker cũng ghi lại tổng số bước, số bước theo vòng (lap) và s�
 Mọi khoản ủng hộ qua https://paypal.me/wwarby luôn được trân trọng và biết ơn, nhưng hoàn toàn không bắt buộc.
 
 Hướng dẫn cài đặt và thiết lập (kèm các bước theo từng dòng đồng hồ):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 Câu hỏi thường gặp (FAQ):
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 Mọi góp ý, đề xuất tính năng và cải thiện bản dịch đều luôn được hoan nghênh!
 

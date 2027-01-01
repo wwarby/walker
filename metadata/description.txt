@@ -23,10 +23,10 @@ Walker also records total steps, lap steps, and average steps per km/mile/hour i
 Donations to https://paypal.me/wwarby are welcome and appreciated, but never required.
 
 Installation & Setup Guide (with model-specific steps):
-https://walker.wwarby.com/#installation
+https://walker.unreasonablypopular.com/#installation
 
 FAQ:
-https://walker.wwarby.com/#faq
+https://walker.unreasonablypopular.com/#faq
 
 Feedback, feature ideas, and translation improvements are always welcome!
 

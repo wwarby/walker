@@ -6,7 +6,7 @@
         "name": "Walker",
         "description": {{ e.description | jsonify }},
         "inLanguage": {{ site.data.languages | map: 'hreflang' | jsonify }},
-        "publisher": { "@id": "{{ site_url }}#author" }
+        "publisher": { "@type": "Organization", "@id": "https://unreasonablypopular.com/#company", "name": "Unreasonably Popular", "url": "https://unreasonablypopular.com/" }
       },
       {
         "@type": "Person",
