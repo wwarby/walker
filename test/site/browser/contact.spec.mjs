@@ -213,7 +213,7 @@ test("no connection: they're told, and it goes once they're back", async ({ page
   await form(page).send.click();
   await expect(form(page).sent).toBeVisible();
   // Each browser grumbles about the lost connection in its own words
-  seen.problems = seen.problems.filter((p) => !/walker-api\.wwarby\.com|due to access control/.test(p));
+  seen.problems = seen.problems.filter((p) => !/walker-api\.unreasonablypopular\.com|due to access control/.test(p));
 });
 
 test("pressing Send twice sends once", async ({ page, worker }) => {

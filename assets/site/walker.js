@@ -438,7 +438,7 @@
   }
 
   /* ───────── Usage statistics opt-out ─────────
-     The analytics script (i.wwarby.com/s.js) handles the clicks itself; this
+     The analytics script (i.unreasonablypopular.com/s.js) handles the clicks itself; this
      only shows which state the visitor is in. When that script is blocked,
      nothing is counted, so there is nothing to opt out of. */
   var privacy = $("[data-privacy]");

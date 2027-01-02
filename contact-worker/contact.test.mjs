@@ -4,10 +4,10 @@ import assert from "node:assert/strict";
 import worker, { handleContact, LIMITS } from "./src/index.js";
 
 const SITE = "https://walker.unreasonablypopular.com";
-const API = "https://walker-api.wwarby.com/contact";
+const API = "https://walker-api.unreasonablypopular.com/contact";
 const env = {
   APP_NAME: "Walker",
-  TO_EMAIL: "walker@wwarby.com",
+  TO_EMAIL: "hello@unreasonablypopular.com",
   FROM_EMAIL: "Walker website <walker-site@wwarby.com>",
   ALLOWED_ORIGINS: SITE,
   TURNSTILE_HOSTNAMES: "walker.unreasonablypopular.com",
@@ -44,7 +44,7 @@ test("sends the message with attachments to Resend, with the sender as Reply-To"
   assert.equal(calls[1].init.headers.Authorization, "Bearer re_test");
   const email = JSON.parse(calls[1].init.body);
   assert.equal(email.from, "Walker website <walker-site@wwarby.com>");
-  assert.deepEqual(email.to, ["walker@wwarby.com"]);
+  assert.deepEqual(email.to, ["hello@unreasonablypopular.com"]);
   assert.equal(email.reply_to, "ann@example.com");
   assert.equal(email.subject, "Walker: Ann Walker (fēnix 7)");
   assert.match(email.text, /^From: Ann Walker <ann@example.com>$/m);
@@ -212,8 +212,8 @@ test("reports a Resend failure", async () => {
 });
 
 test("only answers POST /contact from the site", async () => {
-  assert.equal((await worker.fetch(new Request("https://walker-api.wwarby.com/"), env)).status, 404);
-  assert.equal((await worker.fetch(new Request("https://walker-api.wwarby.com/event", { method: "POST" }), env)).status, 404);
+  assert.equal((await worker.fetch(new Request("https://walker-api.unreasonablypopular.com/"), env)).status, 404);
+  assert.equal((await worker.fetch(new Request("https://walker-api.unreasonablypopular.com/event", { method: "POST" }), env)).status, 404);
   const pre = await worker.fetch(new Request(API, { method: "OPTIONS", headers: { Origin: SITE } }), env);
   assert.equal(pre.status, 204);
   assert.equal(pre.headers.get("Access-Control-Allow-Origin"), SITE);

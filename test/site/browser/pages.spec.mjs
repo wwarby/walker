@@ -129,7 +129,7 @@ test("nothing from another site is needed: with all of them down, the page works
 });
 
 test("other sites that never answer don't hold the page up", async ({ page }) => {
-  await page.route((url) => url.origin !== ORIGIN && url.host !== "i.wwarby.com", () => {});
+  await page.route((url) => url.origin !== ORIGIN && url.host !== "i.unreasonablypopular.com", () => {});
   await page.goto("/", { waitUntil: "commit" });
   await expect(page.locator("#guide-watch")).toBeAttached();
   await expect(page.locator("h1")).toBeVisible();

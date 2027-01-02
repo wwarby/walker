@@ -48,5 +48,5 @@ test("the Worker answers this site, and only this site", () => {
   const config = read("contact-worker/wrangler.jsonc");
   assert.equal(config.match(/"ALLOWED_ORIGINS": "([^"]+)"/)[1], ORIGIN);
   assert.equal(config.match(/"TURNSTILE_HOSTNAMES": "([^"]+)"/)[1], new URL(ORIGIN).host);
-  assert.equal(config.match(/"TO_EMAIL": "([^"]+)"/)[1], "walker@wwarby.com");
+  assert.equal(config.match(/"TO_EMAIL": "([^"]+)"/)[1], "hello@unreasonablypopular.com");
 });

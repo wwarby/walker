@@ -50,7 +50,7 @@ const turnstile = (mood) => `(function () {
   if (ready && window[ready]) window[ready]();
 })();`;
 
-// The usage script's opt-out, as i.wwarby.com/s.js does it; what it's asked to count goes in window.__counted
+// The usage script's opt-out, as i.unreasonablypopular.com/s.js does it; what it's asked to count goes in window.__counted
 const USAGE = `(function () {
   var KEY = "usage-analytics-opt-out", get = function () { try { return localStorage.getItem(KEY) === "1"; } catch (e) { return false; } };
   window.__counted = [];
@@ -91,7 +91,7 @@ export const test = base.extend({
     const server = createServer(async (request, response) => {
       const chunks = [];
       for await (const chunk of request) chunks.push(chunk);
-      const result = await handleContact(new Request("https://walker-api.wwarby.com/contact", { method: "POST", headers: request.headers, body: Buffer.concat(chunks) }), ENV, fetcher);
+      const result = await handleContact(new Request("https://walker-api.unreasonablypopular.com/contact", { method: "POST", headers: request.headers, body: Buffer.concat(chunks) }), ENV, fetcher);
       response.writeHead(result.status, Object.fromEntries(result.headers));
       response.end(Buffer.from(await result.arrayBuffer()));
     });
@@ -130,13 +130,13 @@ export const test = base.extend({
       const url = new URL(route.request().url());
       if (url.origin === ORIGIN) return LIVE ? route.continue() : serve(route);
       if (["blob:", "data:"].includes(url.protocol)) return route.continue();
-      if (url.host === "i.wwarby.com") return usage === "blocked" ? route.abort("blockedbyclient") : route.fulfill({ contentType: "text/javascript", body: USAGE });
+      if (url.host === "i.unreasonablypopular.com") return usage === "blocked" ? route.abort("blockedbyclient") : route.fulfill({ contentType: "text/javascript", body: USAGE });
       if (url.host === "challenges.cloudflare.com") {
         checks++;
         if (spamCheck === "blocked" || (spamCheck === "blocked once" && checks === 1)) return route.abort("blockedbyclient");
         return route.fulfill({ contentType: "text/javascript", body: turnstile(spamCheck) });
       }
-      if (url.host === "walker-api.wwarby.com") {
+      if (url.host === "walker-api.unreasonablypopular.com") {
         if (worker.answer) return worker.answer(route);
         return route.fetch({ url: `http://127.0.0.1:${worker.port}/contact` }).then((response) => route.fulfill({ response }));
       }
