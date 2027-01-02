@@ -1,6 +1,6 @@
 /* The "Get in touch" form in the Support section. It posts to the contact Worker (contact-worker/ in this repo,
    at walker-api.unreasonablypopular.com), which checks the Cloudflare Turnstile token and emails the message and attachments to
-   hello@unreasonablypopular.com. Turnstile is invisible: its script loads only when the form comes near the screen or is
+   walker@unreasonablypopular.com. Turnstile is invisible: its script loads only when the form comes near the screen or is
    touched, and its check runs when Send is pressed. Every word shown comes from #contact-messages, so it is in
    the page's language. */
 (function () {

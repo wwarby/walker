@@ -3,8 +3,8 @@
 The **Get in touch** form in the Support section of walker.unreasonablypopular.com (`_layouts/home.html`, `assets/site/contact.js`)
 posts to this Cloudflare Worker, `walker-contact`, served at `https://walker-api.unreasonablypopular.com/contact`. It checks the
 form's invisible Cloudflare Turnstile token (run when Send is pressed), then emails the message and up to 5
-attachments (10 MB in all, images, video, PDF, logs, FIT/GPX/TCX and zip only) to hello@unreasonablypopular.com through Resend,
-from `Walker website <hello@unreasonablypopular.com>`, with the sender's address as Reply-To. It also has a honeypot field
+attachments (10 MB in all, images, video, PDF, logs, FIT/GPX/TCX and zip only) to walker@unreasonablypopular.com through Resend,
+from `Walker website <walker-site@wwarby.com>`, with the sender's address as Reply-To. It also has a honeypot field
 (`website`) and allows 5 messages a minute per IP address. Name and watch are optional; email and message are required.
 
 Replies are JSON, `{ ok: true }` or `{ ok: false, error }` with `error` one of `captcha`, `invalid`, `too_big`, `rate`,

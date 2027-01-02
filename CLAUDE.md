@@ -16,7 +16,7 @@ Shared context: wwarby/claude-config, read live (never copied). Platform files: 
 - FIT `:units` strings must be at most 15 UTF-8 bytes; longer crashes the watch on start-up.
 - Keep memory use low: data fields on older watches have 32KB.
 - Changelogs and store notes describe user-facing benefits only.
-- Contact form: the site's "Get in touch" form (`_layouts/home.html`, `assets/site/contact.js`, strings `contact_*`/`form_*` in every `_data/i18n/*.yml`) posts to the Cloudflare Worker `walker-contact` in `contact-worker/` at `walker-api.unreasonablypopular.com`, which checks invisible Turnstile and emails hello@unreasonablypopular.com through Resend. Deploy: `cd contact-worker && npx wrangler deploy` (secrets `TURNSTILE_SECRET`, `RESEND_API_KEY`); tests: `cd contact-worker && node --test`. Details in `contact-worker/README.md`.
+- Contact form: the site's "Get in touch" form (`_layouts/home.html`, `assets/site/contact.js`, strings `contact_*`/`form_*` in every `_data/i18n/*.yml`) posts to the Cloudflare Worker `walker-contact` in `contact-worker/` at `walker-api.unreasonablypopular.com`, which checks invisible Turnstile and emails walker@unreasonablypopular.com through Resend. Deploy: `cd contact-worker && npx wrangler deploy` (secrets `TURNSTILE_SECRET`, `RESEND_API_KEY`); tests: `cd contact-worker && node --test`. Details in `contact-worker/README.md`.
 - Conventional commits. When a release may ship is in `release-process`. Replies to users happen in the daily maintenance sweep (`feedback-triage`). PRs here have no CI beyond Copilot's review; Pages deploys about a minute after merge.
 
 ## Website (walker.unreasonablypopular.com)

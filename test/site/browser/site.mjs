@@ -65,7 +65,7 @@ const USAGE = `(function () {
 })();`;
 
 const ENV = {
-  APP_NAME: "Walker", TO_EMAIL: "walker@wwarby.com", FROM_EMAIL: "Walker website <walker-site@wwarby.com>", ALLOWED_ORIGINS: ORIGIN,
+  APP_NAME: "Walker", TO_EMAIL: "walker@unreasonablypopular.com", FROM_EMAIL: "Walker website <walker-site@wwarby.com>", ALLOWED_ORIGINS: ORIGIN,
   TURNSTILE_HOSTNAMES: "walker.unreasonablypopular.com", TURNSTILE_SECRET: "secret", RESEND_API_KEY: "test",
 };
 
