@@ -7,7 +7,7 @@ const SITE = "https://walker.unreasonablypopular.com";
 const API = "https://walker-api.unreasonablypopular.com/contact";
 const env = {
   APP_NAME: "Walker",
-  TO_EMAIL: "hello@unreasonablypopular.com",
+  TO_EMAIL: "walker@unreasonablypopular.com",
   FROM_EMAIL: "Walker website <walker-site@wwarby.com>",
   ALLOWED_ORIGINS: SITE,
   TURNSTILE_HOSTNAMES: "walker.unreasonablypopular.com",
@@ -44,7 +44,7 @@ test("sends the message with attachments to Resend, with the sender as Reply-To"
   assert.equal(calls[1].init.headers.Authorization, "Bearer re_test");
   const email = JSON.parse(calls[1].init.body);
   assert.equal(email.from, "Walker website <walker-site@wwarby.com>");
-  assert.deepEqual(email.to, ["hello@unreasonablypopular.com"]);
+  assert.deepEqual(email.to, ["walker@unreasonablypopular.com"]);
   assert.equal(email.reply_to, "ann@example.com");
   assert.equal(email.subject, "Walker: Ann Walker (fēnix 7)");
   assert.match(email.text, /^From: Ann Walker <ann@example.com>$/m);

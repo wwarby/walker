@@ -1,5 +1,5 @@
 // The website's contact form back end: a Cloudflare Worker at walker-api.unreasonablypopular.com. POST /contact checks the
-// invisible Turnstile token, then emails the message and its attachments to walker@wwarby.com through Resend.
+// invisible Turnstile token, then emails the message and its attachments to walker@unreasonablypopular.com through Resend.
 // Deploy with `npx wrangler deploy` from this folder; set the two secrets once with
 // `npx wrangler secret put TURNSTILE_SECRET` and `npx wrangler secret put RESEND_API_KEY`. Tests: `node --test`.
 // More in README.md next to this file.
@@ -14,7 +14,7 @@
   "routes": [{ "pattern": "walker-api.unreasonablypopular.com", "custom_domain": true }, { "pattern": "walker-api.wwarby.com", "custom_domain": true }],
   "vars": {
     "APP_NAME": "Walker",
-    "TO_EMAIL": "hello@unreasonablypopular.com",
+    "TO_EMAIL": "walker@unreasonablypopular.com",
     "FROM_EMAIL": "Walker website <walker-site@wwarby.com>",
     // Pages allowed to post to the form (browsers send the Origin header), and the hostnames Turnstile must report
     "ALLOWED_ORIGINS": "https://walker.unreasonablypopular.com",
