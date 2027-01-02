@@ -339,7 +339,7 @@ faq:
   - q: "Hozzá tudnád adni a magasságot, a kadenciát vagy a navigációt?"
     a: "A javaslatokat mindig szívesen fogadom, de a Walker szándékosan a mindennapi sétákra összpontosít, nem a komoly túrázásra vagy a futásra."
   - q: "Van több mezős változat?"
-    a: "Igen: a [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) már elérhető a Connect IQ Store-ban. Megtartja a Walker kinézetét, és a kijelző minden számát kiválaszthatod több mint 100 mező közül, például emelkedés, meredekség és kadencia, öt elrendezésben, pulzuszóna-sávokkal, célgyűrűkkel és élő grafikonnal. A böngésződben állíthatod be: [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Maga a Walker ingyenes marad."
+    a: "Igen: a [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) már elérhető a Connect IQ Store-ban. Megtartja a Walker kinézetét, és a kijelző minden számát kiválaszthatod több mint 100 mező közül, például emelkedés, meredekség és kadencia, öt elrendezésben, pulzuszóna-sávokkal, célgyűrűkkel és élő grafikonnal. A böngésződben állíthatod be: [walkerpro.unreasonablypopular.com](https://walkerpro.unreasonablypopular.com/). Maga a Walker ingyenes marad."
   - q: "A fordítás az én nyelvemre jobb is lehetne, vagy hiányzik a nyelvem."
     a: "Az anyanyelvi beszélők javításait és fejlesztéseit nagyon szívesen fogadom: [írj nekem](#contact), vagy nyiss pull requestet a GitHubon."
   - q: "Azt hiszem, hibát találtam."

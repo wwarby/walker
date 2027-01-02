@@ -338,7 +338,7 @@ faq:
   - q: "Lahko dodate nadmorsko višino, kadenco ali navigacijo?"
     a: "Predlogi so vedno dobrodošli, vendar je Walker namenoma osredotočen na vsakodnevne sprehode, ne na zahtevno pohodništvo ali tek."
   - q: "Ali obstaja različica z več polji?"
-    a: "Da: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) je zdaj na voljo v trgovini Connect IQ Store. Ohrani videz Walkerja in vam omogoča, da vsako številko na zaslonu izberete med več kot 100 polji, vključno z vzponom, naklonom in kadenco, v petih postavitvah, s pasovi srčnih con, obroči ciljev in grafom v živo. Nastavite ga v brskalniku na [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Sam Walker ostaja brezplačen."
+    a: "Da: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) je zdaj na voljo v trgovini Connect IQ Store. Ohrani videz Walkerja in vam omogoča, da vsako številko na zaslonu izberete med več kot 100 polji, vključno z vzponom, naklonom in kadenco, v petih postavitvah, s pasovi srčnih con, obroči ciljev in grafom v živo. Nastavite ga v brskalniku na [walkerpro.unreasonablypopular.com](https://walkerpro.unreasonablypopular.com/). Sam Walker ostaja brezplačen."
   - q: "Prevod v moj jezik bi bil lahko boljši ali pa moj jezik manjka."
     a: "Popravki in izboljšave naravnih govorcev so zelo dobrodošli: [pišite mi](#contact) ali odprite pull request na GitHubu."
   - q: "Mislim, da sem našel napako."

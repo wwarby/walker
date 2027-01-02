@@ -338,7 +338,7 @@ faq:
   - q: "Poți adăuga altitudine, cadență sau navigație?"
     a: "Sugestiile sunt mereu binevenite, dar Walker se concentrează intenționat pe plimbările de zi cu zi, nu pe drumeții tehnice sau alergare."
   - q: "Există o versiune cu mai multe câmpuri?"
-    a: "Da: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) este disponibil acum în Connect IQ Store. Păstrează aspectul Walker și îți permite să alegi fiecare număr de pe ecran din peste 100 de câmpuri, inclusiv urcare, pantă și cadență, în cinci aranjamente, cu bare pentru zonele de puls, inele de obiectiv și un grafic live. Îl configurezi în browser pe [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Walker rămâne gratuit."
+    a: "Da: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) este disponibil acum în Connect IQ Store. Păstrează aspectul Walker și îți permite să alegi fiecare număr de pe ecran din peste 100 de câmpuri, inclusiv urcare, pantă și cadență, în cinci aranjamente, cu bare pentru zonele de puls, inele de obiectiv și un grafic live. Îl configurezi în browser pe [walkerpro.unreasonablypopular.com](https://walkerpro.unreasonablypopular.com/). Walker rămâne gratuit."
   - q: "Traducerea în limba mea ar putea fi mai bună sau limba mea lipsește."
     a: "Corecturile și îmbunătățirile de la vorbitori nativi sunt foarte binevenite: [scrie-mi](#contact) sau deschide un pull request pe GitHub."
   - q: "Cred că am găsit o eroare."

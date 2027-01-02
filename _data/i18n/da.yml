@@ -338,7 +338,7 @@ faq:
   - q: "Kan du tilføje højde, kadence eller navigation?"
     a: "Forslag er altid velkomne, men Walker er bevidst rettet mod hverdagens gåture frem for teknisk vandring eller løb."
   - q: "Findes der en version med flere felter?"
-    a: "Ja: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) er ude nu i Connect IQ Store. Den bevarer Walkers udseende og lader dig vælge hvert tal på skærmen blandt over 100 felter, bl.a. stigning, hældning og kadence, i fem layouts, med pulszonebjælker, målringe og en live-graf. Du sætter den op i din browser på [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Walker selv forbliver gratis."
+    a: "Ja: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) er ude nu i Connect IQ Store. Den bevarer Walkers udseende og lader dig vælge hvert tal på skærmen blandt over 100 felter, bl.a. stigning, hældning og kadence, i fem layouts, med pulszonebjælker, målringe og en live-graf. Du sætter den op i din browser på [walkerpro.unreasonablypopular.com](https://walkerpro.unreasonablypopular.com/). Walker selv forbliver gratis."
   - q: "Oversættelsen til mit sprog kunne være bedre, eller mit sprog mangler."
     a: "Rettelser og forbedringer fra modersmålstalende er meget velkomne: [skriv til mig](#contact), eller opret en pull request på GitHub."
   - q: "Jeg tror, jeg har fundet en fejl."

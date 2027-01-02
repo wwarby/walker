@@ -339,7 +339,7 @@ faq:
   - q: "고도, 케이던스, 내비게이션을 추가할 수 있나요?"
     a: "제안은 언제나 환영하지만, Walker는 전문적인 하이킹이나 달리기가 아니라 매일 걷기에 일부러 집중하고 있습니다."
   - q: "필드가 더 많은 버전이 있나요?"
-    a: "네. [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002)가 지금 Connect IQ 스토어에 출시되었습니다. Walker의 디자인은 그대로 두고, 상승 고도, 경사, 케이던스를 포함한 100개 이상의 필드에서 화면의 모든 숫자를 고를 수 있으며, 5가지 레이아웃과 심박수 구간 막대, 목표 링, 실시간 그래프를 제공합니다. 설정은 브라우저에서 [walker-pro.wwarby.com](https://walker-pro.wwarby.com/)에서 합니다. Walker는 계속 무료입니다."
+    a: "네. [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002)가 지금 Connect IQ 스토어에 출시되었습니다. Walker의 디자인은 그대로 두고, 상승 고도, 경사, 케이던스를 포함한 100개 이상의 필드에서 화면의 모든 숫자를 고를 수 있으며, 5가지 레이아웃과 심박수 구간 막대, 목표 링, 실시간 그래프를 제공합니다. 설정은 브라우저에서 [walkerpro.unreasonablypopular.com](https://walkerpro.unreasonablypopular.com/)에서 합니다. Walker는 계속 무료입니다."
   - q: "내 언어 번역이 더 좋아질 수 있어요, 또는 내 언어가 없어요."
     a: "원어민의 수정과 개선은 언제나 환영합니다. [문의해 주시거나](#contact) GitHub에 pull request를 올려 주세요."
   - q: "버그를 찾은 것 같아요."

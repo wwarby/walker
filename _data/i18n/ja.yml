@@ -339,7 +339,7 @@ faq:
   - q: "高度、ケイデンス、ナビを追加できますか？"
     a: "ご提案はいつでも歓迎ですが、Walker は本格的なハイキングやランニングではなく、毎日のウォーキングに意図的に絞っています。"
   - q: "もっと多くの項目を表示できるバージョンはありますか？"
-    a: "はい。[Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) が Connect IQ ストアで配信中です。Walker の見た目はそのままに、獲得標高、勾配、ケイデンスなど 100 以上の項目から画面のすべての数値を選べます。レイアウトは 5 種類、心拍ゾーンバー、目標リング、ライブグラフも備えています。設定はブラウザで [walker-pro.wwarby.com](https://walker-pro.wwarby.com/) から行います。Walker は引き続き無料です。"
+    a: "はい。[Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) が Connect IQ ストアで配信中です。Walker の見た目はそのままに、獲得標高、勾配、ケイデンスなど 100 以上の項目から画面のすべての数値を選べます。レイアウトは 5 種類、心拍ゾーンバー、目標リング、ライブグラフも備えています。設定はブラウザで [walkerpro.unreasonablypopular.com](https://walkerpro.unreasonablypopular.com/) から行います。Walker は引き続き無料です。"
   - q: "自分の言語の翻訳を改善したい、または自分の言語がありません。"
     a: "ネイティブスピーカーによる修正や改善は大歓迎です。[お問い合わせいただく](#contact)か、GitHub で pull request を作成してください。"
   - q: "不具合を見つけたかもしれません。"

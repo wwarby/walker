@@ -338,7 +338,7 @@ faq:
   - q: "Rakım, kadans veya navigasyon ekleyebilir misiniz?"
     a: "Öneriler her zaman memnuniyetle karşılanır, ancak Walker bilinçli olarak teknik doğa yürüyüşü ya da koşuya değil, günlük yürüyüşlere odaklanır."
   - q: "Daha fazla alanı olan bir sürüm var mı?"
-    a: "Evet: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) şimdi Connect IQ Store'da. Walker'ın görünümünü korur ve ekrandaki her sayıyı tırmanış, eğim ve kadans dahil 100'den fazla alan arasından, beş yerleşimde seçmenizi sağlar; nabız bölgesi çubukları, hedef halkaları ve canlı grafik de var. Kurulumu tarayıcınızda [walker-pro.wwarby.com](https://walker-pro.wwarby.com/) adresinden yaparsınız. Walker'ın kendisi ücretsiz kalır."
+    a: "Evet: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) şimdi Connect IQ Store'da. Walker'ın görünümünü korur ve ekrandaki her sayıyı tırmanış, eğim ve kadans dahil 100'den fazla alan arasından, beş yerleşimde seçmenizi sağlar; nabız bölgesi çubukları, hedef halkaları ve canlı grafik de var. Kurulumu tarayıcınızda [walkerpro.unreasonablypopular.com](https://walkerpro.unreasonablypopular.com/) adresinden yaparsınız. Walker'ın kendisi ücretsiz kalır."
   - q: "Dilimdeki çeviri daha iyi olabilir ya da dilim yok."
     a: "Ana dili konuşanlardan düzeltme ve iyileştirmeler çok makbule geçer: [bana yazın](#contact) ya da GitHub’da pull request açın."
   - q: "Sanırım bir hata buldum."

@@ -339,7 +339,7 @@ faq:
   - q: "Můžete přidat nadmořskou výšku, kadenci nebo navigaci?"
     a: "Návrhy jsou vždy vítány, ale Walker se záměrně soustředí na každodenní procházky, ne na náročnou turistiku nebo běh."
   - q: "Existuje verze s více poli?"
-    a: "Ano: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) je nyní k dispozici v Connect IQ Store. Zachovává vzhled Walkeru a umožní vám vybrat každé číslo na obrazovce z více než 100 polí, včetně stoupání, sklonu a kadence, v pěti rozloženích, s pásy tepových zón, kruhy cílů a živým grafem. Nastavíte ho v prohlížeči na [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Samotný Walker zůstává zdarma."
+    a: "Ano: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) je nyní k dispozici v Connect IQ Store. Zachovává vzhled Walkeru a umožní vám vybrat každé číslo na obrazovce z více než 100 polí, včetně stoupání, sklonu a kadence, v pěti rozloženích, s pásy tepových zón, kruhy cílů a živým grafem. Nastavíte ho v prohlížeči na [walkerpro.unreasonablypopular.com](https://walkerpro.unreasonablypopular.com/). Samotný Walker zůstává zdarma."
   - q: "Překlad do mého jazyka by mohl být lepší, nebo můj jazyk chybí."
     a: "Opravy a vylepšení od rodilých mluvčích jsou velmi vítány: [napište mi](#contact) nebo založte pull request na GitHubu."
   - q: "Myslím, že jsem našel chybu."

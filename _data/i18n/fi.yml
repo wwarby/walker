@@ -339,7 +339,7 @@ faq:
   - q: "Voitko lisätä korkeuden, askeltiheyden tai navigoinnin?"
     a: "Ehdotukset ovat aina tervetulleita, mutta Walker keskittyy tarkoituksella arjen kävelyyn eikä tekniseen vaellukseen tai juoksuun."
   - q: "Onko versiota, jossa on enemmän kenttiä?"
-    a: "Kyllä: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) on nyt saatavilla Connect IQ Storesta. Se säilyttää Walkerin ilmeen ja antaa valita jokaisen näytön luvun yli 100 kentästä, kuten nousu, kaltevuus ja askeltiheys, viidellä asettelulla, sykealuepalkkien, tavoiterenkaiden ja reaaliaikaisen kaavion kera. Määrität sen selaimessa osoitteessa [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Walker itse pysyy ilmaisena."
+    a: "Kyllä: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) on nyt saatavilla Connect IQ Storesta. Se säilyttää Walkerin ilmeen ja antaa valita jokaisen näytön luvun yli 100 kentästä, kuten nousu, kaltevuus ja askeltiheys, viidellä asettelulla, sykealuepalkkien, tavoiterenkaiden ja reaaliaikaisen kaavion kera. Määrität sen selaimessa osoitteessa [walkerpro.unreasonablypopular.com](https://walkerpro.unreasonablypopular.com/). Walker itse pysyy ilmaisena."
   - q: "Käännös omalle kielelleni voisi olla parempi, tai kieleni puuttuu."
     a: "Äidinkielisten korjaukset ja parannukset ovat erittäin tervetulleita: [ota yhteyttä](#contact) tai avaa pull request GitHubissa."
   - q: "Luulen löytäneeni virheen."

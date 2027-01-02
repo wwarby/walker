@@ -339,7 +339,7 @@ faq:
   - q: "Có thể thêm độ cao, nhịp bước hay dẫn đường không?"
     a: "Mọi góp ý đều được hoan nghênh, nhưng Walker cố ý tập trung vào đi bộ hằng ngày, không phải leo núi kỹ thuật hay chạy bộ."
   - q: "Có phiên bản nhiều trường hơn không?"
-    a: "Có: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) đã ra mắt trên Connect IQ Store. Ứng dụng giữ giao diện của Walker và cho bạn chọn mọi con số trên màn hình từ hơn 100 trường, gồm độ cao leo, độ dốc và nhịp bước, trên năm bố cục, kèm thanh vùng nhịp tim, vòng mục tiêu và biểu đồ trực tiếp. Bạn thiết lập trong trình duyệt tại [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Walker vẫn miễn phí."
+    a: "Có: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) đã ra mắt trên Connect IQ Store. Ứng dụng giữ giao diện của Walker và cho bạn chọn mọi con số trên màn hình từ hơn 100 trường, gồm độ cao leo, độ dốc và nhịp bước, trên năm bố cục, kèm thanh vùng nhịp tim, vòng mục tiêu và biểu đồ trực tiếp. Bạn thiết lập trong trình duyệt tại [walkerpro.unreasonablypopular.com](https://walkerpro.unreasonablypopular.com/). Walker vẫn miễn phí."
   - q: "Bản dịch ngôn ngữ của tôi có thể tốt hơn, hoặc chưa có ngôn ngữ của tôi."
     a: "Rất hoan nghênh các chỉnh sửa và cải thiện từ người bản ngữ: [liên hệ với tôi](#contact) hoặc tạo pull request trên GitHub."
   - q: "Tôi nghĩ mình đã tìm thấy lỗi."

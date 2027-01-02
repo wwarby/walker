@@ -339,7 +339,7 @@ faq:
   - q: "Bisakah menambahkan ketinggian, kadens, atau navigasi?"
     a: "Saran selalu diterima, tetapi Walker sengaja berfokus pada jalan kaki sehari-hari, bukan hiking teknis atau lari."
   - q: "Apakah ada versi dengan lebih banyak bidang?"
-    a: "Ya: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) sudah tersedia di Connect IQ Store. Tampilannya tetap seperti Walker, dan Anda bisa memilih setiap angka di layar dari lebih dari 100 bidang, termasuk tanjakan, kemiringan, dan kadens, dalam lima tata letak, dengan bilah zona detak jantung, cincin target, dan grafik langsung. Pengaturannya lewat browser di [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Walker sendiri tetap gratis."
+    a: "Ya: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) sudah tersedia di Connect IQ Store. Tampilannya tetap seperti Walker, dan Anda bisa memilih setiap angka di layar dari lebih dari 100 bidang, termasuk tanjakan, kemiringan, dan kadens, dalam lima tata letak, dengan bilah zona detak jantung, cincin target, dan grafik langsung. Pengaturannya lewat browser di [walkerpro.unreasonablypopular.com](https://walkerpro.unreasonablypopular.com/). Walker sendiri tetap gratis."
   - q: "Terjemahan untuk bahasa saya bisa lebih baik, atau bahasa saya belum ada."
     a: "Perbaikan dan penyempurnaan dari penutur asli sangat diterima: [hubungi saya](#contact) atau buka pull request di GitHub."
   - q: "Sepertinya saya menemukan bug."

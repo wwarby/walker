@@ -212,7 +212,7 @@ On many newer watches you can also edit data screens from your phone, in the **G
 - **Can you add elevation, cadence, or navigation fields?**
   - Feature suggestions are always welcome, though Walker is intentionally focused on casual walking rather than technical hiking or running.
 - **Is there a version with more fields?**
-  - Yes: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) is out now on the Connect IQ Store. It keeps Walker's look and lets you choose every number on the screen from over 100 fields, including ascent, grade and cadence, on five layouts, with heart rate zone bars, goal rings and a live graph. You set it up in your browser at [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Walker itself stays free.
+  - Yes: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) is out now on the Connect IQ Store. It keeps Walker's look and lets you choose every number on the screen from over 100 fields, including ascent, grade and cadence, on five layouts, with heart rate zone bars, goal rings and a live graph. You set it up in your browser at [walkerpro.unreasonablypopular.com](https://walkerpro.unreasonablypopular.com/). Walker itself stays free.
 - **The translation in my language could be improved, or my language is missing.**
   - Corrections and native-speaker improvements are very welcome—please [get in touch](#contact) or open a pull request on GitHub.
 - **I think I've found a bug.**
