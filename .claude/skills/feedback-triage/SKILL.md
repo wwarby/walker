@@ -6,7 +6,7 @@ description: Triage Walker feedback from Gmail, GitHub issues and pull requests,
 # Walker feedback triage
 
 ## Where to look
-- Gmail: `label:"Walker Feedback"`, mail to `walker@wwarby.com` (the Store contact and the website's contact form), and `from:noreply@garmin.com "User Feedback for Walker"`. A thread needs work if it has no `Support/Replied` label, or the user wrote again after our last reply in Sent.
+- Gmail: `label:"Walker Feedback"`, mail to `walker@wwarby.com` (the Store contact), mail to `hello@unreasonablypopular.com` whose subject starts `Walker:` (the website's contact form), and `from:noreply@garmin.com "User Feedback for Walker"`. A thread needs work if it has no `Support/Replied` label, or the user wrote again after our last reply in Sent.
 - Gmail donations: `from:(service@paypal.co.uk OR service@paypal.com) subject:"You've received money"` (see "PayPal donations" below).
 - GitHub: open issues, open pull requests and unresolved review threads on `wwarby/walker`.
 - Crashes: Garmin ERA reports for Walker (app id `6cfd1ea6-e841-4c6a-98d2-b87a0b68ee74`) with the Connect IQ SDK's `bin/era` (needs the SDK Manager's sign-in, so the Mac), plus any `*crashes.json` in the repo root. Fix new or rising crashes like a bug. If ERA can't be reached, say so in the report.

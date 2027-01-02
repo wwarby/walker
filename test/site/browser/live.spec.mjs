@@ -26,12 +26,12 @@ test("every language, the sitemap and robots.txt answer, and a wrong address say
 });
 
 test("what the page leans on answers: the usage script, the spam check and the contact Worker @live", async ({ request }) => {
-  const usage = await request.get("https://i.wwarby.com/s.js");
+  const usage = await request.get("https://i.unreasonablypopular.com/s.js");
   expect(usage.status()).toBe(200);
   for (const part of ["isOptedOut", "data-analytics-opt-out", "data-errors"]) expect(await usage.text()).toContain(part);
   expect((await request.get("https://challenges.cloudflare.com/turnstile/v0/api.js")).status()).toBe(200);
   // Without a spam check token the Worker refuses, so this sends no email
-  const contact = await request.post("https://walker-api.wwarby.com/contact", { headers: { Origin: ORIGIN }, multipart: { email: "test@example.com", message: "Test" } });
+  const contact = await request.post("https://walker-api.unreasonablypopular.com/contact", { headers: { Origin: ORIGIN }, multipart: { email: "test@example.com", message: "Test" } });
   expect(contact.status()).toBe(403);
   expect(await contact.json()).toEqual({ ok: false, error: "captcha" });
   expect(contact.headers()["access-control-allow-origin"]).toBe(ORIGIN);

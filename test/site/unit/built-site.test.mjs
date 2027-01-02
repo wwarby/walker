@@ -118,7 +118,7 @@ test("the page's own fonts have every letter it shows in their alphabets", () =>
 test("nothing is loaded from another site but the usage script", () => {
   for (const [file, doc] of Object.entries(dom)) {
     const loaded = all(doc, "script[src], link[rel=stylesheet], link[rel=preload], link[rel=preconnect], img, source, iframe").map((el) => el.getAttribute("src") ?? el.getAttribute("href") ?? "");
-    assert.deepEqual(loaded.filter((a) => /^(?:https?:)?\/\//.test(a) && a !== "https://i.wwarby.com/s.js"), [], file);
+    assert.deepEqual(loaded.filter((a) => /^(?:https?:)?\/\//.test(a) && a !== "https://i.unreasonablypopular.com/s.js"), [], file);
     assert.doesNotMatch(html[file], /fonts\.(?:googleapis|gstatic)\.com/, file);
   }
 });
@@ -204,7 +204,7 @@ test("every page reports its errors, from the first moment", () => {
   for (const [file, doc] of Object.entries(dom)) {
     const scripts = all(doc, "script:not([type]), script[type=module], script[type='text/javascript']");
     assert.match(scripts[0].textContent, /usageErrors/, `${file}: the error catcher comes before every other script`);
-    const reporter = doc.querySelector("script[src='https://i.wwarby.com/s.js']");
+    const reporter = doc.querySelector("script[src='https://i.unreasonablypopular.com/s.js']");
     assert.equal(reporter?.dataset.site, "walker-site", file);
     assert.ok(reporter.hasAttribute("data-errors"), file);
     assert.match(reporter.dataset.version, /^\d{8}$/, file);

@@ -1,6 +1,6 @@
 # Website usage analytics (walker.unreasonablypopular.com)
 
-The site sends anonymous, cookie-free usage events to the shared `usage-analytics` Worker (`https://i.wwarby.com/s.js`, source `walker-site`). Design and privacy rules: `wwarby/claude-config` → `skills/app-telemetry/references/usage-analytics.md`; integration and queries: `wwarby/usage-analytics` README.
+The site sends anonymous, cookie-free usage events to the shared `usage-analytics` Worker (`https://i.unreasonablypopular.com/s.js`, source `walker-site`). Design and privacy rules: `wwarby/claude-config` → `skills/app-telemetry/references/usage-analytics.md`; integration and queries: `wwarby/usage-analytics` README.
 
 The watch app sends nothing (Connect IQ apps are out of scope for usage analytics).
 

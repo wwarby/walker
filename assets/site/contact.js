@@ -1,6 +1,6 @@
 /* The "Get in touch" form in the Support section. It posts to the contact Worker (contact-worker/ in this repo,
-   at walker-api.wwarby.com), which checks the Cloudflare Turnstile token and emails the message and attachments to
-   walker@wwarby.com. Turnstile is invisible: its script loads only when the form comes near the screen or is
+   at walker-api.unreasonablypopular.com), which checks the Cloudflare Turnstile token and emails the message and attachments to
+   hello@unreasonablypopular.com. Turnstile is invisible: its script loads only when the form comes near the screen or is
    touched, and its check runs when Send is pressed. Every word shown comes from #contact-messages, so it is in
    the page's language. */
 (function () {
@@ -9,7 +9,7 @@
   var form = document.getElementById("contact-form");
   if (!form || !window.fetch || !window.FormData) { return; }
 
-  var ENDPOINT = "https://walker-api.wwarby.com/contact";
+  var ENDPOINT = "https://walker-api.unreasonablypopular.com/contact";
   var EMAIL = /^[^\s@<>"(),;:]+@[^\s@<>"(),;:]+\.[^\s@<>"(),;:]{2,}$/;
   var SITE_KEY = "0x4AAAAAAGnwbzVOeuitJWCA";
   // Cloudflare's test key, which always passes, for previews on this computer (the real key only works on the site)
