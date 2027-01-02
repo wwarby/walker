@@ -2,3 +2,21 @@
 /*
   Cache-Control: max-age=600
   Access-Control-Allow-Origin: *
+
+# Fonts and pictures are kept by browsers for longer, so a second page is instant. A redrawn picture with the same name
+# still arrives within a day
+/*.woff2
+  ! Cache-Control
+  Cache-Control: public, max-age=2592000
+/*.webp
+  ! Cache-Control
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/*.avif
+  ! Cache-Control
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/*.jpg
+  ! Cache-Control
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/*.png
+  ! Cache-Control
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800

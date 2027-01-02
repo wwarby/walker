@@ -8,7 +8,7 @@ layout: null
   {%- for page_lang in site.data.languages %}
   <url>
     <loc>{{ site.url }}/{% unless page_lang.code == 'en' %}{{ page_lang.code }}/{% endunless %}{{ slug }}</loc>
-    <lastmod>{% if slug == '' %}{{ site.time | date_to_xmlschema }}{% else %}{{ site.data.guides.en.updated | date: '%Y-%m-%d' }}{% endif %}</lastmod>
+    {% unless slug == '' %}<lastmod>{{ site.data.guides.en.updated | date: '%Y-%m-%d' }}</lastmod>{% endunless %}
     {%- for l in site.data.languages %}
     <xhtml:link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ site.url }}/{% unless l.code == 'en' %}{{ l.code }}/{% endunless %}{{ slug }}"/>
     {%- endfor %}
