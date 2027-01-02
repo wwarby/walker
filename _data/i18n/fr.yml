@@ -339,7 +339,7 @@ faq:
   - q: "Pouvez-vous ajouter l'altitude, la cadence ou la navigation ?"
     a: "Les suggestions sont toujours les bienvenues, même si Walker se concentre volontairement sur la marche du quotidien plutôt que sur la randonnée technique ou la course."
   - q: "Existe-t-il une version avec plus de champs ?"
-    a: "Oui : [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) est disponible dès maintenant sur le Connect IQ Store. Il garde le style de Walker et vous laisse choisir chaque chiffre de l'écran parmi plus de 100 champs, dont le dénivelé, la pente et la cadence, sur cinq dispositions, avec des barres de zones cardiaques, des anneaux d'objectif et un graphique en direct. Il se configure dans votre navigateur sur [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Walker reste gratuit."
+    a: "Oui : [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) est disponible dès maintenant sur le Connect IQ Store. Il garde le style de Walker et vous laisse choisir chaque chiffre de l'écran parmi plus de 100 champs, dont le dénivelé, la pente et la cadence, sur cinq dispositions, avec des barres de zones cardiaques, des anneaux d'objectif et un graphique en direct. Il se configure dans votre navigateur sur [walkerpro.unreasonablypopular.com](https://walkerpro.unreasonablypopular.com/). Walker reste gratuit."
   - q: "La traduction dans ma langue pourrait être meilleure, ou ma langue manque."
     a: "Les corrections et améliorations par des locuteurs natifs sont les bienvenues : [contactez-moi](#contact) ou ouvrez une pull request sur GitHub."
   - q: "Je crois avoir trouvé un bug."

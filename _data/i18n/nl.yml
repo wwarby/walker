@@ -338,7 +338,7 @@ faq:
   - q: "Kun je hoogte, cadans of navigatie toevoegen?"
     a: "Suggesties zijn altijd welkom, al richt Walker zich bewust op ontspannen wandelen en niet op technisch bergwandelen of hardlopen."
   - q: "Is er een versie met meer velden?"
-    a: "Ja: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) is nu verkrijgbaar in de Connect IQ Store. Het behoudt de look van Walker en laat je elk getal op het scherm kiezen uit meer dan 100 velden, waaronder stijging, helling en cadans, in vijf indelingen, met hartslagzonebalken, doelringen en een live grafiek. Je stelt het in je browser in op [walker-pro.wwarby.com](https://walker-pro.wwarby.com/). Walker zelf blijft gratis."
+    a: "Ja: [Walker Pro](https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002) is nu verkrijgbaar in de Connect IQ Store. Het behoudt de look van Walker en laat je elk getal op het scherm kiezen uit meer dan 100 velden, waaronder stijging, helling en cadans, in vijf indelingen, met hartslagzonebalken, doelringen en een live grafiek. Je stelt het in je browser in op [walkerpro.unreasonablypopular.com](https://walkerpro.unreasonablypopular.com/). Walker zelf blijft gratis."
   - q: "De vertaling in mijn taal kan beter, of mijn taal ontbreekt."
     a: "Correcties en verbeteringen van moedertaalsprekers zijn heel welkom: [neem contact op](#contact) of open een pull request op GitHub."
   - q: "Ik denk dat ik een bug heb gevonden."

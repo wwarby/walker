@@ -222,6 +222,6 @@ test("only answers POST /contact from the site", async () => {
   const other = await worker.fetch(new Request(API, { method: "POST", headers: { Origin: "https://evil.example" }, body: "x" }), env);
   assert.equal(other.status, 403);
   assert.equal(other.headers.get("Access-Control-Allow-Origin"), null);
-  const pro = await worker.fetch(new Request(API, { method: "POST", headers: { Origin: "https://walker-pro.wwarby.com" }, body: "x" }), env);
+  const pro = await worker.fetch(new Request(API, { method: "POST", headers: { Origin: "https://walkerpro.unreasonablypopular.com" }, body: "x" }), env);
   assert.equal(pro.status, 403);
 });

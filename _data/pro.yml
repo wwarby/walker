@@ -5,8 +5,8 @@
 # button goes to the Store. Before launch (released: false) it said "Coming soon" and linked the Pro site.
 released: true
 store_url: "https://apps.garmin.com/apps/235882d0-85ab-4278-a907-8770abf0e002"
-site_url: "https://walker-pro.wwarby.com/"
-setup_url: "https://walker-pro.wwarby.com/setup/"
+site_url: "https://walkerpro.unreasonablypopular.com/"
+setup_url: "https://walkerpro.unreasonablypopular.com/setup/"
 price: "$1.99"
 fields: "100+"
 layouts: "5"
