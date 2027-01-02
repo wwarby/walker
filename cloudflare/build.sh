@@ -21,4 +21,5 @@ else
   rm -rf _site/cloudflare
 fi
 cp cloudflare/_headers _site/
+LASTMOD_FIRST=2027-01-01 node cloudflare/lastmod.mjs _site
 echo "Built _site: $(find _site -type f | wc -l) files"
